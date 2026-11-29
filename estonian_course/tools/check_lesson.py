@@ -60,8 +60,8 @@ def check(path):
     if len(ets) != len(set(ets)):
         problems.append("duplicate words: " + ", ".join(sorted({e for e in ets if ets.count(e) > 1})))
     for where, s in et_strings(lesson):
-        # Syllable-split examples like TE-re and single letters are teaching notation.
-        if re.search(r"[A-ZÕÄÖÜ]{2,}-", s):
+        # Syllable splits (TE-re) and suffixes (-vad) are teaching notation.
+        if re.search(r"[A-ZÕÄÖÜ]{2,}-", s) or s.strip().startswith("-"):
             continue
         toks = [t for t in et_tokens(s) if len(t) > 1]
         bad = unknown(toks)
