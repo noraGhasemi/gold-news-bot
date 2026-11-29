@@ -29,3 +29,4 @@ for name, segs in tl.items():
           f"1.5s-gap {min(gaps15):.2f}-{max(gaps15):.2f}s, problems {len(bad)}")
     for x in bad[:10]: print("   ", x)
 print("TOTAL PROBLEMS", bad_total)
+sys.exit(1 if bad_total else 0)

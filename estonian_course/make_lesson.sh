@@ -1,26 +1,26 @@
 #!/usr/bin/env bash
-# Build the video for one lesson from estonian_course/lessonNN.txt.
-# Usage: estonian_course/make_lesson.sh <lesson_number> [work_dir]
-# Output: estonian_video_lessonNN/lessonNN.mp4 (+ timeline.json)
+# Build the daily video for one lesson.
+# Usage: estonian_course/make_lesson.sh <lesson_number>
+# Output: estonian_course/videos/lessonNN.mp4 and lessonNN_timeline.json
 set -euo pipefail
 N=$(printf "%02d" "$1")
-ROOT=$(cd "$(dirname "$0")/.." && pwd)
-SRC="$ROOT/estonian_video_lesson01/src"
-WORDS="$ROOT/estonian_course/lesson$N.txt"
-WORK=${2:-/tmp/estonian_build}
-OUT="$ROOT/estonian_video_lesson$N"
-[ -f "$WORDS" ] || { echo "missing $WORDS"; exit 2; }
+COURSE=$(cd "$(dirname "$0")" && pwd)
+SRC="$COURSE/../estonian_video_lesson01/src"
+WORK=${WORK:-/tmp/estonian_build}
+mkdir -p "$WORK" "$COURSE/videos"
 
-# Playwright is preinstalled globally in the cloud container; fall back to a local install.
-node -e "require('playwright')" 2>/dev/null || (cd "$WORK" 2>/dev/null || mkdir -p "$WORK" && cd "$WORK" && npm install --silent playwright >/dev/null)
 python3 -c "import numpy" 2>/dev/null || pip install -q numpy
+python3 -c "import estnltk" 2>/dev/null || pip install -q estnltk
+node -e "require('playwright')" 2>/dev/null || { echo "playwright missing"; exit 3; }
 
-mkdir -p "$WORK"
-export WORDS_FILE="$WORDS" LESSON="$N"
+python3 "$COURSE/tools/check_lesson.py" "$COURSE/lessons/lesson$N.json"
+python3 "$COURSE/tools/lesson_words.py" "$COURSE/lessons/lesson$N.json" "$WORK/lesson$N.txt"
+export WORDS_FILE="$WORK/lesson$N.txt" LESSON="$N"
 python3 "$SRC/tts.py" "$WORK/tts_cache" > "$WORK/tts_$N.log"
+rm -rf "$WORK/slides_$N" "$WORK/work_$N"
 node "$SRC/render.js" "$WORK/slides_$N"
-rm -rf "$WORK/work_$N"
-python3 "$SRC/assemble.py" "$WORK/tts_cache" "$WORK/slides_$N" "$WORK/work_$N" "$OUT" | tail -1
-python3 "$SRC/check_silence.py" "$WORK/work_$N" "$OUT"
-cp "$WORK/work_$N/timeline.json" "$OUT/timeline.json"
-ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT/lesson$N.mp4"
+python3 "$SRC/assemble.py" "$WORK/tts_cache" "$WORK/slides_$N" "$WORK/work_$N" "$WORK/out_$N" | tail -1
+python3 "$SRC/check_silence.py" "$WORK/work_$N" "$WORK/out_$N"
+cp "$WORK/out_$N/lesson$N.mp4" "$COURSE/videos/lesson$N.mp4"
+cp "$WORK/work_$N/timeline.json" "$COURSE/videos/lesson${N}_timeline.json"
+ffprobe -v error -show_entries format=duration -of csv=p=0 "$COURSE/videos/lesson$N.mp4"

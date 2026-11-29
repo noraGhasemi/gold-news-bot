@@ -1,0 +1,52 @@
+{
+ "num": 5,
+ "explain": [
+  {"h": "اعداد ۰ تا ۱۰",
+   "table": {"head": ["عدد", "استونیایی"],
+    "rows": [["۰", "[[null]]"], ["۱", "[[üks]]"], ["۲", "[[kaks]]"], ["۳", "[[kolm]]"], ["۴", "[[neli]]"], ["۵", "[[viis]]"],
+             ["۶", "[[kuus]]"], ["۷", "[[seitse]]"], ["۸", "[[kaheksa]]"], ["۹", "[[üheksa]]"], ["۱۰", "[[kümme]]"]]}},
+  {"h": "بعد از عدد: شکل «جزئی» اسم",
+   "p": ["بعد از اعداد بزرگ‌تر از یک، اسم شکل خاصی می‌گیرد (حالت جزئی). فعلاً فقط این الگوها را حفظ کنید:",
+         "[[üks kohv]] ولی [[kaks kohvi]]؛ [[üks euro]] ولی [[kolm eurot]]؛ [[üks päev]] ولی [[viis päeva]].",
+         "قاعدهٔ کامل این حالت را در درس ۱۳ یاد می‌گیرید."]},
+  {"h": "شماره تلفن",
+   "p": ["شماره تلفن را رقم‌به‌رقم یا دوتا دوتا می‌خوانند: [[viis, kaks, null, üks …]]",
+         "[[Mis on sinu telefoninumber?]] = شماره تلفنت چیست؟"]}
+ ],
+ "words": [
+  ["0️⃣", "null", "صفر", "Täna on null kraadi.", "امروز صفر درجه است."],
+  ["1️⃣", "üks", "یک", "Üks kohv, palun.", "یک قهوه، لطفاً."],
+  ["2️⃣", "kaks", "دو", "Kaks kohvi, palun.", "دو قهوه، لطفاً."],
+  ["3️⃣", "kolm", "سه", "Meil on kolm last.", "ما سه بچه داریم."],
+  ["4️⃣", "neli", "چهار", "Laual on neli õuna.", "روی میز چهار سیب هست."],
+  ["5️⃣", "viis", "پنج", "Ma töötan viis päeva nädalas.", "من هفته‌ای پنج روز کار می‌کنم."],
+  ["6️⃣", "kuus", "شش", "Kell on kuus.", "ساعت شش است."],
+  ["7️⃣", "seitse", "هفت", "Nädalas on seitse päeva.", "هفته هفت روز دارد."],
+  ["8️⃣", "kaheksa", "هشت", "Tund algab kell kaheksa.", "کلاس ساعت هشت شروع می‌شود."],
+  ["9️⃣", "üheksa", "نُه", "Bussi number on üheksa.", "شمارهٔ اتوبوس نُه است."],
+  ["🔟", "kümme", "ده", "Pilet maksab kümme eurot.", "بلیت ده یورو است."],
+  ["🔢", "Mitu?", "چند تا؟", "Mitu kohvi? — Kaks.", "چند قهوه؟ — دوتا."],
+  ["#️⃣", "number", "شماره", "Mis on sinu telefoninumber?", "شماره تلفنت چیست؟"],
+  ["📱", "telefon", "تلفن", "Minu telefon on uus.", "تلفن من نو است."],
+  ["💶", "euro", "یورو", "Kohv maksab kolm eurot.", "قهوه سه یورو است."],
+  ["🏷️", "maksab", "قیمتش … است", "Leib maksab kaks eurot.", "نان دو یورو است."],
+  ["💰", "Kui palju?", "چقدر؟", "Kui palju see maksab?", "این چند است؟"],
+  ["🕐", "kell", "ساعت", "Kell on kaks.", "ساعت دو است."],
+  ["☕", "kohv", "قهوه", "Kohv on kuum.", "قهوه داغ است."],
+  ["🍞", "leib", "نان (سیاه)", "Leib on värske.", "نان تازه است."]
+ ],
+ "dialogue": {"title_fa": "گفتگو: در کافه",
+  "lines": [
+   ["A", "Tere! Kaks kohvi, palun.", "سلام! دو قهوه، لطفاً."],
+   ["B", "Palun.", "بفرمایید."],
+   ["A", "Kui palju see maksab?", "چقدر می‌شود؟"],
+   ["B", "Kuus eurot.", "شش یورو."],
+   ["A", "Palun.", "بفرمایید."],
+   ["B", "Aitäh! Head päeva!", "ممنون! روز خوبی داشته باشید!"]
+  ]},
+ "exercises": [
+  {"q_fa": "با حروف بنویسید:", "items": ["۳", "۷", "۹", "۱۰"], "answers": ["kolm", "seitse", "üheksa", "kümme"]},
+  {"q_fa": "شماره تلفن خودتان را به استونیایی بلند بخوانید.", "items": []},
+  {"q_fa": "به استونیایی بنویسید: «دو قهوه، لطفاً. چقدر می‌شود؟»", "items": [], "answers": ["Kaks kohvi, palun. Kui palju see maksab?"]}
+ ]
+}

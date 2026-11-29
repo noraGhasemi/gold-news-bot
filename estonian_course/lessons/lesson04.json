@@ -1,0 +1,58 @@
+{
+ "num": 4,
+ "explain": [
+  {"h": "سؤال بله/نه با kas",
+   "p": ["برای سؤال بله/نه، فقط [[kas]] را اول جمله بگذارید. ترتیب بقیهٔ کلمه‌ها عوض نمی‌شود:",
+         "[[Sa oled kodus.]] = تو خانه‌ای. ← [[Kas sa oled kodus?]] = خانه‌ای؟",
+         "جواب کوتاه: [[Jah, olen.]] = بله، هستم. [[Ei, ei ole.]] = نه، نیستم."]},
+  {"h": "کلمه‌های پرسشی",
+   "table": {"head": ["استونیایی", "فارسی"],
+    "rows": [["[[kes]]", "چه کسی"], ["[[mis]]", "چه، چی"], ["[[kus]]", "کجا"], ["[[kust]]", "از کجا"], ["[[kuhu]]", "به کجا"],
+             ["[[millal]]", "کی (چه وقت)"], ["[[miks]]", "چرا"], ["[[kuidas]]", "چطور"], ["[[mitu]]", "چند تا"]]}},
+  {"h": "جملهٔ منفی: ei",
+   "p": ["منفی‌کردن خیلی ساده است: [[ei]] قبل از فعل، و فعل برای همهٔ اشخاص یک شکل دارد:",
+         "[[ma ei ole]]، [[sa ei ole]]، [[ta ei ole]]، [[me ei ole]] … = نیستم، نیستی، نیست، نیستیم …",
+         "[[ei ole]] را کوتاه هم می‌گویند: [[pole]]. [[Ta ei ole kodus.]] = [[Ta pole kodus.]] = او خانه نیست."]}
+ ],
+ "words": [
+  ["🕵️", "kes", "چه کسی", "Kes see on?", "این کیست؟"],
+  ["🔤", "mis", "چه، چی", "Mis see on?", "این چیست؟"],
+  ["📍", "kus", "کجا", "Kus on pank?", "بانک کجاست؟"],
+  ["🧭", "kust", "از کجا", "Kust sa pärit oled?", "اهل کجایی؟"],
+  ["➡️", "kuhu", "به کجا", "Kuhu sa lähed?", "کجا می‌روی؟"],
+  ["⏰", "millal", "کی (چه وقت)", "Millal sa oled kodus?", "کی خانه هستی؟"],
+  ["💭", "miks", "چرا", "Miks sa oled väsinud?", "چرا خسته‌ای؟"],
+  ["🤔", "kuidas", "چطور", "Kuidas sul läheb?", "حالت چطور است؟"],
+  ["🔢", "mitu", "چند تا", "Mitu õpilast on klassis?", "چند زبان‌آموز در کلاس است؟"],
+  ["🚫", "ei", "نه؛ (منفی)", "Ei, ma ei ole väsinud.", "نه، خسته نیستم."],
+  ["⛔", "ei ole", "نیست", "Ta ei ole kodus.", "او خانه نیست."],
+  ["🙅", "pole", "نیست (کوتاه)", "Pank pole lahti.", "بانک باز نیست."],
+  ["🤷", "Ma ei tea.", "نمی‌دانم.", "Kus on Mari? — Ma ei tea.", "ماری کجاست؟ — نمی‌دانم."],
+  ["💡", "Ma tean.", "می‌دانم.", "Jah, ma tean.", "بله، می‌دانم."],
+  ["🗣️", "eesti keeles", "به استونیایی", "Mis see eesti keeles on?", "این به استونیایی چه می‌شود؟"],
+  ["🔁", "Palun korrake!", "لطفاً تکرار کنید!", "Vabandust, palun korrake!", "ببخشید، لطفاً تکرار کنید!"],
+  ["🐢", "aeglasemalt", "آهسته‌تر", "Palun rääkige aeglasemalt!", "لطفاً آهسته‌تر صحبت کنید!"],
+  ["🧠", "Ma saan aru.", "می‌فهمم.", "Jah, ma saan aru.", "بله، می‌فهمم."],
+  ["😕", "Ma ei saa aru.", "نمی‌فهمم.", "Vabandust, ma ei saa aru.", "ببخشید، نمی‌فهمم."],
+  ["🏦", "pank", "بانک", "Pank on seal.", "بانک آن‌جاست."],
+  ["🏪", "pood", "مغازه", "Kas pood on lahti?", "مغازه باز است؟"],
+  ["🔓", "lahti", "باز", "Uks on lahti.", "در باز است."],
+  ["🔒", "kinni", "بسته", "Pank on täna kinni.", "بانک امروز بسته است."]
+ ],
+ "dialogue": {"title_fa": "گفتگو: در خیابان",
+  "lines": [
+   ["A", "Vabandust, kas see on pank?", "ببخشید، این بانک است؟"],
+   ["B", "Ei, see ei ole pank. See on pood.", "نه، این بانک نیست. این مغازه است."],
+   ["A", "Kus on pank?", "بانک کجاست؟"],
+   ["B", "Pank on seal.", "بانک آن‌جاست."],
+   ["A", "Kas pank on lahti?", "بانک باز است؟"],
+   ["B", "Ei, täna on pank kinni.", "نه، امروز بانک بسته است."],
+   ["A", "Aitäh!", "ممنون!"],
+   ["B", "Palun!", "خواهش می‌کنم!"]
+  ]},
+ "exercises": [
+  {"q_fa": "سؤالی کنید:", "items": ["Sa oled väsinud.", "Pood on lahti."], "answers": ["Kas sa oled väsinud?", "Kas pood on lahti?"]},
+  {"q_fa": "منفی کنید:", "items": ["Ma olen kodus.", "Pank on lahti."], "answers": ["Ma ei ole kodus.", "Pank ei ole lahti."]},
+  {"q_fa": "کلمهٔ پرسشی درست را بگذارید:", "items": ["___ see on? — See on Mari.", "___ on pank? — Seal."], "answers": ["Kes", "Kus"]}
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "lesson01": [
+  {
+   "num": 1,
+   "start": 0.0,
+   "word_sec": 0.867,
+   "sentence_sec": 1.576,
+   "length": 12.6333
+  },
+  {
+   "num": 2,
+   "start": 12.6333,
+   "word_sec": 1.065,
+   "sentence_sec": 1.587,
+   "length": 13.0333
+  },
+  {
+   "num": 3,
+   "start": 25.6667,
+   "word_sec": 0.879,
+   "sentence_sec": 1.413,
+   "length": 12.5
+  },
+  {
+   "num": 4,
+   "start": 38.1667,
+   "word_sec": 0.484,
+   "sentence_sec": 1.75,
+   "length": 12.0333
+  },
+  {
+   "num": 5,
+   "start": 50.2,
+   "word_sec": 0.496,
+   "sentence_sec": 1.75,
+   "length": 12.0667
+  },
+  {
+   "num": 6,
+   "start": 62.2667,
+   "word_sec": 0.937,
+   "sentence_sec": 1.018,
+   "length": 12.2
+  },
+  {
+   "num": 7,
+   "start": 74.4667,
+   "word_sec": 0.647,
+   "sentence_sec": 1.193,
+   "length": 11.8
+  },
+  {
+   "num": 8,
+   "start": 86.2667,
+   "word_sec": 0.601,
+   "sentence_sec": 1.111,
+   "length": 11.6333
+  },
+  {
+   "num": 9,
+   "start": 97.9,
+   "word_sec": 0.55,
+   "sentence_sec": 1.239,
+   "length": 11.6667
+  },
+  {
+   "num": 10,
+   "start": 109.5667,
+   "word_sec": 0.798,
+   "sentence_sec": 1.634,
+   "length": 12.5333
+  },
+  {
+   "num": 11,
+   "start": 122.1,
+   "word_sec": 0.833,
+   "sentence_sec": 1.355,
+   "length": 12.3333
+  },
+  {
+   "num": 12,
+   "start": 134.4333,
+   "word_sec": 0.611,
+   "sentence_sec": 1.494,
+   "length": 12.0333
+  },
+  {
+   "num": 13,
+   "start": 146.4667,
+   "word_sec": 0.96,
+   "sentence_sec": 1.738,
+   "length": 12.9667
+  },
+  {
+   "num": 14,
+   "start": 159.4333,
+   "word_sec": 0.656,
+   "sentence_sec": 1.446,
+   "length": 12.0667
+  },
+  {
+   "num": 15,
+   "start": 171.5,
+   "word_sec": 0.914,
+   "sentence_sec": 1.494,
+   "length": 12.6333
+  },
+  {
+   "num": 16,
+   "start": 184.1333,
+   "word_sec": 0.926,
+   "sentence_sec": 1.181,
+   "length": 12.3333
+  },
+  {
+   "num": 17,
+   "start": 196.4667,
+   "word_sec": 0.798,
+   "sentence_sec": 1.622,
+   "length": 12.5333
+  },
+  {
+   "num": 18,
+   "start": 209.0,
+   "word_sec": 0.531,
+   "sentence_sec": 1.239,
+   "length": 11.6333
+  },
+  {
+   "num": 19,
+   "start": 220.6333,
+   "word_sec": 0.798,
+   "sentence_sec": 1.599,
+   "length": 12.5
+  },
+  {
+   "num": 20,
+   "start": 233.1333,
+   "word_sec": 0.519,
+   "sentence_sec": 1.738,
+   "length": 12.1
+  },
+  {
+   "num": 21,
+   "start": 245.2333,
+   "word_sec": 0.717,
+   "sentence_sec": 1.367,
+   "length": 12.1
+  },
+  {
+   "num": 22,
+   "start": 257.3333,
+   "word_sec": 0.484,
+   "sentence_sec": 1.227,
+   "length": 11.5
+  },
+  {
+   "num": 23,
+   "start": 268.8333,
+   "word_sec": 0.864,
+   "sentence_sec": 1.355,
+   "length": 12.4
+  },
+  {
+   "num": 24,
+   "start": 281.2333,
+   "word_sec": 0.856,
+   "sentence_sec": 1.4,
+   "length": 12.4333
+  }
+ ]
+}
