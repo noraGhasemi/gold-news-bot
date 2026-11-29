@@ -1,0 +1,101 @@
+part|num|emoji|et|fa|sent_et|sent_fa|src
+1|1|🙋|ma|من|Ma olen kodus.|من در خانه هستم.|new
+1|2|🌍|maa|زمین، کشور|Eesti on väike maa.|استونی کشور کوچکی است.|new
+1|3|❓|kas|آیا|Kas see on kass?|این گربه است؟|file
+1|4|🐈|kass|گربه|Minu kass on väike.|گربهٔ من کوچک است.|new
+1|5|🧑‍🍳|kokk|آشپز|See on kook, see on kokk.|این کیک است، آن آشپز است.|file
+1|6|🍰|kook|کیک|Kook on väga hea.|کیک خیلی خوب است.|new
+1|7|💯|sada|صد|Kirjutage umbes sada sõna.|حدود صد کلمه بنویسید.|new
+1|8|📤|saada|بفرست|Saada mulle e-kiri!|برایم ایمیل بفرست!|new
+1|9|🏙️|linn|شهر|Tallinn on hea linn.|تالین شهر خوبی است.|file
+1|10|🏪|pood|مغازه|Pood on seal.|مغازه آن‌جاست.|file
+1|11|😀|hea|خوب|Kohv on hea.|قهوه خوب است.|new
+1|12|🤝|tervist|سلام (مؤدبانه)|Tervist, proua Kask!|سلام، خانم کاسک!|new
+1|13|🌅|tere hommikust|صبح بخیر|Tere hommikust, härra Tamm!|صبح بخیر، آقای تام!|file
+1|14|🌞|tere päevast|روز بخیر (سلام)|Tere päevast, härra Tamm!|روز بخیر، آقای تام!|new
+1|15|🌆|tere õhtust|عصر بخیر (سلام)|Tere õhtust, proua Kask!|عصر بخیر، خانم کاسک!|file
+1|16|👋|head aega|خداحافظ|Head aega, Mari!|خداحافظ، ماری!|new
+1|17|🙂|nägemist|به امید دیدار|Nägemist, Mari!|به امید دیدار، ماری!|new
+1|18|🌤️|head päeva|روز خوبی داشته باشی|Aitäh ja head päeva!|ممنون و روز خوبی داشته باشی!|new
+1|19|🌇|head õhtut|عصر خوبی داشته باشی|Head õhtut, Anna!|عصر خوبی داشته باشی، آنا!|new
+1|20|😴|head ööd|شب بخیر|Head ööd, ema!|شب بخیر، مادر!|new
+1|21|📆|homseni|تا فردا|Head aega, homseni!|خداحافظ، تا فردا!|file
+1|22|🙏|suur aitäh|خیلی ممنون|Suur aitäh! — Palun!|خیلی ممنون! — خواهش می‌کنم!|new
+1|23|🙇|vabandust|ببخشید|Vabandust, kus on pood?|ببخشید، مغازه کجاست؟|new
+1|24|🆗|pole viga|اشکالی ندارد|Vabandust, ma olen hiljaks jäänud. — Pole viga.|ببخشید، دیر کردم. — اشکالی ندارد.|file
+1|25|🤔|Kuidas läheb?|حالت چطور است؟|Tere! Kuidas läheb?|سلام! حالت چطور است؟|file
+1|26|👍|hästi|خوب|Mul läheb hästi.|حالم خوب است.|file
+1|27|😄|väga hästi|خیلی خوب|Mul läheb väga hästi.|حالم خیلی خوب است.|new
+1|28|😐|nii ja naa|بد نیست، ای|Kuidas läheb? — Nii ja naa.|حالت چطور است؟ — بد نیست.|new
+1|29|😞|halvasti|بد|Mul läheb halvasti.|حالم بد است.|new
+1|30|🫵|Ja sul?|و تو؟|Hästi, aitäh. Ja sul?|خوب، ممنون. و تو؟|file
+1|31|🍽️|Head isu!|نوش جان!|Supp on laual. Head isu!|سوپ روی میز است. نوش جان!|new
+1|32|🚪|Tere tulemast!|خوش آمدی!|Tere õhtust! Tere tulemast!|عصر بخیر! خوش آمدید!|file
+1|33|📢|kuulutus|آگهی|See kuulutus on uus.|این آگهی جدید است.|new
+1|34|🔎|Leidke igale situatsioonile vastav kuulutus.|برای هر موقعیت آگهی مناسبش را پیدا کنید.|Leidke õige kuulutus.|آگهی درست را پیدا کنید.|new
+1|35|☕|kohvik|کافه|Kohvik on lahti.|کافه باز است.|new
+1|36|🟢|avatud|باز (روی تابلو)|Pood on avatud.|مغازه باز است.|new
+1|37|⛔|suletud|بسته (روی تابلو)|Kohvik on täna suletud.|کافه امروز بسته است.|new
+1|38|🍳|hommikusöök|صبحانه|Hommikusöök on tasuta.|صبحانه رایگان است.|new
+1|39|☝️|ainult|فقط|Kohvik on avatud ainult täna.|کافه فقط امروز باز است.|new
+1|40|🎓|kursus|دوره، کلاس|Kursus on tasuta.|دوره رایگان است.|new
+1|41|🔰|algajatele|برای مبتدی‌ها|Eesti keele kursus algajatele.|دورهٔ زبان استونیایی برای مبتدی‌ها.|new
+1|42|🆓|tasuta|رایگان|Info on tasuta.|اطلاعات رایگان است.|new
+1|43|ℹ️|info|اطلاعات|Info on siin.|اطلاعات این‌جاست.|new
+1|44|⏰|nüüd|حالا|Nüüd mul läheb hästi.|حالا خوبم.|file
+1|45|⏱️|praegu|الان|Ma olen praegu kodus.|الان در خانه هستم.|new
+1|46|⏩|hiljem|بعداً|Näeme hiljem!|بعداً می‌بینمت!|file
+1|47|⏳|varsti|به‌زودی|Näeme varsti!|به‌زودی می‌بینمت!|file
+1|48|⬅️|eile|دیروز|Eile oli külm.|دیروز هوا سرد بود.|new
+1|49|📅|täna|امروز|Täna on hea päev.|امروز روز خوبی است.|new
+1|50|➡️|homme|فردا|Homme on nädalavahetus.|فردا آخر هفته است.|new
+1|51|🗓️|nädal|هفته|Nädal on pikk.|هفته طولانی است.|new
+1|52|🎉|nädalavahetus|آخر هفته|Nädalavahetus on tore.|آخر هفته عالی است.|new
+1|53|💐|Tänan väga!|خیلی متشکرم!|Tänan väga! — Pole tänu väärt.|خیلی متشکرم! — قابلی ندارد.|file
+1|54|👌|Hea küll.|باشه، خوب است.|Hea küll, selge.|باشه، فهمیدم.|file
+1|55|💡|Selge.|فهمیدم، روشن است.|Hea küll, selge.|باشه، فهمیدم.|file
+1|56|🍀|Kõike head!|همه‌چیز به خیر! (خداحافظی)|Kõike head, homseni!|همه‌چیز به خیر، تا فردا!|file
+1|57|🏖️|Head nädalavahetust!|آخر هفتهٔ خوبی داشته باشی!|Aitäh! Head nädalavahetust!|ممنون! آخر هفتهٔ خوبی داشته باشی!|new
+1|58|🎂|Palju õnne!|تبریک! تولدت مبارک!|Palju õnne, Mari!|تولدت مبارک، ماری!|file
+1|59|🎄|Häid pühi!|تعطیلات خوش!|Aitäh ja häid pühi!|ممنون و تعطیلات خوش!|new
+1|60|💪|Jõudu!|خسته نباشی! (قوت)|Jõudu tööle!|خسته نباشی! (در کار)|new
+1|61|🙆|Pole probleemi.|مشکلی نیست.|Vabandust, et hilinesin. — Pole probleemi.|ببخشید که دیر کردم. — مشکلی نیست.|file
+1|62|⌛|Vabandust, et hilinesin.|ببخشید که دیر کردم.|Vabandust, et hilinesin. — Pole probleemi.|ببخشید که دیر کردم. — مشکلی نیست.|file
+1|63|🎩|härra|آقا|Härra Tamm on õpetaja.|آقای تام معلم است.|new
+1|64|👒|proua|خانم|Proua Kask on kodus.|خانم کاسک در خانه است.|new
+1|65|👭|sõbranna|دوست (دختر، زن)|Minu sõbranna on Mari.|دوستم ماری است.|file
+1|66|🏘️|naaber|همسایه|Minu naaber on väga lahke.|همسایه‌ام خیلی مهربان است.|file
+1|67|💼|kolleeg|همکار|Minu kolleeg ei ole täna siin.|همکارم امروز این‌جا نیست.|file
+1|68|🛎️|külaline|مهمان|Külaline on siin.|مهمان این‌جاست.|new
+1|69|🧍|inimene|آدم، نفر|Ta on hea inimene.|او آدم خوبی است.|new
+1|70|😊|tänan|متشکرم|Tänan! — Palun!|متشکرم! — خواهش می‌کنم!|new
+1|71|🤲|pole tänu väärt|قابلی ندارد|Tänan väga! — Pole tänu väärt.|خیلی متشکرم! — قابلی ندارد.|file
+1|72|✌️|tšau|سلام / خداحافظ (خودمانی)|Tšau, Mari! Kuidas läheb?|سلام ماری! چطوری؟|new
+1|73|🔜|kohtumiseni|تا دیدار بعد|Head aega ja kohtumiseni!|خداحافظ و تا دیدار بعد!|new
+1|74|🌻|ilusat päeva|روز قشنگی داشته باشی|Aitäh ja ilusat päeva!|ممنون و روز قشنگی داشته باشی!|new
+1|75|✅|kõik on hästi|همه‌چیز خوب است|Kodus on kõik hästi.|در خانه همه‌چیز خوب است.|new
+1|76|🤗|väga meeldiv|خیلی خوشایند|Minu nimi on Anna. — Väga meeldiv!|اسم من آناست. — خیلی خوشوقتم!|new
+1|77|🏆|edu|موفق باشی|Edu eksamil!|در امتحان موفق باشی!|new
+1|78|🔁|tere jälle|دوباره سلام|Tere jälle, Mari!|دوباره سلام، ماری!|new
+1|79|😔|kahjuks|متأسفانه|Kahjuks ei.|متأسفانه، نه.|file
+1|80|✉️|kiri|نامه|Kiri on laual.|نامه روی میز است.|new
+1|81|📧|e-kiri|ایمیل|E-kiri on lühike.|ایمیل کوتاه است.|new
+1|82|💌|Kallis Jüri!|یوری عزیز! (شروع نامه)|Kallis Anna! Aitäh kirja eest!|آنای عزیز! ممنون برای نامه!|file
+1|83|💬|Tere, Jüri!|سلام یوری! (شروع نامه)|Tere, Jüri! Kuidas sul läheb?|سلام یوری! حالت چطور است؟|file
+1|84|🖋️|Tervitades|با سلام (پایان نامه)|Tervitades, Nora|با سلام، نورا|file
+1|85|📨|Aitäh kirja eest!|ممنون برای نامه!|Kallis Anna! Aitäh kirja eest!|آنای عزیز! ممنون برای نامه!|file
+1|86|📝|Kirjuta mulle!|برایم بنویس!|Kirjuta mulle varsti!|به‌زودی برایم بنویس!|new
+1|87|🫂|tuttav|آشنا|Ta on minu tuttav.|او آشنای من است.|new
+1|88|🆕|uus tuttav|آشنای جدید|Mul on uus tuttav.|یک آشنای جدید دارم.|file
+1|89|🍂|aastaaeg|فصل|Mis aastaaeg sulle meeldib? — Suvi.|کدام فصل را دوست داری؟ — تابستان.|file
+1|90|🌷|kevad|بهار|Kevad on Eestis ilus.|بهار در استونی قشنگ است.|file
+1|91|🌱|kevadel|در بهار|Kevadel on ilm ilus.|در بهار هوا قشنگ است.|new
+1|92|☀️|suvi|تابستان|Suvi on soe.|تابستان گرم است.|file
+1|93|🍦|suvel|در تابستان|Suvel on öö lühike.|در تابستان شب کوتاه است.|new
+1|94|🍁|sügis|پاییز|Sügis on ilus.|پاییز قشنگ است.|new
+1|95|🌧️|sügisel|در پاییز|Sügisel on palju vihma.|در پاییز باران زیاد است.|file
+1|96|❄️|talv|زمستان|Talv on külm ja lumine.|زمستان سرد و برفی است.|file
+1|97|⛄|talvel|در زمستان|Talvel on külm.|در زمستان هوا سرد است.|new
+1|98|🌨️|lumi|برف|Lumi on valge.|برف سفید است.|new
+1|99|☔|vihm|باران|Vihm on külm.|باران سرد است.|new
+1|100|👀|Näeme!|می‌بینیمت!|Näeme homme!|فردا می‌بینیمت!|file

@@ -85,7 +85,7 @@ def main() -> None:
     rows = [l.rstrip("\n").split("|") for l in open(WORDS_FILE, encoding="utf-8")][1:]
 
     segments = []
-    for part, num, _emoji, et, _fa, sent_et, _sfa in rows:
+    for part, num, _emoji, et, _fa, sent_et, _sfa in (r[:7] for r in rows):
         num = int(num)
         word = load_trimmed(Path(manifest[et]), WORK / "clips" / (Path(manifest[et]).stem + ".wav"))
         sent = load_trimmed(Path(manifest[sent_et]), WORK / "clips" / (Path(manifest[sent_et]).stem + ".wav"))
@@ -112,8 +112,11 @@ def main() -> None:
         print(f"segment {num}: {len(audio) / SR:.2f}s", flush=True)
 
     parts = sorted({s["part"] for s in segments})
-    outputs = {f"lesson{LESSON}_part{p}": [s for s in segments if s["part"] == p] for p in parts}
-    outputs[f"lesson{LESSON}_all"] = segments
+    if len(parts) == 1:
+        outputs = {f"lesson{LESSON}": segments}
+    else:
+        outputs = {f"lesson{LESSON}_part{p}": [s for s in segments if s["part"] == p] for p in parts}
+        outputs[f"lesson{LESSON}_all"] = segments
     timeline = {}
     for name, segs in outputs.items():
         wav = WORK / f"{name}.wav"

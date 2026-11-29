@@ -1,0 +1,7149 @@
+[
+ {
+  "day": 1,
+  "title": "الفبا و صداهای استونیایی",
+  "vocab": [
+   {
+    "et": "tere",
+    "pron": "تِره",
+    "fa": "سلام"
+   },
+   {
+    "et": "aitäh",
+    "pron": "آیتَه",
+    "fa": "ممنون"
+   },
+   {
+    "et": "palun",
+    "pron": "پالون",
+    "fa": "لطفاً؛ بفرمایید"
+   },
+   {
+    "et": "jah",
+    "pron": "یاه",
+    "fa": "بله"
+   },
+   {
+    "et": "ei",
+    "pron": "اِی",
+    "fa": "نه"
+   },
+   {
+    "et": "see",
+    "pron": "سِه (کشیده)",
+    "fa": "این، آن"
+   },
+   {
+    "et": "on",
+    "pron": "اُن",
+    "fa": "است"
+   },
+   {
+    "et": "isa",
+    "pron": "ایسا",
+    "fa": "پدر"
+   },
+   {
+    "et": "ema",
+    "pron": "اِما",
+    "fa": "مادر"
+   },
+   {
+    "et": "laps",
+    "pron": "لاپس",
+    "fa": "بچه"
+   },
+   {
+    "et": "kodu",
+    "pron": "کُدو",
+    "fa": "خانه"
+   },
+   {
+    "et": "uks",
+    "pron": "اوکس",
+    "fa": "در"
+   },
+   {
+    "et": "aken",
+    "pron": "آکِن",
+    "fa": "پنجره"
+   },
+   {
+    "et": "laud",
+    "pron": "لائود",
+    "fa": "میز"
+   },
+   {
+    "et": "tool",
+    "pron": "تُئول",
+    "fa": "صندلی"
+   },
+   {
+    "et": "raamat",
+    "pron": "رااامات",
+    "fa": "کتاب"
+   },
+   {
+    "et": "leib",
+    "pron": "لِیب",
+    "fa": "نان سیاه"
+   },
+   {
+    "et": "piim",
+    "pron": "پییم",
+    "fa": "شیر"
+   },
+   {
+    "et": "vesi",
+    "pron": "وِسی",
+    "fa": "آب"
+   },
+   {
+    "et": "kala",
+    "pron": "کالا",
+    "fa": "ماهی"
+   },
+   {
+    "et": "kass",
+    "pron": "کاسّ",
+    "fa": "گربه"
+   },
+   {
+    "et": "koer",
+    "pron": "کُئر",
+    "fa": "سگ"
+   },
+   {
+    "et": "õun",
+    "pron": "õئون",
+    "fa": "سیب"
+   },
+   {
+    "et": "sõber",
+    "pron": "سõبِر",
+    "fa": "دوست"
+   },
+   {
+    "et": "käsi",
+    "pron": "کَسی",
+    "fa": "دست"
+   },
+   {
+    "et": "täna",
+    "pron": "تَنا",
+    "fa": "امروز"
+   },
+   {
+    "et": "öö",
+    "pron": "öö",
+    "fa": "شب"
+   },
+   {
+    "et": "töö",
+    "pron": "تöö",
+    "fa": "کار"
+   },
+   {
+    "et": "üks",
+    "pron": "üکس",
+    "fa": "یک"
+   },
+   {
+    "et": "tüdruk",
+    "pron": "تüدروک",
+    "fa": "دختر"
+   },
+   {
+    "et": "poiss",
+    "pron": "پُیسّ",
+    "fa": "پسر"
+   },
+   {
+    "et": "Lugege teksti.",
+    "pron": "لوگِگه تِکستی",
+    "fa": "متن را بخوانید. ← از فعل lugema"
+   },
+   {
+    "et": "Kuulake teksti.",
+    "pron": "کوولاکه تِکستی",
+    "fa": "متن را گوش کنید. ← از فعل kuulama"
+   },
+   {
+    "et": "Kirjutage.",
+    "pron": "کیریوتاگه",
+    "fa": "بنویسید. ← از فعل kirjutama"
+   },
+   {
+    "et": "Vastake küsimustele.",
+    "pron": "واستاکه کüسیموستِله",
+    "fa": "به سؤال‌ها جواب بدهید. ← از فعل vastama"
+   },
+   {
+    "et": "küsimus",
+    "pron": "کüسیموس",
+    "fa": "سؤال"
+   },
+   {
+    "et": "vastus",
+    "pron": "واستوس",
+    "fa": "جواب"
+   },
+   {
+    "et": "tekst",
+    "pron": "تِکست",
+    "fa": "متن"
+   },
+   {
+    "et": "sõna",
+    "pron": "سõنا",
+    "fa": "کلمه"
+   },
+   {
+    "et": "õige",
+    "pron": "õیگه",
+    "fa": "درست"
+   },
+   {
+    "et": "vale",
+    "pron": "واله",
+    "fa": "غلط"
+   },
+   {
+    "et": "suur · väike",
+    "pron": "سوور · وَیکه",
+    "fa": "بزرگ · کوچک"
+   },
+   {
+    "et": "hea · halb",
+    "pron": "هِئا · هالب",
+    "fa": "خوب · بد"
+   },
+   {
+    "et": "uus · vana",
+    "pron": "اووس · وانا",
+    "fa": "نو · کهنه، پیر"
+   },
+   {
+    "et": "ilus",
+    "pron": "ایلوس",
+    "fa": "قشنگ"
+   },
+   {
+    "et": "pikk · lühike",
+    "pron": "پیکّ · لüهیکه",
+    "fa": "بلند · کوتاه"
+   },
+   {
+    "et": "kuum · külm",
+    "pron": "کووم · کüلم",
+    "fa": "داغ · سرد"
+   },
+   {
+    "et": "soe",
+    "pron": "سُئه",
+    "fa": "گرم"
+   },
+   {
+    "et": "värske",
+    "pron": "وَرسکه",
+    "fa": "تازه"
+   },
+   {
+    "et": "puhas · must",
+    "pron": "پوهاس · موست",
+    "fa": "تمیز · کثیف"
+   },
+   {
+    "et": "lahti · kinni",
+    "pron": "لاهتی · کینّی",
+    "fa": "باز · بسته"
+   },
+   {
+    "et": "punane",
+    "pron": "پونانه",
+    "fa": "قرمز"
+   },
+   {
+    "et": "valge · must",
+    "pron": "والگه · موست",
+    "fa": "سفید · سیاه"
+   },
+   {
+    "et": "ja",
+    "pron": "یا",
+    "fa": "و"
+   },
+   {
+    "et": "aga",
+    "pron": "آگا",
+    "fa": "اما"
+   },
+   {
+    "et": "siin · seal",
+    "pron": "سیین · سِئال",
+    "fa": "اینجا · آنجا"
+   },
+   {
+    "et": "mis",
+    "pron": "میس",
+    "fa": "چه"
+   },
+   {
+    "et": "minu",
+    "pron": "مینو",
+    "fa": "مال من، ـَم"
+   },
+   {
+    "et": "väga",
+    "pron": "وَگا",
+    "fa": "خیلی"
+   },
+   {
+    "et": "ka",
+    "pron": "کا",
+    "fa": "هم"
+   },
+   {
+    "et": "kool",
+    "pron": "کُئول",
+    "fa": "مدرسه"
+   },
+   {
+    "et": "pank",
+    "pron": "پانک",
+    "fa": "بانک"
+   },
+   {
+    "et": "apteek",
+    "pron": "آپتِئک",
+    "fa": "داروخانه"
+   },
+   {
+    "et": "haigla",
+    "pron": "هایگلا",
+    "fa": "بیمارستان"
+   },
+   {
+    "et": "park",
+    "pron": "پارک",
+    "fa": "پارک"
+   },
+   {
+    "et": "meri",
+    "pron": "مِری",
+    "fa": "دریا"
+   },
+   {
+    "et": "mets",
+    "pron": "مِتس",
+    "fa": "جنگل"
+   },
+   {
+    "et": "järv",
+    "pron": "یَرو",
+    "fa": "دریاچه"
+   },
+   {
+    "et": "ilm",
+    "pron": "ایلم",
+    "fa": "هوا"
+   },
+   {
+    "et": "päike",
+    "pron": "پَیکه",
+    "fa": "خورشید"
+   },
+   {
+    "et": "vihm",
+    "pron": "ویهم",
+    "fa": "باران"
+   },
+   {
+    "et": "lumi",
+    "pron": "لومی",
+    "fa": "برف"
+   },
+   {
+    "et": "muna",
+    "pron": "مونا",
+    "fa": "تخم‌مرغ"
+   },
+   {
+    "et": "sai",
+    "pron": "سای",
+    "fa": "نان سفید"
+   },
+   {
+    "et": "või",
+    "pron": "وõی",
+    "fa": "کره"
+   },
+   {
+    "et": "supp",
+    "pron": "سوپّ",
+    "fa": "سوپ"
+   },
+   {
+    "et": "liha",
+    "pron": "لیها",
+    "fa": "گوشت"
+   },
+   {
+    "et": "kartul",
+    "pron": "کارتول",
+    "fa": "سیب‌زمینی"
+   },
+   {
+    "et": "riis",
+    "pron": "ریئس",
+    "fa": "برنج"
+   },
+   {
+    "et": "banaan",
+    "pron": "باناان",
+    "fa": "موز"
+   },
+   {
+    "et": "suhkur",
+    "pron": "سوهکور",
+    "fa": "شکر"
+   },
+   {
+    "et": "sool",
+    "pron": "سُئول",
+    "fa": "نمک"
+   },
+   {
+    "et": "maja",
+    "pron": "مایا",
+    "fa": "خانه، ساختمان"
+   },
+   {
+    "et": "auto",
+    "pron": "آئوتو",
+    "fa": "ماشین"
+   },
+   {
+    "et": "buss",
+    "pron": "بوسّ",
+    "fa": "اتوبوس"
+   },
+   {
+    "et": "pood",
+    "pron": "پُئود",
+    "fa": "مغازه"
+   },
+   {
+    "et": "linn",
+    "pron": "لینّ",
+    "fa": "شهر"
+   },
+   {
+    "et": "tänav",
+    "pron": "تَناو",
+    "fa": "خیابان"
+   },
+   {
+    "et": "päev",
+    "pron": "پَاِو",
+    "fa": "روز"
+   },
+   {
+    "et": "hommik",
+    "pron": "هُمّیک",
+    "fa": "صبح"
+   },
+   {
+    "et": "õhtu",
+    "pron": "õهتو",
+    "fa": "عصر"
+   },
+   {
+    "et": "raha",
+    "pron": "راها",
+    "fa": "پول"
+   },
+   {
+    "et": "kohv",
+    "pron": "کُهو",
+    "fa": "قهوه"
+   },
+   {
+    "et": "tee",
+    "pron": "تِه (کشیده)",
+    "fa": "چای؛ راه"
+   },
+   {
+    "et": "mees",
+    "pron": "مِئس",
+    "fa": "مرد"
+   },
+   {
+    "et": "naine",
+    "pron": "نایْنه",
+    "fa": "زن"
+   },
+   {
+    "et": "reis",
+    "pron": "رِیس",
+    "fa": "سفر"
+   },
+   {
+    "et": "reisima",
+    "pron": "رِیسیما",
+    "fa": "سفر کردن"
+   },
+   {
+    "et": "puhkus",
+    "pron": "پوهکوس",
+    "fa": "تعطیلات، مرخصی"
+   },
+   {
+    "et": "meri",
+    "pron": "مِری",
+    "fa": "دریا"
+   },
+   {
+    "et": "rand",
+    "pron": "راند",
+    "fa": "ساحل"
+   },
+   {
+    "et": "mere ääres",
+    "pron": "مِره اَئرِس",
+    "fa": "کنار دریا"
+   },
+   {
+    "et": "hotell",
+    "pron": "هُتِلّ",
+    "fa": "هتل"
+   },
+   {
+    "et": "lennuk",
+    "pron": "لِنّوک",
+    "fa": "هواپیما"
+   },
+   {
+    "et": "lennupilet",
+    "pron": "لِنّوپیلِت",
+    "fa": "بلیت هواپیما"
+   },
+   {
+    "et": "rong",
+    "pron": "رُنگ",
+    "fa": "قطار"
+   },
+   {
+    "et": "laev",
+    "pron": "لایو",
+    "fa": "کشتی"
+   },
+   {
+    "et": "giid",
+    "pron": "گیید",
+    "fa": "راهنمای تور"
+   },
+   {
+    "et": "reisibüroo",
+    "pron": "رِیسی‌بüرُو",
+    "fa": "آژانس مسافرتی"
+   },
+   {
+    "et": "ekskursioon",
+    "pron": "اِکسکورسیئُون",
+    "fa": "گردش، تور"
+   },
+   {
+    "et": "kohver",
+    "pron": "کُهوِر",
+    "fa": "چمدان"
+   },
+   {
+    "et": "pass",
+    "pron": "پاسّ",
+    "fa": "پاسپورت"
+   },
+   {
+    "et": "kaart",
+    "pron": "کارت",
+    "fa": "نقشه؛ کارت"
+   },
+   {
+    "et": "ilm",
+    "pron": "ایلم",
+    "fa": "هوا (آب‌وهوا)"
+   },
+   {
+    "et": "päike",
+    "pron": "پَیکه",
+    "fa": "خورشید"
+   },
+   {
+    "et": "soe",
+    "pron": "سُئه",
+    "fa": "گرم"
+   },
+   {
+    "et": "külm",
+    "pron": "کüلم",
+    "fa": "سرد"
+   },
+   {
+    "et": "puhas",
+    "pron": "پوهاس",
+    "fa": "تمیز"
+   },
+   {
+    "et": "tasuta",
+    "pron": "تاسوتا",
+    "fa": "مجانی"
+   }
+  ],
+  "examples": [
+   {
+    "et": "Tere! See on minu kodu.",
+    "fa": "سلام! این خانهٔ من است.",
+    "lemmas": [
+     "tere",
+     "see",
+     "on",
+     "minu",
+     "kodu"
+    ]
+   },
+   {
+    "et": "Maja on suur.",
+    "fa": "خانه بزرگ است.",
+    "lemmas": [
+     "maja",
+     "on",
+     "suur"
+    ]
+   },
+   {
+    "et": "Kass on väike.",
+    "fa": "گربه کوچک است.",
+    "lemmas": [
+     "kass",
+     "on",
+     "väike"
+    ]
+   },
+   {
+    "et": "Koer on seal.",
+    "fa": "سگ آنجاست.",
+    "lemmas": [
+     "koer",
+     "on",
+     "seal"
+    ]
+   },
+   {
+    "et": "Raamat on siin.",
+    "fa": "کتاب اینجاست.",
+    "lemmas": [
+     "raamat",
+     "on",
+     "siin"
+    ]
+   },
+   {
+    "et": "Mis see on? — See on õun.",
+    "fa": "این چیست؟ — این سیب است.",
+    "lemmas": [
+     "mis",
+     "see",
+     "on",
+     "see",
+     "on",
+     "õun"
+    ]
+   },
+   {
+    "et": "Õun on hea.",
+    "fa": "سیب خوب است.",
+    "lemmas": [
+     "õun",
+     "on",
+     "hea"
+    ]
+   },
+   {
+    "et": "Vesi on külm.",
+    "fa": "آب سرد است.",
+    "lemmas": [
+     "vesi",
+     "on",
+     "külm"
+    ]
+   },
+   {
+    "et": "Kohv on kuum.",
+    "fa": "قهوه داغ است.",
+    "lemmas": [
+     "kohv",
+     "on",
+     "kuum"
+    ]
+   },
+   {
+    "et": "Ema ja isa on kodus.",
+    "fa": "مادر و پدر در خانه‌اند.",
+    "lemmas": [
+     "ema",
+     "ja",
+     "isa",
+     "on",
+     "kodus"
+    ]
+   },
+   {
+    "et": "Tüdruk ja poiss on sõbrad.",
+    "fa": "دختر و پسر دوست‌اند.",
+    "lemmas": [
+     "tüdruk",
+     "ja",
+     "poiss",
+     "on",
+     "sõbrad"
+    ]
+   },
+   {
+    "et": "Täna on hea päev.",
+    "fa": "امروز روز خوبی است.",
+    "lemmas": [
+     "täna",
+     "on",
+     "hea",
+     "päev"
+    ]
+   },
+   {
+    "et": "Öö on pikk.",
+    "fa": "شب طولانی است.",
+    "lemmas": [
+     "öö",
+     "on",
+     "pikk"
+    ]
+   },
+   {
+    "et": "Käsi on puhas.",
+    "fa": "دست تمیز است.",
+    "lemmas": [
+     "käsi",
+     "on",
+     "puhas"
+    ]
+   },
+   {
+    "et": "Aken on lahti.",
+    "fa": "پنجره باز است.",
+    "lemmas": [
+     "aken",
+     "on",
+     "lahti"
+    ]
+   },
+   {
+    "et": "Uks on kinni.",
+    "fa": "در بسته است.",
+    "lemmas": [
+     "uks",
+     "on",
+     "kinni"
+    ]
+   },
+   {
+    "et": "Kas see on piim? — Ei, see on vesi.",
+    "fa": "آیا این شیر است؟ — نه، این آب است.",
+    "lemmas": [
+     "kas",
+     "see",
+     "on",
+     "piim",
+     "ei",
+     "see",
+     "on",
+     "vesi"
+    ]
+   },
+   {
+    "et": "Kas laud on suur? — Jah.",
+    "fa": "آیا میز بزرگ است؟ — بله.",
+    "lemmas": [
+     "kas",
+     "laud",
+     "on",
+     "suur",
+     "jah"
+    ]
+   },
+   {
+    "et": "Kala on värske.",
+    "fa": "ماهی تازه است.",
+    "lemmas": [
+     "kala",
+     "on",
+     "värske"
+    ]
+   },
+   {
+    "et": "Leib ja juust, palun.",
+    "fa": "نان و پنیر، لطفاً.",
+    "lemmas": [
+     "leib",
+     "ja",
+     "juust",
+     "palun"
+    ]
+   },
+   {
+    "et": "Üks õun ja üks leib, palun.",
+    "fa": "یک سیب و یک نان، لطفاً.",
+    "lemmas": [
+     "üks",
+     "õun",
+     "ja",
+     "üks",
+     "leib",
+     "palun"
+    ]
+   },
+   {
+    "et": "Tool on siin, laud on seal.",
+    "fa": "صندلی اینجاست، میز آنجاست.",
+    "lemmas": [
+     "tool",
+     "on",
+     "siin",
+     "laud",
+     "on",
+     "seal"
+    ]
+   },
+   {
+    "et": "Raamat on uus, aga kott on vana.",
+    "fa": "کتاب نو است، اما کیف کهنه است.",
+    "lemmas": [
+     "raamat",
+     "on",
+     "uus",
+     "aga",
+     "kott",
+     "on",
+     "vana"
+    ]
+   },
+   {
+    "et": "Jah, aitäh. — Palun.",
+    "fa": "بله، ممنون. — خواهش می‌کنم.",
+    "lemmas": [
+     "jah",
+     "aitäh",
+     "palun"
+    ]
+   },
+   {
+    "et": "Minu sõber on siin.",
+    "fa": "دوستم اینجاست.",
+    "lemmas": [
+     "minu",
+     "sõber",
+     "on",
+     "siin"
+    ]
+   },
+   {
+    "et": "Ilm on hea.",
+    "fa": "هوا خوب است.",
+    "lemmas": [
+     "ilm",
+     "on",
+     "hea"
+    ]
+   },
+   {
+    "et": "Päike on kuum.",
+    "fa": "خورشید داغ است.",
+    "lemmas": [
+     "päike",
+     "on",
+     "kuum"
+    ]
+   },
+   {
+    "et": "Meri on väga ilus.",
+    "fa": "دریا خیلی قشنگ است.",
+    "lemmas": [
+     "meri",
+     "on",
+     "väga",
+     "ilus"
+    ]
+   },
+   {
+    "et": "Mets on suur, aga järv on väike.",
+    "fa": "جنگل بزرگ است، اما دریاچه کوچک است.",
+    "lemmas": [
+     "mets",
+     "on",
+     "suur",
+     "aga",
+     "järv",
+     "on",
+     "väike"
+    ]
+   },
+   {
+    "et": "Pank on seal.",
+    "fa": "بانک آنجاست.",
+    "lemmas": [
+     "pank",
+     "on",
+     "seal"
+    ]
+   },
+   {
+    "et": "Kas apteek on lahti?",
+    "fa": "داروخانه باز است؟",
+    "lemmas": [
+     "kas",
+     "apteek",
+     "on",
+     "lahti"
+    ]
+   },
+   {
+    "et": "Kool on vana.",
+    "fa": "مدرسه کهنه است.",
+    "lemmas": [
+     "kool",
+     "on",
+     "vana"
+    ]
+   },
+   {
+    "et": "Supp on kuum.",
+    "fa": "سوپ داغ است.",
+    "lemmas": [
+     "supp",
+     "on",
+     "kuum"
+    ]
+   },
+   {
+    "et": "Muna on värske.",
+    "fa": "تخم‌مرغ تازه است.",
+    "lemmas": [
+     "muna",
+     "on",
+     "värske"
+    ]
+   },
+   {
+    "et": "Sai ja või, palun.",
+    "fa": "نان سفید و کره، لطفاً.",
+    "lemmas": [
+     "sai",
+     "ja",
+     "või",
+     "palun"
+    ]
+   },
+   {
+    "et": "Riis on hea.",
+    "fa": "برنج خوب است.",
+    "lemmas": [
+     "riis",
+     "on",
+     "hea"
+    ]
+   },
+   {
+    "et": "Lumi on valge.",
+    "fa": "برف سفید است.",
+    "lemmas": [
+     "lumi",
+     "on",
+     "valge"
+    ]
+   },
+   {
+    "et": "Park on siin.",
+    "fa": "پارک اینجاست.",
+    "lemmas": [
+     "park",
+     "on",
+     "siin"
+    ]
+   },
+   {
+    "et": "Kas banaan on kollane? — Jah.",
+    "fa": "موز زرد است؟ — بله.",
+    "lemmas": [
+     "kas",
+     "banaan",
+     "on",
+     "kollane",
+     "jah"
+    ]
+   },
+   {
+    "et": "Auto on punane.",
+    "fa": "ماشین قرمز است.",
+    "lemmas": [
+     "auto",
+     "on",
+     "punane"
+    ]
+   },
+   {
+    "et": "Buss on siin.",
+    "fa": "اتوبوس اینجاست.",
+    "lemmas": [
+     "buss",
+     "on",
+     "siin"
+    ]
+   },
+   {
+    "et": "Pood on lahti.",
+    "fa": "مغازه باز است.",
+    "lemmas": [
+     "pood",
+     "on",
+     "lahti"
+    ]
+   },
+   {
+    "et": "Tänav on pikk.",
+    "fa": "خیابان طولانی است.",
+    "lemmas": [
+     "tänav",
+     "on",
+     "pikk"
+    ]
+   },
+   {
+    "et": "Linn on ilus.",
+    "fa": "شهر قشنگ است.",
+    "lemmas": [
+     "linn",
+     "on",
+     "ilus"
+    ]
+   },
+   {
+    "et": "Hommik on külm.",
+    "fa": "صبح سرد است.",
+    "lemmas": [
+     "hommik",
+     "on",
+     "külm"
+    ]
+   },
+   {
+    "et": "Õhtu on hea.",
+    "fa": "عصر خوب است.",
+    "lemmas": [
+     "õhtu",
+     "on",
+     "hea"
+    ]
+   },
+   {
+    "et": "Raha on seal.",
+    "fa": "پول آنجاست.",
+    "lemmas": [
+     "raha",
+     "on",
+     "seal"
+    ]
+   },
+   {
+    "et": "Kas see on kohv? — Ei, see on tee.",
+    "fa": "آیا این قهوه است؟ — نه، این چای است.",
+    "lemmas": [
+     "kas",
+     "see",
+     "on",
+     "kohv",
+     "ei",
+     "see",
+     "on",
+     "tee"
+    ]
+   },
+   {
+    "et": "Mees ja naine on poes.",
+    "fa": "مرد و زن در مغازه‌اند.",
+    "lemmas": [
+     "mees",
+     "ja",
+     "naine",
+     "on",
+     "poes"
+    ]
+   },
+   {
+    "et": "Üks kohv ja üks tee, palun.",
+    "fa": "یک قهوه و یک چای، لطفاً.",
+    "lemmas": [
+     "üks",
+     "kohv",
+     "ja",
+     "üks",
+     "tee",
+     "palun"
+    ]
+   },
+   {
+    "et": "Auto on uus.",
+    "fa": "ماشین نو است.",
+    "lemmas": [
+     "auto",
+     "on",
+     "uus"
+    ]
+   },
+   {
+    "et": "See maja on suur.",
+    "fa": "این خانه بزرگ است.",
+    "lemmas": [
+     "see",
+     "maja",
+     "on",
+     "suur"
+    ]
+   },
+   {
+    "et": "Meri on sinine.",
+    "fa": "دریا آبی است.",
+    "lemmas": [
+     "meri",
+     "on",
+     "sinine"
+    ]
+   },
+   {
+    "et": "Rand on suur ja puhas.",
+    "fa": "ساحل بزرگ و تمیز است.",
+    "lemmas": [
+     "rand",
+     "on",
+     "suur",
+     "ja",
+     "puhas"
+    ]
+   },
+   {
+    "et": "Hotell on kallis.",
+    "fa": "هتل گران است.",
+    "lemmas": [
+     "hotell",
+     "on",
+     "kallis"
+    ]
+   },
+   {
+    "et": "Rong on odav.",
+    "fa": "قطار ارزان است.",
+    "lemmas": [
+     "rong",
+     "on",
+     "odav"
+    ]
+   },
+   {
+    "et": "Lennuk on kiire.",
+    "fa": "هواپیما سریع است.",
+    "lemmas": [
+     "lennuk",
+     "on",
+     "kiire"
+    ]
+   },
+   {
+    "et": "Kus on minu pass?",
+    "fa": "پاسپورتم کجاست؟",
+    "lemmas": [
+     "kus",
+     "on",
+     "minu",
+     "pass"
+    ]
+   },
+   {
+    "et": "Kohver on raske.",
+    "fa": "چمدان سنگین است.",
+    "lemmas": [
+     "kohver",
+     "on",
+     "raske"
+    ]
+   },
+   {
+    "et": "Täna on ilm soe.",
+    "fa": "امروز هوا گرم است.",
+    "lemmas": [
+     "täna",
+     "on",
+     "ilm",
+     "soe"
+    ]
+   },
+   {
+    "et": "Giid on väga lahke.",
+    "fa": "راهنمای تور خیلی مهربان است.",
+    "lemmas": [
+     "giid",
+     "on",
+     "väga",
+     "lahke"
+    ]
+   },
+   {
+    "et": "Pilet on tasuta.",
+    "fa": "بلیت مجانی است.",
+    "lemmas": [
+     "pilet",
+     "on",
+     "tasuta"
+    ]
+   },
+   {
+    "et": "Puhkus on lühike.",
+    "fa": "مرخصی کوتاه است.",
+    "lemmas": [
+     "puhkus",
+     "on",
+     "lühike"
+    ]
+   },
+   {
+    "et": "Reisibüroo on seal.",
+    "fa": "آژانس مسافرتی آن‌جاست.",
+    "lemmas": [
+     "reisibüroo",
+     "on",
+     "seal"
+    ]
+   },
+   {
+    "et": "Kaart on siin.",
+    "fa": "نقشه این‌جاست.",
+    "lemmas": [
+     "kaart",
+     "on",
+     "siin"
+    ]
+   },
+   {
+    "et": "Laev on suur.",
+    "fa": "کشتی بزرگ است.",
+    "lemmas": [
+     "laev",
+     "on",
+     "suur"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 2,
+  "title": "کوتاه و کشیده؛ سلام و خداحافظی",
+  "vocab": [
+   {
+    "et": "ma · maa",
+    "pron": "ما · ماا",
+    "fa": "من · زمین، کشور"
+   },
+   {
+    "et": "kas · kass",
+    "pron": "کاس · کاسّ",
+    "fa": "آیا · گربه"
+   },
+   {
+    "et": "kokk · kook",
+    "pron": "کُکّ · کُئوک",
+    "fa": "آشپز · کیک"
+   },
+   {
+    "et": "sada · saada",
+    "pron": "سادا · ساادا",
+    "fa": "صد · بفرست"
+   },
+   {
+    "et": "linn",
+    "pron": "لینّ",
+    "fa": "شهر"
+   },
+   {
+    "et": "pood",
+    "pron": "پُئود",
+    "fa": "مغازه"
+   },
+   {
+    "et": "hea",
+    "pron": "هِئا",
+    "fa": "خوب"
+   },
+   {
+    "et": "tervist",
+    "pron": "تِرویست",
+    "fa": "سلام (مؤدبانه)"
+   },
+   {
+    "et": "tere hommikust",
+    "pron": "تِره هُمّیکوست",
+    "fa": "صبح بخیر"
+   },
+   {
+    "et": "tere päevast",
+    "pron": "تِره پَاِواست",
+    "fa": "روز بخیر (سلام)"
+   },
+   {
+    "et": "tere õhtust",
+    "pron": "تِره õهتوست",
+    "fa": "عصر بخیر (سلام)"
+   },
+   {
+    "et": "head aega",
+    "pron": "هِئاد آئِگا",
+    "fa": "خداحافظ"
+   },
+   {
+    "et": "nägemist",
+    "pron": "نَگِمیست",
+    "fa": "به امید دیدار"
+   },
+   {
+    "et": "head päeva",
+    "pron": "هِئاد پَاِوا",
+    "fa": "روز خوبی داشته باشی"
+   },
+   {
+    "et": "head õhtut",
+    "pron": "هِئاد õهتوت",
+    "fa": "عصر خوبی داشته باشی"
+   },
+   {
+    "et": "head ööd",
+    "pron": "هِئاد ööد",
+    "fa": "شب بخیر"
+   },
+   {
+    "et": "homseni",
+    "pron": "هُمسِنی",
+    "fa": "تا فردا"
+   },
+   {
+    "et": "suur aitäh",
+    "pron": "سوور آیتَه",
+    "fa": "خیلی ممنون"
+   },
+   {
+    "et": "vabandust",
+    "pron": "وابانْدوست",
+    "fa": "ببخشید"
+   },
+   {
+    "et": "pole viga",
+    "pron": "پُله ویگا",
+    "fa": "اشکالی ندارد"
+   },
+   {
+    "et": "Kuidas läheb?",
+    "pron": "کوییداس لَهِب",
+    "fa": "حالت چطور است؟"
+   },
+   {
+    "et": "hästi",
+    "pron": "هَستی",
+    "fa": "خوب"
+   },
+   {
+    "et": "väga hästi",
+    "pron": "وَگا هَستی",
+    "fa": "خیلی خوب"
+   },
+   {
+    "et": "nii ja naa",
+    "pron": "نیی یا ناا",
+    "fa": "بد نیست، ای"
+   },
+   {
+    "et": "halvasti",
+    "pron": "هالواستی",
+    "fa": "بد"
+   },
+   {
+    "et": "Ja sul?",
+    "pron": "یا سول",
+    "fa": "و تو؟"
+   },
+   {
+    "et": "Head isu!",
+    "pron": "هِئاد ایسو",
+    "fa": "نوش جان!"
+   },
+   {
+    "et": "Tere tulemast!",
+    "pron": "تِره تولِماست",
+    "fa": "خوش آمدی!"
+   },
+   {
+    "et": "kuulutus",
+    "pron": "کوولوتوس",
+    "fa": "آگهی"
+   },
+   {
+    "et": "Leidke igale situatsioonile vastav kuulutus.",
+    "pron": "لِیدکه ایگاله سیتواتسیُئونیله واستاو کوولوتوس",
+    "fa": "برای هر موقعیت آگهی مناسبش را پیدا کنید. ← از فعل leidma"
+   },
+   {
+    "et": "kohvik",
+    "pron": "کُهویک",
+    "fa": "کافه"
+   },
+   {
+    "et": "avatud",
+    "pron": "آواتود",
+    "fa": "باز (روی تابلو)"
+   },
+   {
+    "et": "suletud",
+    "pron": "سولِتود",
+    "fa": "بسته (روی تابلو)"
+   },
+   {
+    "et": "hommikusöök",
+    "pron": "هُمّیکو‌سööک",
+    "fa": "صبحانه"
+   },
+   {
+    "et": "ainult",
+    "pron": "آینولت",
+    "fa": "فقط"
+   },
+   {
+    "et": "kursus",
+    "pron": "کورسوس",
+    "fa": "دوره، کلاس"
+   },
+   {
+    "et": "algajatele",
+    "pron": "آلگایاتِله",
+    "fa": "برای مبتدی‌ها"
+   },
+   {
+    "et": "tasuta",
+    "pron": "تاسوتا",
+    "fa": "رایگان"
+   },
+   {
+    "et": "info",
+    "pron": "اینفُ",
+    "fa": "اطلاعات"
+   },
+   {
+    "et": "nüüd",
+    "pron": "نüüد",
+    "fa": "حالا"
+   },
+   {
+    "et": "praegu",
+    "pron": "پرائِگو",
+    "fa": "الان"
+   },
+   {
+    "et": "hiljem",
+    "pron": "هیلیِم",
+    "fa": "بعداً"
+   },
+   {
+    "et": "varsti",
+    "pron": "وارستی",
+    "fa": "به‌زودی"
+   },
+   {
+    "et": "eile",
+    "pron": "اِیله",
+    "fa": "دیروز"
+   },
+   {
+    "et": "täna · homme",
+    "pron": "تَنا · هُمّه",
+    "fa": "امروز · فردا"
+   },
+   {
+    "et": "nädal",
+    "pron": "نَدال",
+    "fa": "هفته"
+   },
+   {
+    "et": "nädalavahetus",
+    "pron": "نَدالا‌واهِتوس",
+    "fa": "آخر هفته"
+   },
+   {
+    "et": "Tänan väga!",
+    "pron": "تَنان وَگا",
+    "fa": "خیلی متشکرم!"
+   },
+   {
+    "et": "Hea küll.",
+    "pron": "هِئا کüلّ",
+    "fa": "باشه، خوب است."
+   },
+   {
+    "et": "Selge.",
+    "pron": "سِلگه",
+    "fa": "فهمیدم، روشن است."
+   },
+   {
+    "et": "Kõike head!",
+    "pron": "کõیکه هِئاد",
+    "fa": "همه‌چیز به خیر! (خداحافظی)"
+   },
+   {
+    "et": "Head nädalavahetust!",
+    "pron": "هِئاد نَدالا‌واهِتوست",
+    "fa": "آخر هفتهٔ خوبی داشته باشی!"
+   },
+   {
+    "et": "Palju õnne!",
+    "pron": "پالیو õنّه",
+    "fa": "تبریک! تولدت مبارک!"
+   },
+   {
+    "et": "Häid pühi!",
+    "pron": "هَئید پüهی",
+    "fa": "تعطیلات خوش!"
+   },
+   {
+    "et": "Jõudu!",
+    "pron": "یõئودو",
+    "fa": "خسته نباشی! (قوت)"
+   },
+   {
+    "et": "Pole probleemi.",
+    "pron": "پُله پرُبلِئمی",
+    "fa": "مشکلی نیست."
+   },
+   {
+    "et": "Vabandust, et hilinesin.",
+    "pron": "… اِت هیلینِسین",
+    "fa": "ببخشید که دیر کردم."
+   },
+   {
+    "et": "härra",
+    "pron": "هَرّا",
+    "fa": "آقا"
+   },
+   {
+    "et": "proua",
+    "pron": "پرُئوا",
+    "fa": "خانم"
+   },
+   {
+    "et": "sõbranna",
+    "pron": "سõبرانّا",
+    "fa": "دوست (دختر)"
+   },
+   {
+    "et": "naaber",
+    "pron": "نااابِر",
+    "fa": "همسایه"
+   },
+   {
+    "et": "kolleeg",
+    "pron": "کُلِّئگ",
+    "fa": "همکار"
+   },
+   {
+    "et": "külaline",
+    "pron": "کüلالینه",
+    "fa": "مهمان"
+   },
+   {
+    "et": "inimene",
+    "pron": "اینیمِنه",
+    "fa": "آدم، نفر"
+   },
+   {
+    "et": "tänan",
+    "pron": "تَنان",
+    "fa": "متشکرم"
+   },
+   {
+    "et": "pole tänu väärt",
+    "pron": "پُله تَنو وَاَرت",
+    "fa": "قابلی ندارد"
+   },
+   {
+    "et": "tšau",
+    "pron": "چائو",
+    "fa": "سلام / خداحافظ (خودمانی)"
+   },
+   {
+    "et": "kohtumiseni",
+    "pron": "کُهتومیسِنی",
+    "fa": "تا دیدار بعد"
+   },
+   {
+    "et": "ilusat päeva",
+    "pron": "ایلوسات پَاِوا",
+    "fa": "روز قشنگی داشته باشی"
+   },
+   {
+    "et": "kõik on hästi",
+    "pron": "کõیک اُن هَستی",
+    "fa": "همه‌چیز خوب است"
+   },
+   {
+    "et": "väga meeldiv",
+    "pron": "وَگا مِئلدیو",
+    "fa": "خیلی خوشایند"
+   },
+   {
+    "et": "edu",
+    "pron": "اِدو",
+    "fa": "موفق باشی"
+   },
+   {
+    "et": "tere jälle",
+    "pron": "تِره یَلّه",
+    "fa": "دوباره سلام"
+   },
+   {
+    "et": "kahjuks",
+    "pron": "کاهیوکس",
+    "fa": "متأسفانه"
+   },
+   {
+    "et": "kiri",
+    "pron": "کیری",
+    "fa": "نامه"
+   },
+   {
+    "et": "e-kiri",
+    "pron": "اِ-کیری",
+    "fa": "ایمیل"
+   },
+   {
+    "et": "Kallis Jüri!",
+    "pron": "کالّیس یüری",
+    "fa": "یوری عزیز! (شروع نامه)"
+   },
+   {
+    "et": "Tere, Jüri!",
+    "pron": "تِره یüری",
+    "fa": "سلام یوری! (شروع نامه)"
+   },
+   {
+    "et": "Tervitades",
+    "pron": "تِرویتادِس",
+    "fa": "با سلام (پایان نامه)"
+   },
+   {
+    "et": "Aitäh kirja eest!",
+    "pron": "آیتَه کیریا اِئست",
+    "fa": "ممنون برای نامه!"
+   },
+   {
+    "et": "Kirjuta mulle!",
+    "pron": "کیریوتا مولّه",
+    "fa": "برایم بنویس!"
+   },
+   {
+    "et": "tuttav",
+    "pron": "توتّاو",
+    "fa": "آشنا"
+   },
+   {
+    "et": "uus tuttav",
+    "pron": "اووس توتّاو",
+    "fa": "آشنای جدید (عنوان نوشتن در نمونهٔ Harno)"
+   },
+   {
+    "et": "sõbranna",
+    "pron": "سُبرانّا",
+    "fa": "دوست (زن)"
+   },
+   {
+    "et": "aastaaeg",
+    "pron": "آستا‌آئِگ",
+    "fa": "فصل"
+   },
+   {
+    "et": "kevad · kevadel",
+    "pron": "کِواد · کِوادِل",
+    "fa": "بهار · در بهار"
+   },
+   {
+    "et": "suvi · suvel",
+    "pron": "سووی · سووِل",
+    "fa": "تابستان · در تابستان"
+   },
+   {
+    "et": "sügis · sügisel",
+    "pron": "سüگیس · سüگیسِل",
+    "fa": "پاییز · در پاییز"
+   },
+   {
+    "et": "talv · talvel",
+    "pron": "تالو · تالوِل",
+    "fa": "زمستان · در زمستان"
+   },
+   {
+    "et": "lumi",
+    "pron": "لومی",
+    "fa": "برف"
+   },
+   {
+    "et": "vihm",
+    "pron": "ویهم",
+    "fa": "باران"
+   },
+   {
+    "et": "Näeme!",
+    "pron": "نَئمه",
+    "fa": "می‌بینیمت!"
+   },
+   {
+    "et": "Kohtumiseni!",
+    "pron": "کُهتومیسِنی",
+    "fa": "تا دیدار بعد!"
+   },
+   {
+    "et": "Ilusat päeva!",
+    "pron": "ایلوسات پَئوا",
+    "fa": "روز خوبی داشته باشی!"
+   }
+  ],
+  "examples": [
+   {
+    "et": "Tere hommikust!",
+    "fa": "صبح بخیر!",
+    "lemmas": [
+     "tere hommikust"
+    ]
+   },
+   {
+    "et": "Tere päevast!",
+    "fa": "روز بخیر!",
+    "lemmas": [
+     "tere päevast"
+    ]
+   },
+   {
+    "et": "Tere õhtust!",
+    "fa": "عصر بخیر!",
+    "lemmas": [
+     "tere õhtust"
+    ]
+   },
+   {
+    "et": "Tere! Kuidas läheb?",
+    "fa": "سلام! حالت چطور است؟",
+    "lemmas": [
+     "tere",
+     "kuidas läheb"
+    ]
+   },
+   {
+    "et": "Hästi, aitäh. Ja sul?",
+    "fa": "خوب، ممنون. و تو؟",
+    "lemmas": [
+     "hästi",
+     "aitäh",
+     "ja",
+     "sul"
+    ]
+   },
+   {
+    "et": "Väga hästi!",
+    "fa": "خیلی خوب!",
+    "lemmas": [
+     "väga",
+     "hästi"
+    ]
+   },
+   {
+    "et": "Nii ja naa.",
+    "fa": "بد نیست.",
+    "lemmas": [
+     "nii ja naa"
+    ]
+   },
+   {
+    "et": "Mul läheb hästi.",
+    "fa": "حالم خوب است.",
+    "lemmas": [
+     "mul",
+     "läheb",
+     "hästi"
+    ]
+   },
+   {
+    "et": "Suur aitäh!",
+    "fa": "خیلی ممنون!",
+    "lemmas": [
+     "suur",
+     "aitäh"
+    ]
+   },
+   {
+    "et": "Palun!",
+    "fa": "خواهش می‌کنم!",
+    "lemmas": [
+     "palun"
+    ]
+   },
+   {
+    "et": "Vabandust!",
+    "fa": "ببخشید!",
+    "lemmas": [
+     "vabandust"
+    ]
+   },
+   {
+    "et": "Pole viga.",
+    "fa": "اشکالی ندارد.",
+    "lemmas": [
+     "pole viga"
+    ]
+   },
+   {
+    "et": "Head aega!",
+    "fa": "خداحافظ!",
+    "lemmas": [
+     "head aega"
+    ]
+   },
+   {
+    "et": "Nägemist!",
+    "fa": "به امید دیدار!",
+    "lemmas": [
+     "nägemist"
+    ]
+   },
+   {
+    "et": "Homseni!",
+    "fa": "تا فردا!",
+    "lemmas": [
+     "homseni"
+    ]
+   },
+   {
+    "et": "Head ööd!",
+    "fa": "شب بخیر!",
+    "lemmas": [
+     "head ööd"
+    ]
+   },
+   {
+    "et": "Head päeva!",
+    "fa": "روز خوبی داشته باشی!",
+    "lemmas": [
+     "head päeva"
+    ]
+   },
+   {
+    "et": "Head õhtut!",
+    "fa": "عصر خوبی داشته باشید!",
+    "lemmas": [
+     "head õhtut"
+    ]
+   },
+   {
+    "et": "Tere tulemast!",
+    "fa": "خوش آمدی!",
+    "lemmas": [
+     "tere tulemast"
+    ]
+   },
+   {
+    "et": "Head isu!",
+    "fa": "نوش جان!",
+    "lemmas": [
+     "head isu"
+    ]
+   },
+   {
+    "et": "See on kook, see on kokk.",
+    "fa": "این کیک است، آن آشپز است.",
+    "lemmas": [
+     "see",
+     "on",
+     "kook",
+     "see",
+     "on",
+     "kokk"
+    ]
+   },
+   {
+    "et": "Kas see on kass?",
+    "fa": "این گربه است؟",
+    "lemmas": [
+     "kas",
+     "see",
+     "on",
+     "kass"
+    ]
+   },
+   {
+    "et": "Tallinn on hea linn.",
+    "fa": "تالین شهر خوبی است.",
+    "lemmas": [
+     "tallinn",
+     "on",
+     "hea",
+     "linn"
+    ]
+   },
+   {
+    "et": "Pood on seal.",
+    "fa": "مغازه آنجاست.",
+    "lemmas": [
+     "pood",
+     "on",
+     "seal"
+    ]
+   },
+   {
+    "et": "Nüüd mul läheb hästi.",
+    "fa": "حالا خوبم.",
+    "lemmas": [
+     "nüüd",
+     "mul",
+     "läheb",
+     "hästi"
+    ]
+   },
+   {
+    "et": "Näeme hiljem!",
+    "fa": "بعداً می‌بینمت!",
+    "lemmas": [
+     "näeme",
+     "hiljem"
+    ]
+   },
+   {
+    "et": "Näeme varsti!",
+    "fa": "به‌زودی می‌بینمت!",
+    "lemmas": [
+     "näeme",
+     "varsti"
+    ]
+   },
+   {
+    "et": "Tänan väga! — Pole tänu väärt.",
+    "fa": "خیلی متشکرم! — قابلی ندارد.",
+    "lemmas": [
+     "tänan",
+     "väga",
+     "pole",
+     "tänu",
+     "väärt"
+    ]
+   },
+   {
+    "et": "Hea küll, selge.",
+    "fa": "باشه، فهمیدم.",
+    "lemmas": [
+     "hea",
+     "küll",
+     "selge"
+    ]
+   },
+   {
+    "et": "Palju õnne, Mari!",
+    "fa": "تولدت مبارک، ماری!",
+    "lemmas": [
+     "palju",
+     "õnne"
+    ]
+   },
+   {
+    "et": "Head nädalavahetust!",
+    "fa": "آخر هفتهٔ خوبی داشته باشی!",
+    "lemmas": [
+     "head",
+     "nädalavahetust"
+    ]
+   },
+   {
+    "et": "Vabandust, et hilinesin. — Pole probleemi.",
+    "fa": "ببخشید که دیر کردم. — مشکلی نیست.",
+    "lemmas": [
+     "vabandust",
+     "et",
+     "hilinesin",
+     "pole",
+     "probleemi"
+    ]
+   },
+   {
+    "et": "Tere hommikust, härra Tamm!",
+    "fa": "صبح بخیر، آقای تام!",
+    "lemmas": [
+     "tere hommikust",
+     "härra",
+     "tamm"
+    ]
+   },
+   {
+    "et": "Tere õhtust, proua Kask!",
+    "fa": "عصر بخیر، خانم کاسک!",
+    "lemmas": [
+     "tere õhtust",
+     "proua",
+     "kask"
+    ]
+   },
+   {
+    "et": "Minu naaber on väga lahke.",
+    "fa": "همسایه‌ام خیلی مهربان است.",
+    "lemmas": [
+     "minu",
+     "naaber",
+     "on",
+     "väga",
+     "lahke"
+    ]
+   },
+   {
+    "et": "Minu kolleeg ei ole täna siin.",
+    "fa": "همکارم امروز اینجا نیست.",
+    "lemmas": [
+     "minu",
+     "kolleeg",
+     "ei",
+     "ole",
+     "täna",
+     "siin"
+    ]
+   },
+   {
+    "et": "Minu sõbranna on Mari.",
+    "fa": "دوستم ماری است.",
+    "lemmas": [
+     "minu",
+     "sõbranna",
+     "on"
+    ]
+   },
+   {
+    "et": "Kõike head, homseni!",
+    "fa": "همه‌چیز به خیر، تا فردا!",
+    "lemmas": [
+     "kõike",
+     "head",
+     "homseni"
+    ]
+   },
+   {
+    "et": "Tänan!",
+    "fa": "متشکرم!",
+    "lemmas": [
+     "tänan"
+    ]
+   },
+   {
+    "et": "Pole tänu väärt.",
+    "fa": "قابلی ندارد.",
+    "lemmas": [
+     "pole",
+     "tänu",
+     "väärt"
+    ]
+   },
+   {
+    "et": "Tere jälle!",
+    "fa": "سلام، دوباره!",
+    "lemmas": [
+     "tere",
+     "jälle"
+    ]
+   },
+   {
+    "et": "Kõik on hästi.",
+    "fa": "همه‌چیز خوب است.",
+    "lemmas": [
+     "kõik",
+     "on",
+     "hästi"
+    ]
+   },
+   {
+    "et": "Ilusat päeva!",
+    "fa": "روز قشنگی داشته باشی!",
+    "lemmas": [
+     "ilusat",
+     "päeva"
+    ]
+   },
+   {
+    "et": "Kohtumiseni!",
+    "fa": "تا دیدار بعد!",
+    "lemmas": [
+     "kohtumiseni"
+    ]
+   },
+   {
+    "et": "Edu!",
+    "fa": "موفق باشی!",
+    "lemmas": [
+     "edu"
+    ]
+   },
+   {
+    "et": "Kahjuks ei.",
+    "fa": "متأسفانه، نه.",
+    "lemmas": [
+     "kahjuks",
+     "ei"
+    ]
+   },
+   {
+    "et": "Hästi, aitäh. Ja teil?",
+    "fa": "خوب، ممنون. و شما؟",
+    "lemmas": [
+     "hästi",
+     "aitäh",
+     "ja",
+     "teil"
+    ]
+   },
+   {
+    "et": "Vabandust, ma olen hiljaks jäänud. — Pole viga.",
+    "fa": "ببخشید، دیر کردم. — اشکالی ندارد.",
+    "lemmas": [
+     "vabandust",
+     "ma",
+     "olen",
+     "hiljaks",
+     "jäänud",
+     "pole viga"
+    ]
+   },
+   {
+    "et": "Tere õhtust! Tere tulemast!",
+    "fa": "عصر بخیر! خوش آمدید!",
+    "lemmas": [
+     "tere õhtust",
+     "tere tulemast"
+    ]
+   },
+   {
+    "et": "Head aega, homseni!",
+    "fa": "خداحافظ، تا فردا!",
+    "lemmas": [
+     "head aega",
+     "homseni"
+    ]
+   },
+   {
+    "et": "Tere, Jüri! Kuidas sul läheb?",
+    "fa": "سلام یوری! حالت چطور است؟",
+    "lemmas": [
+     "tere",
+     "jüri",
+     "kuidas",
+     "sul",
+     "läheb"
+    ]
+   },
+   {
+    "et": "Kallis Anna! Aitäh kirja eest!",
+    "fa": "آنای عزیز! ممنون برای نامه!",
+    "lemmas": [
+     "kallis",
+     "aitäh",
+     "kirja",
+     "eest"
+    ]
+   },
+   {
+    "et": "Mul läheb hästi, aitäh.",
+    "fa": "حالم خوب است، ممنون.",
+    "lemmas": [
+     "mul",
+     "läheb",
+     "hästi",
+     "aitäh"
+    ]
+   },
+   {
+    "et": "Tervitades, Nora",
+    "fa": "با سلام، نورا",
+    "lemmas": [
+     "tervitades"
+    ]
+   },
+   {
+    "et": "Kirjuta mulle!",
+    "fa": "برایم بنویس!",
+    "lemmas": [
+     "kirjuta",
+     "mulle"
+    ]
+   },
+   {
+    "et": "Mul on uus tuttav.",
+    "fa": "یک آشنای جدید دارم.",
+    "lemmas": [
+     "mul",
+     "on",
+     "uus",
+     "tuttav"
+    ]
+   },
+   {
+    "et": "Suvi on soe.",
+    "fa": "تابستان گرم است.",
+    "lemmas": [
+     "suvi",
+     "on",
+     "soe"
+    ]
+   },
+   {
+    "et": "Talv on külm ja lumine.",
+    "fa": "زمستان سرد و برفی است.",
+    "lemmas": [
+     "talv",
+     "on",
+     "külm",
+     "ja",
+     "lumine"
+    ]
+   },
+   {
+    "et": "Sügisel on palju vihma.",
+    "fa": "در پاییز باران زیاد است.",
+    "lemmas": [
+     "sügisel",
+     "on",
+     "palju",
+     "vihma"
+    ]
+   },
+   {
+    "et": "Kevad on Eestis ilus.",
+    "fa": "بهار در استونی قشنگ است.",
+    "lemmas": [
+     "kevad",
+     "on",
+     "eestis",
+     "ilus"
+    ]
+   },
+   {
+    "et": "Näeme homme!",
+    "fa": "فردا می‌بینیمت!",
+    "lemmas": [
+     "näeme",
+     "homme"
+    ]
+   },
+   {
+    "et": "Ilusat päeva!",
+    "fa": "روز خوبی داشته باشی!",
+    "lemmas": [
+     "ilusat",
+     "päeva"
+    ]
+   },
+   {
+    "et": "Kohtumiseni!",
+    "fa": "تا دیدار بعد!",
+    "lemmas": [
+     "kohtumiseni"
+    ]
+   },
+   {
+    "et": "Mis aastaaeg sulle meeldib? — Suvi.",
+    "fa": "کدام فصل را دوست داری؟ — تابستان.",
+    "lemmas": [
+     "mis",
+     "aastaaeg",
+     "sulle",
+     "meeldib",
+     "suvi"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 3,
+  "title": "ضمیرها و فعل «بودن»؛ معرفی خود",
+  "vocab": [
+   {
+    "et": "mina / ma",
+    "pron": "مینا / ما",
+    "fa": "من"
+   },
+   {
+    "et": "sina / sa",
+    "pron": "سینا / سا",
+    "fa": "تو"
+   },
+   {
+    "et": "tema / ta",
+    "pron": "تِما / تا",
+    "fa": "او (زن و مرد)"
+   },
+   {
+    "et": "meie / me",
+    "pron": "مِئیه / مِه",
+    "fa": "ما"
+   },
+   {
+    "et": "teie / te",
+    "pron": "تِئیه / تِه",
+    "fa": "شما"
+   },
+   {
+    "et": "nemad / nad",
+    "pron": "نِماد / ناد",
+    "fa": "آن‌ها"
+   },
+   {
+    "et": "olema",
+    "pron": "اُلِما",
+    "fa": "بودن"
+   },
+   {
+    "et": "nimi",
+    "pron": "نیمی",
+    "fa": "اسم"
+   },
+   {
+    "et": "Minu nimi on …",
+    "pron": "مینو نیمی اُن",
+    "fa": "اسم من … است"
+   },
+   {
+    "et": "Mis su nimi on?",
+    "pron": "میس سو نیمی اُن",
+    "fa": "اسمت چیست؟"
+   },
+   {
+    "et": "Meeldiv tutvuda.",
+    "pron": "مِئلدیو توتوودا",
+    "fa": "از آشنایی خوشبختم"
+   },
+   {
+    "et": "pärit",
+    "pron": "پَریت",
+    "fa": "اهلِ"
+   },
+   {
+    "et": "Iraanist",
+    "pron": "ایراانیست",
+    "fa": "از ایران"
+   },
+   {
+    "et": "Eestist",
+    "pron": "اِئستیست",
+    "fa": "از استونی"
+   },
+   {
+    "et": "Ma elan …",
+    "pron": "ما اِلان",
+    "fa": "زندگی می‌کنم در …"
+   },
+   {
+    "et": "Tallinnas",
+    "pron": "تالّینّاس",
+    "fa": "در تالین"
+   },
+   {
+    "et": "Eestis",
+    "pron": "اِئستیس",
+    "fa": "در استونی"
+   },
+   {
+    "et": "õpilane",
+    "pron": "õپیلانه",
+    "fa": "دانش‌آموز، زبان‌آموز"
+   },
+   {
+    "et": "üliõpilane",
+    "pron": "üلی‌õپیلانه",
+    "fa": "دانشجو"
+   },
+   {
+    "et": "õpetaja",
+    "pron": "õپِتایا",
+    "fa": "معلم"
+   },
+   {
+    "et": "arst",
+    "pron": "آرست",
+    "fa": "پزشک"
+   },
+   {
+    "et": "müüja",
+    "pron": "müüیا",
+    "fa": "فروشنده"
+   },
+   {
+    "et": "insener",
+    "pron": "اینسِنِر",
+    "fa": "مهندس"
+   },
+   {
+    "et": "kokk",
+    "pron": "کُکّ",
+    "fa": "آشپز"
+   },
+   {
+    "et": "töötaja",
+    "pron": "تööتایا",
+    "fa": "کارمند"
+   },
+   {
+    "et": "väsinud",
+    "pron": "وَسینود",
+    "fa": "خسته"
+   },
+   {
+    "et": "õnnelik",
+    "pron": "õنّلیک",
+    "fa": "خوشحال"
+   },
+   {
+    "et": "haige",
+    "pron": "هایگه",
+    "fa": "مریض"
+   },
+   {
+    "et": "kodus",
+    "pron": "کُدوس",
+    "fa": "در خانه"
+   },
+   {
+    "et": "tööl",
+    "pron": "تööل",
+    "fa": "سر کار"
+   },
+   {
+    "et": "siin · seal",
+    "pron": "سیین · سِئال",
+    "fa": "اینجا · آنجا"
+   },
+   {
+    "et": "ka",
+    "pron": "کا",
+    "fa": "هم (نیز)"
+   },
+   {
+    "et": "ja · aga",
+    "pron": "یا · آگا",
+    "fa": "و · اما"
+   },
+   {
+    "et": "lahke",
+    "pron": "لاهکه",
+    "fa": "مهربان"
+   },
+   {
+    "et": "ankeet",
+    "pron": "آنکِئت",
+    "fa": "پرسش‌نامه، فرم"
+   },
+   {
+    "et": "Vastake igale küsimusele.",
+    "pron": "واستاکه ایگاله کüسیموسِله",
+    "fa": "به هر سؤال جواب بدهید. ← از فعل vastama"
+   },
+   {
+    "et": "amet",
+    "pron": "آمِت",
+    "fa": "شغل"
+   },
+   {
+    "et": "Mis on teie amet?",
+    "pron": "میس اُن تِئیه آمِت",
+    "fa": "شغل شما چیست؟"
+   },
+   {
+    "et": "vanus",
+    "pron": "وانوس",
+    "fa": "سن"
+   },
+   {
+    "et": "elukoht",
+    "pron": "اِلو‌کُهت",
+    "fa": "محل زندگی"
+   },
+   {
+    "et": "eesnimi · perekonnanimi",
+    "pron": "اِئس‌نیمی · پِرِکُنّا‌نیمی",
+    "fa": "نام · نام خانوادگی"
+   },
+   {
+    "et": "keelekursus",
+    "pron": "کِئله‌کورسوس",
+    "fa": "کلاس زبان"
+   },
+   {
+    "et": "sest",
+    "pron": "سِست",
+    "fa": "چون"
+   },
+   {
+    "et": "Eesti · eestlane",
+    "pron": "اِئستی · اِئستلانه",
+    "fa": "استونی · استونیایی"
+   },
+   {
+    "et": "Soome · soomlane",
+    "pron": "سُئومه · سُئوملانه",
+    "fa": "فنلاند · فنلاندی"
+   },
+   {
+    "et": "Venemaa · venelane",
+    "pron": "وِنِماا · وِنِلانه",
+    "fa": "روسیه · روس"
+   },
+   {
+    "et": "Läti · lätlane",
+    "pron": "لَتی · لَتلانه",
+    "fa": "لتونی · لتونیایی"
+   },
+   {
+    "et": "Leedu · leedulane",
+    "pron": "لِئدو · لِئدولانه",
+    "fa": "لیتوانی · لیتوانیایی"
+   },
+   {
+    "et": "Saksamaa · sakslane",
+    "pron": "ساکساماا · ساکسلانه",
+    "fa": "آلمان · آلمانی"
+   },
+   {
+    "et": "Rootsi · rootslane",
+    "pron": "رُئوتسی · رُئوتسلانه",
+    "fa": "سوئد · سوئدی"
+   },
+   {
+    "et": "Ukraina · ukrainlane",
+    "pron": "اوکراینا · اوکراینلانه",
+    "fa": "اوکراین · اوکراینی"
+   },
+   {
+    "et": "Iraan · iraanlane",
+    "pron": "ایراان · ایراانلانه",
+    "fa": "ایران · ایرانی"
+   },
+   {
+    "et": "Inglismaa · inglane",
+    "pron": "اینگلیسماا · اینگلانه",
+    "fa": "انگلستان · انگلیسی"
+   },
+   {
+    "et": "Tallinn · Tartu",
+    "pron": "تالّینّ · تارتو",
+    "fa": "تالین · تارتو"
+   },
+   {
+    "et": "Pärnu · Narva",
+    "pron": "پَرنو · نروا",
+    "fa": "پرنو · نروا"
+   },
+   {
+    "et": "rõõmus",
+    "pron": "رõõموس",
+    "fa": "شاد"
+   },
+   {
+    "et": "kurb",
+    "pron": "کورب",
+    "fa": "غمگین"
+   },
+   {
+    "et": "vihane",
+    "pron": "ویهانه",
+    "fa": "عصبانی"
+   },
+   {
+    "et": "näljane",
+    "pron": "نَلیانه",
+    "fa": "گرسنه"
+   },
+   {
+    "et": "janune",
+    "pron": "یانونه",
+    "fa": "تشنه"
+   },
+   {
+    "et": "rahul",
+    "pron": "راهول",
+    "fa": "راضی"
+   },
+   {
+    "et": "terve",
+    "pron": "تِروه",
+    "fa": "سالم"
+   },
+   {
+    "et": "noor · vana",
+    "pron": "نُئور · وانا",
+    "fa": "جوان · پیر"
+   },
+   {
+    "et": "ettekandja",
+    "pron": "اِتّه‌کاندیا",
+    "fa": "گارسون"
+   },
+   {
+    "et": "kuller",
+    "pron": "کولّر",
+    "fa": "پیک"
+   },
+   {
+    "et": "juhataja",
+    "pron": "یوهاتایا",
+    "fa": "مدیر"
+   },
+   {
+    "et": "klienditeenindaja",
+    "pron": "کلیئندی‌تِئنیندایا",
+    "fa": "کارمند خدمات مشتری"
+   },
+   {
+    "et": "koristaja",
+    "pron": "کُریستایا",
+    "fa": "نظافتچی"
+   },
+   {
+    "et": "autojuht",
+    "pron": "آئوتو‌یوهت",
+    "fa": "راننده"
+   },
+   {
+    "et": "programmeerija",
+    "pron": "پرُگرامّئِریا",
+    "fa": "برنامه‌نویس"
+   },
+   {
+    "et": "disainer",
+    "pron": "دیزاینِر",
+    "fa": "طراح"
+   },
+   {
+    "et": "ehitaja",
+    "pron": "اِهیتایا",
+    "fa": "کارگر ساختمانی"
+   },
+   {
+    "et": "töötu",
+    "pron": "تööتو",
+    "fa": "بیکار"
+   },
+   {
+    "et": "pensionär",
+    "pron": "پِنسیُنَر",
+    "fa": "بازنشسته"
+   },
+   {
+    "et": "abielus",
+    "pron": "آبی‌اِلوس",
+    "fa": "متأهل"
+   },
+   {
+    "et": "vallaline",
+    "pron": "والّالینه",
+    "fa": "مجرد"
+   },
+   {
+    "et": "Ma olen sündinud …",
+    "pron": "ما اُلِن سüندینود",
+    "fa": "من در … به دنیا آمده‌ام"
+   },
+   {
+    "et": "kodumaa",
+    "pron": "کُدوما",
+    "fa": "میهن"
+   },
+   {
+    "et": "rahvus",
+    "pron": "راهووس",
+    "fa": "ملیت"
+   },
+   {
+    "et": "emakeel",
+    "pron": "اِماکِئل",
+    "fa": "زبان مادری"
+   },
+   {
+    "et": "pärsia keel",
+    "pron": "پَرسیا کِئل",
+    "fa": "زبان فارسی"
+   },
+   {
+    "et": "abikaasa",
+    "pron": "آبی‌کاسا",
+    "fa": "همسر"
+   },
+   {
+    "et": "laps · lapsed",
+    "pron": "لاپس · لاپسِد",
+    "fa": "بچه · بچه‌ها"
+   },
+   {
+    "et": "pere",
+    "pron": "پِره",
+    "fa": "خانواده"
+   },
+   {
+    "et": "kolleeg",
+    "pron": "کُلِّئگ",
+    "fa": "همکار"
+   },
+   {
+    "et": "töökoht",
+    "pron": "تööکُهت",
+    "fa": "محل کار"
+   },
+   {
+    "et": "eriala",
+    "pron": "اِری‌آلا",
+    "fa": "رشته (تحصیلی/شغلی)"
+   },
+   {
+    "et": "keelekursus",
+    "pron": "کِئلِه‌کورسوس",
+    "fa": "کلاس زبان"
+   },
+   {
+    "et": "õpilane",
+    "pron": "اُپیلانه",
+    "fa": "دانش‌آموز، زبان‌آموز"
+   },
+   {
+    "et": "vaba aeg",
+    "pron": "وابا آئِگ",
+    "fa": "وقت آزاد"
+   },
+   {
+    "et": "eestlane",
+    "pron": "اِئستلانه",
+    "fa": "استونیایی (آدم)"
+   },
+   {
+    "et": "jaapanlane",
+    "pron": "یاپانلانه",
+    "fa": "ژاپنی (آدم)"
+   },
+   {
+    "et": "iraanlane",
+    "pron": "ایرانلانه",
+    "fa": "ایرانی (آدم)"
+   },
+   {
+    "et": "Jaapan · Narva",
+    "pron": "یاپان · ناروا",
+    "fa": "ژاپن · نروا (اسم‌های متن ایلونا)"
+   },
+   {
+    "et": "kesklinn",
+    "pron": "کِسکلین",
+    "fa": "مرکز شهر"
+   },
+   {
+    "et": "majandus",
+    "pron": "مایاندوس",
+    "fa": "اقتصاد"
+   },
+   {
+    "et": "tore",
+    "pron": "تُره",
+    "fa": "خوب، باحال"
+   }
+  ],
+  "examples": [
+   {
+    "et": "Minu nimi on Nora.",
+    "fa": "اسم من نوراست.",
+    "lemmas": [
+     "minu",
+     "nimi",
+     "on"
+    ]
+   },
+   {
+    "et": "Mis su nimi on?",
+    "fa": "اسمت چیست؟",
+    "lemmas": [
+     "mis",
+     "su",
+     "nimi",
+     "on"
+    ]
+   },
+   {
+    "et": "Mis teie nimi on?",
+    "fa": "اسم شما چیست؟",
+    "lemmas": [
+     "mis",
+     "teie",
+     "nimi",
+     "on"
+    ]
+   },
+   {
+    "et": "Meeldiv tutvuda.",
+    "fa": "از آشنایی خوشبختم.",
+    "lemmas": [
+     "meeldiv tutvuda"
+    ]
+   },
+   {
+    "et": "Ma olen pärit Iraanist.",
+    "fa": "من اهل ایرانم.",
+    "lemmas": [
+     "ma",
+     "olen",
+     "pärit",
+     "iraanist"
+    ]
+   },
+   {
+    "et": "Ma elan Tallinnas.",
+    "fa": "در تالین زندگی می‌کنم.",
+    "lemmas": [
+     "ma",
+     "elan",
+     "tallinnas"
+    ]
+   },
+   {
+    "et": "Ma elan Eestis.",
+    "fa": "در استونی زندگی می‌کنم.",
+    "lemmas": [
+     "ma",
+     "elan",
+     "eestis"
+    ]
+   },
+   {
+    "et": "Ma olen õpilane.",
+    "fa": "من زبان‌آموزم.",
+    "lemmas": [
+     "ma",
+     "olen",
+     "õpilane"
+    ]
+   },
+   {
+    "et": "Sa oled üliõpilane.",
+    "fa": "تو دانشجویی.",
+    "lemmas": [
+     "sa",
+     "oled",
+     "üliõpilane"
+    ]
+   },
+   {
+    "et": "Ta on õpetaja.",
+    "fa": "او معلم است.",
+    "lemmas": [
+     "ta",
+     "on",
+     "õpetaja"
+    ]
+   },
+   {
+    "et": "Ta on arst.",
+    "fa": "او پزشک است.",
+    "lemmas": [
+     "ta",
+     "on",
+     "arst"
+    ]
+   },
+   {
+    "et": "Me oleme väsinud.",
+    "fa": "ما خسته‌ایم.",
+    "lemmas": [
+     "me",
+     "oleme",
+     "väsinud"
+    ]
+   },
+   {
+    "et": "Te olete tööl.",
+    "fa": "شما سر کارید.",
+    "lemmas": [
+     "te",
+     "olete",
+     "tööl"
+    ]
+   },
+   {
+    "et": "Nad on kodus.",
+    "fa": "آن‌ها در خانه‌اند.",
+    "lemmas": [
+     "nad",
+     "on",
+     "kodus"
+    ]
+   },
+   {
+    "et": "Ma olen tööl.",
+    "fa": "من سر کارم.",
+    "lemmas": [
+     "ma",
+     "olen",
+     "tööl"
+    ]
+   },
+   {
+    "et": "Ta on haige.",
+    "fa": "او مریض است.",
+    "lemmas": [
+     "ta",
+     "on",
+     "haige"
+    ]
+   },
+   {
+    "et": "Mart on pärit Eestist.",
+    "fa": "مارت اهل استونی است.",
+    "lemmas": [
+     "on",
+     "pärit",
+     "eestist"
+    ]
+   },
+   {
+    "et": "Mina olen Nora ja tema on Anna.",
+    "fa": "من نورا هستم و او آناست.",
+    "lemmas": [
+     "mina",
+     "olen",
+     "ja",
+     "tema",
+     "on"
+    ]
+   },
+   {
+    "et": "Ma olen väsinud. — Mina ka.",
+    "fa": "من خسته‌ام. — من هم.",
+    "lemmas": [
+     "ma",
+     "olen",
+     "väsinud",
+     "mina",
+     "ka"
+    ]
+   },
+   {
+    "et": "Ma olen väsinud, aga õnnelik.",
+    "fa": "خسته‌ام، اما خوشحالم.",
+    "lemmas": [
+     "ma",
+     "olen",
+     "väsinud",
+     "aga",
+     "õnnelik"
+    ]
+   },
+   {
+    "et": "Anna on siin.",
+    "fa": "آنا اینجاست.",
+    "lemmas": [
+     "on",
+     "siin"
+    ]
+   },
+   {
+    "et": "Nad on seal.",
+    "fa": "آن‌ها آنجا هستند.",
+    "lemmas": [
+     "nad",
+     "on",
+     "seal"
+    ]
+   },
+   {
+    "et": "Anna on eestlane.",
+    "fa": "آنا استونیایی است.",
+    "lemmas": [
+     "on",
+     "eestlane"
+    ]
+   },
+   {
+    "et": "Ta on pärit Soomest.",
+    "fa": "او اهل فنلاند است.",
+    "lemmas": [
+     "ta",
+     "on",
+     "pärit",
+     "soomest"
+    ]
+   },
+   {
+    "et": "Peeter on sakslane.",
+    "fa": "پیتر آلمانی است.",
+    "lemmas": [
+     "on",
+     "sakslane"
+    ]
+   },
+   {
+    "et": "Me oleme iraanlased.",
+    "fa": "ما ایرانی هستیم.",
+    "lemmas": [
+     "me",
+     "oleme",
+     "iraanlased"
+    ]
+   },
+   {
+    "et": "Kas ta on pärit Ukrainast? — Jah.",
+    "fa": "او اهل اوکراین است؟ — بله.",
+    "lemmas": [
+     "kas",
+     "ta",
+     "on",
+     "pärit",
+     "ukrainast",
+     "jah"
+    ]
+   },
+   {
+    "et": "Ma olen täna rõõmus.",
+    "fa": "من امروز شادم.",
+    "lemmas": [
+     "ma",
+     "olen",
+     "täna",
+     "rõõmus"
+    ]
+   },
+   {
+    "et": "Ta on kurb.",
+    "fa": "او غمگین است.",
+    "lemmas": [
+     "ta",
+     "on",
+     "kurb"
+    ]
+   },
+   {
+    "et": "Lapsed on näljased.",
+    "fa": "بچه‌ها گرسنه‌اند.",
+    "lemmas": [
+     "lapsed",
+     "on",
+     "näljased"
+    ]
+   },
+   {
+    "et": "Ma olen janune.",
+    "fa": "من تشنه‌ام.",
+    "lemmas": [
+     "ma",
+     "olen",
+     "janune"
+    ]
+   },
+   {
+    "et": "Juhataja on rahul.",
+    "fa": "مدیر راضی است.",
+    "lemmas": [
+     "juhataja",
+     "on",
+     "rahul"
+    ]
+   },
+   {
+    "et": "Tartu on noor linn.",
+    "fa": "تارتو شهر جوانی است.",
+    "lemmas": [
+     "tartu",
+     "on",
+     "noor",
+     "linn"
+    ]
+   },
+   {
+    "et": "Pärnu on mere ääres.",
+    "fa": "پرنو کنار دریاست.",
+    "lemmas": [
+     "pärnu",
+     "on",
+     "mere",
+     "ääres"
+    ]
+   },
+   {
+    "et": "Narva on Ida-Eestis.",
+    "fa": "نروا در شرق استونی است.",
+    "lemmas": [
+     "narva",
+     "on",
+     "ida-eestis"
+    ]
+   },
+   {
+    "et": "Minu vanaisa on vana, aga terve.",
+    "fa": "پدربزرگم پیر اما سالم است.",
+    "lemmas": [
+     "minu",
+     "vanaisa",
+     "on",
+     "vana",
+     "aga",
+     "terve"
+    ]
+   },
+   {
+    "et": "Ma olen disainer.",
+    "fa": "من طراحم.",
+    "lemmas": [
+     "ma",
+     "olen",
+     "disainer"
+    ]
+   },
+   {
+    "et": "Ta on programmeerija.",
+    "fa": "او برنامه‌نویس است.",
+    "lemmas": [
+     "ta",
+     "on",
+     "programmeerija"
+    ]
+   },
+   {
+    "et": "Minu ema on pensionär.",
+    "fa": "مادرم بازنشسته است.",
+    "lemmas": [
+     "minu",
+     "ema",
+     "on",
+     "pensionär"
+    ]
+   },
+   {
+    "et": "Ma olen abielus.",
+    "fa": "من متأهلم.",
+    "lemmas": [
+     "ma",
+     "olen",
+     "abielus"
+    ]
+   },
+   {
+    "et": "Ta on vallaline.",
+    "fa": "او مجرد است.",
+    "lemmas": [
+     "ta",
+     "on",
+     "vallaline"
+    ]
+   },
+   {
+    "et": "Me oleme õpilased.",
+    "fa": "ما زبان‌آموزیم.",
+    "lemmas": [
+     "me",
+     "oleme",
+     "õpilased"
+    ]
+   },
+   {
+    "et": "Mina olen ettekandja, tema on kokk.",
+    "fa": "من گارسونم، او آشپز است.",
+    "lemmas": [
+     "mina",
+     "olen",
+     "ettekandja",
+     "tema",
+     "on",
+     "kokk"
+    ]
+   },
+   {
+    "et": "Anna on juhataja.",
+    "fa": "آنا مدیر است.",
+    "lemmas": [
+     "on",
+     "juhataja"
+    ]
+   },
+   {
+    "et": "Bussipeatus on seal.",
+    "fa": "ایستگاه اتوبوس آنجاست.",
+    "lemmas": [
+     "bussipeatus",
+     "on",
+     "seal"
+    ]
+   },
+   {
+    "et": "Kas te olete õpetaja? — Jah.",
+    "fa": "شما معلمید؟ — بله.",
+    "lemmas": [
+     "kas",
+     "te",
+     "olete",
+     "õpetaja",
+     "jah"
+    ]
+   },
+   {
+    "et": "Me oleme täna kodus.",
+    "fa": "ما امروز در خانه‌ایم.",
+    "lemmas": [
+     "me",
+     "oleme",
+     "täna",
+     "kodus"
+    ]
+   },
+   {
+    "et": "Nad on väga lahked.",
+    "fa": "آن‌ها خیلی مهربان‌اند.",
+    "lemmas": [
+     "nad",
+     "on",
+     "väga",
+     "lahked"
+    ]
+   },
+   {
+    "et": "Ma olen sündinud Iraanis.",
+    "fa": "من در ایران به دنیا آمده‌ام.",
+    "lemmas": [
+     "ma",
+     "olen",
+     "sündinud",
+     "iraanis"
+    ]
+   },
+   {
+    "et": "Minu kodumaa on Iraan.",
+    "fa": "میهن من ایران است.",
+    "lemmas": [
+     "minu",
+     "kodumaa",
+     "on",
+     "iraan"
+    ]
+   },
+   {
+    "et": "Minu emakeel on pärsia keel.",
+    "fa": "زبان مادری من فارسی است.",
+    "lemmas": [
+     "minu",
+     "emakeel",
+     "on",
+     "pärsia",
+     "keel"
+    ]
+   },
+   {
+    "et": "Ilona on eestlane. Tema abikaasa on jaapanlane.",
+    "fa": "ایلونا استونیایی است. همسرش ژاپنی است.",
+    "lemmas": [
+     "ilona",
+     "on",
+     "eestlane",
+     "tema",
+     "abikaasa",
+     "on",
+     "jaapanlane"
+    ]
+   },
+   {
+    "et": "Nad on nüüd Narvas.",
+    "fa": "آن‌ها حالا در نروا هستند.",
+    "lemmas": [
+     "nad",
+     "on",
+     "nüüd",
+     "narvas"
+    ]
+   },
+   {
+    "et": "Minu kolleeg on väga tore.",
+    "fa": "همکارم خیلی خوب است.",
+    "lemmas": [
+     "minu",
+     "kolleeg",
+     "on",
+     "väga",
+     "tore"
+    ]
+   },
+   {
+    "et": "Meie pere on suur.",
+    "fa": "خانوادهٔ ما بزرگ است.",
+    "lemmas": [
+     "meie",
+     "pere",
+     "on",
+     "suur"
+    ]
+   },
+   {
+    "et": "Tema eriala on majandus.",
+    "fa": "رشتهٔ او اقتصاد است.",
+    "lemmas": [
+     "tema",
+     "eriala",
+     "on",
+     "majandus"
+    ]
+   },
+   {
+    "et": "Minu lapsed on koolis.",
+    "fa": "بچه‌هایم در مدرسه‌اند.",
+    "lemmas": [
+     "minu",
+     "lapsed",
+     "on",
+     "koolis"
+    ]
+   },
+   {
+    "et": "Eesti keel on raske, aga ilus.",
+    "fa": "زبان استونیایی سخت ولی قشنگ است.",
+    "lemmas": [
+     "eesti",
+     "keel",
+     "on",
+     "raske",
+     "aga",
+     "ilus"
+    ]
+   },
+   {
+    "et": "Minu töökoht on kesklinnas.",
+    "fa": "محل کارم در مرکز شهر است.",
+    "lemmas": [
+     "minu",
+     "töökoht",
+     "on",
+     "kesklinnas"
+    ]
+   },
+   {
+    "et": "Keelekursus on täna.",
+    "fa": "کلاس زبان امروز است.",
+    "lemmas": [
+     "keelekursus",
+     "on",
+     "täna"
+    ]
+   },
+   {
+    "et": "Mul on vähe vaba aega.",
+    "fa": "وقت آزادم کم است.",
+    "lemmas": [
+     "mul",
+     "on",
+     "vähe",
+     "vaba",
+     "aega"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 4,
+  "title": "جملهٔ منفی و سؤالی",
+  "vocab": [
+   {
+    "et": "ei ole / pole",
+    "pron": "اِی اُله / پُله",
+    "fa": "نیست، نیستم…"
+   },
+   {
+    "et": "kas",
+    "pron": "کاس",
+    "fa": "آیا"
+   },
+   {
+    "et": "või",
+    "pron": "وõی",
+    "fa": "یا"
+   },
+   {
+    "et": "mitte",
+    "pron": "میتّه",
+    "fa": "نه (برای یک کلمه)"
+   },
+   {
+    "et": "veel",
+    "pron": "وِئل",
+    "fa": "هنوز"
+   },
+   {
+    "et": "juba",
+    "pron": "یوبا",
+    "fa": "دیگر، همین الان"
+   },
+   {
+    "et": "muidugi",
+    "pron": "موییدوگی",
+    "fa": "البته"
+   },
+   {
+    "et": "võib-olla",
+    "pron": "وõیب‌اُلّا",
+    "fa": "شاید"
+   },
+   {
+    "et": "Ma ei tea.",
+    "pron": "ما اِی تِئا",
+    "fa": "نمی‌دانم"
+   },
+   {
+    "et": "õige",
+    "pron": "õیگه",
+    "fa": "درست"
+   },
+   {
+    "et": "vale",
+    "pron": "واله",
+    "fa": "غلط"
+   },
+   {
+    "et": "lahti",
+    "pron": "لاهتی",
+    "fa": "باز"
+   },
+   {
+    "et": "kinni",
+    "pron": "کینّی",
+    "fa": "بسته"
+   },
+   {
+    "et": "puhas",
+    "pron": "پوهاس",
+    "fa": "تمیز"
+   },
+   {
+    "et": "must",
+    "pron": "موست",
+    "fa": "کثیف؛ سیاه"
+   },
+   {
+    "et": "suur",
+    "pron": "سوور",
+    "fa": "بزرگ"
+   },
+   {
+    "et": "väike",
+    "pron": "وَیکه",
+    "fa": "کوچک"
+   },
+   {
+    "et": "uus",
+    "pron": "اووس",
+    "fa": "نو"
+   },
+   {
+    "et": "vana",
+    "pron": "وانا",
+    "fa": "کهنه؛ پیر"
+   },
+   {
+    "et": "kuum",
+    "pron": "کووم",
+    "fa": "داغ"
+   },
+   {
+    "et": "külm",
+    "pron": "کüلم",
+    "fa": "سرد"
+   },
+   {
+    "et": "valmis",
+    "pron": "والمیس",
+    "fa": "آماده"
+   },
+   {
+    "et": "hõivatud",
+    "pron": "هõیواتود",
+    "fa": "مشغول"
+   },
+   {
+    "et": "vaba",
+    "pron": "وابا",
+    "fa": "آزاد"
+   },
+   {
+    "et": "kool",
+    "pron": "کُئول",
+    "fa": "مدرسه"
+   },
+   {
+    "et": "koolis",
+    "pron": "کُئولیس",
+    "fa": "در مدرسه"
+   },
+   {
+    "et": "täna · homme",
+    "pron": "تَنا · هُمّه",
+    "fa": "امروز · فردا"
+   },
+   {
+    "et": "väide",
+    "pron": "وَیده",
+    "fa": "جمله، ادعا (در تکلیف درست/غلط)"
+   },
+   {
+    "et": "Otsustage, kas väide on õige või vale.",
+    "pron": "اُتسوستاگه، کاس وَیده اُن õیگه وõی واله",
+    "fa": "تصمیم بگیرید جمله درست است یا غلط. ← از فعل otsustama"
+   },
+   {
+    "et": "Valige õige vastus.",
+    "pron": "والیگه õیگه واستوس",
+    "fa": "جواب درست را انتخاب کنید. ← از فعل valima"
+   },
+   {
+    "et": "lünk",
+    "pron": "لüنک",
+    "fa": "جای خالی"
+   },
+   {
+    "et": "Valige lünka sobiv sõna.",
+    "pron": "والیگه لüنکا سُبیو سõنا",
+    "fa": "کلمهٔ مناسب جای خالی را انتخاب کنید. ← از فعل valima"
+   },
+   {
+    "et": "sobiv",
+    "pron": "سُبیو",
+    "fa": "مناسب"
+   },
+   {
+    "et": "ainult üks",
+    "pron": "آینولت üکس",
+    "fa": "فقط یکی"
+   },
+   {
+    "et": "kiire · aeglane",
+    "pron": "کییره · آئِگلانه",
+    "fa": "سریع · کُند"
+   },
+   {
+    "et": "kõrge · madal",
+    "pron": "کõرگه · مادال",
+    "fa": "بلند · کوتاه (ارتفاع)"
+   },
+   {
+    "et": "lai · kitsas",
+    "pron": "لای · کیتساس",
+    "fa": "پهن · باریک"
+   },
+   {
+    "et": "kallis · odav",
+    "pron": "کالّیس · اُداو",
+    "fa": "گران · ارزان"
+   },
+   {
+    "et": "tühi · täis",
+    "pron": "تüهی · تَیس",
+    "fa": "خالی · پر"
+   },
+   {
+    "et": "lihtne · raske",
+    "pron": "لیهتنه · راسکه",
+    "fa": "ساده · سخت"
+   },
+   {
+    "et": "tugev · nõrk",
+    "pron": "توگِو · نõرک",
+    "fa": "قوی · ضعیف"
+   },
+   {
+    "et": "lärmakas · vaikne",
+    "pron": "لَرماکاس · وایکنه",
+    "fa": "پرسروصدا · ساکت"
+   },
+   {
+    "et": "raamatukogu",
+    "pron": "رااماتو‌کُگو",
+    "fa": "کتابخانه"
+   },
+   {
+    "et": "postkontor",
+    "pron": "پُست‌کُنتُر",
+    "fa": "اداره پست"
+   },
+   {
+    "et": "bussipeatus",
+    "pron": "بوسّی‌پِئاتوس",
+    "fa": "ایستگاه اتوبوس"
+   },
+   {
+    "et": "kauplus",
+    "pron": "کائوپلوس",
+    "fa": "فروشگاه"
+   },
+   {
+    "et": "restoran",
+    "pron": "رِستُران",
+    "fa": "رستوران"
+   },
+   {
+    "et": "hotell",
+    "pron": "هُتِلّ",
+    "fa": "هتل"
+   },
+   {
+    "et": "muuseum",
+    "pron": "مووسِئوم",
+    "fa": "موزه"
+   },
+   {
+    "et": "teater",
+    "pron": "تِئاتِر",
+    "fa": "تئاتر"
+   },
+   {
+    "et": "kirik",
+    "pron": "کیریک",
+    "fa": "کلیسا"
+   },
+   {
+    "et": "turg",
+    "pron": "تورگ",
+    "fa": "بازار"
+   },
+   {
+    "et": "jaam",
+    "pron": "یاام",
+    "fa": "ایستگاه (قطار)"
+   },
+   {
+    "et": "ilus",
+    "pron": "ایلوس",
+    "fa": "قشنگ"
+   },
+   {
+    "et": "kole",
+    "pron": "کُله",
+    "fa": "زشت"
+   },
+   {
+    "et": "kerge",
+    "pron": "کِرگه",
+    "fa": "آسان؛ سبک"
+   },
+   {
+    "et": "raske",
+    "pron": "راسکه",
+    "fa": "سخت؛ سنگین"
+   },
+   {
+    "et": "huvitav",
+    "pron": "هووی‌تاو",
+    "fa": "جالب"
+   },
+   {
+    "et": "igav",
+    "pron": "ایگاو",
+    "fa": "کسل‌کننده"
+   },
+   {
+    "et": "kiire",
+    "pron": "کییره",
+    "fa": "سریع؛ پرمشغله"
+   },
+   {
+    "et": "aeglane",
+    "pron": "آئِگلانه",
+    "fa": "کُند"
+   },
+   {
+    "et": "noor",
+    "pron": "نُئور",
+    "fa": "جوان"
+   },
+   {
+    "et": "tark",
+    "pron": "تارک",
+    "fa": "باهوش"
+   },
+   {
+    "et": "sport",
+    "pron": "اِسپُرت",
+    "fa": "ورزش"
+   },
+   {
+    "et": "trenn",
+    "pron": "ترِنّ",
+    "fa": "تمرین ورزشی"
+   },
+   {
+    "et": "Ma käin trennis.",
+    "pron": "ما کَیْن ترِنّیس",
+    "fa": "ورزش می‌روم. (جملهٔ نمونهٔ exams.ee)"
+   },
+   {
+    "et": "tervisejooks",
+    "pron": "تِرویسه‌یُکس",
+    "fa": "دوی سلامتی"
+   },
+   {
+    "et": "jooksma",
+    "pron": "یُکسما",
+    "fa": "دویدن"
+   },
+   {
+    "et": "jooksmine",
+    "pron": "یُکسمینه",
+    "fa": "دویدن (اسم)"
+   },
+   {
+    "et": "kõndima",
+    "pron": "کُندیما",
+    "fa": "پیاده رفتن"
+   },
+   {
+    "et": "ujuma",
+    "pron": "اویوما",
+    "fa": "شنا کردن"
+   },
+   {
+    "et": "treener",
+    "pron": "ترِئنِر",
+    "fa": "مربی"
+   },
+   {
+    "et": "spordiklubi",
+    "pron": "اِسپُردی‌کلوبی",
+    "fa": "باشگاه ورزشی"
+   },
+   {
+    "et": "jõusaal",
+    "pron": "یُوسال",
+    "fa": "باشگاه بدنسازی"
+   },
+   {
+    "et": "mets",
+    "pron": "مِتس",
+    "fa": "جنگل"
+   },
+   {
+    "et": "tervis",
+    "pron": "تِرویس",
+    "fa": "سلامتی"
+   },
+   {
+    "et": "terve",
+    "pron": "تِروه",
+    "fa": "سالم"
+   },
+   {
+    "et": "tervislik",
+    "pron": "تِرویسلیک",
+    "fa": "سالم (غذا، زندگی)"
+   },
+   {
+    "et": "tervislik elu",
+    "pron": "تِرویسلیک اِلو",
+    "fa": "زندگی سالم (موضوع نمونه‌نوشتهٔ Harno)"
+   },
+   {
+    "et": "vesi",
+    "pron": "وِسی",
+    "fa": "آب"
+   },
+   {
+    "et": "kõht",
+    "pron": "کُهت",
+    "fa": "شکم"
+   },
+   {
+    "et": "täis",
+    "pron": "تَئیس",
+    "fa": "پر"
+   },
+   {
+    "et": "vaikne",
+    "pron": "وایکنه",
+    "fa": "آرام، ساکت"
+   },
+   {
+    "et": "kaks korda nädalas",
+    "pron": "کاکس کُردا نَدالاس",
+    "fa": "دو بار در هفته"
+   },
+   {
+    "et": "tähtis",
+    "pron": "تَهتیس",
+    "fa": "مهم"
+   }
+  ],
+  "examples": [
+   {
+    "et": "Ma ei ole väsinud.",
+    "fa": "من خسته نیستم.",
+    "lemmas": [
+     "ma",
+     "ei",
+     "ole",
+     "väsinud"
+    ]
+   },
+   {
+    "et": "Ma ei ole haige.",
+    "fa": "من مریض نیستم.",
+    "lemmas": [
+     "ma",
+     "ei",
+     "ole",
+     "haige"
+    ]
+   },
+   {
+    "et": "Sa ei ole kodus.",
+    "fa": "تو در خانه نیستی.",
+    "lemmas": [
+     "sa",
+     "ei",
+     "ole",
+     "kodus"
+    ]
+   },
+   {
+    "et": "Ta ei ole siin.",
+    "fa": "او اینجا نیست.",
+    "lemmas": [
+     "ta",
+     "ei",
+     "ole",
+     "siin"
+    ]
+   },
+   {
+    "et": "Me ei ole valmis.",
+    "fa": "ما آماده نیستیم.",
+    "lemmas": [
+     "me",
+     "ei",
+     "ole",
+     "valmis"
+    ]
+   },
+   {
+    "et": "Nad ei ole tööl.",
+    "fa": "آن‌ها سر کار نیستند.",
+    "lemmas": [
+     "nad",
+     "ei",
+     "ole",
+     "tööl"
+    ]
+   },
+   {
+    "et": "Kas sa oled väsinud? — Jah, olen.",
+    "fa": "تو خسته‌ای؟ — بله، هستم.",
+    "lemmas": [
+     "kas",
+     "sa",
+     "oled",
+     "väsinud",
+     "jah",
+     "olen"
+    ]
+   },
+   {
+    "et": "Kas ta on kodus? — Ei, ei ole.",
+    "fa": "او در خانه است؟ — نه، نیست.",
+    "lemmas": [
+     "kas",
+     "ta",
+     "on",
+     "kodus",
+     "ei",
+     "ei",
+     "ole"
+    ]
+   },
+   {
+    "et": "Kas te olete pärit Iraanist? — Jah.",
+    "fa": "شما اهل ایرانید؟ — بله.",
+    "lemmas": [
+     "kas",
+     "te",
+     "olete",
+     "pärit",
+     "iraanist",
+     "jah"
+    ]
+   },
+   {
+    "et": "Kas see on õige? — Ei, see on vale.",
+    "fa": "این درست است؟ — نه، غلط است.",
+    "lemmas": [
+     "kas",
+     "see",
+     "on",
+     "õige",
+     "ei",
+     "see",
+     "on",
+     "vale"
+    ]
+   },
+   {
+    "et": "Ma ei tea.",
+    "fa": "نمی‌دانم.",
+    "lemmas": [
+     "ma",
+     "ei",
+     "tea"
+    ]
+   },
+   {
+    "et": "Võib-olla.",
+    "fa": "شاید.",
+    "lemmas": [
+     "võib-olla"
+    ]
+   },
+   {
+    "et": "Muidugi!",
+    "fa": "البته!",
+    "lemmas": [
+     "muidugi"
+    ]
+   },
+   {
+    "et": "Mitte täna.",
+    "fa": "امروز نه.",
+    "lemmas": [
+     "mitte",
+     "täna"
+    ]
+   },
+   {
+    "et": "Ma ei ole väsinud. — Mina ka mitte.",
+    "fa": "من خسته نیستم. — من هم نه.",
+    "lemmas": [
+     "ma",
+     "ei",
+     "ole",
+     "väsinud",
+     "mina",
+     "ka",
+     "mitte"
+    ]
+   },
+   {
+    "et": "Kas pood on lahti? — Ei, see on kinni.",
+    "fa": "مغازه باز است؟ — نه، بسته است.",
+    "lemmas": [
+     "kas",
+     "pood",
+     "on",
+     "lahti",
+     "ei",
+     "see",
+     "on",
+     "kinni"
+    ]
+   },
+   {
+    "et": "Kas kohv on kuum või külm?",
+    "fa": "قهوه داغ است یا سرد؟",
+    "lemmas": [
+     "kas",
+     "kohv",
+     "on",
+     "kuum",
+     "või",
+     "külm"
+    ]
+   },
+   {
+    "et": "Ta pole veel siin.",
+    "fa": "او هنوز اینجا نیست.",
+    "lemmas": [
+     "ta",
+     "pole",
+     "veel",
+     "siin"
+    ]
+   },
+   {
+    "et": "Ta on juba siin.",
+    "fa": "او دیگر اینجاست.",
+    "lemmas": [
+     "ta",
+     "on",
+     "juba",
+     "siin"
+    ]
+   },
+   {
+    "et": "Kool on suur, aga vana.",
+    "fa": "مدرسه بزرگ است، اما قدیمی است.",
+    "lemmas": [
+     "kool",
+     "on",
+     "suur",
+     "aga",
+     "vana"
+    ]
+   },
+   {
+    "et": "Laud ei ole puhas.",
+    "fa": "میز تمیز نیست.",
+    "lemmas": [
+     "laud",
+     "ei",
+     "ole",
+     "puhas"
+    ]
+   },
+   {
+    "et": "Kas sa oled homme vaba?",
+    "fa": "فردا آزادی؟",
+    "lemmas": [
+     "kas",
+     "sa",
+     "oled",
+     "homme",
+     "vaba"
+    ]
+   },
+   {
+    "et": "Kas raamatukogu on kinni? — Ei, see on lahti.",
+    "fa": "کتابخانه بسته است؟ — نه، باز است.",
+    "lemmas": [
+     "kas",
+     "raamatukogu",
+     "on",
+     "kinni",
+     "ei",
+     "see",
+     "on",
+     "lahti"
+    ]
+   },
+   {
+    "et": "Bussipeatus ei ole kaugel.",
+    "fa": "ایستگاه اتوبوس دور نیست.",
+    "lemmas": [
+     "bussipeatus",
+     "ei",
+     "ole",
+     "kaugel"
+    ]
+   },
+   {
+    "et": "Restoran on kallis, aga hea.",
+    "fa": "رستوران گران است، اما خوب است.",
+    "lemmas": [
+     "restoran",
+     "on",
+     "kallis",
+     "aga",
+     "hea"
+    ]
+   },
+   {
+    "et": "See hotell ei ole odav.",
+    "fa": "این هتل ارزان نیست.",
+    "lemmas": [
+     "see",
+     "hotell",
+     "ei",
+     "ole",
+     "odav"
+    ]
+   },
+   {
+    "et": "Kas tänav on kitsas?",
+    "fa": "خیابان باریک است؟",
+    "lemmas": [
+     "kas",
+     "tänav",
+     "on",
+     "kitsas"
+    ]
+   },
+   {
+    "et": "Muuseum on tühi.",
+    "fa": "موزه خالی است.",
+    "lemmas": [
+     "muuseum",
+     "on",
+     "tühi"
+    ]
+   },
+   {
+    "et": "Buss on täis.",
+    "fa": "اتوبوس پر است.",
+    "lemmas": [
+     "buss",
+     "on",
+     "täis"
+    ]
+   },
+   {
+    "et": "See harjutus ei ole lihtne.",
+    "fa": "این تمرین ساده نیست.",
+    "lemmas": [
+     "see",
+     "harjutus",
+     "ei",
+     "ole",
+     "lihtne"
+    ]
+   },
+   {
+    "et": "Kas rong on kiire või aeglane?",
+    "fa": "قطار سریع است یا کُند؟",
+    "lemmas": [
+     "kas",
+     "rong",
+     "on",
+     "kiire",
+     "või",
+     "aeglane"
+    ]
+   },
+   {
+    "et": "Kirik on väga kõrge.",
+    "fa": "کلیسا خیلی بلند است.",
+    "lemmas": [
+     "kirik",
+     "on",
+     "väga",
+     "kõrge"
+    ]
+   },
+   {
+    "et": "Turg ei ole täna lahti.",
+    "fa": "بازار امروز باز نیست.",
+    "lemmas": [
+     "turg",
+     "ei",
+     "ole",
+     "täna",
+     "lahti"
+    ]
+   },
+   {
+    "et": "Raamatukogu on vaikne.",
+    "fa": "کتابخانه ساکت است.",
+    "lemmas": [
+     "raamatukogu",
+     "on",
+     "vaikne"
+    ]
+   },
+   {
+    "et": "Kas postkontor on veel lahti?",
+    "fa": "اداره پست هنوز باز است؟",
+    "lemmas": [
+     "kas",
+     "postkontor",
+     "on",
+     "veel",
+     "lahti"
+    ]
+   },
+   {
+    "et": "Kas eesti keel on kerge või raske? — See on raske, aga huvitav.",
+    "fa": "استونیایی آسان است یا سخت؟ — سخت است، اما جالب است.",
+    "lemmas": [
+     "kas",
+     "eesti",
+     "keel",
+     "on",
+     "kerge",
+     "või",
+     "raske",
+     "see",
+     "on",
+     "raske",
+     "aga",
+     "huvitav"
+    ]
+   },
+   {
+    "et": "See raamat ei ole igav.",
+    "fa": "این کتاب کسل‌کننده نیست.",
+    "lemmas": [
+     "see",
+     "raamat",
+     "ei",
+     "ole",
+     "igav"
+    ]
+   },
+   {
+    "et": "Linn on ilus.",
+    "fa": "شهر قشنگ است.",
+    "lemmas": [
+     "linn",
+     "on",
+     "ilus"
+    ]
+   },
+   {
+    "et": "Buss on aeglane.",
+    "fa": "اتوبوس کُند است.",
+    "lemmas": [
+     "buss",
+     "on",
+     "aeglane"
+    ]
+   },
+   {
+    "et": "Kas sa ei ole väsinud? — Ei, ei ole.",
+    "fa": "خسته نیستی؟ — نه، نیستم.",
+    "lemmas": [
+     "kas",
+     "sa",
+     "ei",
+     "ole",
+     "väsinud",
+     "ei",
+     "ei",
+     "ole"
+    ]
+   },
+   {
+    "et": "Kas ta on noor? — Jah, ta on noor.",
+    "fa": "او جوان است؟ — بله، جوان است.",
+    "lemmas": [
+     "kas",
+     "ta",
+     "on",
+     "noor",
+     "jah",
+     "ta",
+     "on",
+     "noor"
+    ]
+   },
+   {
+    "et": "Kott on raske.",
+    "fa": "کیف سنگین است.",
+    "lemmas": [
+     "kott",
+     "on",
+     "raske"
+    ]
+   },
+   {
+    "et": "See ei ole kerge.",
+    "fa": "این آسان نیست.",
+    "lemmas": [
+     "see",
+     "ei",
+     "ole",
+     "kerge"
+    ]
+   },
+   {
+    "et": "Ta on väga tark.",
+    "fa": "او خیلی باهوش است.",
+    "lemmas": [
+     "ta",
+     "on",
+     "väga",
+     "tark"
+    ]
+   },
+   {
+    "et": "Kohv on veel kuum.",
+    "fa": "قهوه هنوز داغ است.",
+    "lemmas": [
+     "kohv",
+     "on",
+     "veel",
+     "kuum"
+    ]
+   },
+   {
+    "et": "Pood on juba kinni.",
+    "fa": "مغازه دیگر بسته است.",
+    "lemmas": [
+     "pood",
+     "on",
+     "juba",
+     "kinni"
+    ]
+   },
+   {
+    "et": "Täna ma ei ole vaba.",
+    "fa": "امروز آزاد نیستم.",
+    "lemmas": [
+     "täna",
+     "ma",
+     "ei",
+     "ole",
+     "vaba"
+    ]
+   },
+   {
+    "et": "Kas treener on siin? — Ei, ta ei ole siin.",
+    "fa": "مربی این‌جاست؟ — نه، او این‌جا نیست.",
+    "lemmas": [
+     "kas",
+     "treener",
+     "on",
+     "siin",
+     "ei",
+     "ta",
+     "ei",
+     "ole",
+     "siin"
+    ]
+   },
+   {
+    "et": "Kas vesi on külm? — Jah, vesi on külm.",
+    "fa": "آب سرد است؟ — بله، آب سرد است.",
+    "lemmas": [
+     "kas",
+     "vesi",
+     "on",
+     "külm",
+     "jah",
+     "vesi",
+     "on",
+     "külm"
+    ]
+   },
+   {
+    "et": "Ma ei ole väsinud.",
+    "fa": "من خسته نیستم.",
+    "lemmas": [
+     "ma",
+     "ei",
+     "ole",
+     "väsinud"
+    ]
+   },
+   {
+    "et": "Kas sa käid trennis? — Jah, kaks korda nädalas.",
+    "fa": "ورزش می‌روی؟ — بله، دو بار در هفته.",
+    "lemmas": [
+     "kas",
+     "sa",
+     "käid",
+     "trennis",
+     "jah",
+     "kaks",
+     "korda",
+     "nädalas"
+    ]
+   },
+   {
+    "et": "Mets on vaikne ja ilus.",
+    "fa": "جنگل آرام و قشنگ است.",
+    "lemmas": [
+     "mets",
+     "on",
+     "vaikne",
+     "ja",
+     "ilus"
+    ]
+   },
+   {
+    "et": "Kas spordiklubi on täna lahti? — Ei, täna on see kinni.",
+    "fa": "باشگاه امروز باز است؟ — نه، امروز بسته است.",
+    "lemmas": [
+     "kas",
+     "spordiklubi",
+     "on",
+     "täna",
+     "lahti",
+     "ei",
+     "täna",
+     "on",
+     "see",
+     "kinni"
+    ]
+   },
+   {
+    "et": "Tervis on väga tähtis.",
+    "fa": "سلامتی خیلی مهم است.",
+    "lemmas": [
+     "tervis",
+     "on",
+     "väga",
+     "tähtis"
+    ]
+   },
+   {
+    "et": "Kas see toit on tervislik? — Ei, see ei ole tervislik.",
+    "fa": "این غذا سالم است؟ — نه، سالم نیست.",
+    "lemmas": [
+     "kas",
+     "see",
+     "toit",
+     "on",
+     "tervislik",
+     "ei",
+     "see",
+     "ei",
+     "ole",
+     "tervislik"
+    ]
+   },
+   {
+    "et": "Kas jõusaal on kallis? — Ei, see on odav.",
+    "fa": "باشگاه بدنسازی گران است؟ — نه، ارزان است.",
+    "lemmas": [
+     "kas",
+     "jõusaal",
+     "on",
+     "kallis",
+     "ei",
+     "see",
+     "on",
+     "odav"
+    ]
+   },
+   {
+    "et": "Mu kõht ei ole täis.",
+    "fa": "شکمم پر نیست.",
+    "lemmas": [
+     "mu",
+     "kõht",
+     "ei",
+     "ole",
+     "täis"
+    ]
+   },
+   {
+    "et": "Jooksmine on tervisele hea.",
+    "fa": "دویدن برای سلامتی خوب است.",
+    "lemmas": [
+     "jooksmine",
+     "on",
+     "tervisele",
+     "hea"
+    ]
+   },
+   {
+    "et": "Ma ei ole haige, ma olen terve.",
+    "fa": "من مریض نیستم، سالمم.",
+    "lemmas": [
+     "ma",
+     "ei",
+     "ole",
+     "haige",
+     "ma",
+     "olen",
+     "terve"
+    ]
+   },
+   {
+    "et": "Park ei ole suur, aga see on ilus.",
+    "fa": "پارک بزرگ نیست، ولی قشنگ است.",
+    "lemmas": [
+     "park",
+     "ei",
+     "ole",
+     "suur",
+     "aga",
+     "see",
+     "on",
+     "ilus"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 5,
+  "title": "اعداد ۰ تا ۱۰۰؛ سن، تلفن، قیمت",
+  "vocab": [
+   {
+    "et": "null · üks · kaks · kolm",
+    "pron": "نول · üکس · کاکس · کُلم",
+    "fa": "۰ · ۱ · ۲ · ۳"
+   },
+   {
+    "et": "neli · viis · kuus",
+    "pron": "نِلی · وییس · کووس",
+    "fa": "۴ · ۵ · ۶"
+   },
+   {
+    "et": "seitse · kaheksa · üheksa",
+    "pron": "سِیتسه · کاهِکسا · üهِکسا",
+    "fa": "۷ · ۸ · ۹"
+   },
+   {
+    "et": "kümme",
+    "pron": "کümّه",
+    "fa": "۱۰"
+   },
+   {
+    "et": "üksteist · kaksteist",
+    "pron": "üکس‌تِیست · کاکس‌تِیست",
+    "fa": "۱۱ · ۱۲"
+   },
+   {
+    "et": "kolmteist … üheksateist",
+    "pron": "کُلم‌تِیست … üهِکسا‌تِیست",
+    "fa": "۱۳ … ۱۹"
+   },
+   {
+    "et": "kakskümmend",
+    "pron": "کاکس‌کümّند",
+    "fa": "۲۰"
+   },
+   {
+    "et": "kolmkümmend · nelikümmend",
+    "pron": "کُلم‌کümّند · نِلی‌کümّند",
+    "fa": "۳۰ · ۴۰"
+   },
+   {
+    "et": "viiskümmend · kuuskümmend",
+    "pron": "وییس‌کümّند · کووس‌کümّند",
+    "fa": "۵۰ · ۶۰"
+   },
+   {
+    "et": "seitsekümmend · kaheksakümmend",
+    "pron": "سِیتسه‌کümّند · کاهِکسا‌کümّند",
+    "fa": "۷۰ · ۸۰"
+   },
+   {
+    "et": "üheksakümmend · sada",
+    "pron": "üهِکسا‌کümّند · سادا",
+    "fa": "۹۰ · ۱۰۰"
+   },
+   {
+    "et": "number",
+    "pron": "نومبِر",
+    "fa": "شماره، عدد"
+   },
+   {
+    "et": "telefoninumber",
+    "pron": "تِلِفُنی‌نومبِر",
+    "fa": "شماره تلفن"
+   },
+   {
+    "et": "aasta / aastat",
+    "pron": "آاستا / آاستات",
+    "fa": "سال"
+   },
+   {
+    "et": "Kui vana sa oled?",
+    "pron": "کویی وانا سا اُلِد",
+    "fa": "چند سالت است؟"
+   },
+   {
+    "et": "Mitu?",
+    "pron": "میتو",
+    "fa": "چند تا؟"
+   },
+   {
+    "et": "euro / eurot",
+    "pron": "اِئورُ / اِئورُت",
+    "fa": "یورو"
+   },
+   {
+    "et": "sent / senti",
+    "pron": "سِنت / سِنتی",
+    "fa": "سنت"
+   },
+   {
+    "et": "Kui palju see maksab?",
+    "pron": "کویی پالیو سِه ماکساب",
+    "fa": "این چند است؟"
+   },
+   {
+    "et": "maksab",
+    "pron": "ماکساب",
+    "fa": "قیمتش … است"
+   },
+   {
+    "et": "odav · kallis",
+    "pron": "اُداو · کالّیس",
+    "fa": "ارزان · گران"
+   },
+   {
+    "et": "kokku",
+    "pron": "کُکّو",
+    "fa": "روی هم"
+   },
+   {
+    "et": "minut / minutit",
+    "pron": "مینوت / مینوتیت",
+    "fa": "دقیقه"
+   },
+   {
+    "et": "Vastuseks kirjutage 1–2 sõna või number.",
+    "pron": "واستوسِکس کیریوتاگه üکس-کاکس سõنا وõی نومبِر",
+    "fa": "در جواب ۱ یا ۲ کلمه یا یک عدد بنویسید."
+   },
+   {
+    "et": "Täitke lünk.",
+    "pron": "تَیتکه لüنک",
+    "fa": "جای خالی را پر کنید. ← از فعل täitma"
+   },
+   {
+    "et": "müüa",
+    "pron": "müüا",
+    "fa": "برای فروش (در آگهی)"
+   },
+   {
+    "et": "hind",
+    "pron": "هیند",
+    "fa": "قیمت"
+   },
+   {
+    "et": "tund",
+    "pron": "توند",
+    "fa": "ساعت؛ جلسهٔ درس"
+   },
+   {
+    "et": "jalgratas",
+    "pron": "یالگ‌راتاس",
+    "fa": "دوچرخه"
+   },
+   {
+    "et": "diivan",
+    "pron": "دییوان",
+    "fa": "مبل"
+   },
+   {
+    "et": "esimene · teine · kolmas",
+    "pron": "اِسیمِنه · تِینه · کُلماس",
+    "fa": "اول · دوم · سوم"
+   },
+   {
+    "et": "neljas · viies · kuues",
+    "pron": "نِلیاس · وییِس · کووِس",
+    "fa": "چهارم · پنجم · ششم"
+   },
+   {
+    "et": "seitsmes · kaheksas",
+    "pron": "سِیتسمِس · کاهِکساس",
+    "fa": "هفتم · هشتم"
+   },
+   {
+    "et": "üheksas · kümnes",
+    "pron": "üهِکساس · کümنِس",
+    "fa": "نهم · دهم"
+   },
+   {
+    "et": "kilo",
+    "pron": "کیلُ",
+    "fa": "کیلو"
+   },
+   {
+    "et": "gramm",
+    "pron": "گرامّ",
+    "fa": "گرم"
+   },
+   {
+    "et": "liiter",
+    "pron": "لییتِر",
+    "fa": "لیتر"
+   },
+   {
+    "et": "pakk",
+    "pron": "پاکّ",
+    "fa": "بسته"
+   },
+   {
+    "et": "pudel",
+    "pron": "پودِل",
+    "fa": "بطری"
+   },
+   {
+    "et": "purk",
+    "pron": "پورک",
+    "fa": "قوطی، شیشه"
+   },
+   {
+    "et": "karp",
+    "pron": "کارپ",
+    "fa": "جعبه"
+   },
+   {
+    "et": "tükk",
+    "pron": "تüکّ",
+    "fa": "دانه، تکه"
+   },
+   {
+    "et": "rahakott",
+    "pron": "راها‌کُتّ",
+    "fa": "کیف پول"
+   },
+   {
+    "et": "pangakaart",
+    "pron": "پانگا‌کاارت",
+    "fa": "کارت بانکی"
+   },
+   {
+    "et": "sularaha",
+    "pron": "سولاراها",
+    "fa": "پول نقد"
+   },
+   {
+    "et": "allahindlus",
+    "pron": "آلّاهیندلوس",
+    "fa": "تخفیف"
+   },
+   {
+    "et": "soodne",
+    "pron": "سُئودنه",
+    "fa": "به‌صرفه"
+   },
+   {
+    "et": "korrus",
+    "pron": "کُرّوس",
+    "fa": "طبقه"
+   },
+   {
+    "et": "korter",
+    "pron": "کُرتِر",
+    "fa": "آپارتمان"
+   },
+   {
+    "et": "sada viis",
+    "pron": "سادا وییس",
+    "fa": "۱۰۵"
+   },
+   {
+    "et": "kakssada",
+    "pron": "کاکس‌سادا",
+    "fa": "۲۰۰"
+   },
+   {
+    "et": "viissada",
+    "pron": "وییس‌سادا",
+    "fa": "۵۰۰"
+   },
+   {
+    "et": "tuhat",
+    "pron": "توهات",
+    "fa": "۱۰۰۰"
+   },
+   {
+    "et": "pool",
+    "pron": "پُئول",
+    "fa": "نیم"
+   },
+   {
+    "et": "protsent",
+    "pron": "پرُتسِنت",
+    "fa": "درصد"
+   },
+   {
+    "et": "hind",
+    "pron": "هیند",
+    "fa": "قیمت"
+   },
+   {
+    "et": "tasuta",
+    "pron": "تاسوتا",
+    "fa": "رایگان"
+   },
+   {
+    "et": "tund / tundi",
+    "pron": "توند / توندی",
+    "fa": "ساعت (مدت)"
+   },
+   {
+    "et": "päev / päeva",
+    "pron": "پَاِو / پَاِوا",
+    "fa": "روز"
+   },
+   {
+    "et": "kuulutus",
+    "pron": "کوولوتوس",
+    "fa": "آگهی"
+   },
+   {
+    "et": "Müüa …",
+    "pron": "مüüا",
+    "fa": "فروشی: …"
+   },
+   {
+    "et": "Üürile anda …",
+    "pron": "اüüریله آندا",
+    "fa": "برای اجاره: …"
+   },
+   {
+    "et": "üür",
+    "pron": "اüüر",
+    "fa": "اجاره‌بها"
+   },
+   {
+    "et": "korter",
+    "pron": "کُرتِر",
+    "fa": "آپارتمان"
+   },
+   {
+    "et": "parkla",
+    "pron": "پارکلا",
+    "fa": "پارکینگ"
+   },
+   {
+    "et": "parkimine",
+    "pron": "پارکیمینه",
+    "fa": "پارک کردن"
+   },
+   {
+    "et": "ööpäev · ööpäev läbi",
+    "pron": "اööپَئو · اööپَئو لَبی",
+    "fa": "شبانه‌روز · شبانه‌روزی"
+   },
+   {
+    "et": "… eurot kuus",
+    "pron": "اِئوروت کووس",
+    "fa": "… یورو در ماه"
+   },
+   {
+    "et": "… eurot tund",
+    "pron": "اِئوروت توند",
+    "fa": "… یورو در ساعت"
+   },
+   {
+    "et": "soodushind",
+    "pron": "سُئودوس‌هیند",
+    "fa": "قیمت ویژه"
+   },
+   {
+    "et": "hinna sees",
+    "pron": "هینّا سِئس",
+    "fa": "در قیمت حساب شده"
+   },
+   {
+    "et": "hommikusöök",
+    "pron": "هُمّیکو‌سööک",
+    "fa": "صبحانه"
+   },
+   {
+    "et": "lisainfo",
+    "pron": "لیسا‌اینفو",
+    "fa": "اطلاعات بیشتر"
+   },
+   {
+    "et": "auhind",
+    "pron": "آئوهیند",
+    "fa": "جایزه"
+   },
+   {
+    "et": "perepäev",
+    "pron": "پِره‌پَئو",
+    "fa": "روز خانواده (جشن)"
+   },
+   {
+    "et": "eratund",
+    "pron": "اِرا‌توند",
+    "fa": "کلاس خصوصی"
+   },
+   {
+    "et": "broneerima",
+    "pron": "بُرُنِئریما",
+    "fa": "رزرو کردن"
+   },
+   {
+    "et": "avatud",
+    "pron": "آواتود",
+    "fa": "باز (روی تابلو)"
+   },
+   {
+    "et": "kasutatud",
+    "pron": "کاسوتاتود",
+    "fa": "دست‌دوم"
+   }
+  ],
+  "examples": [
+   {
+    "et": "Üks, kaks, kolm, neli, viis.",
+    "fa": "یک، دو، سه، چهار، پنج.",
+    "lemmas": [
+     "üks",
+     "kaks",
+     "kolm",
+     "neli",
+     "viis"
+    ]
+   },
+   {
+    "et": "Kuus, seitse, kaheksa, üheksa, kümme.",
+    "fa": "شش، هفت، هشت، نه، ده.",
+    "lemmas": [
+     "kuus",
+     "seitse",
+     "kaheksa",
+     "üheksa",
+     "kümme"
+    ]
+   },
+   {
+    "et": "Üksteist, kaksteist, kolmteist.",
+    "fa": "یازده، دوازده، سیزده.",
+    "lemmas": [
+     "üksteist",
+     "kaksteist",
+     "kolmteist"
+    ]
+   },
+   {
+    "et": "Kakskümmend üks.",
+    "fa": "بیست و یک.",
+    "lemmas": [
+     "kakskümmend",
+     "üks"
+    ]
+   },
+   {
+    "et": "Kolmkümmend kuus.",
+    "fa": "سی و شش.",
+    "lemmas": [
+     "kolmkümmend",
+     "kuus"
+    ]
+   },
+   {
+    "et": "Üheksakümmend üheksa.",
+    "fa": "نود و نه.",
+    "lemmas": [
+     "üheksakümmend",
+     "üheksa"
+    ]
+   },
+   {
+    "et": "Sada.",
+    "fa": "صد.",
+    "lemmas": [
+     "sada"
+    ]
+   },
+   {
+    "et": "Kui vana sa oled?",
+    "fa": "چند سالت است؟",
+    "lemmas": [
+     "kui",
+     "vana",
+     "sa",
+     "oled"
+    ]
+   },
+   {
+    "et": "Ma olen kolmkümmend kuus aastat vana.",
+    "fa": "سی و شش سال دارم.",
+    "lemmas": [
+     "ma",
+     "olen",
+     "kolmkümmend",
+     "kuus",
+     "aastat",
+     "vana"
+    ]
+   },
+   {
+    "et": "Minu laps on seitse aastat vana.",
+    "fa": "بچه‌ام هفت سال دارد.",
+    "lemmas": [
+     "minu",
+     "laps",
+     "on",
+     "seitse",
+     "aastat",
+     "vana"
+    ]
+   },
+   {
+    "et": "Mis on sinu telefoninumber?",
+    "fa": "شمارهٔ تلفنت چند است؟",
+    "lemmas": [
+     "mis",
+     "on",
+     "sinu",
+     "telefoninumber"
+    ]
+   },
+   {
+    "et": "Mul on kaks last.",
+    "fa": "دو بچه دارم.",
+    "lemmas": [
+     "mul",
+     "on",
+     "kaks",
+     "last"
+    ]
+   },
+   {
+    "et": "Kolm raamatut.",
+    "fa": "سه کتاب.",
+    "lemmas": [
+     "kolm",
+     "raamatut"
+    ]
+   },
+   {
+    "et": "Kümme minutit.",
+    "fa": "ده دقیقه.",
+    "lemmas": [
+     "kümme",
+     "minutit"
+    ]
+   },
+   {
+    "et": "Kui palju see maksab?",
+    "fa": "این چند است؟",
+    "lemmas": [
+     "kui palju",
+     "see",
+     "maksab"
+    ]
+   },
+   {
+    "et": "See maksab viis eurot.",
+    "fa": "قیمتش پنج یوروست.",
+    "lemmas": [
+     "see",
+     "maksab",
+     "viis",
+     "eurot"
+    ]
+   },
+   {
+    "et": "Raamat maksab kaksteist eurot viiskümmend senti.",
+    "fa": "کتاب دوازده یورو و پنجاه سنت است.",
+    "lemmas": [
+     "raamat",
+     "maksab",
+     "kaksteist",
+     "eurot",
+     "viiskümmend",
+     "senti"
+    ]
+   },
+   {
+    "et": "See on kallis.",
+    "fa": "این گران است.",
+    "lemmas": [
+     "see",
+     "on",
+     "kallis"
+    ]
+   },
+   {
+    "et": "See on odav.",
+    "fa": "این ارزان است.",
+    "lemmas": [
+     "see",
+     "on",
+     "odav"
+    ]
+   },
+   {
+    "et": "Kokku kakskümmend eurot.",
+    "fa": "روی هم بیست یورو.",
+    "lemmas": [
+     "kokku",
+     "kakskümmend",
+     "eurot"
+    ]
+   },
+   {
+    "et": "Mitu? — Neli.",
+    "fa": "چند تا؟ — چهار تا.",
+    "lemmas": [
+     "mitu",
+     "neli"
+    ]
+   },
+   {
+    "et": "Üks euro.",
+    "fa": "یک یورو.",
+    "lemmas": [
+     "üks",
+     "euro"
+    ]
+   },
+   {
+    "et": "Kolmas korrus.",
+    "fa": "طبقهٔ سوم.",
+    "lemmas": [
+     "kolmas",
+     "korrus"
+    ]
+   },
+   {
+    "et": "Korter number seitse.",
+    "fa": "آپارتمان شمارهٔ هفت.",
+    "lemmas": [
+     "korter",
+     "number",
+     "seitse"
+    ]
+   },
+   {
+    "et": "Täna on esimene päev.",
+    "fa": "امروز اولین روز است.",
+    "lemmas": [
+     "täna",
+     "on",
+     "esimene",
+     "päev"
+    ]
+   },
+   {
+    "et": "Kilo kartulit maksab kaks eurot.",
+    "fa": "یک کیلو سیب‌زمینی دو یوروست.",
+    "lemmas": [
+     "kilo",
+     "kartulit",
+     "maksab",
+     "kaks",
+     "eurot"
+    ]
+   },
+   {
+    "et": "Üks pudel vett, palun.",
+    "fa": "یک بطری آب، لطفاً.",
+    "lemmas": [
+     "üks",
+     "pudel",
+     "vett",
+     "palun"
+    ]
+   },
+   {
+    "et": "Kaks pakki kohvi.",
+    "fa": "دو بسته قهوه.",
+    "lemmas": [
+     "kaks",
+     "pakki",
+     "kohvi"
+    ]
+   },
+   {
+    "et": "Liiter piima maksab kaks eurot.",
+    "fa": "یک لیتر شیر دو یوروست.",
+    "lemmas": [
+     "liiter",
+     "piima",
+     "maksab",
+     "kaks",
+     "eurot"
+    ]
+   },
+   {
+    "et": "Kus on minu rahakott?",
+    "fa": "کیف پولم کجاست؟",
+    "lemmas": [
+     "kus",
+     "on",
+     "minu",
+     "rahakott"
+    ]
+   },
+   {
+    "et": "Ma maksan pangakaardiga.",
+    "fa": "با کارت بانکی پرداخت می‌کنم.",
+    "lemmas": [
+     "ma",
+     "maksan",
+     "pangakaardiga"
+    ]
+   },
+   {
+    "et": "Täna on kümme protsenti allahindlust.",
+    "fa": "امروز ده درصد تخفیف است.",
+    "lemmas": [
+     "täna",
+     "on",
+     "kümme",
+     "protsenti",
+     "allahindlust"
+    ]
+   },
+   {
+    "et": "See on väga soodne!",
+    "fa": "این خیلی به‌صرفه است!",
+    "lemmas": [
+     "see",
+     "on",
+     "väga",
+     "soodne"
+    ]
+   },
+   {
+    "et": "Sada grammi juustu, palun.",
+    "fa": "صد گرم پنیر، لطفاً.",
+    "lemmas": [
+     "sada",
+     "grammi",
+     "juustu",
+     "palun"
+    ]
+   },
+   {
+    "et": "Kolm pirukat, palun.",
+    "fa": "سه پیراشکی، لطفاً.",
+    "lemmas": [
+     "kolm",
+     "pirukat",
+     "palun"
+    ]
+   },
+   {
+    "et": "Kakssada eurot.",
+    "fa": "دویست یورو.",
+    "lemmas": [
+     "kakssada",
+     "eurot"
+    ]
+   },
+   {
+    "et": "Tuhat eurot.",
+    "fa": "هزار یورو.",
+    "lemmas": [
+     "tuhat",
+     "eurot"
+    ]
+   },
+   {
+    "et": "Aasta kaks tuhat kakskümmend kuus.",
+    "fa": "سال ۲۰۲۶.",
+    "lemmas": [
+     "aasta",
+     "kaks",
+     "tuhat",
+     "kakskümmend",
+     "kuus"
+    ]
+   },
+   {
+    "et": "Kaks tundi.",
+    "fa": "دو ساعت.",
+    "lemmas": [
+     "kaks",
+     "tundi"
+    ]
+   },
+   {
+    "et": "Kolm päeva.",
+    "fa": "سه روز.",
+    "lemmas": [
+     "kolm",
+     "päeva"
+    ]
+   },
+   {
+    "et": "See on tasuta.",
+    "fa": "این رایگان است.",
+    "lemmas": [
+     "see",
+     "on",
+     "tasuta"
+    ]
+   },
+   {
+    "et": "Hind on hea.",
+    "fa": "قیمت خوب است.",
+    "lemmas": [
+     "hind",
+     "on",
+     "hea"
+    ]
+   },
+   {
+    "et": "Kümme protsenti.",
+    "fa": "ده درصد.",
+    "lemmas": [
+     "kümme",
+     "protsenti"
+    ]
+   },
+   {
+    "et": "Ma tulen kümne minuti pärast.",
+    "fa": "ده دقیقهٔ دیگر می‌آیم.",
+    "lemmas": [
+     "ma",
+     "tulen",
+     "kümne",
+     "minuti",
+     "pärast"
+    ]
+   },
+   {
+    "et": "Poole tunni pärast.",
+    "fa": "نیم ساعت دیگر.",
+    "lemmas": [
+     "poole",
+     "tunni",
+     "pärast"
+    ]
+   },
+   {
+    "et": "Buss tuleb viieteist minuti pärast.",
+    "fa": "اتوبوس پانزده دقیقهٔ دیگر می‌آید.",
+    "lemmas": [
+     "buss",
+     "tuleb",
+     "viieteist",
+     "minuti",
+     "pärast"
+    ]
+   },
+   {
+    "et": "Ma olen Eestis juba neli aastat.",
+    "fa": "چهار سال است در استونی هستم.",
+    "lemmas": [
+     "ma",
+     "olen",
+     "eestis",
+     "juba",
+     "neli",
+     "aastat"
+    ]
+   },
+   {
+    "et": "Müüa jalgratas. Hind 80 eurot.",
+    "fa": "فروشی: دوچرخه. قیمت ۸۰ یورو.",
+    "lemmas": [
+     "müüa",
+     "jalgratas",
+     "hind",
+     "eurot"
+    ]
+   },
+   {
+    "et": "Üürile anda korter. Üür 400 eurot kuus.",
+    "fa": "آپارتمان برای اجاره. اجاره ماهی ۴۰۰ یورو.",
+    "lemmas": [
+     "üürile",
+     "anda",
+     "korter",
+     "üür",
+     "eurot",
+     "kuus"
+    ]
+   },
+   {
+    "et": "Parkimine on tasuta.",
+    "fa": "پارک کردن مجانی است.",
+    "lemmas": [
+     "parkimine",
+     "on",
+     "tasuta"
+    ]
+   },
+   {
+    "et": "Parkla on avatud ööpäev läbi.",
+    "fa": "پارکینگ شبانه‌روزی باز است.",
+    "lemmas": [
+     "parkla",
+     "on",
+     "avatud",
+     "ööpäev",
+     "läbi"
+    ]
+   },
+   {
+    "et": "Pilet maksab kaksteist eurot.",
+    "fa": "بلیت دوازده یورو است.",
+    "lemmas": [
+     "pilet",
+     "maksab",
+     "kaksteist",
+     "eurot"
+    ]
+   },
+   {
+    "et": "Lastele on pilet tasuta.",
+    "fa": "برای بچه‌ها بلیت مجانی است.",
+    "lemmas": [
+     "lastele",
+     "on",
+     "pilet",
+     "tasuta"
+    ]
+   },
+   {
+    "et": "Hommikusöök on hinna sees.",
+    "fa": "صبحانه در قیمت حساب شده است.",
+    "lemmas": [
+     "hommikusöök",
+     "on",
+     "hinna",
+     "sees"
+    ]
+   },
+   {
+    "et": "Üks öö hotellis maksab seitsekümmend eurot.",
+    "fa": "یک شب در هتل هفتاد یورو است.",
+    "lemmas": [
+     "üks",
+     "öö",
+     "hotellis",
+     "maksab",
+     "seitsekümmend",
+     "eurot"
+    ]
+   },
+   {
+    "et": "Lisainfo telefonil 5123 4567.",
+    "fa": "اطلاعات بیشتر با تلفن ۵۱۲۳ ۴۵۶۷.",
+    "lemmas": [
+     "lisainfo",
+     "telefonil"
+    ]
+   },
+   {
+    "et": "Auhind on sada eurot.",
+    "fa": "جایزه صد یوروست.",
+    "lemmas": [
+     "auhind",
+     "on",
+     "sada",
+     "eurot"
+    ]
+   },
+   {
+    "et": "Kursus maksab kakssada eurot.",
+    "fa": "دوره دویست یورو است.",
+    "lemmas": [
+     "kursus",
+     "maksab",
+     "kakssada",
+     "eurot"
+    ]
+   },
+   {
+    "et": "Eratund maksab kakskümmend eurot.",
+    "fa": "یک کلاس خصوصی بیست یوروست.",
+    "lemmas": [
+     "eratund",
+     "maksab",
+     "kakskümmend",
+     "eurot"
+    ]
+   },
+   {
+    "et": "Soodushind ainult täna!",
+    "fa": "قیمت ویژه فقط امروز!",
+    "lemmas": [
+     "soodushind",
+     "ainult",
+     "täna"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 6,
+  "title": "کلمات پرسشی؛ «این چیست؟»",
+  "vocab": [
+   {
+    "et": "kes",
+    "pron": "کِس",
+    "fa": "چه کسی"
+   },
+   {
+    "et": "mis",
+    "pron": "میس",
+    "fa": "چه، چه چیزی"
+   },
+   {
+    "et": "kus",
+    "pron": "کوس",
+    "fa": "کجا (هست)"
+   },
+   {
+    "et": "kust",
+    "pron": "کوست",
+    "fa": "از کجا"
+   },
+   {
+    "et": "kuhu",
+    "pron": "کوهو",
+    "fa": "به کجا"
+   },
+   {
+    "et": "millal",
+    "pron": "میلّال",
+    "fa": "کِی"
+   },
+   {
+    "et": "kuidas",
+    "pron": "کوییداس",
+    "fa": "چطور"
+   },
+   {
+    "et": "miks",
+    "pron": "میکس",
+    "fa": "چرا"
+   },
+   {
+    "et": "mitu",
+    "pron": "میتو",
+    "fa": "چند تا"
+   },
+   {
+    "et": "kui palju",
+    "pron": "کویی پالیو",
+    "fa": "چقدر"
+   },
+   {
+    "et": "milline",
+    "pron": "میلّینه",
+    "fa": "کدام، چه جور"
+   },
+   {
+    "et": "kelle",
+    "pron": "کِلّه",
+    "fa": "مال چه کسی"
+   },
+   {
+    "et": "sest",
+    "pron": "سِست",
+    "fa": "چون"
+   },
+   {
+    "et": "Mis see on?",
+    "pron": "میس سِه اُن",
+    "fa": "این چیست؟"
+   },
+   {
+    "et": "Kes see on?",
+    "pron": "کِس سِه اُن",
+    "fa": "این کیست؟"
+   },
+   {
+    "et": "Mis see eesti keeles on?",
+    "pron": "میس سِه اِئستی کِئلِس اُن",
+    "fa": "این به استونیایی چیست؟"
+   },
+   {
+    "et": "voodi",
+    "pron": "وُئودی",
+    "fa": "تخت"
+   },
+   {
+    "et": "kapp",
+    "pron": "کاپّ",
+    "fa": "کمد"
+   },
+   {
+    "et": "lamp",
+    "pron": "لامپ",
+    "fa": "چراغ"
+   },
+   {
+    "et": "arvuti",
+    "pron": "آروُتی",
+    "fa": "کامپیوتر"
+   },
+   {
+    "et": "telefon",
+    "pron": "تِلِفُن",
+    "fa": "تلفن"
+   },
+   {
+    "et": "võti",
+    "pron": "وõتی",
+    "fa": "کلید"
+   },
+   {
+    "et": "kott",
+    "pron": "کُتّ",
+    "fa": "کیف"
+   },
+   {
+    "et": "pastakas",
+    "pron": "پاستاکاس",
+    "fa": "خودکار"
+   },
+   {
+    "et": "vihik",
+    "pron": "ویهیک",
+    "fa": "دفتر"
+   },
+   {
+    "et": "köök",
+    "pron": "کööک",
+    "fa": "آشپزخانه"
+   },
+   {
+    "et": "tuba",
+    "pron": "توبا",
+    "fa": "اتاق"
+   },
+   {
+    "et": "katki",
+    "pron": "کاتکی",
+    "fa": "خراب، شکسته"
+   },
+   {
+    "et": "Kujutage ette, et …",
+    "pron": "کویوتاگه اِتّه، اِت",
+    "fa": "تصور کنید که … ← از فعل kujutama ette"
+   },
+   {
+    "et": "Arutage omavahel.",
+    "pron": "آروتاگه اُماواهِل",
+    "fa": "با هم گفت‌وگو کنید. ← از فعل arutama"
+   },
+   {
+    "et": "kiri",
+    "pron": "کیری",
+    "fa": "نامه"
+   },
+   {
+    "et": "pealkiri",
+    "pron": "پِئال‌کیری",
+    "fa": "عنوان"
+   },
+   {
+    "et": "Valige teksti kõrvalt lünka sobiv vastus.",
+    "pron": "… کõروالت …",
+    "fa": "از کنار متن جواب مناسب جای خالی را انتخاب کنید. ← از فعل valima"
+   },
+   {
+    "et": "Üks variant on üle.",
+    "pron": "üکس واریانت اُن üله",
+    "fa": "یک گزینه اضافه است."
+   },
+   {
+    "et": "külla tulema",
+    "pron": "کüلّا تولِما",
+    "fa": "مهمان آمدن"
+   },
+   {
+    "et": "korter",
+    "pron": "کُرتِر",
+    "fa": "آپارتمان"
+   },
+   {
+    "et": "elutuba",
+    "pron": "اِلو‌توبا",
+    "fa": "اتاق نشیمن"
+   },
+   {
+    "et": "magamistuba",
+    "pron": "ماگامیس‌توبا",
+    "fa": "اتاق خواب"
+   },
+   {
+    "et": "rõdu",
+    "pron": "رõدو",
+    "fa": "بالکن"
+   },
+   {
+    "et": "esik",
+    "pron": "اِسیک",
+    "fa": "راهروی ورودی"
+   },
+   {
+    "et": "põrand",
+    "pron": "پõراند",
+    "fa": "کف"
+   },
+   {
+    "et": "sein",
+    "pron": "سِین",
+    "fa": "دیوار"
+   },
+   {
+    "et": "lagi",
+    "pron": "لاگی",
+    "fa": "سقف"
+   },
+   {
+    "et": "trepp",
+    "pron": "ترِپّ",
+    "fa": "پله"
+   },
+   {
+    "et": "vaip",
+    "pron": "وایپ",
+    "fa": "فرش"
+   },
+   {
+    "et": "padi",
+    "pron": "پادی",
+    "fa": "بالش"
+   },
+   {
+    "et": "tekk",
+    "pron": "تِکّ",
+    "fa": "پتو"
+   },
+   {
+    "et": "peegel",
+    "pron": "پِئگِل",
+    "fa": "آینه"
+   },
+   {
+    "et": "kardin",
+    "pron": "کاردین",
+    "fa": "پرده"
+   },
+   {
+    "et": "dušš",
+    "pron": "دوشّ",
+    "fa": "دوش"
+   },
+   {
+    "et": "pliit",
+    "pron": "پلییت",
+    "fa": "اجاق"
+   },
+   {
+    "et": "prillid",
+    "pron": "پریلّید",
+    "fa": "عینک"
+   },
+   {
+    "et": "vihmavari",
+    "pron": "ویهما‌واری",
+    "fa": "چتر"
+   },
+   {
+    "et": "jope",
+    "pron": "یُپه",
+    "fa": "کاپشن"
+   },
+   {
+    "et": "müts",
+    "pron": "müتس",
+    "fa": "کلاه"
+   },
+   {
+    "et": "kindad",
+    "pron": "کینداد",
+    "fa": "دستکش"
+   },
+   {
+    "et": "kell",
+    "pron": "کِلّ",
+    "fa": "ساعت (مچی)"
+   },
+   {
+    "et": "laadija",
+    "pron": "لاادیا",
+    "fa": "شارژر"
+   },
+   {
+    "et": "rahakott",
+    "pron": "راها‌کُتّ",
+    "fa": "کیف پول"
+   },
+   {
+    "et": "kuhu",
+    "pron": "کوهو",
+    "fa": "به کجا"
+   },
+   {
+    "et": "koju",
+    "pron": "کُیو",
+    "fa": "به خانه"
+   },
+   {
+    "et": "tööle",
+    "pron": "تööله",
+    "fa": "سر کار (رفتن)"
+   },
+   {
+    "et": "Ma lähen …",
+    "pron": "ما لَهِن",
+    "fa": "من می‌روم …"
+   },
+   {
+    "et": "diivan",
+    "pron": "دییوان",
+    "fa": "مبل"
+   },
+   {
+    "et": "televiisor / telekas",
+    "pron": "تِلِوییسُر / تِلِکاس",
+    "fa": "تلویزیون"
+   },
+   {
+    "et": "külmkapp",
+    "pron": "کüلم‌کاپّ",
+    "fa": "یخچال"
+   },
+   {
+    "et": "aken",
+    "pron": "آکِن",
+    "fa": "پنجره"
+   },
+   {
+    "et": "vannituba",
+    "pron": "وانّی‌توبا",
+    "fa": "حمام"
+   },
+   {
+    "et": "tualett",
+    "pron": "تواِلِتّ",
+    "fa": "دستشویی"
+   },
+   {
+    "et": "riiul",
+    "pron": "ریئول",
+    "fa": "قفسه"
+   },
+   {
+    "et": "Kellega?",
+    "pron": "کِلّه‌گا",
+    "fa": "با کی؟"
+   },
+   {
+    "et": "Millega?",
+    "pron": "میلّه‌گا",
+    "fa": "با چی؟ (وسیله)"
+   },
+   {
+    "et": "Kui tihti?",
+    "pron": "کویی تیهتی",
+    "fa": "هر چند وقت؟"
+   },
+   {
+    "et": "Mitu korda aastas?",
+    "pron": "میتو کُردا آستاس",
+    "fa": "سالی چند بار؟"
+   },
+   {
+    "et": "ööbima",
+    "pron": "اööبیما",
+    "fa": "شب ماندن"
+   },
+   {
+    "et": "perega · sõpradega",
+    "pron": "پِره‌گا · سُپرادِگا",
+    "fa": "با خانواده · با دوستان"
+   },
+   {
+    "et": "giidiga · ilma giidita",
+    "pron": "گییدیگا · ایلما گییدیتا",
+    "fa": "با راهنما · بدون راهنما"
+   },
+   {
+    "et": "autoga · bussiga · lennukiga",
+    "pron": "آئوتُگا · بوسّیگا · لِنّوکیگا",
+    "fa": "با ماشین · با اتوبوس · با هواپیما"
+   },
+   {
+    "et": "põhjamaad",
+    "pron": "پُهیاماد",
+    "fa": "کشورهای شمالی"
+   },
+   {
+    "et": "lõunamaad",
+    "pron": "لُئونا‌ماد",
+    "fa": "کشورهای جنوبی"
+   },
+   {
+    "et": "pood · kauplus",
+    "pron": "پُئود · کائوپلوس",
+    "fa": "مغازه"
+   },
+   {
+    "et": "viimati",
+    "pron": "ویئیماتی",
+    "fa": "آخرین بار"
+   },
+   {
+    "et": "kunagi",
+    "pron": "کوناگی",
+    "fa": "یک روزی"
+   },
+   {
+    "et": "kindlasti",
+    "pron": "کیندلاستی",
+    "fa": "حتماً"
+   },
+   {
+    "et": "eelistama",
+    "pron": "اِئلیستاما",
+    "fa": "ترجیح دادن"
+   },
+   {
+    "et": "mugav",
+    "pron": "موگاو",
+    "fa": "راحت"
+   },
+   {
+    "et": "minu jaoks",
+    "pron": "مینو یائوکس",
+    "fa": "برای من"
+   },
+   {
+    "et": "eelmisel suvel",
+    "pron": "اِئلمیسِل سووِل",
+    "fa": "تابستان گذشته"
+   }
+  ],
+  "examples": [
+   {
+    "et": "Mis see on? — See on võti.",
+    "fa": "این چیست؟ — این کلید است.",
+    "lemmas": [
+     "mis",
+     "see",
+     "on",
+     "see",
+     "on",
+     "võti"
+    ]
+   },
+   {
+    "et": "Kes see on? — See on minu sõber.",
+    "fa": "این کیست؟ — این دوست من است.",
+    "lemmas": [
+     "kes",
+     "see",
+     "on",
+     "see",
+     "on",
+     "minu",
+     "sõber"
+    ]
+   },
+   {
+    "et": "Kus sa oled? — Ma olen kodus.",
+    "fa": "کجایی؟ — خانه‌ام.",
+    "lemmas": [
+     "kus",
+     "sa",
+     "oled",
+     "ma",
+     "olen",
+     "kodus"
+    ]
+   },
+   {
+    "et": "Kus sa elad?",
+    "fa": "کجا زندگی می‌کنی؟",
+    "lemmas": [
+     "kus",
+     "sa",
+     "elad"
+    ]
+   },
+   {
+    "et": "Kust sa pärit oled? — Ma olen pärit Iraanist.",
+    "fa": "اهل کجایی؟ — اهل ایرانم.",
+    "lemmas": [
+     "kust",
+     "sa",
+     "pärit",
+     "oled",
+     "ma",
+     "olen",
+     "pärit",
+     "iraanist"
+    ]
+   },
+   {
+    "et": "Kuhu sa lähed? — Koju.",
+    "fa": "کجا می‌روی؟ — به خانه.",
+    "lemmas": [
+     "kuhu",
+     "sa",
+     "lähed",
+     "koju"
+    ]
+   },
+   {
+    "et": "Millal sa oled kodus?",
+    "fa": "کِی خانه‌ای؟",
+    "lemmas": [
+     "millal",
+     "sa",
+     "oled",
+     "kodus"
+    ]
+   },
+   {
+    "et": "Kuidas läheb?",
+    "fa": "حالت چطور است؟",
+    "lemmas": [
+     "kuidas läheb"
+    ]
+   },
+   {
+    "et": "Miks sa oled väsinud? — Sest täna on palju tööd.",
+    "fa": "چرا خسته‌ای؟ — چون امروز کار زیاد است.",
+    "lemmas": [
+     "miks",
+     "sa",
+     "oled",
+     "väsinud",
+     "sest",
+     "täna",
+     "on",
+     "palju",
+     "tööd"
+    ]
+   },
+   {
+    "et": "Kelle kott see on?",
+    "fa": "این کیف مال کیست؟",
+    "lemmas": [
+     "kelle",
+     "kott",
+     "see",
+     "on"
+    ]
+   },
+   {
+    "et": "Milline raamat on hea?",
+    "fa": "کدام کتاب خوب است؟",
+    "lemmas": [
+     "milline",
+     "raamat",
+     "on",
+     "hea"
+    ]
+   },
+   {
+    "et": "Mitu last sul on?",
+    "fa": "چند بچه داری؟",
+    "lemmas": [
+     "mitu",
+     "last",
+     "sul",
+     "on"
+    ]
+   },
+   {
+    "et": "Kui palju see maksab?",
+    "fa": "این چند است؟",
+    "lemmas": [
+     "kui palju",
+     "see",
+     "maksab"
+    ]
+   },
+   {
+    "et": "Mis see eesti keeles on?",
+    "fa": "این به استونیایی چیست؟",
+    "lemmas": [
+     "mis",
+     "see",
+     "eesti",
+     "keeles",
+     "on"
+    ]
+   },
+   {
+    "et": "Kus on köök?",
+    "fa": "آشپزخانه کجاست؟",
+    "lemmas": [
+     "kus",
+     "on",
+     "köök"
+    ]
+   },
+   {
+    "et": "Arvuti on toas.",
+    "fa": "کامپیوتر در اتاق است.",
+    "lemmas": [
+     "arvuti",
+     "on",
+     "toas"
+    ]
+   },
+   {
+    "et": "Lamp on katki.",
+    "fa": "چراغ خراب است.",
+    "lemmas": [
+     "lamp",
+     "on",
+     "katki"
+    ]
+   },
+   {
+    "et": "Kus on minu võti?",
+    "fa": "کلیدم کجاست؟",
+    "lemmas": [
+     "kus",
+     "on",
+     "minu",
+     "võti"
+    ]
+   },
+   {
+    "et": "Vabandust, kuidas?",
+    "fa": "ببخشید، چی گفتید؟",
+    "lemmas": [
+     "vabandust",
+     "kuidas"
+    ]
+   },
+   {
+    "et": "Miks? — Ma ei tea.",
+    "fa": "چرا؟ — نمی‌دانم.",
+    "lemmas": [
+     "miks",
+     "ma",
+     "ei",
+     "tea"
+    ]
+   },
+   {
+    "et": "Kus on minu korter? — Teisel korrusel.",
+    "fa": "آپارتمانم کجاست؟ — طبقهٔ دوم.",
+    "lemmas": [
+     "kus",
+     "on",
+     "minu",
+     "korter",
+     "teisel",
+     "korrusel"
+    ]
+   },
+   {
+    "et": "Elutuba on suur.",
+    "fa": "اتاق نشیمن بزرگ است.",
+    "lemmas": [
+     "elutuba",
+     "on",
+     "suur"
+    ]
+   },
+   {
+    "et": "Magamistuba on väike, aga ilus.",
+    "fa": "اتاق خواب کوچک ولی قشنگ است.",
+    "lemmas": [
+     "magamistuba",
+     "on",
+     "väike",
+     "aga",
+     "ilus"
+    ]
+   },
+   {
+    "et": "Kus on rõdu?",
+    "fa": "بالکن کجاست؟",
+    "lemmas": [
+     "kus",
+     "on",
+     "rõdu"
+    ]
+   },
+   {
+    "et": "Peegel on seinal.",
+    "fa": "آینه روی دیوار است.",
+    "lemmas": [
+     "peegel",
+     "on",
+     "seinal"
+    ]
+   },
+   {
+    "et": "Kus vaip on? — Põrandal.",
+    "fa": "فرش کجاست؟ — روی زمین.",
+    "lemmas": [
+     "kus",
+     "vaip",
+     "on",
+     "põrandal"
+    ]
+   },
+   {
+    "et": "Kus on minu prillid?",
+    "fa": "عینکم کجاست؟",
+    "lemmas": [
+     "kus",
+     "on",
+     "minu",
+     "prillid"
+    ]
+   },
+   {
+    "et": "Kus su vihmavari on?",
+    "fa": "چترت کجاست؟",
+    "lemmas": [
+     "kus",
+     "su",
+     "vihmavari",
+     "on"
+    ]
+   },
+   {
+    "et": "Miks on kardin kinni?",
+    "fa": "چرا پرده بسته است؟",
+    "lemmas": [
+     "miks",
+     "on",
+     "kardin",
+     "kinni"
+    ]
+   },
+   {
+    "et": "Kelle laadija see on?",
+    "fa": "این شارژر مال کیست؟",
+    "lemmas": [
+     "kelle",
+     "laadija",
+     "see",
+     "on"
+    ]
+   },
+   {
+    "et": "Milline jope on sinu?",
+    "fa": "کدام کاپشن مال توست؟",
+    "lemmas": [
+     "milline",
+     "jope",
+     "on",
+     "sinu"
+    ]
+   },
+   {
+    "et": "Mis kell on?",
+    "fa": "ساعت چند است؟",
+    "lemmas": [
+     "mis",
+     "kell",
+     "on"
+    ]
+   },
+   {
+    "et": "Dušš on katki.",
+    "fa": "دوش خراب است.",
+    "lemmas": [
+     "dušš",
+     "on",
+     "katki"
+    ]
+   },
+   {
+    "et": "Kus on tualett?",
+    "fa": "دستشویی کجاست؟",
+    "lemmas": [
+     "kus",
+     "on",
+     "tualett"
+    ]
+   },
+   {
+    "et": "Külmkapp on köögis.",
+    "fa": "یخچال در آشپزخانه است.",
+    "lemmas": [
+     "külmkapp",
+     "on",
+     "köögis"
+    ]
+   },
+   {
+    "et": "Kus on telekas?",
+    "fa": "تلویزیون کجاست؟",
+    "lemmas": [
+     "kus",
+     "on",
+     "telekas"
+    ]
+   },
+   {
+    "et": "Kuhu sa lähed? — Tööle.",
+    "fa": "کجا می‌روی؟ — سر کار.",
+    "lemmas": [
+     "kuhu",
+     "sa",
+     "lähed",
+     "tööle"
+    ]
+   },
+   {
+    "et": "Ma lähen koju.",
+    "fa": "به خانه می‌روم.",
+    "lemmas": [
+     "ma",
+     "lähen",
+     "koju"
+    ]
+   },
+   {
+    "et": "Mis number?",
+    "fa": "چه شماره‌ای؟",
+    "lemmas": [
+     "mis",
+     "number"
+    ]
+   },
+   {
+    "et": "Milline tuba on suur?",
+    "fa": "کدام اتاق بزرگ است؟",
+    "lemmas": [
+     "milline",
+     "tuba",
+     "on",
+     "suur"
+    ]
+   },
+   {
+    "et": "Kelle diivan see on?",
+    "fa": "مبل مال کیست؟",
+    "lemmas": [
+     "kelle",
+     "diivan",
+     "see",
+     "on"
+    ]
+   },
+   {
+    "et": "Raamat on riiulil.",
+    "fa": "کتاب روی قفسه است.",
+    "lemmas": [
+     "raamat",
+     "on",
+     "riiulil"
+    ]
+   },
+   {
+    "et": "Vannituba on väike.",
+    "fa": "حمام کوچک است.",
+    "lemmas": [
+     "vannituba",
+     "on",
+     "väike"
+    ]
+   },
+   {
+    "et": "Miks on aken lahti?",
+    "fa": "چرا پنجره باز است؟",
+    "lemmas": [
+     "miks",
+     "on",
+     "aken",
+     "lahti"
+    ]
+   },
+   {
+    "et": "Mitu tuba? — Kolm.",
+    "fa": "چند اتاق؟ — سه تا.",
+    "lemmas": [
+     "mitu",
+     "tuba",
+     "kolm"
+    ]
+   },
+   {
+    "et": "Kuhu sa tahad reisida? — Itaaliasse.",
+    "fa": "کجا می‌خواهی سفر کنی؟ — ایتالیا.",
+    "lemmas": [
+     "kuhu",
+     "sa",
+     "tahad",
+     "reisida",
+     "itaaliasse"
+    ]
+   },
+   {
+    "et": "Millal sa reisid? — Suvel.",
+    "fa": "کِی سفر می‌کنی؟ — تابستان.",
+    "lemmas": [
+     "millal",
+     "sa",
+     "reisid",
+     "suvel"
+    ]
+   },
+   {
+    "et": "Kellega sa reisid? — Perega.",
+    "fa": "با کی سفر می‌کنی؟ — با خانواده.",
+    "lemmas": [
+     "kellega",
+     "sa",
+     "reisid",
+     "perega"
+    ]
+   },
+   {
+    "et": "Millega sa reisid? — Lennukiga.",
+    "fa": "با چی سفر می‌کنی؟ — با هواپیما.",
+    "lemmas": [
+     "millega",
+     "sa",
+     "reisid",
+     "lennukiga"
+    ]
+   },
+   {
+    "et": "Miks? — Sest lennuk on kiire.",
+    "fa": "چرا؟ — چون هواپیما سریع است.",
+    "lemmas": [
+     "miks",
+     "sest",
+     "lennuk",
+     "on",
+     "kiire"
+    ]
+   },
+   {
+    "et": "Mitu korda aastas sa reisid? — Üks kord aastas.",
+    "fa": "سالی چند بار سفر می‌کنی؟ — سالی یک بار.",
+    "lemmas": [
+     "mitu",
+     "korda",
+     "aastas",
+     "sa",
+     "reisid",
+     "üks",
+     "kord",
+     "aastas"
+    ]
+   },
+   {
+    "et": "Kus sa ööbid? — Hotellis.",
+    "fa": "کجا شب می‌مانی؟ — در هتل.",
+    "lemmas": [
+     "kus",
+     "sa",
+     "ööbid",
+     "hotellis"
+    ]
+   },
+   {
+    "et": "Kas sa reisid giidiga? — Ei, ilma giidita.",
+    "fa": "با راهنمای تور سفر می‌کنی؟ — نه، بدون راهنما.",
+    "lemmas": [
+     "kas",
+     "sa",
+     "reisid",
+     "giidiga",
+     "ei",
+     "ilma",
+     "giidita"
+    ]
+   },
+   {
+    "et": "Mulle meeldivad lõunamaad, sest seal on soe.",
+    "fa": "کشورهای جنوبی را دوست دارم، چون آن‌جا گرم است.",
+    "lemmas": [
+     "mulle",
+     "meeldivad",
+     "lõunamaad",
+     "sest",
+     "seal",
+     "on",
+     "soe"
+    ]
+   },
+   {
+    "et": "Ma eelistan rongi, sest see on mugav.",
+    "fa": "قطار را ترجیح می‌دهم، چون راحت است.",
+    "lemmas": [
+     "ma",
+     "eelistan",
+     "rongi",
+     "sest",
+     "see",
+     "on",
+     "mugav"
+    ]
+   },
+   {
+    "et": "Poed ei ole reisil minu jaoks tähtsad.",
+    "fa": "مغازه‌ها در سفر برایم مهم نیستند.",
+    "lemmas": [
+     "poed",
+     "ei",
+     "ole",
+     "reisil",
+     "minu",
+     "jaoks",
+     "tähtsad"
+    ]
+   },
+   {
+    "et": "Millal sa viimati reisisid? — Eelmisel suvel.",
+    "fa": "آخرین بار کِی سفر کردی؟ — تابستان گذشته.",
+    "lemmas": [
+     "millal",
+     "sa",
+     "viimati",
+     "reisisid",
+     "eelmisel",
+     "suvel"
+    ]
+   },
+   {
+    "et": "Ma tahan kunagi kindlasti Jaapanisse sõita.",
+    "fa": "یک روز حتماً می‌خواهم ژاپن بروم.",
+    "lemmas": [
+     "ma",
+     "tahan",
+     "kunagi",
+     "kindlasti",
+     "jaapanisse",
+     "sõita"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 7,
+  "title": "مرور هفته + آزمونک + پر کردن فرم",
+  "vocab": [
+   {
+    "et": "Tere! Kuidas läheb?",
+    "pron": "تِره! کوییداس لَهِب",
+    "fa": "سلام! حالت چطور است؟"
+   },
+   {
+    "et": "Hästi, aitäh. Ja sul?",
+    "pron": "هَستی، آیتَه. یا سول",
+    "fa": "خوب، ممنون. و تو؟"
+   },
+   {
+    "et": "Minu nimi on Nora.",
+    "pron": "مینو نیمی اُن نورا",
+    "fa": "اسم من نوراست."
+   },
+   {
+    "et": "Ma olen pärit Iraanist.",
+    "pron": "ما اُلِن پَریت ایراانیست",
+    "fa": "اهل ایرانم."
+   },
+   {
+    "et": "Ma elan Tallinnas.",
+    "pron": "ما اِلان تالّینّاس",
+    "fa": "در تالین زندگی می‌کنم."
+   },
+   {
+    "et": "Ma olen kolmkümmend kuus aastat vana.",
+    "pron": "… آاستات وانا",
+    "fa": "سی و شش سال دارم."
+   },
+   {
+    "et": "Ma ei ole väsinud.",
+    "pron": "ما اِی اُله وَسینود",
+    "fa": "خسته نیستم."
+   },
+   {
+    "et": "Kas sa oled kodus?",
+    "pron": "کاس سا اُلِد کُدوس",
+    "fa": "خانه‌ای؟"
+   },
+   {
+    "et": "Kui palju see maksab?",
+    "pron": "کویی پالیو سِه ماکساب",
+    "fa": "این چند است؟"
+   },
+   {
+    "et": "Mis see eesti keeles on?",
+    "pron": "میس سِه اِئستی کِئلِس اُن",
+    "fa": "این به استونیایی چیست؟"
+   },
+   {
+    "et": "Vabandust, ma ei saa aru.",
+    "pron": "وابانْدوست، ما اِی ساا آرو",
+    "fa": "ببخشید، متوجه نمی‌شوم."
+   },
+   {
+    "et": "Palun korrake.",
+    "pron": "پالون کُرّاکه",
+    "fa": "لطفاً تکرار کنید."
+   },
+   {
+    "et": "Palun rääkige aeglasemalt.",
+    "pron": "پالون رَاَکیگه آئِگلاسِمالت",
+    "fa": "لطفاً آهسته‌تر صحبت کنید."
+   },
+   {
+    "et": "teade",
+    "pron": "تِئاده",
+    "fa": "اطلاعیه، یادداشت"
+   },
+   {
+    "et": "jutt",
+    "pron": "یوتّ",
+    "fa": "داستان، متن کوتاه"
+   },
+   {
+    "et": "Teksti nõutav pikkus on umbes 100 sõna.",
+    "pron": "… نõئوتاو پیکّوس اُن اومبِس سادا سõنا",
+    "fa": "طول لازم متن حدود ۱۰۰ کلمه است."
+   },
+   {
+    "et": "Jutu pealkiri",
+    "pron": "یوتو پِئال‌کیری",
+    "fa": "عنوان داستان"
+   },
+   {
+    "et": "uus tuttav",
+    "pron": "اووس توتّاو",
+    "fa": "آشنای جدید"
+   },
+   {
+    "et": "Tervitades",
+    "pron": "تِرویتادِس",
+    "fa": "با سلام (پایان نامه)"
+   },
+   {
+    "et": "asendaja",
+    "pron": "آسِندایا",
+    "fa": "جانشین (کسی که جای تو کار می‌کند)"
+   },
+   {
+    "et": "töökaaslased",
+    "pron": "تöö‌کاآسلاسِد",
+    "fa": "همکاران"
+   },
+   {
+    "et": "perekond",
+    "pron": "پِرِکُند",
+    "fa": "خانواده"
+   },
+   {
+    "et": "tervis",
+    "pron": "تِرویس",
+    "fa": "سلامت"
+   },
+   {
+    "et": "sport",
+    "pron": "اسپُرت",
+    "fa": "ورزش"
+   },
+   {
+    "et": "trenn",
+    "pron": "ترِنّ",
+    "fa": "تمرین ورزشی"
+   },
+   {
+    "et": "reis",
+    "pron": "رِیس",
+    "fa": "سفر"
+   },
+   {
+    "et": "puhkus",
+    "pron": "پوهکوس",
+    "fa": "تعطیلات، مرخصی"
+   },
+   {
+    "et": "vaba aeg",
+    "pron": "وابا آئِگ",
+    "fa": "وقت آزاد"
+   },
+   {
+    "et": "hobi",
+    "pron": "هُبی",
+    "fa": "سرگرمی"
+   },
+   {
+    "et": "haridus",
+    "pron": "هاریدوس",
+    "fa": "تحصیلات"
+   },
+   {
+    "et": "töökoht",
+    "pron": "تöö‌کُهت",
+    "fa": "محل کار"
+   },
+   {
+    "et": "elukoht",
+    "pron": "اِلو‌کُهت",
+    "fa": "محل زندگی"
+   },
+   {
+    "et": "ilm",
+    "pron": "ایلم",
+    "fa": "هوا"
+   },
+   {
+    "et": "toit",
+    "pron": "تُیت",
+    "fa": "غذا"
+   },
+   {
+    "et": "sõber",
+    "pron": "سõبِر",
+    "fa": "دوست"
+   },
+   {
+    "et": "tuttav",
+    "pron": "توتّاو",
+    "fa": "آشنا"
+   },
+   {
+    "et": "teenindus",
+    "pron": "تِئنیندوس",
+    "fa": "خدمات"
+   },
+   {
+    "et": "ankeet · küsimustik",
+    "pron": "آنکِئت · کüسیموستیک",
+    "fa": "پرسش‌نامه"
+   },
+   {
+    "et": "veekeskus",
+    "pron": "وِئکِسکوس",
+    "fa": "پارک آبی"
+   },
+   {
+    "et": "ujula",
+    "pron": "اویولا",
+    "fa": "استخر"
+   },
+   {
+    "et": "saun",
+    "pron": "سائون",
+    "fa": "سونا"
+   },
+   {
+    "et": "mullivann",
+    "pron": "مولّی‌وانّ",
+    "fa": "جکوزی"
+   },
+   {
+    "et": "teenindus",
+    "pron": "تِئنیندوس",
+    "fa": "خدمات، برخورد کارکنان"
+   },
+   {
+    "et": "tingimused",
+    "pron": "تینگیموسِد",
+    "fa": "شرایط، امکانات"
+   },
+   {
+    "et": "palju rahvast",
+    "pron": "پالیو راهواست",
+    "fa": "شلوغ (آدم زیاد)"
+   },
+   {
+    "et": "tavaliselt",
+    "pron": "تاوالیسِلت",
+    "fa": "معمولاً"
+   },
+   {
+    "et": "kord nädalas",
+    "pron": "کُرد نَدالاس",
+    "fa": "هفته‌ای یک بار"
+   },
+   {
+    "et": "soovitama",
+    "pron": "سُئویتاما",
+    "fa": "توصیه کردن"
+   },
+   {
+    "et": "Kõige rohkem meeldib mulle …",
+    "pron": "کُیگه رُهکِم مِئلدیب مولّه",
+    "fa": "از همه بیشتر … را دوست دارم (جملهٔ exams.ee)"
+   },
+   {
+    "et": "…, sest …",
+    "pron": "سِست",
+    "fa": "…، چون … (برای هر «Miks?»)"
+   },
+   {
+    "et": "natuke",
+    "pron": "ناتوکه",
+    "fa": "کمی"
+   },
+   {
+    "et": "kannatlik",
+    "pron": "کانّاتلیک",
+    "fa": "صبور"
+   },
+   {
+    "et": "jooga",
+    "pron": "یُئوگا",
+    "fa": "یوگا"
+   }
+  ],
+  "examples": [
+   {
+    "et": "Tere! Minu nimi on Nora.",
+    "fa": "سلام! اسم من نوراست.",
+    "lemmas": [
+     "tere",
+     "minu",
+     "nimi",
+     "on"
+    ]
+   },
+   {
+    "et": "Ma olen pärit Iraanist ja elan Tallinnas.",
+    "fa": "اهل ایرانم و در تالین زندگی می‌کنم.",
+    "lemmas": [
+     "ma",
+     "olen",
+     "pärit",
+     "iraanist",
+     "ja",
+     "elan",
+     "tallinnas"
+    ]
+   },
+   {
+    "et": "Ma olen kolmkümmend kuus aastat vana.",
+    "fa": "سی و شش سال دارم.",
+    "lemmas": [
+     "ma",
+     "olen",
+     "kolmkümmend",
+     "kuus",
+     "aastat",
+     "vana"
+    ]
+   },
+   {
+    "et": "Täna ma ei ole väsinud.",
+    "fa": "امروز خسته نیستم.",
+    "lemmas": [
+     "täna",
+     "ma",
+     "ei",
+     "ole",
+     "väsinud"
+    ]
+   },
+   {
+    "et": "Kas sa oled ka õpilane? — Jah, olen.",
+    "fa": "تو هم زبان‌آموزی؟ — بله، هستم.",
+    "lemmas": [
+     "kas",
+     "sa",
+     "oled",
+     "ka",
+     "õpilane",
+     "jah",
+     "olen"
+    ]
+   },
+   {
+    "et": "Mis see on? — See on võti.",
+    "fa": "این چیست؟ — این کلید است.",
+    "lemmas": [
+     "mis",
+     "see",
+     "on",
+     "see",
+     "on",
+     "võti"
+    ]
+   },
+   {
+    "et": "Kelle kott see on?",
+    "fa": "این کیف مال کیست؟",
+    "lemmas": [
+     "kelle",
+     "kott",
+     "see",
+     "on"
+    ]
+   },
+   {
+    "et": "Kuhu sa lähed? — Koju.",
+    "fa": "کجا می‌روی؟ — به خانه.",
+    "lemmas": [
+     "kuhu",
+     "sa",
+     "lähed",
+     "koju"
+    ]
+   },
+   {
+    "et": "Mis on sinu telefoninumber?",
+    "fa": "شمارهٔ تلفنت چند است؟",
+    "lemmas": [
+     "mis",
+     "on",
+     "sinu",
+     "telefoninumber"
+    ]
+   },
+   {
+    "et": "Kui palju see maksab? — Kaheksa eurot.",
+    "fa": "این چند است؟ — هشت یورو.",
+    "lemmas": [
+     "kui palju",
+     "see",
+     "maksab",
+     "kaheksa",
+     "eurot"
+    ]
+   },
+   {
+    "et": "Vabandust, ma ei saa aru.",
+    "fa": "ببخشید، متوجه نمی‌شوم.",
+    "lemmas": [
+     "vabandust",
+     "ma",
+     "ei",
+     "saa",
+     "aru"
+    ]
+   },
+   {
+    "et": "Palun korrake.",
+    "fa": "لطفاً تکرار کنید.",
+    "lemmas": [
+     "palun",
+     "korrake"
+    ]
+   },
+   {
+    "et": "Palun rääkige aeglasemalt.",
+    "fa": "لطفاً آهسته‌تر صحبت کنید.",
+    "lemmas": [
+     "palun",
+     "rääkige",
+     "aeglasemalt"
+    ]
+   },
+   {
+    "et": "Suur aitäh! — Palun!",
+    "fa": "خیلی ممنون! — خواهش می‌کنم!",
+    "lemmas": [
+     "suur",
+     "aitäh",
+     "palun"
+    ]
+   },
+   {
+    "et": "Head ööd, homseni!",
+    "fa": "شب بخیر، تا فردا!",
+    "lemmas": [
+     "head ööd",
+     "homseni"
+    ]
+   },
+   {
+    "et": "Minu perekond on Iraanis.",
+    "fa": "خانواده‌ام در ایران است.",
+    "lemmas": [
+     "minu",
+     "perekond",
+     "on",
+     "iraanis"
+    ]
+   },
+   {
+    "et": "Tervis on väga tähtis.",
+    "fa": "سلامت خیلی مهم است.",
+    "lemmas": [
+     "tervis",
+     "on",
+     "väga",
+     "tähtis"
+    ]
+   },
+   {
+    "et": "Sport on hea.",
+    "fa": "ورزش خوب است.",
+    "lemmas": [
+     "sport",
+     "on",
+     "hea"
+    ]
+   },
+   {
+    "et": "Puhkus on lühike.",
+    "fa": "تعطیلات کوتاه است.",
+    "lemmas": [
+     "puhkus",
+     "on",
+     "lühike"
+    ]
+   },
+   {
+    "et": "Minu hobi on lugemine.",
+    "fa": "سرگرمی من کتاب خواندن است.",
+    "lemmas": [
+     "minu",
+     "hobi",
+     "on",
+     "lugemine"
+    ]
+   },
+   {
+    "et": "Minu töökoht on kesklinnas.",
+    "fa": "محل کارم در مرکز شهر است.",
+    "lemmas": [
+     "minu",
+     "töökoht",
+     "on",
+     "kesklinnas"
+    ]
+   },
+   {
+    "et": "Täna on ilm halb.",
+    "fa": "امروز هوا بد است.",
+    "lemmas": [
+     "täna",
+     "on",
+     "ilm",
+     "halb"
+    ]
+   },
+   {
+    "et": "Minu uus tuttav on lahke.",
+    "fa": "آشنای جدیدم مهربان است.",
+    "lemmas": [
+     "minu",
+     "uus",
+     "tuttav",
+     "on",
+     "lahke"
+    ]
+   },
+   {
+    "et": "Teenindus on siin hea.",
+    "fa": "خدمات اینجا خوب است.",
+    "lemmas": [
+     "teenindus",
+     "on",
+     "siin",
+     "hea"
+    ]
+   },
+   {
+    "et": "Ma käin veekeskuses kord nädalas.",
+    "fa": "هفته‌ای یک بار به پارک آبی می‌روم.",
+    "lemmas": [
+     "ma",
+     "käin",
+     "veekeskuses",
+     "kord",
+     "nädalas"
+    ]
+   },
+   {
+    "et": "Kõige rohkem meeldib mulle saun, sest see on soe.",
+    "fa": "از همه بیشتر سونا را دوست دارم، چون گرم است.",
+    "lemmas": [
+     "kõige",
+     "rohkem",
+     "meeldib",
+     "mulle",
+     "saun",
+     "sest",
+     "see",
+     "on",
+     "soe"
+    ]
+   },
+   {
+    "et": "Teenindus on väga hea.",
+    "fa": "خدمات خیلی خوب است.",
+    "lemmas": [
+     "teenindus",
+     "on",
+     "väga",
+     "hea"
+    ]
+   },
+   {
+    "et": "Seal on puhas.",
+    "fa": "آن‌جا تمیز است.",
+    "lemmas": [
+     "seal",
+     "on",
+     "puhas"
+    ]
+   },
+   {
+    "et": "Laupäeval on seal palju rahvast.",
+    "fa": "شنبه آن‌جا خیلی شلوغ است.",
+    "lemmas": [
+     "laupäeval",
+     "on",
+     "seal",
+     "palju",
+     "rahvast"
+    ]
+   },
+   {
+    "et": "Hind on natuke kallis.",
+    "fa": "قیمت کمی گران است.",
+    "lemmas": [
+     "hind",
+     "on",
+     "natuke",
+     "kallis"
+    ]
+   },
+   {
+    "et": "Ma soovitan veekeskust oma sõbrale.",
+    "fa": "پارک آبی را به دوستم توصیه می‌کنم.",
+    "lemmas": [
+     "ma",
+     "soovitan",
+     "veekeskust",
+     "oma",
+     "sõbrale"
+    ]
+   },
+   {
+    "et": "Tavaliselt ma käin seal perega.",
+    "fa": "معمولاً با خانواده می‌روم.",
+    "lemmas": [
+     "tavaliselt",
+     "ma",
+     "käin",
+     "seal",
+     "perega"
+    ]
+   },
+   {
+    "et": "Mullivann on väike.",
+    "fa": "جکوزی کوچک است.",
+    "lemmas": [
+     "mullivann",
+     "on",
+     "väike"
+    ]
+   },
+   {
+    "et": "Ujula on suur ja vesi on soe.",
+    "fa": "استخر بزرگ است و آب گرم است.",
+    "lemmas": [
+     "ujula",
+     "on",
+     "suur",
+     "ja",
+     "vesi",
+     "on",
+     "soe"
+    ]
+   },
+   {
+    "et": "Spordiklubis on joogatunnid.",
+    "fa": "در باشگاه ورزشی کلاس یوگا هست.",
+    "lemmas": [
+     "spordiklubis",
+     "on",
+     "joogatunnid"
+    ]
+   },
+   {
+    "et": "Treener on hea, sest ta on kannatlik.",
+    "fa": "مربی خوب است، چون صبور است.",
+    "lemmas": [
+     "treener",
+     "on",
+     "hea",
+     "sest",
+     "ta",
+     "on",
+     "kannatlik"
+    ]
+   }
+  ]
+ }
+]
