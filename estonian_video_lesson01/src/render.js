@@ -6,7 +6,7 @@ const { chromium } = require('playwright');
 
 const SRC = __dirname;
 const OUT = process.argv[2];
-const TOTAL = 121;
+const WORDS = process.env.WORDS_FILE || path.join(SRC, 'words.txt');
 
 // Flat table icon: Unicode has no "table" emoji, and the chair emoji
 // would show the same picture for "laud" (table) and "tool" (chair).
@@ -17,7 +17,7 @@ const TABLE_SVG = `<svg viewBox="0 0 200 160" width="470" height="376" xmlns="ht
   <rect x="158" y="62" width="16" height="88" rx="4" fill="#8b4513"/>
   <rect x="42" y="78" width="116" height="8" rx="3" fill="#8b4513"/>
 </svg>`;
-const ICON_OVERRIDES = { 14: TABLE_SVG };
+const ICON_OVERRIDES = { laud: TABLE_SVG };  // keyed by the Estonian word
 
 function fontUrl(name) {
   return 'file://' + path.join(SRC, 'fonts', name);
@@ -27,8 +27,8 @@ function esc(s) {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
-function slideHtml(r) {
-  const picture = ICON_OVERRIDES[r.num] || `<span class="emoji">${esc(r.emoji)}</span>`;
+function slideHtml(r, pos, total) {
+  const picture = ICON_OVERRIDES[r.et] || `<span class="emoji">${esc(r.emoji)}</span>`;
   return `<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face { font-family: 'EtSans'; font-weight: 400; src: url('${fontUrl('noto-sans-latin-400-normal.woff2')}'); }
 @font-face { font-family: 'EtSans'; font-weight: 700; src: url('${fontUrl('noto-sans-latin-700-normal.woff2')}'); }
@@ -47,7 +47,7 @@ body { position: relative; font-family: 'EtSans', sans-serif; }
 .et-sent { top: 850px; font-size: 58px; color: #222; }
 .fa-sent { top: 940px; font-size: 52px; font-weight: 400; color: #222; }
 </style></head><body>
-<div class="counter">${r.num} / ${TOTAL}</div>
+<div class="counter">${pos} / ${total}</div>
 <div class="pic">${picture}</div>
 <div class="fit et-word" lang="et">${esc(r.et)}</div>
 <div class="fit fa fa-word" lang="fa" dir="rtl">${esc(r.fa)}</div>
@@ -77,7 +77,7 @@ async function fitText(page) {
 }
 
 (async () => {
-  const lines = fs.readFileSync(path.join(SRC, 'words.txt'), 'utf8').trim().split('\n');
+  const lines = fs.readFileSync(WORDS, 'utf8').trim().split('\n');
   const keys = lines[0].split('|');
   const rows = lines.slice(1).map(l => {
     const v = l.split('|');
@@ -90,9 +90,9 @@ async function fitText(page) {
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
   const layout = {};
-  for (const r of rows) {
+  for (const [i, r] of rows.entries()) {
     const html = path.join(OUT, `slide_${String(r.num).padStart(3, '0')}.html`);
-    fs.writeFileSync(html, slideHtml(r));
+    fs.writeFileSync(html, slideHtml(r, i + 1, rows.length));
     await page.goto('file://' + html);
     await page.evaluate(() => document.fonts.ready);
     layout[r.num] = await fitText(page);

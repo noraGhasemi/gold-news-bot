@@ -7,6 +7,7 @@ API (verified against https://api.tartunlp.ai/text-to-speech/openapi.json):
 """
 import hashlib
 import json
+import os
 import sys
 import time
 import urllib.error
@@ -50,7 +51,7 @@ def fetch(text: str) -> Path:
 
 def main() -> None:
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    rows = [l.rstrip("\n").split("|") for l in open(Path(__file__).with_name("words.txt"), encoding="utf-8")][1:]
+    rows = [l.rstrip("\n").split("|") for l in open(os.environ.get("WORDS_FILE", Path(__file__).with_name("words.txt")), encoding="utf-8")][1:]
     manifest = {}
     texts = []
     for r in rows:

@@ -8,6 +8,7 @@ Each segment is padded at the end to a whole number of video frames so that
 slide changes land exactly on segment boundaries.
 """
 import json
+import os
 import subprocess
 import sys
 import wave
@@ -22,6 +23,8 @@ GAPS = {"lead": 0.8, "between_words": 5.0, "before_sentence": 1.5, "tail": 2.0}
 
 TTS_DIR, SLIDES, WORK, OUT = (Path(p) for p in sys.argv[1:5])
 SRC = Path(__file__).parent
+WORDS_FILE = Path(os.environ.get("WORDS_FILE", SRC / "words.txt"))
+LESSON = os.environ.get("LESSON", "01")
 
 
 def run(cmd):
@@ -79,7 +82,7 @@ def main() -> None:
     (WORK / "segs").mkdir(exist_ok=True)
     OUT.mkdir(parents=True, exist_ok=True)
     manifest = json.loads((TTS_DIR / "manifest.json").read_text(encoding="utf-8"))
-    rows = [l.rstrip("\n").split("|") for l in open(SRC / "words.txt", encoding="utf-8")][1:]
+    rows = [l.rstrip("\n").split("|") for l in open(WORDS_FILE, encoding="utf-8")][1:]
 
     segments = []
     for part, num, _emoji, et, _fa, sent_et, _sfa in rows:
@@ -108,8 +111,9 @@ def main() -> None:
         })
         print(f"segment {num}: {len(audio) / SR:.2f}s", flush=True)
 
-    outputs = {f"lesson01_part{p}": [s for s in segments if s["part"] == p] for p in (1, 2, 3, 4)}
-    outputs["lesson01_all"] = segments
+    parts = sorted({s["part"] for s in segments})
+    outputs = {f"lesson{LESSON}_part{p}": [s for s in segments if s["part"] == p] for p in parts}
+    outputs[f"lesson{LESSON}_all"] = segments
     timeline = {}
     for name, segs in outputs.items():
         wav = WORK / f"{name}.wav"
