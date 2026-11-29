@@ -28,16 +28,37 @@ def run(cmd):
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
 
 
+TRIM_DB = -50.0
+TRIM_MARGIN = 0.01  # seconds kept around the first/last audible sample
+
+
+def speech_span(src: Path):
+    """Return (start_sec, end_sec) of the audible part of a clip, sample-exact."""
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(src), "-f", "f32le", "-ac", "1", "-"],
+                         check=True, capture_output=True).stdout
+    sr = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries",
+                             "stream=sample_rate", "-of", "csv=p=0", str(src)],
+                            check=True, capture_output=True, text=True).stdout.strip())
+    a = np.abs(np.frombuffer(raw, dtype=np.float32))
+    idx = np.where(a > 10 ** (TRIM_DB / 20))[0]
+    start = max(0.0, idx[0] / sr - TRIM_MARGIN)
+    end = min(len(a) / sr, (idx[-1] + 1) / sr + TRIM_MARGIN)
+    return start, end
+
+
 def load_trimmed(src: Path, dst: Path) -> np.ndarray:
-    """Resample to 44.1 kHz mono s16 and strip leading/trailing silence."""
+    """Cut the API's silent padding (sample-exact) and resample to 44.1 kHz mono s16."""
+    start, end = speech_span(src)
     if not dst.exists():
-        trim = "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.02"
         run(["ffmpeg", "-y", "-i", str(src), "-af",
-             f"{trim},areverse,{trim},areverse,aresample={SR}",
+             f"atrim=start={start:.6f}:end={end:.6f},asetpts=N/SR/TB,aresample={SR}:resampler=soxr",
              "-ac", "1", "-c:a", "pcm_s16le", str(dst)])
     with wave.open(str(dst)) as w:
         assert w.getframerate() == SR and w.getnchannels() == 1
-        return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16)
+        data = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16)
+    # Guard: the trimmed clip must keep the whole audible span.
+    assert abs(len(data) / SR - (end - start)) < 0.005, (src, len(data) / SR, end - start)
+    return data
 
 
 def silence(sec: float) -> np.ndarray:
