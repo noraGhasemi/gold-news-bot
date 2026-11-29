@@ -1,0 +1,114 @@
+"""Build the lesson videos from rendered slides and cached TTS audio.
+
+Usage: python3 assemble.py <tts_cache_dir> <slides_dir> <work_dir> <out_dir>
+
+Segment audio timeline (Estonian voice only):
+  0.8 s silence | word | 5.0 s silence | word | 1.5 s silence | sentence | 2.0 s silence
+Each segment is padded at the end to a whole number of video frames so that
+slide changes land exactly on segment boundaries.
+"""
+import json
+import subprocess
+import sys
+import wave
+from pathlib import Path
+
+import numpy as np
+
+SR = 44100
+FPS = 30
+SAMPLES_PER_FRAME = SR // FPS  # 1470, exact
+GAPS = {"lead": 0.8, "between_words": 5.0, "before_sentence": 1.5, "tail": 2.0}
+
+TTS_DIR, SLIDES, WORK, OUT = (Path(p) for p in sys.argv[1:5])
+SRC = Path(__file__).parent
+
+
+def run(cmd):
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+
+
+def load_trimmed(src: Path, dst: Path) -> np.ndarray:
+    """Resample to 44.1 kHz mono s16 and strip leading/trailing silence."""
+    if not dst.exists():
+        trim = "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.02"
+        run(["ffmpeg", "-y", "-i", str(src), "-af",
+             f"{trim},areverse,{trim},areverse,aresample={SR}",
+             "-ac", "1", "-c:a", "pcm_s16le", str(dst)])
+    with wave.open(str(dst)) as w:
+        assert w.getframerate() == SR and w.getnchannels() == 1
+        return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16)
+
+
+def silence(sec: float) -> np.ndarray:
+    return np.zeros(int(round(sec * SR)), dtype=np.int16)
+
+
+def write_wav(path: Path, data: np.ndarray) -> None:
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes(data.tobytes())
+
+
+def main() -> None:
+    WORK.mkdir(parents=True, exist_ok=True)
+    (WORK / "clips").mkdir(exist_ok=True)
+    (WORK / "segs").mkdir(exist_ok=True)
+    OUT.mkdir(parents=True, exist_ok=True)
+    manifest = json.loads((TTS_DIR / "manifest.json").read_text(encoding="utf-8"))
+    rows = [l.rstrip("\n").split("|") for l in open(SRC / "words.txt", encoding="utf-8")][1:]
+
+    segments = []
+    for part, num, _emoji, et, _fa, sent_et, _sfa in rows:
+        num = int(num)
+        word = load_trimmed(Path(manifest[et]), WORK / "clips" / (Path(manifest[et]).stem + ".wav"))
+        sent = load_trimmed(Path(manifest[sent_et]), WORK / "clips" / (Path(manifest[sent_et]).stem + ".wav"))
+        pieces = [silence(GAPS["lead"]), word, silence(GAPS["between_words"]), word,
+                  silence(GAPS["before_sentence"]), sent, silence(GAPS["tail"])]
+        audio = np.concatenate(pieces)
+        pad = (-len(audio)) % SAMPLES_PER_FRAME
+        audio = np.concatenate([audio, np.zeros(pad, dtype=np.int16)])
+        frames = len(audio) // SAMPLES_PER_FRAME
+
+        seg_mp4 = WORK / "segs" / f"seg_{num:03d}.mp4"
+        if not seg_mp4.exists():
+            run(["ffmpeg", "-y", "-loop", "1", "-framerate", str(FPS),
+                 "-i", str(SLIDES / f"slide_{num:03d}.png"), "-frames:v", str(frames),
+                 "-c:v", "libx264", "-preset", "medium", "-tune", "stillimage", "-crf", "18",
+                 "-profile:v", "high", "-level", "4.0", "-pix_fmt", "yuv420p",
+                 "-g", "60", "-r", str(FPS), str(seg_mp4)])
+        segments.append({
+            "part": int(part), "num": num, "et": et, "sentence": sent_et,
+            "samples": len(audio), "frames": frames,
+            "word_sec": len(word) / SR, "sentence_sec": len(sent) / SR,
+            "audio": audio,
+        })
+        print(f"segment {num}: {len(audio) / SR:.2f}s", flush=True)
+
+    outputs = {f"lesson01_part{p}": [s for s in segments if s["part"] == p] for p in (1, 2, 3, 4)}
+    outputs["lesson01_all"] = segments
+    timeline = {}
+    for name, segs in outputs.items():
+        wav = WORK / f"{name}.wav"
+        write_wav(wav, np.concatenate([s["audio"] for s in segs]))
+        lst = WORK / f"{name}_list.txt"
+        lst.write_text("".join(f"file '{(WORK / 'segs' / f'seg_{s['num']:03d}.mp4').resolve()}'\n" for s in segs))
+        run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(wav),
+             "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+             "-c:a", "aac", "-b:a", "160k", "-ar", str(SR), "-ac", "1",
+             "-movflags", "+faststart", str(OUT / f"{name}.mp4")])
+        t = 0.0
+        timeline[name] = []
+        for s in segs:
+            timeline[name].append({"num": s["num"], "start": round(t, 4), "word_sec": round(s["word_sec"], 3),
+                                   "sentence_sec": round(s["sentence_sec"], 3),
+                                   "length": round(s["samples"] / SR, 4)})
+            t += s["samples"] / SR
+        print(f"{name}: {t:.2f}s", flush=True)
+    (WORK / "timeline.json").write_text(json.dumps(timeline, indent=1), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
