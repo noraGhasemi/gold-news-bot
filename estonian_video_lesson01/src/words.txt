@@ -1,0 +1,122 @@
+part|num|emoji|et|fa|sent_et|sent_fa
+1|1|👋|tere|سلام|Tere, Anna!|سلام، آنا!
+1|2|🙏|aitäh|ممنون|Aitäh, see on väga hea.|ممنون، این خیلی خوب است.
+1|3|🤲|palun|لطفاً؛ بفرمایید|Üks kohv, palun.|یک قهوه، لطفاً.
+1|4|👍|jah|بله|Jah, see on minu kass.|بله، این گربهٔ من است.
+1|5|👎|ei|نه|Ei, see on vesi.|نه، این آب است.
+1|6|👉|see|این، آن|See on minu raamat.|این کتاب من است.
+1|7|🟰|on|است|Ema on kodus.|مادر در خانه است.
+1|8|👨|isa|پدر|Isa on tööl.|پدر سر کار است.
+1|9|👩|ema|مادر|Minu ema on ilus.|مادرم زیباست.
+1|10|🧒|laps|بچه|Laps on väike.|بچه کوچک است.
+1|11|🏠|kodu|خانه (منزل)|Minu kodu on siin.|خانهٔ من این‌جاست.
+1|12|🚪|uks|در|Uks on kinni.|در بسته است.
+1|13|🪟|aken|پنجره|Aken on lahti.|پنجره باز است.
+1|14|🪑|laud|میز|Laud on suur.|میز بزرگ است.
+1|15|🪑|tool|صندلی|Tool on seal.|صندلی آن‌جاست.
+1|16|📖|raamat|کتاب|Raamat on uus.|کتاب نو است.
+1|17|🍞|leib|نان سیاه|Leib on värske.|نان تازه است.
+1|18|🥛|piim|شیر|Piim on külm.|شیر سرد است.
+1|19|💧|vesi|آب|Vesi on puhas.|آب تمیز است.
+1|20|🐟|kala|ماهی|Kala on värske.|ماهی تازه است.
+1|21|🐈|kass|گربه|Kass on väike.|گربه کوچک است.
+1|22|🐕|koer|سگ|Koer on suur.|سگ بزرگ است.
+1|23|🍎|õun|سیب|Õun on punane.|سیب قرمز است.
+1|24|🧑‍🤝‍🧑|sõber|دوست|Minu sõber on siin.|دوستم این‌جاست.
+1|25|✋|käsi|دست|Käsi on puhas.|دست تمیز است.
+1|26|📅|täna|امروز|Täna on hea päev.|امروز روز خوبی است.
+1|27|🌙|öö|شب|Öö on pikk.|شب طولانی است.
+1|28|💼|töö|کار|Töö on raske.|کار سخت است.
+1|29|1️⃣|üks|یک|Üks tee, palun.|یک چای، لطفاً.
+1|30|👧|tüdruk|دختر|Tüdruk on väga tore.|دختر خیلی خوب است.
+1|31|👦|poiss|پسر|Poiss on pikk.|پسر قدبلند است.
+2|32|📄|Lugege teksti.|متن را بخوانید.|Lugege teksti ja vastake küsimustele.|متن را بخوانید و به سؤال‌ها جواب بدهید.
+2|33|🎧|Kuulake teksti.|متن را گوش کنید.|Kuulake teksti kaks korda.|متن را دو بار گوش کنید.
+2|34|✍️|Kirjutage.|بنویسید.|Kirjutage umbes sada sõna.|حدود صد کلمه بنویسید.
+2|35|💬|Vastake küsimustele.|به سؤال‌ها جواب بدهید.|Vastake küsimustele lühidalt.|به سؤال‌ها کوتاه جواب بدهید.
+2|36|❓|küsimus|سؤال|Küsimus on lihtne.|سؤال ساده است.
+2|37|💡|vastus|جواب|Vastus on õige.|جواب درست است.
+2|38|📝|tekst|متن|Tekst on lühike.|متن کوتاه است.
+2|39|🔤|sõna|کلمه|See sõna on uus.|این کلمه جدید است.
+2|40|✅|õige|درست|Jah, see on õige.|بله، این درست است.
+2|41|❌|vale|غلط|Ei, see on vale.|نه، این غلط است.
+2|42|🐘|suur|بزرگ|Maja on suur.|خانه بزرگ است.
+2|43|🐭|väike|کوچک|Auto on väike.|ماشین کوچک است.
+2|44|😀|hea|خوب|Supp on hea.|سوپ خوب است.
+2|45|😞|halb|بد|Täna on ilm halb.|امروز هوا بد است.
+2|46|✨|uus|نو، جدید|Minu telefon on uus.|گوشی‌ام نو است.
+2|47|🏚️|vana|کهنه، قدیمی، پیر|Kool on vana.|مدرسه قدیمی است.
+2|48|🌸|ilus|قشنگ|Linn on ilus.|شهر قشنگ است.
+2|49|📏|pikk|بلند، طولانی|Tänav on pikk.|خیابان طولانی است.
+2|50|✂️|lühike|کوتاه|Öö on suvel lühike.|شب در تابستان کوتاه است.
+2|51|🔥|kuum|داغ|Kohv on kuum.|قهوه داغ است.
+2|52|🥶|külm|سرد|Talv on külm.|زمستان سرد است.
+2|53|🌤️|soe|گرم|Täna on soe.|امروز هوا گرم است.
+2|54|🥬|värske|تازه|Sai on värske.|نان سفید تازه است.
+2|55|🧼|puhas|تمیز|Laud on puhas.|میز تمیز است.
+2|56|⚫|must|سیاه؛ کثیف|Kass on must.|گربه سیاه است.
+2|57|🔓|lahti|باز|Pood on lahti.|مغازه باز است.
+2|58|🔒|kinni|بسته|Pank on kinni.|بانک بسته است.
+2|59|🔴|punane|قرمز|Auto on punane.|ماشین قرمز است.
+2|60|⚪|valge|سفید|Lumi on valge.|برف سفید است.
+2|61|➕|ja|و|Ema ja isa on kodus.|مادر و پدر در خانه‌اند.
+2|62|↔️|aga|اما|Mets on suur, aga järv on väike.|جنگل بزرگ است، اما دریاچه کوچک است.
+3|63|📍|siin|این‌جا|Buss on siin.|اتوبوس این‌جاست.
+3|64|👉|seal|آن‌جا|Pank on seal.|بانک آن‌جاست.
+3|65|❓|mis|چه، چی|Mis see on?|این چیست؟
+3|66|🙋|minu|مال من|See on minu auto.|این ماشین من است.
+3|67|💯|väga|خیلی|Meri on väga ilus.|دریا خیلی قشنگ است.
+3|68|➕|ka|هم|Tee on ka hea.|چای هم خوب است.
+3|69|🏫|kool|مدرسه|Kool on suur.|مدرسه بزرگ است.
+3|70|🏦|pank|بانک|Pank on lahti.|بانک باز است.
+3|71|💊|apteek|داروخانه|Kas apteek on lahti?|داروخانه باز است؟
+3|72|🏥|haigla|بیمارستان|Haigla on seal.|بیمارستان آن‌جاست.
+3|73|🌳|park|پارک|Park on ilus.|پارک قشنگ است.
+3|74|🌊|meri|دریا|Meri on sinine.|دریا آبی است.
+3|75|🌲|mets|جنگل|Mets on vaikne.|جنگل آرام است.
+3|76|🏞️|järv|دریاچه|Järv on väike.|دریاچه کوچک است.
+3|77|🌦️|ilm|هوا (آب‌وهوا)|Ilm on hea.|هوا خوب است.
+3|78|☀️|päike|خورشید|Päike on kuum.|خورشید داغ است.
+3|79|🌧️|vihm|باران|Vihm on külm.|باران سرد است.
+3|80|❄️|lumi|برف|Lumi on puhas.|برف تمیز است.
+3|81|🥚|muna|تخم‌مرغ|Muna on värske.|تخم‌مرغ تازه است.
+3|82|🥖|sai|نان سفید|Sai ja või, palun.|نان سفید و کره، لطفاً.
+3|83|🧈|või|کره|Või on siin.|کره این‌جاست.
+3|84|🍲|supp|سوپ|Supp on kuum.|سوپ داغ است.
+3|85|🥩|liha|گوشت|Liha on värske.|گوشت تازه است.
+3|86|🥔|kartul|سیب‌زمینی|Kartul on odav.|سیب‌زمینی ارزان است.
+3|87|🍚|riis|برنج|Riis on hea.|برنج خوب است.
+3|88|🍌|banaan|موز|Banaan on kollane.|موز زرد است.
+3|89|🍬|suhkur|شکر|Suhkur on valge.|شکر سفید است.
+3|90|🧂|sool|نمک|Kus on sool?|نمک کجاست؟
+3|91|🏢|maja|خانه، ساختمان|See maja on vana.|این خانه قدیمی است.
+3|92|🚗|auto|ماشین|Minu auto on uus.|ماشینم نو است.
+4|93|🚌|buss|اتوبوس|Buss on suur.|اتوبوس بزرگ است.
+4|94|🏪|pood|مغازه|Pood on kinni.|مغازه بسته است.
+4|95|🏙️|linn|شهر|Tallinn on ilus linn.|تالین شهر قشنگی است.
+4|96|🛣️|tänav|خیابان|See tänav on vaikne.|این خیابان آرام است.
+4|97|🗓️|päev|روز|Täna on ilus päev.|امروز روز قشنگی است.
+4|98|🌅|hommik|صبح|Hommik on külm.|صبح سرد است.
+4|99|🌆|õhtu|عصر|Õhtu on soe.|عصر گرم است.
+4|100|💶|raha|پول|Raha on seal.|پول آن‌جاست.
+4|101|☕|kohv|قهوه|Kohv on hea.|قهوه خوب است.
+4|102|🍵|tee|چای؛ راه|Kas see on kohv? Ei, see on tee.|این قهوه است؟ نه، این چای است.
+4|103|👨|mees|مرد|Mees on pikk.|مرد قدبلند است.
+4|104|👩|naine|زن|Naine on kodus.|زن در خانه است.
+4|105|🧳|reis|سفر|Reis on pikk.|سفر طولانی است.
+4|106|✈️|reisima|سفر کردن|Ma tahan reisida.|می‌خواهم سفر کنم.
+4|107|🏖️|puhkus|تعطیلات، مرخصی|Puhkus on tore.|تعطیلات عالی است.
+4|108|🏝️|rand|ساحل|Rand on puhas.|ساحل تمیز است.
+4|109|🌊|mere ääres|کنار دریا|Hotell on mere ääres.|هتل کنار دریاست.
+4|110|🏨|hotell|هتل|Hotell on kallis.|هتل گران است.
+4|111|✈️|lennuk|هواپیما|Lennuk on kiire.|هواپیما سریع است.
+4|112|🎫|lennupilet|بلیت هواپیما|Lennupilet on odav.|بلیت هواپیما ارزان است.
+4|113|🚆|rong|قطار|Rong on mugav.|قطار راحت است.
+4|114|🚢|laev|کشتی|Laev on suur.|کشتی بزرگ است.
+4|115|🧑‍🏫|giid|راهنمای تور|Giid on väga lahke.|راهنمای تور خیلی مهربان است.
+4|116|🏬|reisibüroo|آژانس مسافرتی|Reisibüroo on seal.|آژانس مسافرتی آن‌جاست.
+4|117|🗺️|ekskursioon|گردش، تور|Ekskursioon on huvitav.|تور جالب است.
+4|118|🧳|kohver|چمدان|Kohver on raske.|چمدان سنگین است.
+4|119|🛂|pass|پاسپورت|Kus on minu pass?|پاسپورتم کجاست؟
+4|120|🗺️|kaart|نقشه؛ کارت|Kaart on siin.|نقشه این‌جاست.
+4|121|🆓|tasuta|مجانی|Pilet on tasuta.|بلیت مجانی است.
