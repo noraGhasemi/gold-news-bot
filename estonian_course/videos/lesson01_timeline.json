@@ -19,22 +19,25 @@
 "i": 2,
 "kind": "word",
 "start": 5.0,
-"len": 11.6333,
+"len": 11.9667,
 "regions": [
 {
+"kind": "word",
 "text": "tere",
 "start": 0.8,
-"len": 0.8675
+"len": 0.914
 },
 {
+"kind": "word",
 "text": "tere",
-"start": 5.6675,
-"len": 0.8675
+"start": 5.714,
+"len": 0.914
 },
 {
+"kind": "sent",
 "text": "Tere, Anna!",
-"start": 8.035,
-"len": 1.5758
+"start": 8.1279,
+"len": 1.8196
 }
 ],
 "label": "tere"
@@ -42,23 +45,26 @@
 {
 "i": 3,
 "kind": "word",
-"start": 16.6333,
-"len": 12.0333,
+"start": 16.9667,
+"len": 12.3,
 "regions": [
 {
+"kind": "word",
 "text": "aitäh",
 "start": 0.8,
-"len": 1.0649
+"len": 1.0881
 },
 {
+"kind": "word",
 "text": "aitäh",
-"start": 5.8649,
-"len": 1.0649
+"start": 5.8881,
+"len": 1.0881
 },
 {
+"kind": "sent",
 "text": "Aitäh, ema!",
-"start": 8.4298,
-"len": 1.5874
+"start": 8.4762,
+"len": 1.7964
 }
 ],
 "label": "aitäh"
@@ -66,23 +72,26 @@
 {
 "i": 4,
 "kind": "word",
-"start": 28.6667,
-"len": 11.6,
+"start": 29.2667,
+"len": 11.9333,
 "regions": [
 {
+"kind": "word",
 "text": "palun",
 "start": 0.8,
-"len": 0.8791
+"len": 0.9604
 },
 {
+"kind": "word",
 "text": "palun",
-"start": 5.6791,
-"len": 0.8791
+"start": 5.7604,
+"len": 0.9604
 },
 {
+"kind": "sent",
 "text": "Kohvi, palun.",
-"start": 8.0583,
-"len": 1.5177
+"start": 8.2208,
+"len": 1.7034
 }
 ],
 "label": "palun"
@@ -90,23 +99,26 @@
 {
 "i": 5,
 "kind": "word",
-"start": 40.2667,
-"len": 11.2667,
+"start": 41.2,
+"len": 11.8667,
 "regions": [
 {
+"kind": "word",
 "text": "jah",
 "start": 0.8,
-"len": 0.4841
+"len": 0.6533
 },
 {
+"kind": "word",
 "text": "jah",
-"start": 5.2841,
-"len": 0.4841
+"start": 5.4533,
+"len": 0.6533
 },
 {
+"kind": "sent",
 "text": "Jah, see on minu raamat.",
-"start": 7.2683,
-"len": 1.9687
+"start": 7.6066,
+"len": 2.2589
 }
 ],
 "label": "jah"
@@ -114,23 +126,26 @@
 {
 "i": 6,
 "kind": "word",
-"start": 51.5333,
-"len": 11.0667,
+"start": 53.0667,
+"len": 11.7667,
 "regions": [
 {
+"kind": "word",
 "text": "ei",
 "start": 0.8,
-"len": 0.496
+"len": 0.7282
 },
 {
+"kind": "word",
 "text": "ei",
-"start": 5.296,
-"len": 0.496
+"start": 5.5282,
+"len": 0.7282
 },
 {
+"kind": "sent",
 "text": "Ei, see on vesi.",
-"start": 7.292,
-"len": 1.7498
+"start": 7.7563,
+"len": 2.0053
 }
 ],
 "label": "ei"
@@ -138,23 +153,26 @@
 {
 "i": 7,
 "kind": "word",
-"start": 62.6,
-"len": 11.2,
+"start": 64.8333,
+"len": 11.3667,
 "regions": [
 {
+"kind": "word",
 "text": "see",
 "start": 0.8,
-"len": 0.9372
+"len": 0.9445
 },
 {
+"kind": "word",
 "text": "see",
-"start": 5.7372,
-"len": 0.9372
+"start": 5.7445,
+"len": 0.9445
 },
 {
+"kind": "sent",
 "text": "See on õun.",
-"start": 8.1744,
-"len": 1.0185
+"start": 8.1891,
+"len": 1.1693
 }
 ],
 "label": "see"
@@ -162,23 +180,26 @@
 {
 "i": 8,
 "kind": "word",
-"start": 73.8,
-"len": 10.8,
+"start": 76.2,
+"len": 10.9667,
 "regions": [
 {
+"kind": "word",
 "text": "on",
 "start": 0.8,
-"len": 0.6469
+"len": 0.655
 },
 {
+"kind": "word",
 "text": "on",
-"start": 5.4469,
-"len": 0.6469
+"start": 5.455,
+"len": 0.655
 },
 {
+"kind": "sent",
 "text": "Ema on siin.",
-"start": 7.5938,
-"len": 1.1926
+"start": 7.61,
+"len": 1.3319
 }
 ],
 "label": "on"
@@ -186,23 +207,26 @@
 {
 "i": 9,
 "kind": "word",
-"start": 84.6,
-"len": 11.1333,
+"start": 87.1667,
+"len": 11.4,
 "regions": [
 {
+"kind": "word",
 "text": "ema",
 "start": 0.8,
-"len": 0.6005
+"len": 0.6354
 },
 {
+"kind": "word",
 "text": "ema",
-"start": 5.4005,
-"len": 0.6005
+"start": 5.4354,
+"len": 0.6354
 },
 {
+"kind": "sent",
 "text": "Minu ema on kodus.",
-"start": 7.5011,
-"len": 1.599
+"start": 7.5707,
+"len": 1.8079
 }
 ],
 "label": "ema"
@@ -210,23 +234,26 @@
 {
 "i": 10,
 "kind": "word",
-"start": 95.7333,
-"len": 10.6667,
+"start": 98.5667,
+"len": 11.1333,
 "regions": [
 {
+"kind": "word",
 "text": "isa",
 "start": 0.8,
-"len": 0.5498
+"len": 0.705
 },
 {
+"kind": "word",
 "text": "isa",
-"start": 5.3498,
-"len": 0.5498
+"start": 5.505,
+"len": 0.705
 },
 {
+"kind": "sent",
 "text": "Isa on tööl.",
-"start": 7.3996,
-"len": 1.2468
+"start": 7.7101,
+"len": 1.3998
 }
 ],
 "label": "isa"
@@ -234,23 +261,26 @@
 {
 "i": 11,
 "kind": "word",
-"start": 106.4,
-"len": 11.3667,
+"start": 109.7,
+"len": 11.8333,
 "regions": [
 {
+"kind": "word",
 "text": "vesi",
 "start": 0.8,
-"len": 0.7978
+"len": 0.9488
 },
 {
+"kind": "word",
 "text": "vesi",
-"start": 5.5978,
-"len": 0.7978
+"start": 5.7488,
+"len": 0.9488
 },
 {
+"kind": "sent",
 "text": "Vesi on külm.",
-"start": 7.8956,
-"len": 1.448
+"start": 8.1976,
+"len": 1.6222
 }
 ],
 "label": "vesi"
@@ -258,23 +288,26 @@
 {
 "i": 12,
 "kind": "word",
-"start": 117.7667,
-"len": 11.3333,
+"start": 121.5333,
+"len": 11.6333,
 "regions": [
 {
+"kind": "word",
 "text": "tee",
 "start": 0.8,
-"len": 0.8327
+"len": 0.8907
 },
 {
+"kind": "word",
 "text": "tee",
-"start": 5.6327,
-"len": 0.8327
+"start": 5.6907,
+"len": 0.8907
 },
 {
+"kind": "sent",
 "text": "Tee on kuum.",
-"start": 7.9653,
-"len": 1.3551
+"start": 8.0815,
+"len": 1.5409
 }
 ],
 "label": "tee"
@@ -282,23 +315,26 @@
 {
 "i": 13,
 "kind": "word",
-"start": 129.1,
-"len": 11.0333,
+"start": 133.1667,
+"len": 11.9,
 "regions": [
 {
+"kind": "word",
 "text": "kas",
 "start": 0.8,
-"len": 0.6108
+"len": 0.9372
 },
 {
+"kind": "word",
 "text": "kas",
-"start": 5.4108,
-"len": 0.6108
+"start": 5.7372,
+"len": 0.9372
 },
 {
+"kind": "sent",
 "text": "Kas see on kass?",
-"start": 7.5217,
-"len": 1.4945
+"start": 8.1744,
+"len": 1.7034
 }
 ],
 "label": "kas"
@@ -306,23 +342,26 @@
 {
 "i": 14,
 "kind": "word",
-"start": 140.1333,
-"len": 11.8667,
+"start": 145.0667,
+"len": 12.1,
 "regions": [
 {
+"kind": "word",
 "text": "kass",
 "start": 0.8,
-"len": 0.9604
+"len": 0.972
 },
 {
+"kind": "word",
 "text": "kass",
-"start": 5.7604,
-"len": 0.9604
+"start": 5.772,
+"len": 0.972
 },
 {
+"kind": "sent",
 "text": "Kass on väike.",
-"start": 8.2208,
-"len": 1.6454
+"start": 8.244,
+"len": 1.8427
 }
 ],
 "label": "kass"
@@ -330,23 +369,26 @@
 {
 "i": 15,
 "kind": "word",
-"start": 152.0,
-"len": 11.0667,
+"start": 157.1667,
+"len": 11.7333,
 "regions": [
 {
+"kind": "word",
 "text": "õun",
 "start": 0.8,
-"len": 0.6561
+"len": 0.8907
 },
 {
+"kind": "word",
 "text": "õun",
-"start": 5.4561,
-"len": 0.6561
+"start": 5.6907,
+"len": 0.8907
 },
 {
+"kind": "sent",
 "text": "Õun on punane.",
-"start": 7.6122,
-"len": 1.4462
+"start": 8.0815,
+"len": 1.6214
 }
 ],
 "label": "õun"
@@ -354,23 +396,26 @@
 {
 "i": 16,
 "kind": "word",
-"start": 163.0667,
-"len": 11.6,
+"start": 168.9,
+"len": 12.0333,
 "regions": [
 {
+"kind": "word",
 "text": "sõber",
 "start": 0.8,
-"len": 0.914
+"len": 1.0185
 },
 {
+"kind": "word",
 "text": "sõber",
-"start": 5.714,
-"len": 0.914
+"start": 5.8185,
+"len": 1.0185
 },
 {
+"kind": "sent",
 "text": "Ta on minu sõber.",
-"start": 8.1279,
-"len": 1.4712
+"start": 8.3369,
+"len": 1.6802
 }
 ],
 "label": "sõber"
@@ -378,23 +423,26 @@
 {
 "i": 17,
 "kind": "word",
-"start": 174.6667,
-"len": 11.6,
+"start": 180.9333,
+"len": 11.7667,
 "regions": [
 {
+"kind": "word",
 "text": "käsi",
 "start": 0.8,
-"len": 0.9256
+"len": 0.914
 },
 {
+"kind": "word",
 "text": "käsi",
-"start": 5.7256,
-"len": 0.9256
+"start": 5.714,
+"len": 0.914
 },
 {
+"kind": "sent",
 "text": "Käsi on puhas.",
-"start": 8.1512,
-"len": 1.4248
+"start": 8.1279,
+"len": 1.6106
 }
 ],
 "label": "käsi"
@@ -402,23 +450,26 @@
 {
 "i": 18,
 "kind": "word",
-"start": 186.2667,
-"len": 11.5333,
+"start": 192.7,
+"len": 11.8333,
 "regions": [
 {
+"kind": "word",
 "text": "täna",
 "start": 0.8,
-"len": 0.7979
+"len": 0.8443
 },
 {
+"kind": "word",
 "text": "täna",
-"start": 5.5979,
-"len": 0.7979
+"start": 5.6443,
+"len": 0.8443
 },
 {
+"kind": "sent",
 "text": "Täna on hea päev.",
-"start": 7.8958,
-"len": 1.6222
+"start": 7.9886,
+"len": 1.8195
 }
 ],
 "label": "täna"
@@ -426,23 +477,26 @@
 {
 "i": 19,
 "kind": "word",
-"start": 197.8,
-"len": 10.6333,
+"start": 204.5333,
+"len": 10.7667,
 "regions": [
 {
+"kind": "word",
 "text": "öö",
 "start": 0.8,
 "len": 0.5308
 },
 {
+"kind": "word",
 "text": "öö",
 "start": 5.3308,
 "len": 0.5308
 },
 {
+"kind": "sent",
 "text": "Öö on pikk.",
-"start": 7.3617,
-"len": 1.239
+"start": 7.3616,
+"len": 1.39
 }
 ],
 "label": "öö"
@@ -450,23 +504,26 @@
 {
 "i": 20,
 "kind": "word",
-"start": 208.4333,
-"len": 11.5,
+"start": 215.3,
+"len": 11.6,
 "regions": [
 {
+"kind": "word",
 "text": "töö",
 "start": 0.8,
-"len": 0.7979
+"len": 0.7283
 },
 {
+"kind": "word",
 "text": "töö",
-"start": 5.5979,
-"len": 0.7979
+"start": 5.5283,
+"len": 0.7283
 },
 {
+"kind": "sent",
 "text": "Töö on raske.",
-"start": 7.8958,
-"len": 1.599
+"start": 7.7565,
+"len": 1.8195
 }
 ],
 "label": "töö"
@@ -474,23 +531,26 @@
 {
 "i": 21,
 "kind": "word",
-"start": 219.9333,
-"len": 11.4333,
+"start": 226.9,
+"len": 12.0333,
 "regions": [
 {
+"kind": "word",
 "text": "üks",
 "start": 0.8,
-"len": 0.5186
+"len": 0.7042
 },
 {
+"kind": "word",
 "text": "üks",
-"start": 5.3186,
-"len": 0.5186
+"start": 5.5042,
+"len": 0.7042
 },
 {
+"kind": "sent",
 "text": "Üks kohv, palun.",
-"start": 7.3372,
-"len": 2.075
+"start": 7.7083,
+"len": 2.3187
 }
 ],
 "label": "üks"
@@ -498,23 +558,26 @@
 {
 "i": 22,
 "kind": "word",
-"start": 231.3667,
-"len": 11.1,
+"start": 238.9333,
+"len": 11.4,
 "regions": [
 {
+"kind": "word",
 "text": "maa",
 "start": 0.8,
-"len": 0.7166
+"len": 0.7588
 },
 {
+"kind": "word",
 "text": "maa",
-"start": 5.5166,
-"len": 0.7166
+"start": 5.5588,
+"len": 0.7588
 },
 {
+"kind": "sent",
 "text": "Eesti on ilus maa.",
-"start": 7.7331,
-"len": 1.3667
+"start": 7.8176,
+"len": 1.5525
 }
 ],
 "label": "maa"
@@ -522,23 +585,26 @@
 {
 "i": 23,
 "kind": "word",
-"start": 242.4667,
-"len": 10.5667,
+"start": 250.3333,
+"len": 11.0333,
 "regions": [
 {
+"kind": "word",
 "text": "jää",
 "start": 0.8,
-"len": 0.4844
+"len": 0.6342
 },
 {
+"kind": "word",
 "text": "jää",
-"start": 5.2844,
-"len": 0.4844
+"start": 5.4342,
+"len": 0.6342
 },
 {
+"kind": "sent",
 "text": "Jää on libe.",
-"start": 7.2688,
-"len": 1.2854
+"start": 7.5685,
+"len": 1.448
 }
 ],
 "label": "jää"
@@ -546,23 +612,26 @@
 {
 "i": 24,
 "kind": "word",
-"start": 253.0333,
-"len": 11.4,
+"start": 261.3667,
+"len": 11.7333,
 "regions": [
 {
+"kind": "word",
 "text": "kool",
 "start": 0.8,
-"len": 0.864
+"len": 0.9372
 },
 {
+"kind": "word",
 "text": "kool",
-"start": 5.664,
-"len": 0.864
+"start": 5.7372,
+"len": 0.9372
 },
 {
+"kind": "sent",
 "text": "Kool on suur.",
-"start": 8.028,
-"len": 1.3551
+"start": 8.1744,
+"len": 1.5293
 }
 ],
 "label": "kool"
@@ -570,23 +639,26 @@
 {
 "i": 25,
 "kind": "word",
-"start": 264.4333,
-"len": 11.4667,
+"start": 273.1,
+"len": 11.6,
 "regions": [
 {
+"kind": "word",
 "text": "Eesti",
 "start": 0.8,
-"len": 0.8559
+"len": 0.8325
 },
 {
+"kind": "word",
 "text": "Eesti",
-"start": 5.6559,
-"len": 0.8559
+"start": 5.6325,
+"len": 0.8325
 },
 {
+"kind": "sent",
 "text": "Ma elan Eestis.",
-"start": 8.0118,
-"len": 1.4364
+"start": 7.965,
+"len": 1.6338
 }
 ],
 "label": "Eesti"
@@ -594,23 +666,26 @@
 {
 "i": 26,
 "kind": "word",
-"start": 275.9,
-"len": 11.6,
+"start": 284.7,
+"len": 12.1333,
 "regions": [
 {
+"kind": "word",
 "text": "koer",
 "start": 0.8,
-"len": 0.914
+"len": 1.0727
 },
 {
+"kind": "word",
 "text": "koer",
-"start": 5.714,
-"len": 0.914
+"start": 5.8727,
+"len": 1.0727
 },
 {
+"kind": "sent",
 "text": "Koer on must.",
-"start": 8.1279,
-"len": 1.4712
+"start": 8.4455,
+"len": 1.6802
 }
 ],
 "label": "koer"
@@ -618,23 +693,26 @@
 {
 "i": 27,
 "kind": "word",
-"start": 287.5,
-"len": 11.2,
+"start": 296.8333,
+"len": 11.4667,
 "regions": [
 {
+"kind": "word",
 "text": "kodu",
 "start": 0.8,
-"len": 0.7746
+"len": 0.8327
 },
 {
+"kind": "word",
 "text": "kodu",
-"start": 5.5746,
-"len": 0.7746
+"start": 5.6327,
+"len": 0.8327
 },
 {
+"kind": "sent",
 "text": "Kodu on soe.",
-"start": 7.8492,
-"len": 1.3203
+"start": 7.9653,
+"len": 1.4829
 }
 ],
 "label": "kodu"
@@ -642,23 +720,26 @@
 {
 "i": 28,
 "kind": "word",
-"start": 298.7,
-"len": 11.0333,
+"start": 308.3,
+"len": 11.2333,
 "regions": [
 {
+"kind": "word",
 "text": "uks",
 "start": 0.8,
-"len": 0.7041
+"len": 0.7282
 },
 {
+"kind": "word",
 "text": "uks",
-"start": 5.5041,
-"len": 0.7041
+"start": 5.5282,
+"len": 0.7282
 },
 {
+"kind": "sent",
 "text": "Uks on lahti.",
-"start": 7.7083,
-"len": 1.2918
+"start": 7.7563,
+"len": 1.4728
 }
 ],
 "label": "uks"
@@ -666,23 +747,26 @@
 {
 "i": 29,
 "kind": "word",
-"start": 309.7333,
-"len": 11.8,
+"start": 319.5333,
+"len": 12.1333,
 "regions": [
 {
+"kind": "word",
 "text": "aken",
 "start": 0.8,
-"len": 0.9836
+"len": 1.0533
 },
 {
+"kind": "word",
 "text": "aken",
-"start": 5.7836,
-"len": 0.9836
+"start": 5.8533,
+"len": 1.0533
 },
 {
+"kind": "sent",
 "text": "Aken on kinni.",
-"start": 8.2673,
-"len": 1.5061
+"start": 8.4066,
+"len": 1.7034
 }
 ],
 "label": "aken"
@@ -690,23 +774,26 @@
 {
 "i": 30,
 "kind": "word",
-"start": 321.5333,
-"len": 11.8667,
+"start": 331.6667,
+"len": 12.6,
 "regions": [
 {
+"kind": "word",
 "text": "raamat",
 "start": 0.8,
-"len": 0.9256
+"len": 1.1915
 },
 {
+"kind": "word",
 "text": "raamat",
-"start": 5.7256,
-"len": 0.9256
+"start": 5.9915,
+"len": 1.1915
 },
 {
+"kind": "sent",
 "text": "Raamat on huvitav.",
-"start": 8.1512,
-"len": 1.6918
+"start": 8.683,
+"len": 1.9124
 }
 ],
 "label": "raamat"
@@ -714,23 +801,26 @@
 {
 "i": 31,
 "kind": "word",
-"start": 333.4,
-"len": 12.0,
+"start": 344.2667,
+"len": 11.8333,
 "regions": [
 {
+"kind": "word",
 "text": "piim",
 "start": 0.8,
-"len": 1.0533
+"len": 0.8791
 },
 {
+"kind": "word",
 "text": "piim",
-"start": 5.8533,
-"len": 1.0533
+"start": 5.6791,
+"len": 0.8791
 },
 {
+"kind": "sent",
 "text": "Piim on värske.",
-"start": 8.4066,
-"len": 1.5641
+"start": 8.0583,
+"len": 1.7731
 }
 ],
 "label": "piim"
@@ -738,23 +828,26 @@
 {
 "i": 32,
 "kind": "word",
-"start": 345.4,
-"len": 11.5333,
+"start": 356.1,
+"len": 11.9667,
 "regions": [
 {
+"kind": "word",
 "text": "leib",
 "start": 0.8,
-"len": 0.8327
+"len": 0.9372
 },
 {
+"kind": "word",
 "text": "leib",
-"start": 5.6327,
-"len": 0.8327
+"start": 5.7372,
+"len": 0.9372
 },
 {
+"kind": "sent",
 "text": "Leib on maitsev.",
-"start": 7.9653,
-"len": 1.5641
+"start": 8.1744,
+"len": 1.7731
 }
 ],
 "label": "leib"
@@ -762,23 +855,26 @@
 {
 "i": 33,
 "kind": "word",
-"start": 356.9333,
-"len": 11.1333,
+"start": 368.0667,
+"len": 11.6,
 "regions": [
 {
+"kind": "word",
 "text": "kala",
 "start": 0.8,
-"len": 0.7195
+"len": 0.8791
 },
 {
+"kind": "word",
 "text": "kala",
-"start": 5.5195,
-"len": 0.7195
+"start": 5.6791,
+"len": 0.8791
 },
 {
+"kind": "sent",
 "text": "Kala on laual.",
-"start": 7.7389,
-"len": 1.3783
+"start": 8.0583,
+"len": 1.5409
 }
 ],
 "label": "kala"
@@ -786,23 +882,26 @@
 {
 "i": 34,
 "kind": "word",
-"start": 368.0667,
-"len": 12.1667,
+"start": 379.6667,
+"len": 12.4,
 "regions": [
 {
+"kind": "word",
 "text": "päike",
 "start": 0.8,
-"len": 1.0881
+"len": 1.0997
 },
 {
+"kind": "word",
 "text": "päike",
-"start": 5.8881,
-"len": 1.0881
+"start": 5.8997,
+"len": 1.0997
 },
 {
+"kind": "sent",
 "text": "Päike paistab.",
-"start": 8.4762,
-"len": 1.6802
+"start": 8.4995,
+"len": 1.8892
 }
 ],
 "label": "päike"
@@ -810,23 +909,26 @@
 {
 "i": 35,
 "kind": "word",
-"start": 380.2333,
-"len": 11.8667,
+"start": 392.0667,
+"len": 12.2333,
 "regions": [
 {
+"kind": "word",
 "text": "poiss",
 "start": 0.8,
-"len": 1.0301
+"len": 1.1229
 },
 {
+"kind": "word",
 "text": "poiss",
-"start": 5.8301,
-"len": 1.0301
+"start": 5.9229,
+"len": 1.1229
 },
 {
+"kind": "sent",
 "text": "Poiss mängib.",
-"start": 8.3601,
-"len": 1.4945
+"start": 8.5459,
+"len": 1.6686
 }
 ],
 "label": "poiss"
@@ -834,321 +936,1028 @@
 {
 "i": 36,
 "kind": "word",
-"start": 392.1,
-"len": 11.8,
+"start": 404.3,
+"len": 12.3667,
 "regions": [
 {
+"kind": "word",
 "text": "tüdruk",
 "start": 0.8,
-"len": 0.9256
+"len": 1.1113
 },
 {
+"kind": "word",
 "text": "tüdruk",
-"start": 5.7256,
-"len": 0.9256
+"start": 5.9113,
+"len": 1.1113
 },
 {
+"kind": "sent",
 "text": "Tüdruk naerab.",
-"start": 8.1512,
-"len": 1.6222
+"start": 8.5227,
+"len": 1.8195
 }
 ],
 "label": "tüdruk"
 },
 {
 "i": 37,
+"kind": "word",
+"start": 416.6667,
+"len": 11.9667,
+"regions": [
+{
+"kind": "word",
+"text": "auto",
+"start": 0.8,
+"len": 1.0068
+},
+{
+"kind": "word",
+"text": "auto",
+"start": 5.8068,
+"len": 1.0068
+},
+{
+"kind": "sent",
+"text": "Auto on uus.",
+"start": 8.3137,
+"len": 1.6222
+}
+],
+"label": "auto"
+},
+{
+"i": 38,
+"kind": "word",
+"start": 428.6333,
+"len": 11.6,
+"regions": [
+{
+"kind": "word",
+"text": "maja",
+"start": 0.8,
+"len": 0.8907
+},
+{
+"kind": "word",
+"text": "maja",
+"start": 5.6907,
+"len": 0.8907
+},
+{
+"kind": "sent",
+"text": "Maja on vana.",
+"start": 8.0815,
+"len": 1.5177
+}
+],
+"label": "maja"
+},
+{
+"i": 39,
+"kind": "word",
+"start": 440.2333,
+"len": 11.6667,
+"regions": [
+{
+"kind": "word",
+"text": "lill",
+"start": 0.8,
+"len": 0.8443
+},
+{
+"kind": "word",
+"text": "lill",
+"start": 5.6443,
+"len": 0.8443
+},
+{
+"kind": "sent",
+"text": "Lill on ilus.",
+"start": 7.9885,
+"len": 1.6454
+}
+],
+"label": "lill"
+},
+{
+"i": 40,
+"kind": "word",
+"start": 451.9,
+"len": 11.9,
+"regions": [
+{
+"kind": "word",
+"text": "pood",
+"start": 0.8,
+"len": 0.8508
+},
+{
+"kind": "word",
+"text": "pood",
+"start": 5.6508,
+"len": 0.8508
+},
+{
+"kind": "sent",
+"text": "Pood on täna kinni.",
+"start": 8.0017,
+"len": 1.8892
+}
+],
+"label": "pood"
+},
+{
+"i": 41,
+"kind": "word",
+"start": 463.8,
+"len": 11.6,
+"regions": [
+{
+"kind": "word",
+"text": "kuu",
+"start": 0.8,
+"len": 0.7283
+},
+{
+"kind": "word",
+"text": "kuu",
+"start": 5.5283,
+"len": 0.7283
+},
+{
+"kind": "sent",
+"text": "Kuu on taevas.",
+"start": 7.7565,
+"len": 1.8311
+}
+],
+"label": "kuu"
+},
+{
+"i": 42,
 "kind": "title",
-"start": 403.9,
+"start": 475.4,
 "len": 2.5,
 "regions": [],
 "label": "متن"
 },
 {
-"i": 38,
+"i": 43,
 "kind": "text",
-"start": 406.4,
-"len": 6.3333,
+"start": 477.9,
+"len": 6.6333,
 "regions": [
 {
+"kind": "sent",
 "text": "Tere! Minu nimi on Anna.",
 "start": 0.8,
-"len": 3.0038
+"len": 3.3172
 }
 ],
 "label": "Tere! Minu nimi on Anna."
 },
 {
-"i": 39,
+"i": 44,
 "kind": "text",
-"start": 412.7333,
-"len": 4.7667,
+"start": 484.5333,
+"len": 6.3333,
 "regions": [
 {
-"text": "Ma elan Eestis.",
+"kind": "sent",
+"text": "Ma elan Eestis, Tallinnas.",
 "start": 0.8,
-"len": 1.4364
+"len": 3.0038
 }
 ],
-"label": "Ma elan Eestis."
+"label": "Ma elan Eestis, Tallinnas."
 },
 {
-"i": 40,
+"i": 45,
 "kind": "text",
-"start": 417.5,
-"len": 5.8333,
+"start": 490.8667,
+"len": 6.2,
 "regions": [
 {
+"kind": "sent",
 "text": "Eesti on väike, aga ilus maa.",
 "start": 0.8,
-"len": 2.5278
+"len": 2.876
 }
 ],
 "label": "Eesti on väike, aga ilus maa."
 },
 {
-"i": 41,
+"i": 46,
 "kind": "text",
-"start": 423.3333,
-"len": 6.0667,
+"start": 497.0667,
+"len": 5.8667,
 "regions": [
 {
-"text": "Täna on hea päev ja päike paistab.",
+"kind": "sent",
+"text": "Minu kodu on suures majas.",
 "start": 0.8,
-"len": 2.7367
+"len": 2.5626
 }
 ],
-"label": "Täna on hea päev ja päike paistab."
+"label": "Minu kodu on suures majas."
 },
 {
-"i": 42,
+"i": 47,
 "kind": "text",
-"start": 429.4,
-"len": 5.4667,
+"start": 502.9333,
+"len": 5.8,
 "regions": [
 {
+"kind": "sent",
+"text": "Maja on vana, aga soe.",
+"start": 0.8,
+"len": 2.4929
+}
+],
+"label": "Maja on vana, aga soe."
+},
+{
+"i": 48,
+"kind": "text",
+"start": 508.7333,
+"len": 5.1667,
+"regions": [
+{
+"kind": "sent",
+"text": "Täna on pühapäev.",
+"start": 0.8,
+"len": 1.8543
+}
+],
+"label": "Täna on pühapäev."
+},
+{
+"i": 49,
+"kind": "text",
+"start": 513.9,
+"len": 6.6,
+"regions": [
+{
+"kind": "sent",
+"text": "Päike paistab ja taevas on sinine.",
+"start": 0.8,
+"len": 3.2707
+}
+],
+"label": "Päike paistab ja taevas on sinine."
+},
+{
+"i": 50,
+"kind": "text",
+"start": 520.5,
+"len": 5.7667,
+"regions": [
+{
+"kind": "sent",
 "text": "Minu ema ja isa on kodus.",
 "start": 0.8,
-"len": 2.1562
+"len": 2.4349
 }
 ],
 "label": "Minu ema ja isa on kodus."
 },
 {
-"i": 43,
+"i": 51,
 "kind": "text",
-"start": 434.8667,
-"len": 6.3,
+"start": 526.2667,
+"len": 6.5,
 "regions": [
 {
-"text": "Isa töö on raske, aga täna on ta kodus.",
+"kind": "sent",
+"text": "Isa töö on raske, aga täna ta puhkab.",
 "start": 0.8,
-"len": 2.9892
+"len": 3.1981
 }
 ],
-"label": "Isa töö on raske, aga täna on ta kodus."
+"label": "Isa töö on raske, aga täna ta puhkab."
 },
 {
-"i": 44,
+"i": 52,
 "kind": "text",
-"start": 441.1667,
-"len": 6.0,
+"start": 532.7667,
+"len": 4.8667,
 "regions": [
 {
-"text": "Isa joob teed ja ema loeb raamatut.",
+"kind": "sent",
+"text": "Ema joob teed.",
 "start": 0.8,
-"len": 2.6873
+"len": 1.5525
 }
 ],
-"label": "Isa joob teed ja ema loeb raamatut."
+"label": "Ema joob teed."
 },
 {
-"i": 45,
+"i": 53,
 "kind": "text",
-"start": 447.1667,
-"len": 7.7667,
+"start": 537.6333,
+"len": 4.6667,
 "regions": [
 {
-"text": "Laual on leib, piim, vesi, kala ja üks õun.",
+"kind": "sent",
+"text": "Isa joob vett.",
 "start": 0.8,
-"len": 4.455
+"len": 1.3609
 }
 ],
-"label": "Laual on leib, piim, vesi, kala ja üks õun."
+"label": "Isa joob vett."
 },
 {
-"i": 46,
+"i": 54,
 "kind": "text",
-"start": 454.9333,
-"len": 6.7333,
+"start": 542.3,
+"len": 6.4333,
 "regions": [
 {
-"text": "Kas see on kohv? — Ei, see on tee.",
+"kind": "sent",
+"text": "Laual on leib, piim ja kala.",
 "start": 0.8,
-"len": 3.4217
+"len": 3.1199
 }
 ],
-"label": "Kas see on kohv? — Ei, see on tee."
+"label": "Laual on leib, piim ja kala."
 },
 {
-"i": 47,
+"i": 55,
 "kind": "text",
-"start": 461.6667,
-"len": 6.0667,
+"start": 548.7333,
+"len": 6.2,
 "regions": [
 {
-"text": "Kass on aknal ja koer on ukse juures.",
+"kind": "sent",
+"text": "Leib on värske ja piim on külm.",
 "start": 0.8,
-"len": 2.7367
+"len": 2.8876
 }
 ],
-"label": "Kass on aknal ja koer on ukse juures."
+"label": "Leib on värske ja piim on külm."
 },
 {
-"i": 48,
+"i": 56,
 "kind": "text",
-"start": 467.7333,
-"len": 5.5,
+"start": 554.9333,
+"len": 5.2667,
 "regions": [
 {
-"text": "Poiss ja tüdruk on koolis.",
+"kind": "sent",
+"text": "Kala on väga maitsev.",
 "start": 0.8,
-"len": 2.1678
+"len": 1.942
 }
 ],
-"label": "Poiss ja tüdruk on koolis."
+"label": "Kala on väga maitsev."
 },
 {
-"i": 49,
+"i": 57,
 "kind": "text",
-"start": 473.2333,
-"len": 5.6,
+"start": 560.2,
+"len": 5.3333,
 "regions": [
 {
-"text": "Minu sõber tuleb täna külla.",
+"kind": "sent",
+"text": "Ma söön ühe õuna.",
 "start": 0.8,
-"len": 2.2955
+"len": 2.0053
 }
 ],
-"label": "Minu sõber tuleb täna külla."
+"label": "Ma söön ühe õuna."
 },
 {
-"i": 50,
+"i": 58,
 "kind": "text",
-"start": 478.8333,
+"start": 565.5333,
+"len": 5.5667,
+"regions": [
+{
+"kind": "sent",
+"text": "Õun on punane ja magus.",
+"start": 0.8,
+"len": 2.2385
+}
+],
+"label": "Õun on punane ja magus."
+},
+{
+"i": 59,
+"kind": "text",
+"start": 571.1,
 "len": 5.6667,
 "regions": [
 {
-"text": "Kas ta tahab teed või kohvi?",
+"kind": "sent",
+"text": "Meie kass magab akna all.",
 "start": 0.8,
-"len": 2.3536
+"len": 2.3652
 }
 ],
-"label": "Kas ta tahab teed või kohvi?"
+"label": "Meie kass magab akna all."
 },
 {
-"i": 51,
+"i": 60,
 "kind": "text",
-"start": 484.5,
+"start": 576.7667,
+"len": 6.2667,
+"regions": [
+{
+"kind": "sent",
+"text": "Aken on lahti ja õhk on värske.",
+"start": 0.8,
+"len": 2.9573
+}
+],
+"label": "Aken on lahti ja õhk on värske."
+},
+{
+"i": 61,
+"kind": "text",
+"start": 583.0333,
 "len": 5.6333,
 "regions": [
 {
-"text": "Tassi teed, palun!",
+"kind": "sent",
+"text": "Koer istub ukse juures.",
 "start": 0.8,
 "len": 2.3071
+}
+],
+"label": "Koer istub ukse juures."
+},
+{
+"i": 62,
+"kind": "text",
+"start": 588.6667,
+"len": 4.8667,
+"regions": [
+{
+"kind": "sent",
+"text": "Uks on kinni.",
+"start": 0.8,
+"len": 1.5586
+}
+],
+"label": "Uks on kinni."
+},
+{
+"i": 63,
+"kind": "text",
+"start": 593.5333,
+"len": 5.8,
+"regions": [
+{
+"kind": "sent",
+"text": "Kas koer tahab õue minna?",
+"start": 0.8,
+"len": 2.4929
+}
+],
+"label": "Kas koer tahab õue minna?"
+},
+{
+"i": 64,
+"kind": "text",
+"start": 599.3333,
+"len": 4.9,
+"regions": [
+{
+"kind": "sent",
+"text": "Jah, tahab!",
+"start": 0.8,
+"len": 1.5948
+}
+],
+"label": "Jah, tahab!"
+},
+{
+"i": 65,
+"kind": "text",
+"start": 604.2333,
+"len": 5.8333,
+"regions": [
+{
+"kind": "sent",
+"text": "Naabri poiss mängib õues.",
+"start": 0.8,
+"len": 2.5045
+}
+],
+"label": "Naabri poiss mängib õues."
+},
+{
+"i": 66,
+"kind": "text",
+"start": 610.0667,
+"len": 5.9667,
+"regions": [
+{
+"kind": "sent",
+"text": "Tema õde on väike tüdruk.",
+"start": 0.8,
+"len": 2.6555
+}
+],
+"label": "Tema õde on väike tüdruk."
+},
+{
+"i": 67,
+"kind": "text",
+"start": 616.0333,
+"len": 5.5667,
+"regions": [
+{
+"kind": "sent",
+"text": "Tüdruk hoiab käes lille.",
+"start": 0.8,
+"len": 2.2607
+}
+],
+"label": "Tüdruk hoiab käes lille."
+},
+{
+"i": 68,
+"kind": "text",
+"start": 621.6,
+"len": 5.0,
+"regions": [
+{
+"kind": "sent",
+"text": "Lill on kollane.",
+"start": 0.8,
+"len": 1.6802
+}
+],
+"label": "Lill on kollane."
+},
+{
+"i": 69,
+"kind": "text",
+"start": 626.6,
+"len": 5.9667,
+"regions": [
+{
+"kind": "sent",
+"text": "Poiss ütleb tüdrukule tere.",
+"start": 0.8,
+"len": 2.6439
+}
+],
+"label": "Poiss ütleb tüdrukule tere."
+},
+{
+"i": 70,
+"kind": "text",
+"start": 632.5667,
+"len": 5.9333,
+"regions": [
+{
+"kind": "sent",
+"text": "Minu sõber Mari tuleb külla.",
+"start": 0.8,
+"len": 2.609
+}
+],
+"label": "Minu sõber Mari tuleb külla."
+},
+{
+"i": 71,
+"kind": "text",
+"start": 638.5,
+"len": 5.0,
+"regions": [
+{
+"kind": "sent",
+"text": "Ta tuleb autoga.",
+"start": 0.8,
+"len": 1.6802
+}
+],
+"label": "Ta tuleb autoga."
+},
+{
+"i": 72,
+"kind": "text",
+"start": 643.5,
+"len": 5.7333,
+"regions": [
+{
+"kind": "sent",
+"text": "Auto on väike ja punane.",
+"start": 0.8,
+"len": 2.4116
+}
+],
+"label": "Auto on väike ja punane."
+},
+{
+"i": 73,
+"kind": "text",
+"start": 649.2333,
+"len": 5.3667,
+"regions": [
+{
+"kind": "sent",
+"text": "Mari toob raamatu.",
+"start": 0.8,
+"len": 2.0401
+}
+],
+"label": "Mari toob raamatu."
+},
+{
+"i": 74,
+"kind": "text",
+"start": 654.6,
+"len": 5.3667,
+"regions": [
+{
+"kind": "sent",
+"text": "See on huvitav raamat.",
+"start": 0.8,
+"len": 2.0401
+}
+],
+"label": "See on huvitav raamat."
+},
+{
+"i": 75,
+"kind": "text",
+"start": 659.9667,
+"len": 5.5333,
+"regions": [
+{
+"kind": "sent",
+"text": "Kas sa tahad teed või vett?",
+"start": 0.8,
+"len": 2.2259
+}
+],
+"label": "Kas sa tahad teed või vett?"
+},
+{
+"i": 76,
+"kind": "text",
+"start": 665.5,
+"len": 5.9,
+"regions": [
+{
+"kind": "sent",
+"text": "Tassi teed, palun!",
+"start": 0.8,
+"len": 2.5858
 }
 ],
 "label": "Tassi teed, palun!"
 },
 {
-"i": 52,
+"i": 77,
 "kind": "text",
-"start": 490.1333,
-"len": 5.8333,
+"start": 671.4,
+"len": 5.2333,
 "regions": [
 {
-"text": "Õues on jää, aga kodu on soe.",
+"kind": "sent",
+"text": "Aitäh, Anna!",
 "start": 0.8,
-"len": 2.5071
+"len": 1.9124
 }
 ],
-"label": "Õues on jää, aga kodu on soe."
+"label": "Aitäh, Anna!"
 },
 {
-"i": 53,
+"i": 78,
 "kind": "text",
-"start": 495.9667,
-"len": 5.2667,
+"start": 676.6333,
+"len": 4.9333,
 "regions": [
 {
-"text": "Aitäh ja head ööd!",
+"kind": "sent",
+"text": "Kas sa tahad ka kohvi?",
 "start": 0.8,
-"len": 1.9563
+"len": 1.6124
 }
 ],
-"label": "Aitäh ja head ööd!"
+"label": "Kas sa tahad ka kohvi?"
 },
 {
-"i": 54,
+"i": 79,
+"kind": "text",
+"start": 681.5667,
+"len": 5.0333,
+"regions": [
+{
+"kind": "sent",
+"text": "Ei, aitäh.",
+"start": 0.8,
+"len": 1.715
+}
+],
+"label": "Ei, aitäh."
+},
+{
+"i": 80,
+"kind": "text",
+"start": 686.6,
+"len": 4.9667,
+"regions": [
+{
+"kind": "sent",
+"text": "Õhtul läheme poodi.",
+"start": 0.8,
+"len": 1.6454
+}
+],
+"label": "Õhtul läheme poodi."
+},
+{
+"i": 81,
+"kind": "text",
+"start": 691.5667,
+"len": 4.8667,
+"regions": [
+{
+"kind": "sent",
+"text": "Pood on lähedal.",
+"start": 0.8,
+"len": 1.5641
+}
+],
+"label": "Pood on lähedal."
+},
+{
+"i": 82,
+"kind": "text",
+"start": 696.4333,
+"len": 6.2667,
+"regions": [
+{
+"kind": "sent",
+"text": "Õues on külm ja teel on jää.",
+"start": 0.8,
+"len": 2.934
+}
+],
+"label": "Õues on külm ja teel on jää."
+},
+{
+"i": 83,
+"kind": "text",
+"start": 702.7,
+"len": 5.5333,
+"regions": [
+{
+"kind": "sent",
+"text": "Homme lähevad lapsed kooli.",
+"start": 0.8,
+"len": 2.2107
+}
+],
+"label": "Homme lähevad lapsed kooli."
+},
+{
+"i": 84,
+"kind": "text",
+"start": 708.2333,
+"len": 5.1,
+"regions": [
+{
+"kind": "sent",
+"text": "Öö on pikk ja pime.",
+"start": 0.8,
+"len": 1.7731
+}
+],
+"label": "Öö on pikk ja pime."
+},
+{
+"i": 85,
+"kind": "text",
+"start": 713.3333,
+"len": 5.0333,
+"regions": [
+{
+"kind": "sent",
+"text": "Öösel paistab kuu.",
+"start": 0.8,
+"len": 1.715
+}
+],
+"label": "Öösel paistab kuu."
+},
+{
+"i": 86,
+"kind": "text",
+"start": 718.3667,
+"len": 4.4,
+"regions": [
+{
+"kind": "sent",
+"text": "Head ööd!",
+"start": 0.8,
+"len": 1.099
+}
+],
+"label": "Head ööd!"
+},
+{
+"i": 87,
 "kind": "title",
-"start": 501.2333,
+"start": 722.7667,
 "len": 2.5,
 "regions": [],
 "label": "دستور زبان"
 },
 {
-"i": 55,
-"kind": "grammar",
-"start": 503.7333,
-"len": 4.9667,
-"regions": [
-{
-"text": "See on kass.",
-"start": 0.8,
-"len": 1.1461
-}
-],
-"label": "See on kass."
+"i": 88,
+"kind": "explain",
+"start": 725.2667,
+"len": 20.3,
+"regions": [],
+"label": "فرمول: «این … است»، سؤال و منفی"
 },
 {
-"i": 56,
-"kind": "grammar",
-"start": 508.7,
-"len": 5.1333,
-"regions": [
-{
-"text": "Kas see on koer?",
-"start": 0.8,
-"len": 1.3088
-}
-],
-"label": "Kas see on koer?"
+"i": 89,
+"kind": "explain",
+"start": 745.5667,
+"len": 16.9,
+"regions": [],
+"label": "فرمول: «این … است»، سؤال و منفی"
 },
 {
-"i": 57,
-"kind": "grammar",
-"start": 513.8333,
-"len": 6.6667,
-"regions": [
-{
-"text": "See ei ole kohv. See on tee.",
-"start": 0.8,
-"len": 2.8412
-}
-],
-"label": "See ei ole kohv. See on tee."
+"i": 90,
+"kind": "explain",
+"start": 762.4667,
+"len": 10.8,
+"regions": [],
+"label": "فرمول: «این … است»، سؤال و منفی"
 },
 {
-"i": 58,
+"i": 91,
 "kind": "grammar",
-"start": 520.5,
+"start": 773.2667,
+"len": 5.1,
+"regions": [
+{
+"kind": "sent",
+"text": "See on auto.",
+"start": 0.8,
+"len": 1.2854
+}
+],
+"label": "See on auto."
+},
+{
+"i": 92,
+"kind": "grammar",
+"start": 778.3667,
+"len": 5.3333,
+"regions": [
+{
+"kind": "sent",
+"text": "Maja on suur.",
+"start": 0.8,
+"len": 1.5293
+}
+],
+"label": "Maja on suur."
+},
+{
+"i": 93,
+"kind": "grammar",
+"start": 783.7,
+"len": 5.4,
+"regions": [
+{
+"kind": "sent",
+"text": "Kas see on lill?",
+"start": 0.8,
+"len": 1.599
+}
+],
+"label": "Kas see on lill?"
+},
+{
+"i": 94,
+"kind": "grammar",
+"start": 789.1,
+"len": 5.8667,
+"regions": [
+{
+"kind": "sent",
+"text": "Jah, see on lill.",
+"start": 0.8,
+"len": 2.048
+}
+],
+"label": "Jah, see on lill."
+},
+{
+"i": 95,
+"kind": "grammar",
+"start": 794.9667,
+"len": 5.6667,
+"regions": [
+{
+"kind": "sent",
+"text": "Kas pood on lahti?",
+"start": 0.8,
+"len": 1.8427
+}
+],
+"label": "Kas pood on lahti?"
+},
+{
+"i": 96,
+"kind": "grammar",
+"start": 800.6333,
+"len": 6.1667,
+"regions": [
+{
+"kind": "sent",
+"text": "Ei, pood ei ole lahti.",
+"start": 0.8,
+"len": 2.342
+}
+],
+"label": "Ei, pood ei ole lahti."
+},
+{
+"i": 97,
+"kind": "grammar",
+"start": 806.8,
 "len": 6.4,
 "regions": [
 {
-"text": "Kas see on raamat? — Jah.",
+"kind": "sent",
+"text": "See ei ole piim, see on vesi.",
 "start": 0.8,
 "len": 2.5974
 }
 ],
-"label": "Kas see on raamat? — Jah."
+"label": "See ei ole piim, see on vesi."
+},
+{
+"i": 98,
+"kind": "grammar",
+"start": 813.2,
+"len": 7.6667,
+"regions": [
+{
+"kind": "sent",
+"text": "Kas Anna on kodus? — Jah, on.",
+"start": 0.8,
+"len": 3.8512
+}
+],
+"label": "Kas Anna on kodus? — Jah, on."
+},
+{
+"i": 99,
+"kind": "grammar",
+"start": 820.8667,
+"len": 7.8,
+"regions": [
+{
+"kind": "sent",
+"text": "Kas isa on tööl? — Ei, ei ole.",
+"start": 0.8,
+"len": 3.979
+}
+],
+"label": "Kas isa on tööl? — Ei, ei ole."
+},
+{
+"i": 100,
+"kind": "grammar",
+"start": 828.6667,
+"len": 5.7667,
+"regions": [
+{
+"kind": "sent",
+"text": "Täna ei ole külm.",
+"start": 0.8,
+"len": 1.9473
+}
+],
+"label": "Täna ei ole külm."
+},
+{
+"i": 101,
+"kind": "grammar",
+"start": 834.4333,
+"len": 5.6667,
+"regions": [
+{
+"kind": "sent",
+"text": "Kass pole väike.",
+"start": 0.8,
+"len": 1.8543
+}
+],
+"label": "Kass pole väike."
 }
 ]
