@@ -100,280 +100,360 @@
    "tere",
    "سلام",
    "Tere, Anna!",
-   "سلام، آنا!"
+   "سلام، آنا!",
+   "hello",
+   "Hello, Anna!"
   ],
   [
    "🙏",
    "aitäh",
    "ممنون",
    "Aitäh, ema!",
-   "ممنون، مادر!"
+   "ممنون، مادر!",
+   "thank you",
+   "Thank you, Mom!"
   ],
   [
    "🤲",
    "palun",
    "لطفاً؛ خواهش می‌کنم",
    "Kohvi, palun.",
-   "قهوه، لطفاً."
+   "قهوه، لطفاً.",
+   "please; you're welcome",
+   "Coffee, please."
   ],
   [
    "👍",
    "jah",
    "بله",
    "Jah, see on minu raamat.",
-   "بله، این کتاب من است."
+   "بله، این کتاب من است.",
+   "yes",
+   "Yes, this is my book."
   ],
   [
    "👎",
    "ei",
    "نه",
    "Ei, see on vesi.",
-   "نه، این آب است."
+   "نه، این آب است.",
+   "no",
+   "No, this is water."
   ],
   [
    "👉",
    "see",
    "این، آن",
    "See on õun.",
-   "این سیب است."
+   "این سیب است.",
+   "this, that",
+   "This is an apple."
   ],
   [
    "🟰",
    "on",
    "است",
    "Ema on siin.",
-   "مادر این‌جاست."
+   "مادر این‌جاست.",
+   "is",
+   "Mom is here."
   ],
   [
    "👩",
    "ema",
    "مادر",
    "Minu ema on kodus.",
-   "مادرم در خانه است."
+   "مادرم در خانه است.",
+   "mother",
+   "My mother is at home."
   ],
   [
    "👨",
    "isa",
    "پدر",
    "Isa on tööl.",
-   "پدر سر کار است."
+   "پدر سر کار است.",
+   "father",
+   "Dad is at work."
   ],
   [
    "💧",
    "vesi",
    "آب",
    "Vesi on külm.",
-   "آب سرد است."
+   "آب سرد است.",
+   "water",
+   "The water is cold."
   ],
   [
    "🍵",
    "tee",
    "چای؛ راه",
    "Tee on kuum.",
-   "چای داغ است."
+   "چای داغ است.",
+   "tea; road",
+   "The tea is hot."
   ],
   [
    "❓",
    "kas",
    "آیا (برای سؤال)",
    "Kas see on kass?",
-   "آیا این گربه است؟"
+   "آیا این گربه است؟",
+   "question word (yes/no)",
+   "Is this a cat?"
   ],
   [
    "🐈",
    "kass",
    "گربه",
    "Kass on väike.",
-   "گربه کوچک است."
+   "گربه کوچک است.",
+   "cat",
+   "The cat is small."
   ],
   [
    "🍎",
    "õun",
    "سیب",
    "Õun on punane.",
-   "سیب قرمز است."
+   "سیب قرمز است.",
+   "apple",
+   "The apple is red."
   ],
   [
    "🧑‍🤝‍🧑",
    "sõber",
    "دوست",
    "Ta on minu sõber.",
-   "او دوست من است."
+   "او دوست من است.",
+   "friend",
+   "He is my friend."
   ],
   [
    "✋",
    "käsi",
    "دست",
    "Käsi on puhas.",
-   "دست تمیز است."
+   "دست تمیز است.",
+   "hand",
+   "The hand is clean."
   ],
   [
    "📅",
    "täna",
    "امروز",
    "Täna on hea päev.",
-   "امروز روز خوبی است."
+   "امروز روز خوبی است.",
+   "today",
+   "Today is a good day."
   ],
   [
    "🌙",
    "öö",
    "شب",
    "Öö on pikk.",
-   "شب طولانی است."
+   "شب طولانی است.",
+   "night",
+   "The night is long."
   ],
   [
    "💼",
    "töö",
    "کار",
    "Töö on raske.",
-   "کار سخت است."
+   "کار سخت است.",
+   "work",
+   "The work is hard."
   ],
   [
    "1️⃣",
    "üks",
    "یک",
    "Üks kohv, palun.",
-   "یک قهوه، لطفاً."
+   "یک قهوه، لطفاً.",
+   "one",
+   "One coffee, please."
   ],
   [
    "🌍",
    "maa",
    "زمین؛ کشور",
    "Eesti on ilus maa.",
-   "استونی کشور قشنگی است."
+   "استونی کشور قشنگی است.",
+   "land; country",
+   "Estonia is a beautiful country."
   ],
   [
    "🧊",
    "jää",
    "یخ",
    "Jää on libe.",
-   "یخ لیز است."
+   "یخ لیز است.",
+   "ice",
+   "The ice is slippery."
   ],
   [
    "🏫",
    "kool",
    "مدرسه",
    "Kool on suur.",
-   "مدرسه بزرگ است."
+   "مدرسه بزرگ است.",
+   "school",
+   "The school is big."
   ],
   [
    "🇪🇪",
    "Eesti",
    "استونی",
    "Ma elan Eestis.",
-   "من در استونی زندگی می‌کنم."
+   "من در استونی زندگی می‌کنم.",
+   "Estonia",
+   "I live in Estonia."
   ],
   [
    "🐕",
    "koer",
    "سگ",
    "Koer on must.",
-   "سگ سیاه است."
+   "سگ سیاه است.",
+   "dog",
+   "The dog is black."
   ],
   [
    "🏠",
    "kodu",
    "خانه (منزل)",
    "Kodu on soe.",
-   "خانه گرم است."
+   "خانه گرم است.",
+   "home",
+   "The home is warm."
   ],
   [
    "🚪",
    "uks",
    "در",
    "Uks on lahti.",
-   "در باز است."
+   "در باز است.",
+   "door",
+   "The door is open."
   ],
   [
    "🪟",
    "aken",
    "پنجره",
    "Aken on kinni.",
-   "پنجره بسته است."
+   "پنجره بسته است.",
+   "window",
+   "The window is closed."
   ],
   [
    "📖",
    "raamat",
    "کتاب",
    "Raamat on huvitav.",
-   "کتاب جالب است."
+   "کتاب جالب است.",
+   "book",
+   "The book is interesting."
   ],
   [
    "🥛",
    "piim",
    "شیر",
    "Piim on värske.",
-   "شیر تازه است."
+   "شیر تازه است.",
+   "milk",
+   "The milk is fresh."
   ],
   [
    "🍞",
    "leib",
    "نان سیاه",
    "Leib on maitsev.",
-   "نان خوشمزه است."
+   "نان خوشمزه است.",
+   "(black) bread",
+   "The bread is tasty."
   ],
   [
    "🐟",
    "kala",
    "ماهی",
    "Kala on laual.",
-   "ماهی روی میز است."
+   "ماهی روی میز است.",
+   "fish",
+   "The fish is on the table."
   ],
   [
    "☀️",
    "päike",
    "خورشید، آفتاب",
    "Päike paistab.",
-   "آفتاب می‌تابد."
+   "آفتاب می‌تابد.",
+   "sun",
+   "The sun is shining."
   ],
   [
    "👦",
    "poiss",
    "پسر",
    "Poiss mängib.",
-   "پسر بازی می‌کند."
+   "پسر بازی می‌کند.",
+   "boy",
+   "The boy is playing."
   ],
   [
    "👧",
    "tüdruk",
    "دختر",
    "Tüdruk naerab.",
-   "دختر می‌خندد."
+   "دختر می‌خندد.",
+   "girl",
+   "The girl is laughing."
   ],
   [
    "🚗",
    "auto",
    "ماشین",
    "Auto on uus.",
-   "ماشین نو است."
+   "ماشین نو است.",
+   "car",
+   "The car is new."
   ],
   [
    "🏢",
    "maja",
    "خانه، ساختمان",
    "Maja on vana.",
-   "ساختمان قدیمی است."
+   "ساختمان قدیمی است.",
+   "house, building",
+   "The house is old."
   ],
   [
    "🌸",
    "lill",
    "گل",
    "Lill on ilus.",
-   "گل قشنگ است."
+   "گل قشنگ است.",
+   "flower",
+   "The flower is beautiful."
   ],
   [
    "🏪",
    "pood",
    "مغازه",
    "Pood on täna kinni.",
-   "مغازه امروز بسته است."
+   "مغازه امروز بسته است.",
+   "shop",
+   "The shop is closed today."
   ],
   [
    "🌕",
    "kuu",
    "ماه (در آسمان)",
    "Kuu on taevas.",
-   "ماه در آسمان است."
+   "ماه در آسمان است.",
+   "moon",
+   "The moon is in the sky."
   ]
  ],
  "dialogue": {
@@ -454,186 +534,230 @@
    ]
   }
  ],
- "format": 3,
+ "format": 4,
  "text": {
   "title_et": "Anna pühapäev",
   "title_fa": "یکشنبهٔ آنا",
   "sentences": [
    [
     "Tere! Minu nimi on Anna.",
-    "سلام! اسم من آناست."
+    "سلام! اسم من آناست.",
+    "Hello! My name is Anna."
    ],
    [
     "Ma elan Eestis, Tallinnas.",
-    "من در استونی، در تالین زندگی می‌کنم."
+    "من در استونی، در تالین زندگی می‌کنم.",
+    "I live in Estonia, in Tallinn."
    ],
    [
     "Eesti on väike, aga ilus maa.",
-    "استونی کشوری کوچک اما قشنگ است."
+    "استونی کشوری کوچک اما قشنگ است.",
+    "Estonia is a small but beautiful country."
    ],
    [
     "Minu kodu on suures majas.",
-    "خانهٔ من در یک ساختمان بزرگ است."
+    "خانهٔ من در یک ساختمان بزرگ است.",
+    "My home is in a big house."
    ],
    [
     "Maja on vana, aga soe.",
-    "ساختمان قدیمی است، اما گرم."
+    "ساختمان قدیمی است، اما گرم.",
+    "The house is old, but warm."
    ],
    [
     "Täna on pühapäev.",
-    "امروز یکشنبه است."
+    "امروز یکشنبه است.",
+    "Today is Sunday."
    ],
    [
     "Päike paistab ja taevas on sinine.",
-    "آفتاب می‌تابد و آسمان آبی است."
+    "آفتاب می‌تابد و آسمان آبی است.",
+    "The sun is shining and the sky is blue."
    ],
    [
     "Minu ema ja isa on kodus.",
-    "مادر و پدرم در خانه هستند."
+    "مادر و پدرم در خانه هستند.",
+    "My mother and father are at home."
    ],
    [
     "Isa töö on raske, aga täna ta puhkab.",
-    "کار پدر سخت است، اما امروز استراحت می‌کند."
+    "کار پدر سخت است، اما امروز استراحت می‌کند.",
+    "Dad's work is hard, but today he is resting."
    ],
    [
     "Ema joob teed.",
-    "مادر چای می‌نوشد."
+    "مادر چای می‌نوشد.",
+    "Mom drinks tea."
    ],
    [
     "Isa joob vett.",
-    "پدر آب می‌نوشد."
+    "پدر آب می‌نوشد.",
+    "Dad drinks water."
    ],
    [
     "Laual on leib, piim ja kala.",
-    "روی میز نان، شیر و ماهی هست."
+    "روی میز نان، شیر و ماهی هست.",
+    "On the table there is bread, milk and fish."
    ],
    [
     "Leib on värske ja piim on külm.",
-    "نان تازه است و شیر سرد."
+    "نان تازه است و شیر سرد.",
+    "The bread is fresh and the milk is cold."
    ],
    [
     "Kala on väga maitsev.",
-    "ماهی خیلی خوشمزه است."
+    "ماهی خیلی خوشمزه است.",
+    "The fish is very tasty."
    ],
    [
     "Ma söön ühe õuna.",
-    "من یک سیب می‌خورم."
+    "من یک سیب می‌خورم.",
+    "I eat one apple."
    ],
    [
     "Õun on punane ja magus.",
-    "سیب قرمز و شیرین است."
+    "سیب قرمز و شیرین است.",
+    "The apple is red and sweet."
    ],
    [
     "Meie kass magab akna all.",
-    "گربهٔ ما زیر پنجره خوابیده است."
+    "گربهٔ ما زیر پنجره خوابیده است.",
+    "Our cat sleeps under the window."
    ],
    [
     "Aken on lahti ja õhk on värske.",
-    "پنجره باز است و هوا تازه است."
+    "پنجره باز است و هوا تازه است.",
+    "The window is open and the air is fresh."
    ],
    [
     "Koer istub ukse juures.",
-    "سگ کنار در نشسته است."
+    "سگ کنار در نشسته است.",
+    "The dog sits by the door."
    ],
    [
     "Uks on kinni.",
-    "در بسته است."
+    "در بسته است.",
+    "The door is closed."
    ],
    [
     "Kas koer tahab õue minna?",
-    "آیا سگ می‌خواهد بیرون برود؟"
+    "آیا سگ می‌خواهد بیرون برود؟",
+    "Does the dog want to go outside?"
    ],
    [
     "Jah, tahab!",
-    "بله، می‌خواهد!"
+    "بله، می‌خواهد!",
+    "Yes, it does!"
    ],
    [
     "Naabri poiss mängib õues.",
-    "پسرِ همسایه بیرون بازی می‌کند."
+    "پسرِ همسایه بیرون بازی می‌کند.",
+    "The neighbour's boy is playing outside."
    ],
    [
     "Tema õde on väike tüdruk.",
-    "خواهرش دختر کوچکی است."
+    "خواهرش دختر کوچکی است.",
+    "His sister is a little girl."
    ],
    [
     "Tüdruk hoiab käes lille.",
-    "دختر یک گل در دست دارد."
+    "دختر یک گل در دست دارد.",
+    "The girl is holding a flower in her hand."
    ],
    [
     "Lill on kollane.",
-    "گل زرد است."
+    "گل زرد است.",
+    "The flower is yellow."
    ],
    [
     "Poiss ütleb tüdrukule tere.",
-    "پسر به دختر سلام می‌کند."
+    "پسر به دختر سلام می‌کند.",
+    "The boy says hello to the girl."
    ],
    [
     "Minu sõber Mari tuleb külla.",
-    "دوستم ماری به دیدنم می‌آید."
+    "دوستم ماری به دیدنم می‌آید.",
+    "My friend Mari is coming to visit."
    ],
    [
     "Ta tuleb autoga.",
-    "او با ماشین می‌آید."
+    "او با ماشین می‌آید.",
+    "She is coming by car."
    ],
    [
     "Auto on väike ja punane.",
-    "ماشین کوچک و قرمز است."
+    "ماشین کوچک و قرمز است.",
+    "The car is small and red."
    ],
    [
     "Mari toob raamatu.",
-    "ماری یک کتاب می‌آورد."
+    "ماری یک کتاب می‌آورد.",
+    "Mari brings a book."
    ],
    [
     "See on huvitav raamat.",
-    "این کتاب جالبی است."
+    "این کتاب جالبی است.",
+    "This is an interesting book."
    ],
    [
     "Kas sa tahad teed või vett?",
-    "چای می‌خواهی یا آب؟"
+    "چای می‌خواهی یا آب؟",
+    "Do you want tea or water?"
    ],
    [
     "Tassi teed, palun!",
-    "یک فنجان چای، لطفاً!"
+    "یک فنجان چای، لطفاً!",
+    "A cup of tea, please!"
    ],
    [
     "Aitäh, Anna!",
-    "ممنون، آنا!"
+    "ممنون، آنا!",
+    "Thank you, Anna!"
    ],
    [
     "Kas sa tahad ka kohvi?",
-    "قهوه هم می‌خواهی؟"
+    "قهوه هم می‌خواهی؟",
+    "Do you want coffee too?"
    ],
    [
     "Ei, aitäh.",
-    "نه، ممنون."
+    "نه، ممنون.",
+    "No, thank you."
    ],
    [
     "Õhtul läheme poodi.",
-    "عصر به مغازه می‌رویم."
+    "عصر به مغازه می‌رویم.",
+    "In the evening we go to the shop."
    ],
    [
     "Pood on lähedal.",
-    "مغازه نزدیک است."
+    "مغازه نزدیک است.",
+    "The shop is nearby."
    ],
    [
     "Õues on külm ja teel on jää.",
-    "بیرون سرد است و روی راه یخ است."
+    "بیرون سرد است و روی راه یخ است.",
+    "It is cold outside and there is ice on the road."
    ],
    [
     "Homme lähevad lapsed kooli.",
-    "فردا بچه‌ها به مدرسه می‌روند."
+    "فردا بچه‌ها به مدرسه می‌روند.",
+    "Tomorrow the children go to school."
    ],
    [
     "Öö on pikk ja pime.",
-    "شب طولانی و تاریک است."
+    "شب طولانی و تاریک است.",
+    "The night is long and dark."
    ],
    [
     "Öösel paistab kuu.",
-    "شب‌ها ماه می‌درخشد."
+    "شب‌ها ماه می‌درخشد.",
+    "At night the moon shines."
    ],
    [
     "Head ööd!",
-    "شب بخیر!"
+    "شب بخیر!",
+    "Good night!"
    ]
   ]
  },
