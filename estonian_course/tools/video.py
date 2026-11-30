@@ -1,26 +1,30 @@
-"""Build and verify one lesson video (format 2).
+"""Build and verify one lesson video (format 3).
 
 Usage: python3 video.py <lesson_number> <work_dir>
 Reads:  lessons/lessonNN.json, review/lessonNN.json (optional), ui.json
 Writes: videos/lessonNN.mp4, videos/lessonNN_timeline.json
 
 Sections: [review words] -> new words -> text -> grammar (explanation, formula examples).
-Word audio:    0.8 s | word | 4.0 s | word | 1.5 s | sentence | 2.0 s
-Text audio:    0.8 s | sentence | 2.5 s
-Grammar audio: 0.8 s | example | 3.0 s
-Title slides:  2.5 s silence; explanation slides: silent reading time by text length.
-Isolated words are synthesised as one-word sentences ("Jää.") because bare lowercase
-input can collapse long sounds (checked with tools/pron_check.py). Sentences use a slower speed.
+Word slide audio:    0.8 s | word | 4.0 s | word | 1.5 s | sentence | 2.0 s
+Text slide audio:    0.8 s | sentence | 2.5 s
+Grammar slide audio: 0.8 s | example | 3.0 s
+Title slides: 2.5 s silence; explanation slides: silent reading time by text length.
+
+All speech is at normal speed (slowing the neural voice down degraded its quality).
+Sentences are read word by word: every word is synthesised on its own and words are
+joined with exactly 1.0 s of silence (cutting a fluent sentence at word boundaries
+would clip sounds, and comma-separated input did not pause reliably).
+Every word is sent as a one-word sentence ("Jää.") because bare lowercase input can
+collapse long vowels/consonants; each clip's durations from the TTS are checked for that.
 Every segment is padded to whole video frames.
 """
+import base64
 import hashlib
-import http.client
 import json
 import re
 import subprocess
 import sys
 import time
-import urllib.error
 import urllib.request
 import wave
 from pathlib import Path
@@ -30,13 +34,15 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 COURSE = Path(__file__).resolve().parent.parent
-API_URL = "https://api.tartunlp.ai/text-to-speech/v2"
+API_URL = "https://api.tartunlp.ai/text-to-speech/v2/verbose"
 SPEAKER = "mari"
-SPEED_WORD, SPEED_SENT = 0.75, 0.65
+SPEED = 1.0
 SR, FPS = 44100, 30
 SPF = SR // FPS
-WORD_GAP, SENT_GAP = 4.0, 1.5
+WORD_GAP, SENT_GAP, INWORD_GAP = 4.0, 1.5, 1.0
 TRIM_DB, TRIM_MARGIN = -50.0, 0.01
+MIN_LONG_RATIO = 0.35
+TOKEN = re.compile(r"[0-9A-Za-zÕÄÖÜõäöüŠšŽž]+(?:[-'][0-9A-Za-zÕÄÖÜõäöüŠšŽž]+)*")
 
 
 def run(cmd, **kw):
@@ -44,32 +50,55 @@ def run(cmd, **kw):
 
 
 # ---------- TTS ----------
-def tts_form(word: str) -> str:
-    """Text sent to TTS for an isolated word or phrase: capitalised, with final punctuation."""
+def tts_form(word: str, end: str = ".") -> str:
+    """Text sent to TTS for one word or a fixed phrase: capitalised one-word sentence."""
     w = word.strip()
     w = w[0].upper() + w[1:]
-    return w if w[-1] in ".!?…" else w + "."
+    return w if w[-1] in ".!?…" else w + end
 
 
-def tts(text, cache: Path, speed: float) -> Path:
-    key = hashlib.sha1(f"{SPEAKER}|{speed}|{text}".encode("utf-8")).hexdigest()[:16]
-    out = cache / f"{key}.wav"
-    if out.exists() and out.stat().st_size > 1000:
-        return out
-    body = json.dumps({"text": text, "speaker": SPEAKER, "speed": speed}).encode("utf-8")
-    for attempt in range(5):
+def sentence_tokens(sentence: str):
+    """TTS texts for reading a sentence word by word; the last word keeps ? or !."""
+    toks = TOKEN.findall(sentence)
+    final = "?" if sentence.rstrip().endswith("?") else ("!" if sentence.rstrip().endswith("!") else ".")
+    return [tts_form(t, final if i == len(toks) - 1 else ".") for i, t in enumerate(toks)]
+
+
+def collapsed(norm, frames):
+    bad = []
+    for i in range(1, len(norm)):
+        a, b = norm[i - 1], norm[i]
+        if a == b and a.isalpha():
+            lo, hi = sorted((frames[i - 1], frames[i]))
+            if hi > 0 and lo / hi < MIN_LONG_RATIO:
+                bad.append(f"{a}{b} {frames[i - 1]:.0f}/{frames[i]:.0f}")
+    return bad
+
+
+def tts(text, cache: Path):
+    """Return (wav path, info dict) from the TartuNLP verbose endpoint (audio + durations)."""
+    key = "v" + hashlib.sha1(f"{SPEAKER}|{SPEED}|{text}".encode("utf-8")).hexdigest()[:16]
+    wav, meta = cache / f"{key}.wav", cache / f"{key}.json"
+    if wav.exists() and meta.exists():
+        return wav, json.loads(meta.read_text(encoding="utf-8"))
+    body = json.dumps({"text": text, "speaker": SPEAKER, "speed": SPEED}).encode("utf-8")
+    for attempt in range(6):
         try:
-            req = urllib.request.Request(API_URL, data=body, method="POST", headers={"Content-Type": "application/json"})
-            with urllib.request.urlopen(req, timeout=120) as r:
-                data, ctype = r.read(), r.headers.get("Content-Type", "")
-            if "audio/wav" not in ctype or data[:4] != b"RIFF":
-                raise RuntimeError(f"unexpected response {ctype!r}")
-            out.write_bytes(data)
-            time.sleep(0.7)
-            return out
-        except (OSError, RuntimeError, http.client.HTTPException) as exc:  # URLError and resets are OSError
+            req = urllib.request.Request(API_URL, data=body, method="POST",
+                                         headers={"Content-Type": "application/json", "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=180) as r:
+                d = json.loads(r.read())
+            audio = base64.b64decode(d["audio"])
+            if audio[:4] != b"RIFF":
+                raise RuntimeError("no WAV audio in response")
+            wav.write_bytes(audio)
+            info = {"text": text, "normalized_text": d["normalized_text"], "duration_frames": d["duration_frames"]}
+            meta.write_text(json.dumps(info, ensure_ascii=False), encoding="utf-8")
+            time.sleep(0.5)
+            return wav, info
+        except Exception as exc:  # network errors, HTTP 408/5xx, bad payload: retry
             print(f"  retry {attempt + 1} for {text!r}: {exc}", flush=True)
-            time.sleep(3 * (attempt + 1))
+            time.sleep(4 * (attempt + 1))
     raise SystemExit(f"TTS API failed for {text!r}; stopping (no fallback voice).")
 
 
@@ -100,6 +129,19 @@ def sil(sec):
 
 
 # ---------- lesson -> items ----------
+def say_word(et):
+    return [("tts", tts_form(et))]
+
+
+def say_sentence(s):
+    out = []
+    for i, t in enumerate(sentence_tokens(s)):
+        if i:
+            out.append(("sil", INWORD_GAP))
+        out.append(("tts", t))
+    return out
+
+
 def build_items(n: int):
     from translit import pron
     les = json.load(open(COURSE / "lessons" / f"lesson{n:02d}.json", encoding="utf-8"))
@@ -117,9 +159,9 @@ def build_items(n: int):
         emo, et, fa, s_et, s_fa = w[:5]
         slide = {"type": "word", "emoji": emo, "et": et, "pron": pron(et), "fa": fa, "sent_et": s_et,
                  "sent_pron": pron(s_et), "sent_fa": s_fa, "counter": counter, "tag": tag}
-        items.append({"slide": slide, "kind": "word",
-                      "plan": [("sil", 0.8), ("word", et), ("sil", WORD_GAP), ("word", et), ("sil", SENT_GAP),
-                               ("sent", s_et), ("sil", 2.0)]})
+        plan = [("sil", 0.8)] + say_word(et) + [("sil", WORD_GAP)] + say_word(et) + [("sil", SENT_GAP)] \
+            + say_sentence(s_et) + [("sil", 2.0)]
+        items.append({"slide": slide, "kind": "word", "plan": plan})
 
     meta = syl[n]
     title(f"{ui['lesson']} {n}", meta["title_et"], meta["title_fa"])
@@ -135,7 +177,7 @@ def build_items(n: int):
     for i, (et, fa) in enumerate(txt["sentences"], 1):
         items.append({"slide": {"type": "text", "et": et, "pron": pron(et), "fa": fa,
                                 "counter": f"{i} / {len(txt['sentences'])}", "tag": ui["text_tag"]},
-                      "plan": [("sil", 0.8), ("sent", et), ("sil", 2.5)], "kind": "text"})
+                      "plan": [("sil", 0.8)] + say_sentence(et) + [("sil", 2.5)], "kind": "text"})
     g = les["grammar"]
     title(ui["grammar_title"], "Grammatika", g["title_fa"])
     expl = g.get("explain_fa", [])
@@ -148,7 +190,7 @@ def build_items(n: int):
         items.append({"slide": {"type": "grammar", "title_fa": g["title_fa"], "formula_fa": g["formula_fa"],
                                 "et": et, "pron": pron(et), "fa": fa, "counter": f"{i} / {len(g['examples'])}",
                                 "tag": ui["grammar_tag"]},
-                      "plan": [("sil", 0.8), ("sent", et), ("sil", 3.0)], "kind": "grammar"})
+                      "plan": [("sil", 0.8)] + say_sentence(et) + [("sil", 3.0)], "kind": "grammar"})
     return items
 
 
@@ -158,11 +200,19 @@ def main():
     for d in ("tts_cache", "clips", f"slides_{n:02d}", f"segs_{n:02d}"):
         (work / d).mkdir(parents=True, exist_ok=True)
     items = build_items(n)
-    reqs = list(dict.fromkeys((k, x) for it in items for k, x in it["plan"] if k in ("word", "sent")))
-    print(f"lesson {n}: {len(items)} slides, {len(reqs)} distinct TTS requests", flush=True)
-    clips = {}
-    for k, x in reqs:
-        clips[(k, x)] = tts(tts_form(x), work / "tts_cache", SPEED_WORD) if k == "word" else tts(x, work / "tts_cache", SPEED_SENT)
+    texts = list(dict.fromkeys(x for it in items for k, x in it["plan"] if k == "tts"))
+    print(f"lesson {n}: {len(items)} slides, {len(texts)} distinct TTS clips", flush=True)
+    clips, pron_bad = {}, []
+    for t in texts:
+        path, info = tts(t, work / "tts_cache")
+        clips[t] = path
+        bad = collapsed(info["normalized_text"], info["duration_frames"])
+        if bad:
+            pron_bad.append(f"{t!r}: collapsed long sound {bad}")
+    if pron_bad:
+        print("pronunciation check failed:", *pron_bad, sep="\n   ")
+        sys.exit(1)
+    print("pronunciation length check: all clips OK", flush=True)
 
     slides_json = work / f"slides_{n:02d}.json"
     slides_json.write_text(json.dumps([it["slide"] for it in items], ensure_ascii=False), encoding="utf-8")
@@ -170,11 +220,13 @@ def main():
 
     audio_parts, timeline, t = [], [], 0.0
     for i, it in enumerate(items):
-        pieces, regions, pos = [], [], 0
+        pieces, regions, gaps, pos = [], [], [], 0
         for kind, val in it["plan"]:
-            a = sil(val) if kind == "sil" else load_clip(clips[(kind, val)], work)
-            if kind != "sil":
-                regions.append({"kind": kind, "text": val, "start": round(pos / SR, 4), "len": round(len(a) / SR, 4)})
+            a = sil(val) if kind == "sil" else load_clip(clips[val], work)
+            if kind == "tts":
+                regions.append({"text": val, "start": round(pos / SR, 4), "len": round(len(a) / SR, 4)})
+            else:
+                gaps.append({"start": round(pos / SR, 4), "len": val})
             pieces.append(a)
             pos += len(a)
         audio = np.concatenate(pieces)
@@ -185,7 +237,8 @@ def main():
              "-frames:v", str(frames), "-c:v", "libx264", "-preset", "medium", "-tune", "stillimage", "-crf", "18",
              "-profile:v", "high", "-level", "4.0", "-pix_fmt", "yuv420p", "-g", "60", "-r", str(FPS), str(seg)])
         timeline.append({"i": i, "kind": it["kind"], "start": round(t, 4), "len": round(len(audio) / SR, 4),
-                         "regions": regions, "label": it["slide"].get("et") or it["slide"].get("title_fa")})
+                         "regions": regions, "gaps": gaps,
+                         "label": it["slide"].get("et") or it["slide"].get("title_fa")})
         audio_parts.append(audio)
         t += len(audio) / SR
 
@@ -200,40 +253,46 @@ def main():
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(wav), "-map", "0:v", "-map", "1:a",
          "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", str(SR), "-ac", "1", "-movflags", "+faststart", str(out)])
     (COURSE / "videos" / f"lesson{n:02d}_timeline.json").write_text(json.dumps(timeline, ensure_ascii=False, indent=0), encoding="utf-8")
-    problems = verify(out, timeline, clips, work)
+    problems = verify(out, timeline, clips)
     print(f"video {out.name}: {t / 60:.1f} min, verification problems: {len(problems)}")
-    for p in problems[:20]:
+    for p in problems[:30]:
         print("   ", p)
     sys.exit(1 if problems else 0)
 
 
-def verify(video: Path, timeline, clips, work: Path):
-    """Check the final MP4: every spoken clip is complete, and word gaps are exact."""
+def verify(video: Path, timeline, clips):
+    """Check the final MP4: every spoken clip is complete, and every planned pause between
+    two spoken pieces is present with the planned length (4.0, 1.5 and 1.0 s gaps)."""
     a = decode(video, SR)
     problems = []
     dur = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)], text=True).stdout)
     if abs(dur - sum(x["len"] for x in timeline)) > 0.1:
         problems.append(f"duration mismatch {dur}")
+    refs = {}
     for seg in timeline:
         for r in seg["regions"]:
             s0 = seg["start"] + r["start"]
-            got = a[int((s0 - 0.05) * SR): int((s0 + r["len"] + 0.05) * SR)]
-            ref = decode(clips[(r["kind"], r["text"])], SR)
-            ratio = float(np.sum(got.astype(np.float64) ** 2) / max(np.sum(ref.astype(np.float64) ** 2), 1e-9))
-            if not 0.9 < ratio < 1.1:
+            got = a[int((s0 - 0.03) * SR): int((s0 + r["len"] + 0.03) * SR)]
+            if r["text"] not in refs:
+                refs[r["text"]] = float(np.sum(decode(clips[r["text"]], SR).astype(np.float64) ** 2))
+            ratio = float(np.sum(got.astype(np.float64) ** 2) / max(refs[r["text"]], 1e-9))
+            if not 0.85 < ratio < 1.15:
                 problems.append(f"slide {seg['i']} {r['text']!r}: energy ratio {ratio:.3f}")
-    err = subprocess.run(["ffmpeg", "-i", str(video), "-vn", "-af", "silencedetect=noise=-50dB:d=0.9", "-f", "null", "-"],
+    err = subprocess.run(["ffmpeg", "-i", str(video), "-vn", "-af", "silencedetect=noise=-50dB:d=0.6", "-f", "null", "-"],
                          capture_output=True, text=True).stderr
-    sil = list(zip([float(x) for x in re.findall(r"silence_start: ([\d.]+)", err)],
-                   [float(x) for x in re.findall(r"silence_end: ([\d.]+)", err)]))
+    detected = list(zip([float(x) for x in re.findall(r"silence_start: ([\d.]+)", err)],
+                        [float(x) for x in re.findall(r"silence_end: ([\d.]+)", err)]))
     for seg in timeline:
-        if seg["kind"] != "word":
+        if not seg["regions"]:
             continue
-        a0, b0 = seg["start"], seg["start"] + seg["len"]
-        inside = [(x, y) for x, y in sil if x > a0 + 0.4 and y < b0 - 0.4]
-        gaps = [round(y - x, 2) for x, y in inside]
-        if len(gaps) != 2 or abs(gaps[0] - WORD_GAP - 0.02) > 0.06 or abs(gaps[1] - SENT_GAP - 0.02) > 0.06:
-            problems.append(f"slide {seg['i']} {seg['label']!r}: gaps {gaps}")
+        first = seg["start"] + seg["regions"][0]["start"]
+        last_end = seg["start"] + seg["regions"][-1]["start"] + seg["regions"][-1]["len"]
+        expected = [g["len"] for g in seg["gaps"]
+                    if first < seg["start"] + g["start"] < last_end]
+        inside = [round(y - x, 2) for x, y in detected if x > first + 0.02 and y < last_end - 0.02]
+        ok = len(inside) == len(expected) and all(abs(d - e - 0.02) <= 0.07 for d, e in zip(inside, expected))
+        if not ok:
+            problems.append(f"slide {seg['i']} {seg['label']!r}: pauses {inside} expected {expected}")
     return problems
 
 

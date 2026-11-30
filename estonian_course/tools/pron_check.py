@@ -13,7 +13,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from video import SPEAKER, SPEED_WORD, tts_form  # noqa: E402
+from video import SPEAKER, SPEED as SPEED_WORD, tts_form  # noqa: E402
 
 COURSE = Path(__file__).resolve().parent.parent
 URL = "https://api.tartunlp.ai/text-to-speech/v2/verbose"

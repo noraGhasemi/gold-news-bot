@@ -40,9 +40,9 @@ If `review/state.json` says `answered: false` for the lesson asked at 00:00: rep
    - read every English translation against the Persian meaning; rewrite any sentence that is ambiguous
      or means something else (e.g. «tee» = tea / road / "do!"), then re-run both checks;
    - if a TartuNLP service is down, retry later in the run; never claim a check passed when it did not run.
-   Then `python3 tools/pron_check.py N` → 0 collapsed long sounds for the isolated-word TTS form
-   (words are sent as one-word sentences, e.g. «Jää.»; bare lowercase words can lose vowel/consonant length).
-4. `python3 tools/video.py N /tmp/estonian_build` → must exit 0 (render, clip completeness and word-gap checks).
+   (The long-sound pronunciation check runs inside `tools/video.py` on every clip.)
+4. `python3 tools/video.py N /tmp/estonian_build` → must exit 0 (pronunciation length check, render,
+   clip completeness, and every planned pause: 4.0 s / 1.5 s / 1.0 s between words in sentences).
    Needs api.tartunlp.ai. If the TTS API fails, never use another voice; report at 07:45.
 5. Look at 3 frames (a word, a text and a grammar slide): spelling, Persian RTL, nothing cut off.
 6. Rebuild the book PDF (`tools/build_book.py` + `tools/print_pdf.js` → `Eesti_keel_kursus.pdf`).
@@ -66,7 +66,9 @@ If missing: build it now (02:00 steps); if that fails, explain in Persian and no
 - `grammar`: `title_fa`, `explain_fa` (4–8 Persian explanation lines, Estonian in `[[...]]`), `formula_fa` (3–6 lines),
   8–12 `examples` `[et, fa]`. Generate case and verb forms with Vabamorf `synthesize` instead of from memory.
 - Pronunciation guide lines are generated automatically by `tools/translit.py` (do not write them by hand).
-- Speech: isolated words at speed 0.75 as one-word sentences; all sentences at speed 0.65 (`tools/video.py`).
+- Speech (`tools/video.py`): normal speed (1.0) everywhere — slowing the voice down degraded its quality.
+  Sentences are read word by word with exactly 1.0 s between words; each word is synthesised as a
+  one-word sentence («Jää.»). Every clip's TTS durations are checked for collapsed long sounds.
 - Avoid sentences whose meaning is ambiguous for a learner (homonyms like «tee», «taevas»); the translation check exposes them.
 - Keep `explain`, `dialogue`, `exercises` for the book.
 - No Persian in code or code comments.
