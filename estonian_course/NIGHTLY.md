@@ -61,7 +61,7 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
 ## 02:00 — build
 
 1. N = `progress.json` → `next_lesson`. If N's date is later than today, stop.
-2. If `lessons/lessonNN.json` is missing or not `"format": 3`, write/upgrade it (rules below).
+2. If `lessons/lessonNN.json` is missing or not `"format": 4`, write/upgrade it (rules below).
 3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems (Vabamorf spelling, 35 words, no repeated sentences).
    Then `python3 tools/verify_lesson.py N` (TartuNLP grammar correction + Estonian→English translation):
    - any sentence the grammar service would change must be fixed or justified;
@@ -76,23 +76,25 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
 6. Rebuild the book PDF (`tools/build_book.py` + `tools/print_pdf.js` → `Eesti_keel_kursus.pdf`).
 7. `next_lesson` = N+1. Commit video, timeline, lessons, review, PDF, progress; push.
 8. No message or notification at night.
-9. Buffer: make sure lessons N+1 … N+3 exist in format 3; write/upgrade missing ones, check, commit, push.
+9. Buffer: make sure lessons N+1 … N+3 exist in format 4; write/upgrade missing ones, check, commit, push.
 
 ## 07:45 — delivery
 
 Find today's lesson; send `videos/lessonNN.mp4` with SendUserFile (status: proactive, Persian caption with number and title), then PushNotification.
 If missing: build it now (02:00 steps); if that fails, explain in Persian and notify.
 
-## Writing a lesson (format 3)
+## Writing a lesson (format 4)
 
-- `"format": 3`, follow `syllabus.json` for title and grammar topic; beginner-friendly, cumulative.
-- Exactly 40 new words: `[emoji, et, fa, sentence_et, sentence_fa]`. Never repeat an example sentence
+- `"format": 4`, follow `syllabus.json` for title and grammar topic; beginner-friendly, cumulative.
+- Exactly 40 new words: `[emoji, et, fa, sentence_et, sentence_fa, en, sentence_en]`. Never repeat an example sentence
   (within the lesson or from earlier lessons). Recognisable emoji, no repeats inside a lesson.
-- `text`: title + at least as many sentences as words (≥ 40, aim 45–70) `[et, fa]`; every lesson word appears
+- `text`: title + at least as many sentences as words (≥ 40, aim 45–70) `[et, fa, en]`; every lesson word appears
   in at least one sentence (checked by lemma); a connected story/letter/dialogue that also recycles earlier words.
   From about lesson 30, model the text type on official Harno B1 sample tasks (personal letter, announcement, dialogue) and cite them.
 - `grammar`: `title_fa`, `explain_fa` (4–8 Persian explanation lines, Estonian in `[[...]]`), `formula_fa` (3–6 lines),
   8–12 `examples` `[et, fa]`. Generate case and verb forms with Vabamorf `synthesize` instead of from memory.
+- English: natural English for every word, example sentence and text sentence (written by Claude, cross-checked against
+  the TartuNLP translation in `verify/`); keep personal names as names (Tamm, Kask). No English in the grammar section.
 - Pronunciation guide lines are generated automatically by `tools/translit.py` (do not write them by hand).
 - Speech (`tools/video.py`): normal speed (1.0) everywhere — slowing the voice down degraded its quality.
   Sentences are read word by word with exactly 0.5 s between words; each word is synthesised as a

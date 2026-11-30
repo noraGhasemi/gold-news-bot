@@ -157,8 +157,9 @@ def build_items(n: int):
 
     def word(w, counter, tag=""):
         emo, et, fa, s_et, s_fa = w[:5]
-        slide = {"type": "word", "emoji": emo, "et": et, "pron": pron(et), "fa": fa, "sent_et": s_et,
-                 "sent_pron": pron(s_et), "sent_fa": s_fa, "counter": counter, "tag": tag}
+        en, s_en = (w[5], w[6]) if len(w) >= 7 else ("", "")
+        slide = {"type": "word", "emoji": emo, "et": et, "pron": pron(et), "fa": fa, "en": en, "sent_et": s_et,
+                 "sent_pron": pron(s_et), "sent_fa": s_fa, "sent_en": s_en, "counter": counter, "tag": tag}
         plan = [("sil", 0.8)] + say_word(et) + [("sil", WORD_GAP)] + say_word(et) + [("sil", SENT_GAP)] \
             + say_sentence(s_et) + [("sil", 2.0)]
         items.append({"slide": slide, "kind": "word", "plan": plan})
@@ -174,8 +175,10 @@ def build_items(n: int):
         word(w, f"{i} / {len(les['words'])}")
     txt = les["text"]
     title(ui["text_title"], txt["title_et"], txt["title_fa"])
-    for i, (et, fa) in enumerate(txt["sentences"], 1):
-        items.append({"slide": {"type": "text", "et": et, "pron": pron(et), "fa": fa,
+    for i, row in enumerate(txt["sentences"], 1):
+        et, fa = row[0], row[1]
+        en = row[2] if len(row) > 2 else ""
+        items.append({"slide": {"type": "text", "et": et, "pron": pron(et), "fa": fa, "en": en,
                                 "counter": f"{i} / {len(txt['sentences'])}", "tag": ui["text_tag"]},
                       "plan": [("sil", 0.8)] + say_sentence(et) + [("sil", 2.5)], "kind": "text"})
     g = les["grammar"]

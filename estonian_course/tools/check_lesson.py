@@ -50,8 +50,8 @@ def et_strings(lesson):
     for w in lesson["words"]:
         yield f"word {w[1]}", w[1]
         yield f"sentence of {w[1]}", w[3]
-    for et, _fa in lesson.get("text", {}).get("sentences", []):
-        yield "text", et
+    for t in lesson.get("text", {}).get("sentences", []):
+        yield "text", t[0]
     for et, _fa in lesson.get("grammar", {}).get("examples", []):
         yield "grammar", et
     for line in lesson.get("dialogue", {}).get("lines", []):
@@ -73,8 +73,9 @@ def check(path):
     lesson = json.load(open(path, encoding="utf-8"))
     problems = []
     for i, w in enumerate(lesson["words"], 1):
-        if len(w) != 5 or not all(x.strip() for x in w):
-            problems.append(f"word row {i}: expected 5 non-empty fields: {w}")
+        want = 7 if lesson.get("format", 0) >= 4 else 5
+        if len(w) != want or not all(x.strip() for x in w):
+            problems.append(f"word row {i}: expected {want} non-empty fields: {w}")
     ets = [w[1] for w in lesson["words"]]
     if len(ets) != len(set(ets)):
         problems.append("duplicate words: " + ", ".join(sorted({e for e in ets if ets.count(e) > 1})))
@@ -87,7 +88,7 @@ def check(path):
         if bad:
             problems.append(f"{where}: unknown {bad} in {s!r}")
     fmt = lesson.get("format")
-    if fmt in (2, 3):
+    if fmt in (2, 3, 4):
         need = 35 if fmt == 2 else 40
         if len(lesson["words"]) != need:
             problems.append(f"format {fmt} needs {need} words, has {len(lesson['words'])}")
@@ -105,11 +106,13 @@ def check(path):
             problems.append(f"example sentences already used in earlier lessons: {again}")
         if not lesson.get("text", {}).get("sentences") or not lesson.get("grammar", {}).get("examples"):
             problems.append("format 2 needs text and grammar sections")
-    if fmt == 3:
+    if fmt in (3, 4):
         sents_t = lesson["text"]["sentences"]
+        if fmt == 4 and any(len(x) != 3 or not x[2].strip() for x in sents_t):
+            problems.append("format 4: every text sentence needs [et, fa, en]")
         if len(sents_t) < max(20, len(lesson["words"])):
             problems.append(f"text needs at least {max(20, len(lesson['words']))} sentences, has {len(sents_t)}")
-        text_lemmas = lemmas(" ".join(et for et, _ in sents_t))
+        text_lemmas = lemmas(" ".join(t[0] for t in sents_t))
         missing = [w[1] for w in lesson["words"]
                    if not all(lemmas(t) & text_lemmas for t in et_tokens(w[1]))]
         if missing:

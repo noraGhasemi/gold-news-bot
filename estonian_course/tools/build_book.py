@@ -73,15 +73,21 @@ def lesson_html(les, meta, date):
                          + "".join("<tr>" + "".join(f"<td>{rich(c)}</td>" for c in row) + "</tr>" for row in tb["rows"])
                          + "</table>")
     parts.append("<h3>لغت‌ها</h3><table class='words'><tr><th></th><th>استونیایی</th><th>فارسی</th><th>مثال</th></tr>")
-    for emo, w, fa, s_et, s_fa in les["words"]:
-        parts.append(f"<tr><td class='emo'>{emo}</td><td class='w'>{etp(w)}</td><td>{html.escape(fa)}</td>"
-                     f"<td>{etp(s_et)}<br><span class='sfa'>{html.escape(s_fa)}</span></td></tr>")
+    for row in les["words"]:
+        emo, w, fa, s_et, s_fa = row[:5]
+        en, s_en = (row[5], row[6]) if len(row) >= 7 else ("", "")
+        en_html = f"<br><span class='en'>{html.escape(en)}</span>" if en else ""
+        s_en_html = f"<br><span class='en'>{html.escape(s_en)}</span>" if s_en else ""
+        parts.append(f"<tr><td class='emo'>{emo}</td><td class='w'>{etp(w)}</td><td>{html.escape(fa)}{en_html}</td>"
+                     f"<td>{etp(s_et)}<br><span class='sfa'>{html.escape(s_fa)}</span>{s_en_html}</td></tr>")
     parts.append("</table>")
     txt = les.get("text")
     if txt:
         parts.append(f"<h3>متن: {html.escape(txt['title_fa'])} <small>{et(txt['title_et'])}</small></h3><table class='dlg'>")
-        for s_et, s_fa in txt["sentences"]:
-            parts.append(f"<tr><td>{etp(s_et)}</td><td class='sfa'>{html.escape(s_fa)}</td></tr>")
+        for row in txt["sentences"]:
+            s_et, s_fa = row[0], row[1]
+            en_html = f"<br><span class='en'>{html.escape(row[2])}</span>" if len(row) > 2 else ""
+            parts.append(f"<tr><td>{etp(s_et)}</td><td class='sfa'>{html.escape(s_fa)}{en_html}</td></tr>")
         parts.append("</table>")
     g = les.get("grammar")
     if g:
@@ -153,7 +159,7 @@ th, td {{ border: 1px solid #cfd6df; padding: 1.5mm 2.5mm; vertical-align: middl
 tr {{ break-inside: avoid; }}
 table.words td.emo {{ font-family: 'Noto Color Emoji'; font-size: 20pt; text-align: center; width: 12mm; }}
 table.words td.w bdi {{ font-weight: 700; font-size: 13pt; }}
-.sfa {{ color: #444; font-size: 10.5pt; }} .pr {{ color: #777; font-size: 9.5pt; }} table.dlg td.who {{ width: 8mm; text-align: center; }}
+.sfa {{ color: #444; font-size: 10.5pt; }} .pr {{ color: #777; font-size: 9.5pt; }} .en {{ color: #2b5d8a; font-style: italic; font-size: 9.5pt; direction: ltr; unicode-bidi: isolate; font-family: EtSans, sans-serif; }} table.dlg td.who {{ width: 8mm; text-align: center; }}
 table.syl td {{ font-size: 9.5pt; padding: 1mm 2mm; }} table.syl td.d {{ white-space: nowrap; direction: ltr; }} table.syl tr.done td:first-child {{ background: #e3f3e6; }}
 .formula {{ background: #f1f6fb; border-radius: 3mm; padding: 2mm 4mm; margin: 2mm 0; font-size: 12pt; }} .items {{ margin: 1mm 0 2mm; }} .answers {{ margin-top: 4mm; font-size: 9.5pt; color: #444; border-top: 1px dashed #aaa; padding-top: 2mm; }}
 </style></head><body>{''.join(body)}</body></html>"""

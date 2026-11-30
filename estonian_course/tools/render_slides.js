@@ -24,15 +24,18 @@ body { position: relative; font-family: 'EtSans', sans-serif; color: #000; }
 bdi.et { font-family: 'EtSans', sans-serif; direction: ltr; unicode-bidi: isolate; color: #1b5e20; }
 .et { color: #1b5e20; }
 /* word slide */
-.pic { position: absolute; top: 18px; left: 0; width: 1920px; height: 300px; display: flex; align-items: center; justify-content: center; }
-.emoji { font-family: 'Noto Color Emoji'; font-size: 280px; line-height: 1; }
+.pic { position: absolute; top: 12px; left: 0; width: 1920px; height: 250px; display: flex; align-items: center; justify-content: center; }
+.emoji { font-family: 'Noto Color Emoji'; font-size: 232px; line-height: 1; }
 .fit { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; line-height: 1.2; }
-.w-et { top: 322px; font-size: 132px; font-weight: 700; color: #1b5e20; }
-.w-pron { top: 488px; font-size: 54px; }
-.w-fa { top: 572px; font-size: 68px; font-weight: 700; }
-.s-et { top: 712px; font-size: 56px; color: #1b5e20; }
-.s-pron { top: 795px; font-size: 44px; }
-.s-fa { top: 872px; font-size: 48px; color: #222; }
+.en { font-family: 'EtSans', sans-serif; color: #2b5d8a; font-style: italic; }
+.w-et { top: 262px; font-size: 122px; font-weight: 700; color: #1b5e20; }
+.w-pron { top: 414px; font-size: 48px; }
+.w-fa { top: 484px; font-size: 60px; font-weight: 700; }
+.w-en { top: 566px; font-size: 46px; }
+.s-et { top: 650px; font-size: 52px; color: #1b5e20; }
+.s-pron { top: 720px; font-size: 40px; }
+.s-fa { top: 782px; font-size: 46px; color: #222; }
+.s-en { top: 852px; font-size: 40px; }
 /* column slides */
 .col { position: absolute; top: 90px; bottom: 40px; left: 100px; right: 100px; display: flex; flex-direction: column;
        justify-content: center; align-items: center; gap: 34px; text-align: center; }
@@ -43,6 +46,7 @@ bdi.et { font-family: 'EtSans', sans-serif; direction: ltr; unicode-bidi: isolat
 .t-et { font-size: 76px; font-weight: 700; line-height: 1.3; }
 .t-pron { font-size: 54px; line-height: 1.5; }
 .t-fa { font-size: 60px; line-height: 1.5; }
+.t-en { font-size: 50px; line-height: 1.4; }
 .g-title { font-size: 60px; font-weight: 700; color: #1b3a5e; }
 .g-formula { font-size: 44px; line-height: 1.55; background: #f1f6fb; border-radius: 24px; padding: 18px 40px; }
 .g-et { font-size: 80px; font-weight: 700; }
@@ -59,16 +63,19 @@ function body(s) {
       <div class="fit w-et" lang="et">${esc(s.et)}</div>
       <div class="fit pron w-pron">${esc(s.pron)}</div>
       <div class="fit fa w-fa">${esc(s.fa)}</div>
+      ${s.en ? `<div class="fit en w-en">${esc(s.en)}</div>` : ''}
       <div class="fit s-et" lang="et">${esc(s.sent_et)}</div>
       <div class="fit pron s-pron">${esc(s.sent_pron)}</div>
-      <div class="fit fa s-fa">${esc(s.sent_fa)}</div>`;
+      <div class="fit fa s-fa">${esc(s.sent_fa)}</div>
+      ${s.sent_en ? `<div class="fit en s-en">${esc(s.sent_en)}</div>` : ''}`;
   }
   let inner;
   if (s.type === 'title') {
     inner = `<div class="fa title-fa">${rich(s.title_fa)}</div><div class="et title-et">${esc(s.title_et || '')}</div>
       <div class="fa title-sub">${rich(s.sub_fa || '')}</div>`;
   } else if (s.type === 'text') {
-    inner = `<div class="et t-et">${esc(s.et)}</div><div class="pron t-pron">${esc(s.pron)}</div><div class="fa t-fa">${esc(s.fa)}</div>`;
+    inner = `<div class="et t-et">${esc(s.et)}</div><div class="pron t-pron">${esc(s.pron)}</div><div class="fa t-fa">${esc(s.fa)}</div>`
+      + (s.en ? `<div class="en t-en">${esc(s.en)}</div>` : '');
   } else if (s.type === 'grammar') {
     inner = `<div class="fa g-title">${rich(s.title_fa)}</div>
       <div class="fa g-formula">${s.formula_fa.map((l) => `<div>${rich(l)}</div>`).join('')}</div>

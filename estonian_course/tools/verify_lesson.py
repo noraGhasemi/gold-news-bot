@@ -35,10 +35,10 @@ def post(url, payload, tries=4):
 
 def sentences(les):
     for w in les["words"]:
-        yield "word", w[1], w[2]
-        yield "sentence", w[3], w[4]
-    for et, fa in les.get("text", {}).get("sentences", []):
-        yield "text", et, fa
+        yield "word", w[1], w[2] + (f" | EN: {w[5]}" if len(w) >= 7 else "")
+        yield "sentence", w[3], w[4] + (f" | EN: {w[6]}" if len(w) >= 7 else "")
+    for t in les.get("text", {}).get("sentences", []):
+        yield "text", t[0], t[1] + (f" | EN: {t[2]}" if len(t) > 2 else "")
     for et, fa in les.get("grammar", {}).get("examples", []):
         yield "grammar", et, fa
 

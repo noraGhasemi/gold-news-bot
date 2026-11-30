@@ -58,280 +58,360 @@
    "tere hommikust",
    "صبح بخیر",
    "Tere hommikust, ema!",
-   "صبح بخیر، مادر!"
+   "صبح بخیر، مادر!",
+   "good morning",
+   "Good morning, Mom!"
   ],
   [
    "🌞",
    "tere päevast",
    "روز بخیر",
    "Tere päevast, härra Tamm!",
-   "روز بخیر، آقای تام!"
+   "روز بخیر، آقای تام!",
+   "good afternoon",
+   "Good afternoon, Mr. Tamm!"
   ],
   [
    "🌆",
    "tere õhtust",
    "عصر بخیر",
    "Tere õhtust, Anna!",
-   "عصر بخیر، آنا!"
+   "عصر بخیر، آنا!",
+   "good evening",
+   "Good evening, Anna!"
   ],
   [
    "😴",
    "head ööd",
    "شب بخیر",
    "Head ööd, isa!",
-   "شب بخیر، پدر!"
+   "شب بخیر، پدر!",
+   "good night",
+   "Good night, Dad!"
   ],
   [
    "👋",
    "head aega",
    "خداحافظ",
    "Head aega, Mari!",
-   "خداحافظ، ماری!"
+   "خداحافظ، ماری!",
+   "goodbye",
+   "Goodbye, Mari!"
   ],
   [
    "🙂",
    "nägemist",
    "به امید دیدار",
    "Nägemist, homseni!",
-   "به امید دیدار، تا فردا!"
+   "به امید دیدار، تا فردا!",
+   "see you",
+   "See you, until tomorrow!"
   ],
   [
    "📆",
    "homseni",
    "تا فردا",
    "Head aega, homseni!",
-   "خداحافظ، تا فردا!"
+   "خداحافظ، تا فردا!",
+   "until tomorrow",
+   "Goodbye, see you tomorrow!"
   ],
   [
    "✌️",
    "tšau",
    "سلام؛ خداحافظ (خودمانی)",
    "Tšau, Kati!",
-   "سلام، کاتی!"
+   "سلام، کاتی!",
+   "hi; bye (informal)",
+   "Hi, Kati!"
   ],
   [
    "🤔",
    "Kuidas läheb?",
    "حالت چطور است؟",
    "Tere, Anna! Kuidas läheb?",
-   "سلام آنا! حالت چطور است؟"
+   "سلام آنا! حالت چطور است؟",
+   "How are you?",
+   "Hi, Anna! How are you?"
   ],
   [
    "👍",
    "hästi",
    "خوب",
    "Mul läheb hästi.",
-   "حالم خوب است."
+   "حالم خوب است.",
+   "well, fine",
+   "I'm fine."
   ],
   [
    "😄",
    "väga hästi",
    "خیلی خوب",
    "Väga hästi, aitäh!",
-   "خیلی خوب، ممنون!"
+   "خیلی خوب، ممنون!",
+   "very well",
+   "Very well, thank you!"
   ],
   [
    "😐",
    "nii ja naa",
    "بد نیست، ای",
    "Kuidas läheb? — Nii ja naa.",
-   "حالت چطور است؟ — بد نیست."
+   "حالت چطور است؟ — بد نیست.",
+   "so-so",
+   "How are you? — So-so."
   ],
   [
    "😞",
    "halvasti",
    "بد",
    "Mul läheb halvasti.",
-   "حالم بد است."
+   "حالم بد است.",
+   "badly",
+   "I'm not well."
   ],
   [
    "🫵",
    "Ja sul?",
    "و تو؟",
    "Hästi, aitäh. Ja sul?",
-   "خوب، ممنون. و تو؟"
+   "خوب، ممنون. و تو؟",
+   "And you?",
+   "Fine, thanks. And you?"
   ],
   [
    "🧑‍💼",
    "Ja teil?",
    "و شما؟",
    "Hästi, aitäh. Ja teil?",
-   "خوب، ممنون. و شما؟"
+   "خوب، ممنون. و شما؟",
+   "And you? (polite)",
+   "Fine, thanks. And you?"
   ],
   [
    "🙇",
    "vabandust",
    "ببخشید",
    "Vabandust, kus on kool?",
-   "ببخشید، مدرسه کجاست؟"
+   "ببخشید، مدرسه کجاست؟",
+   "excuse me, sorry",
+   "Excuse me, where is the school?"
   ],
   [
    "🆗",
    "pole viga",
    "اشکالی ندارد",
    "Vabandust! — Pole viga.",
-   "ببخشید! — اشکالی ندارد."
+   "ببخشید! — اشکالی ندارد.",
+   "no problem, never mind",
+   "Sorry! — Never mind."
   ],
   [
    "💐",
    "suur aitäh",
    "خیلی ممنون",
    "Suur aitäh! — Palun!",
-   "خیلی ممنون! — خواهش می‌کنم!"
+   "خیلی ممنون! — خواهش می‌کنم!",
+   "thank you very much",
+   "Thank you very much! — You're welcome!"
   ],
   [
    "🚪",
    "Tere tulemast!",
    "خوش آمدی!",
    "Tere tulemast Eestisse!",
-   "به استونی خوش آمدی!"
+   "به استونی خوش آمدی!",
+   "Welcome!",
+   "Welcome to Estonia!"
   ],
   [
    "🍽️",
    "Head isu!",
    "نوش جان!",
    "Supp on laual. Head isu!",
-   "سوپ روی میز است. نوش جان!"
+   "سوپ روی میز است. نوش جان!",
+   "Enjoy your meal!",
+   "The soup is on the table. Enjoy your meal!"
   ],
   [
    "🎩",
    "härra",
    "آقا",
    "Tere, härra Tamm!",
-   "سلام، آقای تام!"
+   "سلام، آقای تام!",
+   "Mr., sir",
+   "Hello, Mr. Tamm!"
   ],
   [
    "👒",
    "proua",
    "خانم",
    "Tere, proua Kask!",
-   "سلام، خانم کاسک!"
+   "سلام، خانم کاسک!",
+   "Mrs., madam",
+   "Hello, Mrs. Kask!"
   ],
   [
    "🤝",
    "Meeldiv tutvuda!",
    "از آشنایی خوشبختم!",
    "Mina olen Anna. Meeldiv tutvuda!",
-   "من آنا هستم. از آشنایی خوشبختم!"
+   "من آنا هستم. از آشنایی خوشبختم!",
+   "Nice to meet you!",
+   "I'm Anna. Nice to meet you!"
   ],
   [
    "🔁",
    "tere jälle",
    "دوباره سلام",
    "Tere jälle, Mart!",
-   "دوباره سلام، مارت!"
+   "دوباره سلام، مارت!",
+   "hello again",
+   "Hello again, Mart!"
   ],
   [
    "😃",
    "Väga meeldiv!",
    "خیلی خوشوقتم!",
    "Mina olen Kati. — Väga meeldiv!",
-   "من کاتی هستم. — خیلی خوشوقتم!"
+   "من کاتی هستم. — خیلی خوشوقتم!",
+   "Very nice (to meet you)!",
+   "I'm Kati. — Very nice to meet you!"
   ],
   [
    "😔",
    "kahjuks",
    "متأسفانه",
    "Kahjuks ma ei tea.",
-   "متأسفانه نمی‌دانم."
+   "متأسفانه نمی‌دانم.",
+   "unfortunately",
+   "Unfortunately, I don't know."
   ],
   [
    "🎂",
    "Palju õnne!",
    "تبریک! تولدت مبارک!",
    "Palju õnne sünnipäevaks!",
-   "تولدت مبارک!"
+   "تولدت مبارک!",
+   "Congratulations!",
+   "Happy birthday!"
   ],
   [
    "🍀",
    "Kõike head!",
    "همه‌چیز به خیر!",
    "Kõike head ja nägemist!",
-   "همه‌چیز به خیر و به امید دیدار!"
+   "همه‌چیز به خیر و به امید دیدار!",
+   "All the best!",
+   "All the best and see you!"
   ],
   [
    "🏖️",
    "Head nädalavahetust!",
    "آخر هفتهٔ خوبی داشته باشی!",
    "Aitäh! Head nädalavahetust!",
-   "ممنون! آخر هفتهٔ خوبی داشته باشی!"
+   "ممنون! آخر هفتهٔ خوبی داشته باشی!",
+   "Have a nice weekend!",
+   "Thanks! Have a nice weekend!"
   ],
   [
    "🌤️",
    "head päeva",
    "روز خوبی داشته باشی",
    "Aitäh ja head päeva!",
-   "ممنون و روز خوبی داشته باشی!"
+   "ممنون و روز خوبی داشته باشی!",
+   "have a nice day",
+   "Thank you and have a nice day!"
   ],
   [
    "🌇",
    "head õhtut",
    "عصر خوبی داشته باشی",
    "Head õhtut, proua Kask!",
-   "عصر خوبی داشته باشید، خانم کاسک!"
+   "عصر خوبی داشته باشید، خانم کاسک!",
+   "have a nice evening",
+   "Have a nice evening, Mrs. Kask!"
   ],
   [
    "💪",
    "Jõudu!",
    "خسته نباشی!",
    "Jõudu tööle!",
-   "خسته نباشی! (سر کار)"
+   "خسته نباشی! (سر کار)",
+   "Keep it up! (good luck with the work)",
+   "Good luck with your work!"
   ],
   [
    "🙆",
    "Pole probleemi.",
    "مشکلی نیست.",
    "Vabandust, et hilinesin. — Pole probleemi.",
-   "ببخشید که دیر کردم. — مشکلی نیست."
+   "ببخشید که دیر کردم. — مشکلی نیست.",
+   "No problem.",
+   "Sorry I'm late. — No problem."
   ],
   [
    "😊",
    "tänan",
    "متشکرم",
    "Tänan abi eest!",
-   "برای کمکت متشکرم!"
+   "برای کمکت متشکرم!",
+   "thank you",
+   "Thank you for your help!"
   ],
   [
    "🤲",
    "Palun väga!",
    "خواهش می‌کنم! (جواب تشکر)",
    "Tänan! — Palun väga!",
-   "متشکرم! — خواهش می‌کنم!"
+   "متشکرم! — خواهش می‌کنم!",
+   "You're welcome!",
+   "Thank you! — You're welcome!"
   ],
   [
    "🧳",
    "Head reisi!",
    "سفر به خیر!",
    "Head reisi, Mari!",
-   "سفر به خیر، ماری!"
+   "سفر به خیر، ماری!",
+   "Have a good trip!",
+   "Have a good trip, Mari!"
   ],
   [
    "🤝",
    "tervist",
    "سلام (مؤدبانه)",
    "Tervist, härra Tamm!",
-   "سلام، آقای تام!"
+   "سلام، آقای تام!",
+   "hello (polite)",
+   "Hello, Mr. Tamm!"
   ],
   [
    "👀",
    "Näeme!",
    "می‌بینیمت!",
    "Näeme homme!",
-   "فردا می‌بینیمت!"
+   "فردا می‌بینیمت!",
+   "See you!",
+   "See you tomorrow!"
   ],
   [
    "🙃",
    "Pole hullu.",
    "اشکالی ندارد (خودمانی)",
    "Ma unustasin. — Pole hullu.",
-   "یادم رفت. — اشکالی ندارد."
+   "یادم رفت. — اشکالی ندارد.",
+   "No big deal.",
+   "I forgot. — No big deal."
   ],
   [
    "📰",
    "Mis uudist?",
    "چه خبر؟",
    "Tere, Kati! Mis uudist?",
-   "سلام کاتی! چه خبر؟"
+   "سلام کاتی! چه خبر؟",
+   "What's new?",
+   "Hi, Kati! What's new?"
   ]
  ],
  "dialogue": {
@@ -389,198 +469,245 @@
    ]
   }
  ],
- "format": 3,
+ "format": 4,
  "text": {
   "title_et": "Anna esmaspäev",
   "title_fa": "دوشنبهٔ آنا",
   "sentences": [
    [
     "On esmaspäeva hommik.",
-    "صبح دوشنبه است."
+    "صبح دوشنبه است.",
+    "It's Monday morning."
    ],
    [
     "Anna läheb tööle.",
-    "آنا سر کار می‌رود."
+    "آنا سر کار می‌رود.",
+    "Anna goes to work."
    ],
    [
     "Trepil on naaber, härra Tamm.",
-    "روی پله‌ها همسایه، آقای تام، است."
+    "روی پله‌ها همسایه، آقای تام، است.",
+    "On the stairs is a neighbour, Mr. Tamm."
    ],
    [
     "Tere hommikust, härra Tamm!",
-    "صبح بخیر، آقای تام!"
+    "صبح بخیر، آقای تام!",
+    "Good morning, Mr. Tamm!"
    ],
    [
     "Tere hommikust, Anna! Kuidas läheb?",
-    "صبح بخیر، آنا! حالت چطور است؟"
+    "صبح بخیر، آنا! حالت چطور است؟",
+    "Good morning, Anna! How are you?"
    ],
    [
     "Hästi, aitäh. Ja teil?",
-    "خوب، ممنون. و شما؟"
+    "خوب، ممنون. و شما؟",
+    "Fine, thanks. And you?"
    ],
    [
     "Nii ja naa. Mu jalg valutab.",
-    "بد نیست. پایم درد می‌کند."
+    "بد نیست. پایم درد می‌کند.",
+    "So-so. My leg hurts."
    ],
    [
     "Kahjuks on õues jää.",
-    "متأسفانه بیرون یخ است."
+    "متأسفانه بیرون یخ است.",
+    "Unfortunately, there is ice outside."
    ],
    [
     "Head päeva, härra Tamm!",
-    "روز خوبی داشته باشید، آقای تام!"
+    "روز خوبی داشته باشید، آقای تام!",
+    "Have a nice day, Mr. Tamm!"
    ],
    [
     "Aitäh, Anna! Jõudu tööle!",
-    "ممنون، آنا! خسته نباشی!"
+    "ممنون، آنا! خسته نباشی!",
+    "Thank you, Anna! Have a good day at work!"
    ],
    [
     "Bussis on Anna sõbranna Kati.",
-    "در اتوبوس دوستِ آنا، کاتی، است."
+    "در اتوبوس دوستِ آنا، کاتی، است.",
+    "On the bus is Anna's friend Kati."
    ],
    [
     "Tšau, Kati! Mis uudist?",
-    "سلام کاتی! چه خبر؟"
+    "سلام کاتی! چه خبر؟",
+    "Hi, Kati! What's new?"
    ],
    [
     "Tšau! Mul läheb väga hästi.",
-    "سلام! حالم خیلی خوب است."
+    "سلام! حالم خیلی خوب است.",
+    "Hi! I'm very well."
    ],
    [
     "Täna on minu sünnipäev.",
-    "امروز تولد من است."
+    "امروز تولد من است.",
+    "Today is my birthday."
    ],
    [
     "Palju õnne, Kati!",
-    "تولدت مبارک، کاتی!"
+    "تولدت مبارک، کاتی!",
+    "Happy birthday, Kati!"
    ],
    [
     "Suur aitäh!",
-    "خیلی ممنون!"
+    "خیلی ممنون!",
+    "Thank you very much!"
    ],
    [
     "Tööl on uus kolleeg.",
-    "سر کار یک همکار جدید هست."
+    "سر کار یک همکار جدید هست.",
+    "There is a new colleague at work."
    ],
    [
     "Tere! Mina olen Anna.",
-    "سلام! من آنا هستم."
+    "سلام! من آنا هستم.",
+    "Hello! I'm Anna."
    ],
    [
     "Tere! Mina olen Peeter. Meeldiv tutvuda!",
-    "سلام! من پیتر هستم. از آشنایی خوشبختم!"
+    "سلام! من پیتر هستم. از آشنایی خوشبختم!",
+    "Hello! I'm Peeter. Nice to meet you!"
    ],
    [
     "Väga meeldiv! Tere tulemast meie kontorisse!",
-    "خیلی خوشوقتم! به دفتر ما خوش آمدی!"
+    "خیلی خوشوقتم! به دفتر ما خوش آمدی!",
+    "Very nice to meet you! Welcome to our office!"
    ],
    [
     "Tänan!",
-    "متشکرم!"
+    "متشکرم!",
+    "Thank you!"
    ],
    [
     "Palun väga!",
-    "خواهش می‌کنم!"
+    "خواهش می‌کنم!",
+    "You're welcome!"
    ],
    [
     "Kell kümme tuleb proua Kask.",
-    "ساعت ده خانم کاسک می‌آید."
+    "ساعت ده خانم کاسک می‌آید.",
+    "At ten o'clock Mrs. Kask comes."
    ],
    [
     "Tere päevast, proua Kask!",
-    "روز بخیر، خانم کاسک!"
+    "روز بخیر، خانم کاسک!",
+    "Good afternoon, Mrs. Kask!"
    ],
    [
     "Vabandust, et hilinesin.",
-    "ببخشید که دیر کردم."
+    "ببخشید که دیر کردم.",
+    "Sorry I'm late."
    ],
    [
     "Pole probleemi.",
-    "مشکلی نیست."
+    "مشکلی نیست.",
+    "No problem."
    ],
    [
     "Lõunal sööb Anna suppi.",
-    "ظهر آنا سوپ می‌خورد."
+    "ظهر آنا سوپ می‌خورد.",
+    "At lunch Anna eats soup."
    ],
    [
     "Peeter ütleb: head isu!",
-    "پیتر می‌گوید: نوش جان!"
+    "پیتر می‌گوید: نوش جان!",
+    "Peeter says: enjoy your meal!"
    ],
    [
     "Vabandust, ma ei leia tassi.",
-    "ببخشید، فنجان را پیدا نمی‌کنم."
+    "ببخشید، فنجان را پیدا نمی‌کنم.",
+    "Excuse me, I can't find a cup."
    ],
    [
     "Pole viga, siin on klaas.",
-    "اشکالی ندارد، این‌جا لیوان هست."
+    "اشکالی ندارد، این‌جا لیوان هست.",
+    "Never mind, here is a glass."
    ],
    [
     "Õhtul ütleb Anna: head aega!",
-    "عصر آنا می‌گوید: خداحافظ!"
+    "عصر آنا می‌گوید: خداحافظ!",
+    "In the evening Anna says: goodbye!"
    ],
    [
     "Homseni, Peeter!",
-    "تا فردا، پیتر!"
+    "تا فردا، پیتر!",
+    "See you tomorrow, Peeter!"
    ],
    [
     "Nägemist, Anna! Head õhtut!",
-    "به امید دیدار، آنا! عصر خوبی داشته باشی!"
+    "به امید دیدار، آنا! عصر خوبی داشته باشی!",
+    "See you, Anna! Have a nice evening!"
    ],
    [
     "Härra Tamm tunneb end halvasti.",
-    "حالِ آقای تام خوب نیست."
+    "حالِ آقای تام خوب نیست.",
+    "Mr. Tamm doesn't feel well."
    ],
    [
     "Pole hullu, homme on parem.",
-    "اشکالی ندارد، فردا بهتر می‌شود."
+    "اشکالی ندارد، فردا بهتر می‌شود.",
+    "No big deal, tomorrow will be better."
    ],
    [
     "Õhtul helistab Anna härra Tammele.",
-    "عصر آنا به آقای تام زنگ می‌زند."
+    "عصر آنا به آقای تام زنگ می‌زند.",
+    "In the evening Anna calls Mr. Tamm."
    ],
    [
     "Tere õhtust! Kuidas teil läheb?",
-    "عصر بخیر! حالتان چطور است؟"
+    "عصر بخیر! حالتان چطور است؟",
+    "Good evening! How are you?"
    ],
    [
     "Aitäh, nüüd juba paremini. Ja sul?",
-    "ممنون، حالا بهترم. و تو؟"
+    "ممنون، حالا بهترم. و تو؟",
+    "Thank you, already better now. And you?"
    ],
    [
     "Mul läheb ka hästi.",
-    "حال من هم خوب است."
+    "حال من هم خوب است.",
+    "I'm fine too."
    ],
    [
     "Nädalavahetusel sõidab Kati Tartusse.",
-    "آخر هفته کاتی به تارتو می‌رود."
+    "آخر هفته کاتی به تارتو می‌رود.",
+    "At the weekend Kati goes to Tartu."
    ],
    [
     "Head reisi ja head nädalavahetust!",
-    "سفر به خیر و آخر هفتهٔ خوبی داشته باشی!"
+    "سفر به خیر و آخر هفتهٔ خوبی داشته باشی!",
+    "Have a good trip and a nice weekend!"
    ],
    [
     "Kõike head, Kati! Näeme esmaspäeval!",
-    "همه‌چیز به خیر، کاتی! دوشنبه می‌بینیمت!"
+    "همه‌چیز به خیر، کاتی! دوشنبه می‌بینیمت!",
+    "All the best, Kati! See you on Monday!"
    ],
    [
     "Poes näeb Anna jälle Peetrit.",
-    "در مغازه آنا دوباره پیتر را می‌بیند."
+    "در مغازه آنا دوباره پیتر را می‌بیند.",
+    "In the shop Anna sees Peeter again."
    ],
    [
     "Tere jälle, Peeter!",
-    "دوباره سلام، پیتر!"
+    "دوباره سلام، پیتر!",
+    "Hello again, Peeter!"
    ],
    [
     "Müüja ütleb: tervist!",
-    "فروشنده می‌گوید: سلام!"
+    "فروشنده می‌گوید: سلام!",
+    "The shop assistant says: hello!"
    ],
    [
     "Kodus on Anna väsinud, aga rõõmus.",
-    "در خانه آنا خسته است، اما شاد."
+    "در خانه آنا خسته است، اما شاد.",
+    "At home Anna is tired, but happy."
    ],
    [
     "Lõpuks ütleb ta: head ööd!",
-    "در آخر می‌گوید: شب بخیر!"
+    "در آخر می‌گوید: شب بخیر!",
+    "Finally she says: good night!"
    ]
   ]
  },
