@@ -10,19 +10,34 @@ Lesson dates: `tools/build_book.py` → `lesson_dates` (lessons Monday–Friday)
 | 02:00 | Mon–Fri | Build today's lesson video |
 | 07:45 | Mon–Fri | Deliver today's video + push notification |
 
-## 00:00 — nightly quiz on the lesson that just ended
+## 00:00 — nightly quiz on the lesson that just ended (B1-exam style)
+
+The quiz looks like the Harno B1 exam: everything in Estonian, no Persian↔Estonian translation tasks.
+Exam conventions: multiple choice with 3 options (a/b/c, sometimes pictures), recordings played twice,
+gap-fill with a word bank, short writing tasks. Difficulty and length follow the lesson's level and only use
+words/grammar taught up to lesson L (plus the review words).
 
 1. Lesson L = the lesson whose date was yesterday. If none (weekend), do nothing.
-2. Build the quiz from L's 40 words (random choice, different every night) and save it with the answer key to
-   `review/quiz_LL.json` (`{"lesson": L, "asked_at": ..., "items": [...], "answered": false}`):
-   - Part A, 10 items — Persian meaning → write the Estonian word (spelling incl. õ ä ö ü and double letters counts).
-   - Part B, 8 items — Estonian word → Persian meaning.
-   - Part C, 3 items — short Persian sentence → write it in Estonian, using this lesson's words and grammar formula.
-     The key sentence must pass Vabamorf spell check; accept any other correct Estonian answer.
-   - Part D, 2 items — read a lesson sentence aloud, then compare with the video (self-check; Claude cannot hear audio).
+2. Write `review/quiz_LL.json` with the answer key (`"answered": false`), choosing different items every night:
+   - **I Kuulamine** (4–6 items): each item has `audio` (1–3 short sentences, natural speech) and a question with
+     3 options; for early lessons options may be emoji pictures (like the exam's picture options).
+     Make the MP3: `python3 tools/quiz_audio.py review/quiz_LL.json review/quiz_LL_listening.mp3 /tmp/estonian_build`.
+   - **II Lugemine** (6–10 items): a short text built from the lesson (3-option questions about it); match short
+     messages/signs to situations or pictures; gap-fill with a word bank (bank has 1–2 extra words).
+   - **III Grammatika ja sõnavara** (6–10 items): put scrambled words in order; transform a sentence
+     (jaatav ↔ eitav; statement ↔ kas-question; later: present ↔ past, singular ↔ plural, as taught so far);
+     choose the correct form (3 options).
+   - **IV Kirjutamine** (1 task): lessons 1–10: 3–5 sentences about a picture/situation using the lesson's formula;
+     lessons 11–34: a message/form of about 30–50 words; from lesson 35: the exam task — letter or story of about 100 words.
+   - **V Rääkimine** (2–3 exam-style personal questions, e.g. «Mis su nimi on?»): answer aloud first, then type the
+     answer; the typed answer is graded, pronunciation is a self-check with the video (Claude cannot hear audio).
+   Instructions are in Estonian (exam wording: «Kuulake ja valige õige vastus.», «Lugege teksti.», «Pange sõnad
+   õigesse järjekorda.», «Muutke lause eitavaks.», «Kirjutage.»). Lessons 1–10 only: a short Persian hint after
+   each instruction line. Every Estonian line must pass the Vabamorf spell check; answer keys must be unambiguous.
    Also write `review/state.json`: `{"asked_for_lesson": L, "asked_at": ..., "answered": false}`. Commit, push.
-3. Send the quiz here in Persian, numbered (A1…A10, B1…B8, C1…C3, D1–D2), asking for answers in one message
-   and, optionally, any other words that felt hard. Then PushNotification ("Lesson L quiz is ready").
+3. Send the listening MP3 with SendUserFile, then the quiz text here (numbered: I.1…, II.1…, III.1…, IV, V.1…),
+   asking for all answers in one message (e.g. «I.1 b, I.2 a, …»), plus any words that felt hard.
+   Then PushNotification ("Lesson L quiz is ready").
 
 ## 01:00 — reminder
 
@@ -30,15 +45,15 @@ If `review/state.json` says `answered: false` for the quiz asked at 00:00: send 
 
 ## When the learner answers the quiz (any time)
 
-1. Grade every item against `review/quiz_LL.json`: case and final punctuation do not matter; a wrong letter,
-   missing ä/õ/ö/ü or a single letter where a double is needed (kas/kass) is wrong — say exactly what differs.
-   For Part C judge grammar and meaning; check the learner's sentence with Vabamorf and, if useful, the TartuNLP
-   grammar/translation services. Give the score per part and in total, and the correct form for every mistake
-   (with the Persian pronunciation guide from `tools/translit.py`).
-2. Review words for the next lesson R = every word answered wrong in Parts A–B, every lesson word misused in Part C,
-   plus any words the learner named as hard. Write `review/lessonRR.json` as `[emoji, et, fa, NEW_sentence_et, NEW_sentence_fa]`
-   (new sentence, never used before, spell-checked).
-3. Save the answers and score in `review/quiz_LL.json`, set `answered: true` there and in `review/state.json`; commit, push.
+1. Grade every item against `review/quiz_LL.json`. Multiple choice: exact. Word order / transformation / gap-fill:
+   case and final punctuation do not matter; a wrong letter, missing ä/õ/ö/ü or a single letter where a double is
+   needed (kas/kass) is wrong — say exactly what differs. Writing and typed speaking answers: judge task completion,
+   grammar and vocabulary like the exam (check with Vabamorf and, when useful, the TartuNLP grammar/translation
+   services); list each error with the correct form and its Persian pronunciation guide (`tools/translit.py`).
+   Give points per part and a total percentage; note that the real exam needs ≥ 60 % and no part at 0.
+2. Review words for the next lesson R = lesson words behind every wrong answer, plus words the learner named as hard.
+   Write `review/lessonRR.json` as `[emoji, et, fa, NEW_sentence_et, NEW_sentence_fa]` (new, never-used, spell-checked sentence).
+3. Save answers and score in `review/quiz_LL.json`, set `answered: true` there and in `review/state.json`; commit, push.
 4. If R's video was already built, rebuild it (02:00 steps 3–6).
 
 ## 02:00 — build
