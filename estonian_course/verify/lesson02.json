@@ -1,0 +1,537 @@
+{
+ "status": {
+  "gec": "unavailable: HTTP Error 500: Internal Server Error",
+  "mt": "ok"
+ },
+ "gec_flagged": 0,
+ "items": [
+  {
+   "kind": "word",
+   "et": "tere hommikust",
+   "fa": "صبح بخیر",
+   "en": "good morning"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere hommikust, ema!",
+   "fa": "صبح بخیر، مادر!",
+   "en": "Good morning, Mom!"
+  },
+  {
+   "kind": "word",
+   "et": "tere päevast",
+   "fa": "روز بخیر",
+   "en": "good afternoon"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere päevast, härra Tamm!",
+   "fa": "روز بخیر، آقای تام!",
+   "en": "Good afternoon, Mr. Oak!"
+  },
+  {
+   "kind": "word",
+   "et": "tere õhtust",
+   "fa": "عصر بخیر",
+   "en": "good evening"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere õhtust, Anna!",
+   "fa": "عصر بخیر، آنا!",
+   "en": "Good evening, Anna!"
+  },
+  {
+   "kind": "word",
+   "et": "head ööd",
+   "fa": "شب بخیر",
+   "en": "good night"
+  },
+  {
+   "kind": "sentence",
+   "et": "Head ööd, isa!",
+   "fa": "شب بخیر، پدر!",
+   "en": "Good night, Dad!"
+  },
+  {
+   "kind": "word",
+   "et": "head aega",
+   "fa": "خداحافظ",
+   "en": "good bye"
+  },
+  {
+   "kind": "sentence",
+   "et": "Head aega, Mari!",
+   "fa": "خداحافظ، ماری!",
+   "en": "- Goodbye, Mari!"
+  },
+  {
+   "kind": "word",
+   "et": "nägemist",
+   "fa": "به امید دیدار",
+   "en": "vision"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nägemist, homseni!",
+   "fa": "به امید دیدار، تا فردا!",
+   "en": "Bye, until tomorrow!"
+  },
+  {
+   "kind": "word",
+   "et": "homseni",
+   "fa": "تا فردا",
+   "en": "until tomorrow"
+  },
+  {
+   "kind": "sentence",
+   "et": "Head aega, homseni!",
+   "fa": "خداحافظ، تا فردا!",
+   "en": "Good bye, until tomorrow!"
+  },
+  {
+   "kind": "word",
+   "et": "tšau",
+   "fa": "سلام؛ خداحافظ (خودمانی)",
+   "en": "chau"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tšau, Kati!",
+   "fa": "سلام، کاتی!",
+   "en": "Chau, Kati!"
+  },
+  {
+   "kind": "word",
+   "et": "Kuidas läheb?",
+   "fa": "حالت چطور است؟",
+   "en": "How are you?"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere, Anna! Kuidas läheb?",
+   "fa": "سلام آنا! حالت چطور است؟",
+   "en": "Hello, Anna! How are you?"
+  },
+  {
+   "kind": "word",
+   "et": "hästi",
+   "fa": "خوب",
+   "en": "well"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mul läheb hästi.",
+   "fa": "حالم خوب است.",
+   "en": "I'm doing great."
+  },
+  {
+   "kind": "word",
+   "et": "väga hästi",
+   "fa": "خیلی خوب",
+   "en": "very well"
+  },
+  {
+   "kind": "sentence",
+   "et": "Väga hästi, aitäh!",
+   "fa": "خیلی خوب، ممنون!",
+   "en": "Very well, thank you!"
+  },
+  {
+   "kind": "word",
+   "et": "nii ja naa",
+   "fa": "بد نیست، ای",
+   "en": "so and so"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuidas läheb? — Nii ja naa.",
+   "fa": "حالت چطور است؟ — بد نیست.",
+   "en": "How are you? - That way and that."
+  },
+  {
+   "kind": "word",
+   "et": "halvasti",
+   "fa": "بد",
+   "en": "poorly"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mul läheb halvasti.",
+   "fa": "حالم بد است.",
+   "en": "I'm doing bad."
+  },
+  {
+   "kind": "word",
+   "et": "Ja sul?",
+   "fa": "و تو؟",
+   "en": "And you?"
+  },
+  {
+   "kind": "sentence",
+   "et": "Hästi, aitäh. Ja sul?",
+   "fa": "خوب، ممنون. و تو؟",
+   "en": "Well, thank you. And you?"
+  },
+  {
+   "kind": "word",
+   "et": "Ja teil?",
+   "fa": "و شما؟",
+   "en": "And you guys?"
+  },
+  {
+   "kind": "sentence",
+   "et": "Hästi, aitäh. Ja teil?",
+   "fa": "خوب، ممنون. و شما؟",
+   "en": "Well, thank you. And you guys?"
+  },
+  {
+   "kind": "word",
+   "et": "vabandust",
+   "fa": "ببخشید",
+   "en": "sorry"
+  },
+  {
+   "kind": "sentence",
+   "et": "Vabandust, kus on kool?",
+   "fa": "ببخشید، مدرسه کجاست؟",
+   "en": "Sorry, where's the school?"
+  },
+  {
+   "kind": "word",
+   "et": "pole viga",
+   "fa": "اشکالی ندارد",
+   "en": "no mistake"
+  },
+  {
+   "kind": "sentence",
+   "et": "Vabandust! — Pole viga.",
+   "fa": "ببخشید! — اشکالی ندارد.",
+   "en": "Sorry! - It's not wrong."
+  },
+  {
+   "kind": "word",
+   "et": "suur aitäh",
+   "fa": "خیلی ممنون",
+   "en": "big thank you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Suur aitäh! — Palun!",
+   "fa": "خیلی ممنون! — خواهش می‌کنم!",
+   "en": "Thank you very much! - Please!"
+  },
+  {
+   "kind": "word",
+   "et": "Tere tulemast!",
+   "fa": "خوش آمدی!",
+   "en": "Welcome!"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere tulemast Eestisse!",
+   "fa": "به استونی خوش آمدی!",
+   "en": "Welcome to Estonia!"
+  },
+  {
+   "kind": "word",
+   "et": "Head isu!",
+   "fa": "نوش جان!",
+   "en": "Good appetite!"
+  },
+  {
+   "kind": "sentence",
+   "et": "Supp on laual. Head isu!",
+   "fa": "سوپ روی میز است. نوش جان!",
+   "en": "Soup is on the table. Good appetite!"
+  },
+  {
+   "kind": "word",
+   "et": "härra",
+   "fa": "آقا",
+   "en": "Mr."
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere, härra Tamm!",
+   "fa": "سلام، آقای تام!",
+   "en": "Hello, Mr. Oak!"
+  },
+  {
+   "kind": "word",
+   "et": "proua",
+   "fa": "خانم",
+   "en": "Mrs."
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere, proua Kask!",
+   "fa": "سلام، خانم کاسک!",
+   "en": "Hello, Mrs. Birch!"
+  },
+  {
+   "kind": "word",
+   "et": "Meeldiv tutvuda!",
+   "fa": "از آشنایی خوشبختم!",
+   "en": "Pleasant to get to know!"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina olen Anna. Meeldiv tutvuda!",
+   "fa": "من آنا هستم. از آشنایی خوشبختم!",
+   "en": "I'm Anna. Pleasant to get to know!"
+  },
+  {
+   "kind": "word",
+   "et": "tere jälle",
+   "fa": "دوباره سلام",
+   "en": "hello again"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere jälle, Mart!",
+   "fa": "دوباره سلام، مارت!",
+   "en": "Hello again, Mart!"
+  },
+  {
+   "kind": "word",
+   "et": "Väga meeldiv!",
+   "fa": "خیلی خوشوقتم!",
+   "en": "Very pleasant!"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina olen Kati. — Väga meeldiv!",
+   "fa": "من کاتی هستم. — خیلی خوشوقتم!",
+   "en": "I'm Kati. - Very pleasant!"
+  },
+  {
+   "kind": "word",
+   "et": "kahjuks",
+   "fa": "متأسفانه",
+   "en": "unfortunately"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kahjuks ma ei tea.",
+   "fa": "متأسفانه نمی‌دانم.",
+   "en": "Unfortunately, I don't know."
+  },
+  {
+   "kind": "word",
+   "et": "Palju õnne!",
+   "fa": "تبریک! تولدت مبارک!",
+   "en": "Congratulations!"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palju õnne sünnipäevaks!",
+   "fa": "تولدت مبارک!",
+   "en": "Happy birthday!"
+  },
+  {
+   "kind": "word",
+   "et": "Kõike head!",
+   "fa": "همه‌چیز به خیر!",
+   "en": "All the best!"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kõike head ja nägemist!",
+   "fa": "همه‌چیز به خیر و به امید دیدار!",
+   "en": "Everything good and bye!"
+  },
+  {
+   "kind": "word",
+   "et": "Head nädalavahetust!",
+   "fa": "آخر هفتهٔ خوبی داشته باشی!",
+   "en": "Happy weekend!"
+  },
+  {
+   "kind": "sentence",
+   "et": "Aitäh! Head nädalavahetust!",
+   "fa": "ممنون! آخر هفتهٔ خوبی داشته باشی!",
+   "en": "Thank you! Happy weekend!"
+  },
+  {
+   "kind": "word",
+   "et": "head päeva",
+   "fa": "روز خوبی داشته باشی",
+   "en": "good day"
+  },
+  {
+   "kind": "sentence",
+   "et": "Aitäh ja head päeva!",
+   "fa": "ممنون و روز خوبی داشته باشی!",
+   "en": "Thank you and a good day!"
+  },
+  {
+   "kind": "word",
+   "et": "head õhtut",
+   "fa": "عصر خوبی داشته باشی",
+   "en": "good evening"
+  },
+  {
+   "kind": "sentence",
+   "et": "Head õhtut, proua Kask!",
+   "fa": "عصر خوبی داشته باشید، خانم کاسک!",
+   "en": "Good evening, Mrs. Birch!"
+  },
+  {
+   "kind": "word",
+   "et": "Jõudu!",
+   "fa": "خسته نباشی!",
+   "en": "Power!"
+  },
+  {
+   "kind": "sentence",
+   "et": "Jõudu tööle!",
+   "fa": "خسته نباشی! (سر کار)",
+   "en": "Power to work!"
+  },
+  {
+   "kind": "word",
+   "et": "Pole probleemi.",
+   "fa": "مشکلی نیست.",
+   "en": "No problem."
+  },
+  {
+   "kind": "sentence",
+   "et": "Vabandust, et hilinesin. — Pole probleemi.",
+   "fa": "ببخشید که دیر کردم. — مشکلی نیست.",
+   "en": "Sorry to be late. - No problem."
+  },
+  {
+   "kind": "word",
+   "et": "tänan",
+   "fa": "متشکرم",
+   "en": "thank you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tänan abi eest!",
+   "fa": "برای کمکت متشکرم!",
+   "en": "Thanks for your help!"
+  },
+  {
+   "kind": "word",
+   "et": "Palun väga!",
+   "fa": "خواهش می‌کنم! (جواب تشکر)",
+   "en": "Please very much!"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tänan! — Palun väga!",
+   "fa": "متشکرم! — خواهش می‌کنم!",
+   "en": "Thank you! - Please very much!"
+  },
+  {
+   "kind": "text",
+   "et": "On hommik. Anna läheb tööle.",
+   "fa": "صبح است. آنا سر کار می‌رود.",
+   "en": "It's morning. Anna's going to work."
+  },
+  {
+   "kind": "text",
+   "et": "Ukse juures on härra Tamm.",
+   "fa": "کنار در آقای تام است.",
+   "en": "By the door is Mr. Oak."
+  },
+  {
+   "kind": "text",
+   "et": "Tere hommikust, härra Tamm!",
+   "fa": "صبح بخیر، آقای تام!",
+   "en": "Good morning, Mr. Oak!"
+  },
+  {
+   "kind": "text",
+   "et": "Tere hommikust! Kuidas läheb?",
+   "fa": "صبح بخیر! حالتان چطور است؟",
+   "en": "Good morning! How are you?"
+  },
+  {
+   "kind": "text",
+   "et": "Hästi, aitäh. Ja teil?",
+   "fa": "خوب، ممنون. و شما؟",
+   "en": "Well, thank you. And you guys?"
+  },
+  {
+   "kind": "text",
+   "et": "Nii ja naa. Täna on väga külm.",
+   "fa": "بد نیست. امروز خیلی سرد است.",
+   "en": "So and so. It's very cold today."
+  },
+  {
+   "kind": "text",
+   "et": "Jah, kahjuks on õues jää.",
+   "fa": "بله، متأسفانه بیرون یخ است.",
+   "en": "Yeah, unfortunately there's ice outside."
+  },
+  {
+   "kind": "text",
+   "et": "Head päeva, härra Tamm!",
+   "fa": "روز خوبی داشته باشید، آقای تام!",
+   "en": "Good day, Mr. Oak!"
+  },
+  {
+   "kind": "text",
+   "et": "Aitäh! Jõudu tööle!",
+   "fa": "ممنون! خسته نباشید!",
+   "en": "Thank you! Power to work!"
+  },
+  {
+   "kind": "text",
+   "et": "Tööl on proua Kask.",
+   "fa": "سر کار خانم کاسک است.",
+   "en": "There's Mrs. Birch at work."
+  },
+  {
+   "kind": "text",
+   "et": "Vabandust, et hilinesin!",
+   "fa": "ببخشید که دیر کردم!",
+   "en": "Sorry to be late!"
+  },
+  {
+   "kind": "text",
+   "et": "Pole viga. Tere tulemast!",
+   "fa": "اشکالی ندارد. خوش آمدی!",
+   "en": "It's no mistake. Welcome!"
+  },
+  {
+   "kind": "text",
+   "et": "Õhtul on Anna väsinud, aga rõõmus.",
+   "fa": "عصر آنا خسته است، اما شاد.",
+   "en": "In the evening, Anna is tired, but glad."
+  },
+  {
+   "kind": "text",
+   "et": "Head õhtut ja head ööd!",
+   "fa": "عصر بخیر و شب بخیر!",
+   "en": "Have a good night and a good night!"
+  },
+  {
+   "kind": "grammar",
+   "et": "Tere päevast, proua Kask!",
+   "fa": "روز بخیر، خانم کاسک!",
+   "en": "Good afternoon, Mrs. Birch!"
+  },
+  {
+   "kind": "grammar",
+   "et": "Head nädalavahetust, Kati!",
+   "fa": "آخر هفتهٔ خوبی داشته باشی، کاتی!",
+   "en": "Happy weekend, Kati!"
+  },
+  {
+   "kind": "grammar",
+   "et": "Mul läheb väga hästi.",
+   "fa": "حالم خیلی خوب است.",
+   "en": "I'm doing really well."
+  },
+  {
+   "kind": "grammar",
+   "et": "Head ööd, Anna!",
+   "fa": "شب بخیر، آنا!",
+   "en": "Good night, Anna!"
+  }
+ ]
+}

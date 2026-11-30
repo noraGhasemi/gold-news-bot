@@ -34,7 +34,12 @@ If `review/state.json` says `answered: false` for the lesson asked at 00:00: rep
 
 1. N = `progress.json` → `next_lesson`. If N's date is later than today, stop.
 2. If `lessons/lessonNN.json` is missing or not `"format": 2`, write/upgrade it (rules below).
-3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems.
+3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems (Vabamorf spelling, 35 words, no repeated sentences).
+   Then `python3 tools/verify_lesson.py N` (TartuNLP grammar correction + Estonian→English translation):
+   - any sentence the grammar service would change must be fixed or justified;
+   - read every English translation against the Persian meaning; rewrite any sentence that is ambiguous
+     or means something else (e.g. «tee» = tea / road / "do!"), then re-run both checks;
+   - if a TartuNLP service is down, retry later in the run; never claim a check passed when it did not run.
 4. `python3 tools/video.py N /tmp/estonian_build` → must exit 0 (render, clip completeness and word-gap checks).
    Needs api.tartunlp.ai. If the TTS API fails, never use another voice; report at 07:45.
 5. Look at 3 frames (a word, a text and a grammar slide): spelling, Persian RTL, nothing cut off.
