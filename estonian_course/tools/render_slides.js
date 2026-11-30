@@ -1,6 +1,6 @@
 // Render lesson video slides (1920x1080 PNG) from a slides JSON file.
 // Usage: node render_slides.js <slides.json> <out_dir>
-// Slide types: title, word, text, grammar. Text inside [[...]] is Estonian (LTR).
+// Slide types: title, word, text, grammar, explain. Text inside [[...]] is Estonian (LTR).
 const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
@@ -10,15 +10,6 @@ const fontUrl = (f) => 'file://' + path.join(FONTS, f);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const rich = (s) => esc(s).replace(/\[\[(.+?)\]\]/g, '<bdi class="et">$1</bdi>');
 
-const TABLE_SVG = `<svg viewBox="0 0 200 160" width="470" height="376" xmlns="http://www.w3.org/2000/svg">
-  <rect x="10" y="40" width="180" height="22" rx="6" fill="#a0522d"/>
-  <rect x="10" y="40" width="180" height="8" rx="4" fill="#c0703f"/>
-  <rect x="26" y="62" width="16" height="88" rx="4" fill="#8b4513"/>
-  <rect x="158" y="62" width="16" height="88" rx="4" fill="#8b4513"/>
-  <rect x="42" y="78" width="116" height="8" rx="3" fill="#8b4513"/>
-</svg>`;
-const ICONS = { table: TABLE_SVG };
-
 const CSS = `
 @font-face { font-family: 'EtSans'; font-weight: 400; src: url('${fontUrl('noto-sans-latin-400-normal.woff2')}'); }
 @font-face { font-family: 'EtSans'; font-weight: 700; src: url('${fontUrl('noto-sans-latin-700-normal.woff2')}'); }
@@ -26,61 +17,70 @@ const CSS = `
 @font-face { font-family: 'Vazirmatn'; font-weight: 700; src: url('${fontUrl('vazirmatn-arabic-700-normal.woff2')}'); }
 html, body { margin: 0; padding: 0; width: 1920px; height: 1080px; background: #fff; overflow: hidden; }
 body { position: relative; font-family: 'EtSans', sans-serif; color: #000; }
-.counter { position: absolute; top: 28px; right: 44px; font-size: 34px; color: #888; }
-.tag { position: absolute; top: 28px; left: 44px; font-size: 34px; color: #888; font-family: 'Vazirmatn'; }
-.pic { position: absolute; top: 30px; left: 0; width: 1920px; height: 432px; display: flex; align-items: center; justify-content: center; }
-.emoji { font-family: 'Noto Color Emoji'; font-size: 395px; line-height: 1; }
-.fit { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; line-height: 1.25; }
-.et-word { top: 478px; font-size: 150px; font-weight: 700; color: #1b5e20; }
-.fa { font-family: 'Vazirmatn', sans-serif; direction: rtl; unicode-bidi: isolate; }
-.fa-word { top: 680px; font-size: 75px; font-weight: 700; }
-.et-sent { top: 850px; font-size: 58px; color: #222; }
-.fa-sent { top: 940px; font-size: 52px; color: #222; }
+.counter { position: absolute; top: 24px; right: 44px; font-size: 34px; color: #888; }
+.tag { position: absolute; top: 24px; left: 44px; font-size: 34px; color: #888; font-family: 'Vazirmatn'; }
+.fa { font-family: 'Vazirmatn', 'EtSans', sans-serif; direction: rtl; unicode-bidi: isolate; }
+.pron { font-family: 'Vazirmatn', 'EtSans', sans-serif; direction: rtl; unicode-bidi: isolate; color: #6a6a6a; }
 bdi.et { font-family: 'EtSans', sans-serif; direction: ltr; unicode-bidi: isolate; color: #1b5e20; }
-.box { position: absolute; left: 110px; width: 1700px; text-align: center; }
-.title-fa { top: 330px; font-size: 120px; font-weight: 700; }
-.title-et { top: 560px; font-size: 80px; color: #1b5e20; font-weight: 700; }
-.title-sub { top: 760px; font-size: 52px; color: #555; }
-.text-et { top: 250px; font-size: 76px; line-height: 1.35; color: #1b5e20; font-weight: 700; }
-.text-fa { top: 640px; font-size: 58px; line-height: 1.6; }
-.g-title { top: 60px; font-size: 64px; font-weight: 700; color: #1b3a5e; }
-.g-formula { top: 190px; font-size: 54px; line-height: 1.6; background: #f1f6fb; border-radius: 24px; padding: 24px 0; }
-.g-et { top: 640px; font-size: 96px; font-weight: 700; color: #1b5e20; }
-.g-fa { top: 840px; font-size: 58px; }
+.et { color: #1b5e20; }
+/* word slide */
+.pic { position: absolute; top: 18px; left: 0; width: 1920px; height: 300px; display: flex; align-items: center; justify-content: center; }
+.emoji { font-family: 'Noto Color Emoji'; font-size: 280px; line-height: 1; }
+.fit { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; line-height: 1.2; }
+.w-et { top: 322px; font-size: 132px; font-weight: 700; color: #1b5e20; }
+.w-pron { top: 488px; font-size: 54px; }
+.w-fa { top: 572px; font-size: 68px; font-weight: 700; }
+.s-et { top: 712px; font-size: 56px; color: #1b5e20; }
+.s-pron { top: 795px; font-size: 44px; }
+.s-fa { top: 872px; font-size: 48px; color: #222; }
+/* column slides */
+.col { position: absolute; top: 90px; bottom: 40px; left: 100px; right: 100px; display: flex; flex-direction: column;
+       justify-content: center; align-items: center; gap: 34px; text-align: center; }
+.col > div { max-width: 1720px; }
+.title-fa { font-size: 120px; font-weight: 700; }
+.title-et { font-size: 80px; font-weight: 700; }
+.title-sub { font-size: 52px; color: #555; }
+.t-et { font-size: 76px; font-weight: 700; line-height: 1.3; }
+.t-pron { font-size: 54px; line-height: 1.5; }
+.t-fa { font-size: 60px; line-height: 1.5; }
+.g-title { font-size: 60px; font-weight: 700; color: #1b3a5e; }
+.g-formula { font-size: 44px; line-height: 1.55; background: #f1f6fb; border-radius: 24px; padding: 18px 40px; }
+.g-et { font-size: 80px; font-weight: 700; }
+.g-pron { font-size: 50px; }
+.g-fa { font-size: 56px; }
+.e-line { font-size: 54px; line-height: 1.7; text-align: right; }
 `;
 
-function slideBody(s) {
+function body(s) {
   const counter = s.counter ? `<div class="counter">${esc(s.counter)}</div>` : '';
   const tag = s.tag ? `<div class="tag">${esc(s.tag)}</div>` : '';
-  if (s.type === 'title') {
-    return `${tag}<div class="box fa title-fa">${rich(s.title_fa)}</div>
-      <div class="box title-et" lang="et">${esc(s.title_et || '')}</div>
-      <div class="box fa title-sub">${rich(s.sub_fa || '')}</div>`;
-  }
   if (s.type === 'word') {
-    const pic = ICONS[s.icon] || `<span class="emoji">${esc(s.emoji)}</span>`;
-    return `${counter}${tag}<div class="pic">${pic}</div>
-      <div class="fit et-word" lang="et">${esc(s.et)}</div>
-      <div class="fit fa fa-word" dir="rtl">${esc(s.fa)}</div>
-      <div class="fit et-sent" lang="et">${esc(s.sent_et)}</div>
-      <div class="fit fa fa-sent" dir="rtl">${esc(s.sent_fa)}</div>`;
+    return `${counter}${tag}<div class="pic"><span class="emoji">${esc(s.emoji)}</span></div>
+      <div class="fit w-et" lang="et">${esc(s.et)}</div>
+      <div class="fit pron w-pron">${esc(s.pron)}</div>
+      <div class="fit fa w-fa">${esc(s.fa)}</div>
+      <div class="fit s-et" lang="et">${esc(s.sent_et)}</div>
+      <div class="fit pron s-pron">${esc(s.sent_pron)}</div>
+      <div class="fit fa s-fa">${esc(s.sent_fa)}</div>`;
   }
-  if (s.type === 'text') {
-    return `${counter}${tag}<div class="box text-et wrap" lang="et">${esc(s.et)}</div>
-      <div class="box fa text-fa wrap" dir="rtl">${esc(s.fa)}</div>`;
+  let inner;
+  if (s.type === 'title') {
+    inner = `<div class="fa title-fa">${rich(s.title_fa)}</div><div class="et title-et">${esc(s.title_et || '')}</div>
+      <div class="fa title-sub">${rich(s.sub_fa || '')}</div>`;
+  } else if (s.type === 'text') {
+    inner = `<div class="et t-et">${esc(s.et)}</div><div class="pron t-pron">${esc(s.pron)}</div><div class="fa t-fa">${esc(s.fa)}</div>`;
+  } else if (s.type === 'grammar') {
+    inner = `<div class="fa g-title">${rich(s.title_fa)}</div>
+      <div class="fa g-formula">${s.formula_fa.map((l) => `<div>${rich(l)}</div>`).join('')}</div>
+      <div class="et g-et">${esc(s.et)}</div><div class="pron g-pron">${esc(s.pron)}</div><div class="fa g-fa">${esc(s.fa)}</div>`;
+  } else if (s.type === 'explain') {
+    inner = `<div class="fa g-title">${rich(s.title_fa)}</div>` + s.lines.map((l) => `<div class="fa e-line">${rich(l)}</div>`).join('');
+  } else {
+    throw new Error('unknown slide type ' + s.type);
   }
-  if (s.type === 'grammar') {
-    const lines = s.formula_fa.map((l) => `<div>${rich(l)}</div>`).join('');
-    return `${counter}${tag}<div class="box fa g-title" dir="rtl">${rich(s.title_fa)}</div>
-      <div class="box fa g-formula wrap" dir="rtl">${lines}</div>
-      <div class="box g-et wrap" lang="et">${esc(s.et)}</div>
-      <div class="box fa g-fa wrap" dir="rtl">${esc(s.fa)}</div>`;
-  }
-  throw new Error('unknown slide type ' + s.type);
+  return `${counter}${tag}<div class="col">${inner}</div>`;
 }
 
-// Shrink single-line .fit elements to the safe width, and wrapping boxes
-// until they do not run into the next block or off the slide.
 async function fit(page) {
   return page.evaluate(() => {
     const issues = [];
@@ -88,15 +88,19 @@ async function fit(page) {
       const r = document.createRange();
       r.selectNodeContents(el);
       let size = parseFloat(getComputedStyle(el).fontSize);
-      while (r.getBoundingClientRect().width > 1760 && size > 10) { size -= 2; el.style.fontSize = size + 'px'; }
+      while (r.getBoundingClientRect().width > 1780 && size > 10) { size -= 2; el.style.fontSize = size + 'px'; }
     }
-    const boxes = [...document.querySelectorAll('.wrap')];
-    boxes.forEach((el, i) => {
-      const limit = i + 1 < boxes.length ? boxes[i + 1].getBoundingClientRect().top - 20 : 1060;
-      let size = parseFloat(getComputedStyle(el).fontSize);
-      while (el.getBoundingClientRect().bottom > limit && size > 20) { size -= 2; el.style.fontSize = size + 'px'; }
-      if (el.getBoundingClientRect().bottom > limit) issues.push(el.className);
-    });
+    const col = document.querySelector('.col');
+    if (col) {
+      const kids = [...col.children];
+      let scale = 1;
+      const base = kids.map((k) => parseFloat(getComputedStyle(k).fontSize));
+      while (col.scrollHeight > col.clientHeight + 1 && scale > 0.4) {
+        scale -= 0.04;
+        kids.forEach((k, i) => { k.style.fontSize = (base[i] * scale) + 'px'; });
+      }
+      if (col.scrollHeight > col.clientHeight + 1) issues.push('column overflow');
+    }
     return issues;
   });
 }
@@ -110,7 +114,7 @@ async function fit(page) {
   const problems = [];
   for (const [i, s] of slides.entries()) {
     const file = path.join(out, `s${String(i).padStart(4, '0')}.html`);
-    fs.writeFileSync(file, `<!doctype html><html><head><meta charset="utf-8"><style>${CSS}</style></head><body>${slideBody(s)}</body></html>`);
+    fs.writeFileSync(file, `<!doctype html><html><head><meta charset="utf-8"><style>${CSS}</style></head><body>${body(s)}</body></html>`);
     await page.goto('file://' + file);
     await page.evaluate(() => document.fonts.ready);
     const issues = await fit(page);

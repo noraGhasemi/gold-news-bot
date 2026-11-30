@@ -1,0 +1,112 @@
+{
+ "note": "Estonian -> Persian-script pronunciation guide. Conventions follow the learner's original course file: õ ö ü stay Latin, long vowels are doubled, double consonants get shadda.",
+ "consonants": {
+  "b": "ب",
+  "d": "د",
+  "f": "ف",
+  "g": "گ",
+  "h": "ه",
+  "j": "ی",
+  "k": "ک",
+  "l": "ل",
+  "m": "م",
+  "n": "ن",
+  "p": "پ",
+  "r": "ر",
+  "s": "س",
+  "š": "ش",
+  "z": "ز",
+  "ž": "ژ",
+  "t": "ت",
+  "v": "و",
+  "w": "و",
+  "c": "ک",
+  "q": "ک",
+  "x": "کس",
+  "y": "ی"
+ },
+ "shadda": "ّ",
+ "hamza": "ئ",
+ "vowels": {
+  "a": {
+   "initial": "آ",
+   "medial": "ا",
+   "final": "ا",
+   "long_initial": "آا",
+   "long": "اا"
+  },
+  "e": {
+   "initial": "اِ",
+   "medial": "ِ",
+   "final": "ه",
+   "long_initial": "اِئ",
+   "long": "ِئ",
+   "long_final": "ِئه"
+  },
+  "i": {
+   "initial": "ای",
+   "medial": "ی",
+   "final": "ی",
+   "long_initial": "ایی",
+   "long": "یی"
+  },
+  "o": {
+   "initial": "اُ",
+   "medial": "ُ",
+   "final": "و",
+   "long_initial": "اُئو",
+   "long": "ُئو"
+  },
+  "u": {
+   "initial": "او",
+   "medial": "و",
+   "final": "و",
+   "long_initial": "اوو",
+   "long": "وو"
+  },
+  "ä": {
+   "initial": "اَ",
+   "medial": "َ",
+   "final": "َه",
+   "long_initial": "اَئ",
+   "long": "َئ",
+   "long_final": "َئه"
+  },
+  "õ": {
+   "initial": "õ",
+   "medial": "õ",
+   "final": "õ",
+   "long_initial": "õõ",
+   "long": "õõ"
+  },
+  "ö": {
+   "initial": "ö",
+   "medial": "ö",
+   "final": "ö",
+   "long_initial": "öö",
+   "long": "öö"
+  },
+  "ü": {
+   "initial": "ü",
+   "medial": "ü",
+   "final": "ü",
+   "long_initial": "üü",
+   "long": "üü"
+  }
+ },
+ "after_vowel": {
+  "a": "ئا",
+  "e": "ئِ",
+  "o": "ئو",
+  "u": "ئو",
+  "ä": "ئَ"
+ },
+ "punctuation": {
+  ",": "،",
+  "?": "؟",
+  ";": "؛"
+ },
+ "digraphs": {
+  "tš": "چ"
+ }
+}

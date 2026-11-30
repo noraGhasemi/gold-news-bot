@@ -37,9 +37,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Tee, palun.",
-   "fa": "چای، لطفاً.",
-   "en": "Do, please."
+   "et": "Kohvi, palun.",
+   "fa": "قهوه، لطفاً.",
+   "en": "Coffee, please."
   },
   {
    "kind": "word",
@@ -49,9 +49,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Jah, see on tee.",
-   "fa": "بله، این چای است.",
-   "en": "Yeah, that's the way."
+   "et": "Jah, see on minu raamat.",
+   "fa": "بله، این کتاب من است.",
+   "en": "Yeah, that's my book."
   },
   {
    "kind": "word",
@@ -426,6 +426,66 @@
    "en": "The girl laughs."
   },
   {
+   "kind": "word",
+   "et": "auto",
+   "fa": "ماشین",
+   "en": "car"
+  },
+  {
+   "kind": "sentence",
+   "et": "Auto on uus.",
+   "fa": "ماشین نو است.",
+   "en": "The car is new."
+  },
+  {
+   "kind": "word",
+   "et": "maja",
+   "fa": "خانه، ساختمان",
+   "en": "house"
+  },
+  {
+   "kind": "sentence",
+   "et": "Maja on vana.",
+   "fa": "ساختمان قدیمی است.",
+   "en": "The house is old."
+  },
+  {
+   "kind": "word",
+   "et": "lill",
+   "fa": "گل",
+   "en": "flower"
+  },
+  {
+   "kind": "sentence",
+   "et": "Lill on ilus.",
+   "fa": "گل قشنگ است.",
+   "en": "The flower is beautiful."
+  },
+  {
+   "kind": "word",
+   "et": "pood",
+   "fa": "مغازه",
+   "en": "shop"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pood on täna kinni.",
+   "fa": "مغازه امروز بسته است.",
+   "en": "The shop is shut today."
+  },
+  {
+   "kind": "word",
+   "et": "kuu",
+   "fa": "ماه (در آسمان)",
+   "en": "month"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuu on taevas.",
+   "fa": "ماه در آسمان است.",
+   "en": "The moon is in the sky."
+  },
+  {
    "kind": "text",
    "et": "Tere! Minu nimi on Anna.",
    "fa": "سلام! اسم من آناست.",
@@ -433,9 +493,9 @@
   },
   {
    "kind": "text",
-   "et": "Ma elan Eestis.",
-   "fa": "من در استونی زندگی می‌کنم.",
-   "en": "I live in Estonia."
+   "et": "Ma elan Eestis, Tallinnas.",
+   "fa": "من در استونی، در تالین زندگی می‌کنم.",
+   "en": "I live in Estonia, Tallinn."
   },
   {
    "kind": "text",
@@ -445,9 +505,27 @@
   },
   {
    "kind": "text",
-   "et": "Täna on hea päev ja päike paistab.",
-   "fa": "امروز روز خوبی است و آفتاب می‌تابد.",
-   "en": "Today is a good day and the sun is shining."
+   "et": "Minu kodu on suures majas.",
+   "fa": "خانهٔ من در یک ساختمان بزرگ است.",
+   "en": "My home is in a big house."
+  },
+  {
+   "kind": "text",
+   "et": "Maja on vana, aga soe.",
+   "fa": "ساختمان قدیمی است، اما گرم.",
+   "en": "The house is old, but warm."
+  },
+  {
+   "kind": "text",
+   "et": "Täna on pühapäev.",
+   "fa": "امروز یکشنبه است.",
+   "en": "It's Sunday."
+  },
+  {
+   "kind": "text",
+   "et": "Päike paistab ja taevas on sinine.",
+   "fa": "آفتاب می‌تابد و آسمان آبی است.",
+   "en": "The sun is shining and the sky is blue."
   },
   {
    "kind": "text",
@@ -457,93 +535,285 @@
   },
   {
    "kind": "text",
-   "et": "Isa töö on raske, aga täna on ta kodus.",
-   "fa": "کار پدر سخت است، اما امروز در خانه است.",
-   "en": "Dad's job is hard, but today he's home."
+   "et": "Isa töö on raske, aga täna ta puhkab.",
+   "fa": "کار پدر سخت است، اما امروز استراحت می‌کند.",
+   "en": "Dad's job is hard, but today he's resting."
   },
   {
    "kind": "text",
-   "et": "Isa joob teed ja ema loeb raamatut.",
-   "fa": "پدر چای می‌نوشد و مادر کتاب می‌خواند.",
-   "en": "Dad's drinking tea and Mom's reading a book."
+   "et": "Ema joob teed.",
+   "fa": "مادر چای می‌نوشد.",
+   "en": "Mom's drinking tea."
   },
   {
    "kind": "text",
-   "et": "Laual on leib, piim, vesi, kala ja üks õun.",
-   "fa": "روی میز نان، شیر، آب، ماهی و یک سیب هست.",
-   "en": "There is bread, milk, water, fish and one apple on the table."
+   "et": "Isa joob vett.",
+   "fa": "پدر آب می‌نوشد.",
+   "en": "Dad drinks water."
   },
   {
    "kind": "text",
-   "et": "Kas see on kohv? — Ei, see on tee.",
-   "fa": "این قهوه است؟ — نه، این چای است.",
-   "en": "Is that coffee? - No, that's the way."
+   "et": "Laual on leib, piim ja kala.",
+   "fa": "روی میز نان، شیر و ماهی هست.",
+   "en": "There is bread, milk and fish on the table."
   },
   {
    "kind": "text",
-   "et": "Kass on aknal ja koer on ukse juures.",
-   "fa": "گربه روی لبهٔ پنجره است و سگ کنار در.",
-   "en": "The cat is in the window and the dog is at the door."
+   "et": "Leib on värske ja piim on külm.",
+   "fa": "نان تازه است و شیر سرد.",
+   "en": "The bread is fresh and the milk is cold."
   },
   {
    "kind": "text",
-   "et": "Poiss ja tüdruk on koolis.",
-   "fa": "پسر و دختر در مدرسه هستند.",
-   "en": "The boy and the girl are at school."
+   "et": "Kala on väga maitsev.",
+   "fa": "ماهی خیلی خوشمزه است.",
+   "en": "The fish is very tasty."
   },
   {
    "kind": "text",
-   "et": "Minu sõber tuleb täna külla.",
-   "fa": "دوستم امروز به دیدنم می‌آید.",
-   "en": "My friend is coming over today."
+   "et": "Ma söön ühe õuna.",
+   "fa": "من یک سیب می‌خورم.",
+   "en": "I eat one apple."
   },
   {
    "kind": "text",
-   "et": "Kas ta tahab teed või kohvi?",
-   "fa": "چای می‌خواهد یا قهوه؟",
-   "en": "Does he want tea or coffee?"
+   "et": "Õun on punane ja magus.",
+   "fa": "سیب قرمز و شیرین است.",
+   "en": "The apple is red and sweet."
   },
   {
    "kind": "text",
-   "et": "Jah, teed, palun!",
-   "fa": "بله، چای، لطفاً!",
-   "en": "Yes, you do, please!"
+   "et": "Meie kass magab akna all.",
+   "fa": "گربهٔ ما زیر پنجره خوابیده است.",
+   "en": "Our cat sleeps under the window."
   },
   {
    "kind": "text",
-   "et": "Õues on jää, aga kodu on soe.",
-   "fa": "بیرون یخ است، اما خانه گرم است.",
-   "en": "There's ice outside, but the home is warm."
+   "et": "Aken on lahti ja õhk on värske.",
+   "fa": "پنجره باز است و هوا تازه است.",
+   "en": "The window is open and the air is fresh."
   },
   {
    "kind": "text",
-   "et": "Aitäh ja head ööd!",
-   "fa": "ممنون و شب بخیر!",
-   "en": "Thank you and good night!"
+   "et": "Koer istub ukse juures.",
+   "fa": "سگ کنار در نشسته است.",
+   "en": "The dog is sitting by the door."
+  },
+  {
+   "kind": "text",
+   "et": "Uks on kinni.",
+   "fa": "در بسته است.",
+   "en": "The door is shut."
+  },
+  {
+   "kind": "text",
+   "et": "Kas koer tahab õue minna?",
+   "fa": "آیا سگ می‌خواهد بیرون برود؟",
+   "en": "Does the dog want to go outside?"
+  },
+  {
+   "kind": "text",
+   "et": "Jah, tahab!",
+   "fa": "بله، می‌خواهد!",
+   "en": "Yeah, wants to!"
+  },
+  {
+   "kind": "text",
+   "et": "Naabri poiss mängib õues.",
+   "fa": "پسرِ همسایه بیرون بازی می‌کند.",
+   "en": "A neighbor's boy plays outside."
+  },
+  {
+   "kind": "text",
+   "et": "Tema õde on väike tüdruk.",
+   "fa": "خواهرش دختر کوچکی است.",
+   "en": "Her sister is a little girl."
+  },
+  {
+   "kind": "text",
+   "et": "Tüdruk hoiab käes lille.",
+   "fa": "دختر یک گل در دست دارد.",
+   "en": "The girl holds a flower in her hand."
+  },
+  {
+   "kind": "text",
+   "et": "Lill on kollane.",
+   "fa": "گل زرد است.",
+   "en": "The flower is yellow."
+  },
+  {
+   "kind": "text",
+   "et": "Poiss ütleb tüdrukule tere.",
+   "fa": "پسر به دختر سلام می‌کند.",
+   "en": "The boy says hello to the girl."
+  },
+  {
+   "kind": "text",
+   "et": "Minu sõber Mari tuleb külla.",
+   "fa": "دوستم ماری به دیدنم می‌آید.",
+   "en": "My friend Mari is coming over."
+  },
+  {
+   "kind": "text",
+   "et": "Ta tuleb autoga.",
+   "fa": "او با ماشین می‌آید.",
+   "en": "He's coming by car."
+  },
+  {
+   "kind": "text",
+   "et": "Auto on väike ja punane.",
+   "fa": "ماشین کوچک و قرمز است.",
+   "en": "The car is small and red."
+  },
+  {
+   "kind": "text",
+   "et": "Mari toob raamatu.",
+   "fa": "ماری یک کتاب می‌آورد.",
+   "en": "Mari brings the book."
+  },
+  {
+   "kind": "text",
+   "et": "See on huvitav raamat.",
+   "fa": "این کتاب جالبی است.",
+   "en": "It's an interesting book."
+  },
+  {
+   "kind": "text",
+   "et": "Kas sa tahad teed või vett?",
+   "fa": "چای می‌خواهی یا آب؟",
+   "en": "Do you want tea or water?"
+  },
+  {
+   "kind": "text",
+   "et": "Tassi teed, palun!",
+   "fa": "یک فنجان چای، لطفاً!",
+   "en": "Cup of tea, please!"
+  },
+  {
+   "kind": "text",
+   "et": "Aitäh, Anna!",
+   "fa": "ممنون، آنا!",
+   "en": "Thank you, Anna!"
+  },
+  {
+   "kind": "text",
+   "et": "Kas sa tahad ka kohvi?",
+   "fa": "قهوه هم می‌خواهی؟",
+   "en": "Do you want coffee too?"
+  },
+  {
+   "kind": "text",
+   "et": "Ei, aitäh.",
+   "fa": "نه، ممنون.",
+   "en": "No, thank you."
+  },
+  {
+   "kind": "text",
+   "et": "Õhtul läheme poodi.",
+   "fa": "عصر به مغازه می‌رویم.",
+   "en": "In the evening we go to the store."
+  },
+  {
+   "kind": "text",
+   "et": "Pood on lähedal.",
+   "fa": "مغازه نزدیک است.",
+   "en": "The shop is nearby."
+  },
+  {
+   "kind": "text",
+   "et": "Õues on külm ja teel on jää.",
+   "fa": "بیرون سرد است و روی راه یخ است.",
+   "en": "It's cold outside and there's ice on the way."
+  },
+  {
+   "kind": "text",
+   "et": "Homme lähevad lapsed kooli.",
+   "fa": "فردا بچه‌ها به مدرسه می‌روند.",
+   "en": "Tomorrow the kids will go to school."
+  },
+  {
+   "kind": "text",
+   "et": "Öö on pikk ja pime.",
+   "fa": "شب طولانی و تاریک است.",
+   "en": "The night is long and dark."
+  },
+  {
+   "kind": "text",
+   "et": "Taevas paistab kuu.",
+   "fa": "ماه در آسمان می‌درخشد.",
+   "en": "The sky shines the moon."
+  },
+  {
+   "kind": "text",
+   "et": "Head ööd!",
+   "fa": "شب بخیر!",
+   "en": "Good night!"
   },
   {
    "kind": "grammar",
-   "et": "See on kass.",
-   "fa": "این گربه است.",
-   "en": "It's a cat."
+   "et": "See on auto.",
+   "fa": "این ماشین است.",
+   "en": "It's a car."
   },
   {
    "kind": "grammar",
-   "et": "Kas see on koer?",
-   "fa": "آیا این سگ است؟",
-   "en": "Is that a dog?"
+   "et": "Maja on suur.",
+   "fa": "ساختمان بزرگ است.",
+   "en": "The house is big."
   },
   {
    "kind": "grammar",
-   "et": "See ei ole kohv. See on tee.",
-   "fa": "این قهوه نیست. این چای است.",
-   "en": "It's not coffee. That's the way."
+   "et": "Kas see on lill?",
+   "fa": "آیا این گل است؟",
+   "en": "Is that a flower?"
   },
   {
    "kind": "grammar",
-   "et": "Kas see on raamat? — Jah.",
-   "fa": "این کتاب است؟ — بله.",
-   "en": "Is this a book? - Yeah."
+   "et": "Jah, see on lill.",
+   "fa": "بله، این گل است.",
+   "en": "Yeah, it's a flower."
+  },
+  {
+   "kind": "grammar",
+   "et": "Kas pood on lahti?",
+   "fa": "آیا مغازه باز است؟",
+   "en": "Is the shop open?"
+  },
+  {
+   "kind": "grammar",
+   "et": "Ei, pood ei ole lahti.",
+   "fa": "نه، مغازه باز نیست.",
+   "en": "No, the shop is not open."
+  },
+  {
+   "kind": "grammar",
+   "et": "See ei ole piim, see on vesi.",
+   "fa": "این شیر نیست، این آب است.",
+   "en": "It's not milk, it's water."
+  },
+  {
+   "kind": "grammar",
+   "et": "Kas Anna on kodus? — Jah, on.",
+   "fa": "آنا خانه است؟ — بله، هست.",
+   "en": "Is Anna at home? - Yeah, it is."
+  },
+  {
+   "kind": "grammar",
+   "et": "Kas isa on tööl? — Ei, ei ole.",
+   "fa": "پدر سر کار است؟ — نه، نیست.",
+   "en": "Is Dad at work? - No, it is not."
+  },
+  {
+   "kind": "grammar",
+   "et": "Täna ei ole külm.",
+   "fa": "امروز سرد نیست.",
+   "en": "It's not cold today."
+  },
+  {
+   "kind": "grammar",
+   "et": "Kass pole väike.",
+   "fa": "گربه کوچک نیست.",
+   "en": "The cat isn't small."
   }
  ]
 }

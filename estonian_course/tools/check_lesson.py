@@ -32,6 +32,20 @@ def unknown(tokens):
     return [(t, r["suggestions"][:3]) for t, r in zip(toks, res) if not r["spelling"]]
 
 
+def lemmas(text):
+    """All candidate lemmas (lowercase) of the Estonian tokens in text."""
+    toks = [t for t in et_tokens(text)]
+    out = set()
+    for t, a in zip(toks, VM.analyze(words=toks, guess=True, phonetic=False, compound=True, disambiguate=False)):
+        cands = {x["lemma"].lower().replace("=", "").replace("_", "") for x in a["analysis"]} or {t.lower()}
+        out.add(frozenset(cands))
+    return _flat(out)
+
+
+def _flat(sets):
+    return {l for c in sets for l in c}
+
+
 def et_strings(lesson):
     for w in lesson["words"]:
         yield f"word {w[1]}", w[1]
@@ -72,9 +86,11 @@ def check(path):
         bad = unknown(toks)
         if bad:
             problems.append(f"{where}: unknown {bad} in {s!r}")
-    if lesson.get("format") == 2:
-        if len(lesson["words"]) != 35:
-            problems.append(f"format 2 needs 35 words, has {len(lesson['words'])}")
+    fmt = lesson.get("format")
+    if fmt in (2, 3):
+        need = 35 if fmt == 2 else 40
+        if len(lesson["words"]) != need:
+            problems.append(f"format {fmt} needs {need} words, has {len(lesson['words'])}")
         sents = [w[3] for w in lesson["words"]]
         dup = sorted({s for s in sents if sents.count(s) > 1})
         if dup:
@@ -89,6 +105,18 @@ def check(path):
             problems.append(f"example sentences already used in earlier lessons: {again}")
         if not lesson.get("text", {}).get("sentences") or not lesson.get("grammar", {}).get("examples"):
             problems.append("format 2 needs text and grammar sections")
+    if fmt == 3:
+        sents_t = lesson["text"]["sentences"]
+        if len(sents_t) < max(20, len(lesson["words"])):
+            problems.append(f"text needs at least {max(20, len(lesson['words']))} sentences, has {len(sents_t)}")
+        text_lemmas = lemmas(" ".join(et for et, _ in sents_t))
+        missing = [w[1] for w in lesson["words"]
+                   if not all(lemmas(t) & text_lemmas for t in et_tokens(w[1]))]
+        if missing:
+            problems.append(f"words not used in the text: {missing}")
+        g = lesson["grammar"]
+        if len(g.get("examples", [])) < 8 or not g.get("explain_fa"):
+            problems.append("grammar needs explain_fa and at least 8 examples")
     print(f"{path}: {len(lesson['words'])} words, {len(problems)} problems")
     for p in problems:
         print("   ", p)

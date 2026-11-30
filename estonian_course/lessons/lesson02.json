@@ -297,6 +297,41 @@
    "خواهش می‌کنم! (جواب تشکر)",
    "Tänan! — Palun väga!",
    "متشکرم! — خواهش می‌کنم!"
+  ],
+  [
+   "🧳",
+   "Head reisi!",
+   "سفر به خیر!",
+   "Head reisi, Mari!",
+   "سفر به خیر، ماری!"
+  ],
+  [
+   "🤝",
+   "tervist",
+   "سلام (مؤدبانه)",
+   "Tervist, härra Tamm!",
+   "سلام، آقای تام!"
+  ],
+  [
+   "👀",
+   "Näeme!",
+   "می‌بینیمت!",
+   "Näeme homme!",
+   "فردا می‌بینیمت!"
+  ],
+  [
+   "🙃",
+   "Pole hullu.",
+   "اشکالی ندارد (خودمانی)",
+   "Ma unustasin. — Pole hullu.",
+   "یادم رفت. — اشکالی ندارد."
+  ],
+  [
+   "📰",
+   "Mis uudist?",
+   "چه خبر؟",
+   "Tere, Kati! Mis uudist?",
+   "سلام کاتی! چه خبر؟"
   ]
  ],
  "dialogue": {
@@ -354,92 +389,257 @@
    ]
   }
  ],
- "format": 2,
+ "format": 3,
  "text": {
-  "title_et": "Anna hommik",
-  "title_fa": "صبحِ آنا",
+  "title_et": "Anna esmaspäev",
+  "title_fa": "دوشنبهٔ آنا",
   "sentences": [
    [
-    "On hommik. Anna läheb tööle.",
-    "صبح است. آنا سر کار می‌رود."
+    "On esmaspäeva hommik.",
+    "صبح دوشنبه است."
    ],
    [
-    "Ukse juures on härra Tamm.",
-    "کنار در آقای تام است."
+    "Anna läheb tööle.",
+    "آنا سر کار می‌رود."
+   ],
+   [
+    "Trepil on naaber, härra Tamm.",
+    "روی پله‌ها همسایه، آقای تام، است."
    ],
    [
     "Tere hommikust, härra Tamm!",
     "صبح بخیر، آقای تام!"
    ],
    [
-    "Tere hommikust! Kuidas läheb?",
-    "صبح بخیر! حالتان چطور است؟"
+    "Tere hommikust, Anna! Kuidas läheb?",
+    "صبح بخیر، آنا! حالت چطور است؟"
    ],
    [
     "Hästi, aitäh. Ja teil?",
     "خوب، ممنون. و شما؟"
    ],
    [
-    "Nii ja naa. Täna on väga külm.",
-    "بد نیست. امروز خیلی سرد است."
+    "Nii ja naa. Mu jalg valutab.",
+    "بد نیست. پایم درد می‌کند."
    ],
    [
-    "Jah, kahjuks on õues jää.",
-    "بله، متأسفانه بیرون یخ است."
+    "Kahjuks on õues jää.",
+    "متأسفانه بیرون یخ است."
    ],
    [
     "Head päeva, härra Tamm!",
     "روز خوبی داشته باشید، آقای تام!"
    ],
    [
-    "Aitäh! Jõudu tööle!",
-    "ممنون! خسته نباشید!"
+    "Aitäh, Anna! Jõudu tööle!",
+    "ممنون، آنا! خسته نباشی!"
    ],
    [
-    "Tööl on proua Kask.",
-    "سر کار خانم کاسک است."
+    "Bussis on Anna sõbranna Kati.",
+    "در اتوبوس دوستِ آنا، کاتی، است."
    ],
    [
-    "Vabandust, et hilinesin!",
-    "ببخشید که دیر کردم!"
+    "Tšau, Kati! Mis uudist?",
+    "سلام کاتی! چه خبر؟"
    ],
    [
-    "Pole viga. Tere tulemast!",
-    "اشکالی ندارد. خوش آمدی!"
+    "Tšau! Mul läheb väga hästi.",
+    "سلام! حالم خیلی خوب است."
    ],
    [
-    "Õhtul on Anna väsinud, aga rõõmus.",
-    "عصر آنا خسته است، اما شاد."
+    "Täna on minu sünnipäev.",
+    "امروز تولد من است."
    ],
    [
-    "Head õhtut ja head ööd!",
-    "عصر بخیر و شب بخیر!"
-   ]
-  ]
- },
- "grammar": {
-  "title_fa": "فرمول سلام و خداحافظی با زمان",
-  "formula_fa": [
-   "سلام:  [[Tere]] + زمان + [[-st]]   ←   [[hommik → hommikust]]",
-   "خداحافظی:  [[Head]] + زمان (شکل جزئی)   ←   [[päev → päeva]]، [[õhtu → õhtut]]",
-   "حال:  [[Mul läheb]] + [[hästi]] / [[halvasti]]"
-  ],
-  "examples": [
+    "Palju õnne, Kati!",
+    "تولدت مبارک، کاتی!"
+   ],
+   [
+    "Suur aitäh!",
+    "خیلی ممنون!"
+   ],
+   [
+    "Tööl on uus kolleeg.",
+    "سر کار یک همکار جدید هست."
+   ],
+   [
+    "Tere! Mina olen Anna.",
+    "سلام! من آنا هستم."
+   ],
+   [
+    "Tere! Mina olen Peeter. Meeldiv tutvuda!",
+    "سلام! من پیتر هستم. از آشنایی خوشبختم!"
+   ],
+   [
+    "Väga meeldiv! Tere tulemast meie kontorisse!",
+    "خیلی خوشوقتم! به دفتر ما خوش آمدی!"
+   ],
+   [
+    "Tänan!",
+    "متشکرم!"
+   ],
+   [
+    "Palun väga!",
+    "خواهش می‌کنم!"
+   ],
+   [
+    "Kell kümme tuleb proua Kask.",
+    "ساعت ده خانم کاسک می‌آید."
+   ],
    [
     "Tere päevast, proua Kask!",
     "روز بخیر، خانم کاسک!"
    ],
    [
-    "Head nädalavahetust, Kati!",
-    "آخر هفتهٔ خوبی داشته باشی، کاتی!"
+    "Vabandust, et hilinesin.",
+    "ببخشید که دیر کردم."
    ],
    [
-    "Mul läheb väga hästi.",
-    "حالم خیلی خوب است."
+    "Pole probleemi.",
+    "مشکلی نیست."
    ],
    [
-    "Head ööd, Anna!",
-    "شب بخیر، آنا!"
+    "Lõunal sööb Anna suppi.",
+    "ظهر آنا سوپ می‌خورد."
+   ],
+   [
+    "Peeter ütleb: head isu!",
+    "پیتر می‌گوید: نوش جان!"
+   ],
+   [
+    "Vabandust, ma ei leia tassi.",
+    "ببخشید، فنجان را پیدا نمی‌کنم."
+   ],
+   [
+    "Pole viga, siin on klaas.",
+    "اشکالی ندارد، این‌جا لیوان هست."
+   ],
+   [
+    "Õhtul ütleb Anna: head aega!",
+    "عصر آنا می‌گوید: خداحافظ!"
+   ],
+   [
+    "Homseni, Peeter!",
+    "تا فردا، پیتر!"
+   ],
+   [
+    "Nägemist, Anna! Head õhtut!",
+    "به امید دیدار، آنا! عصر خوبی داشته باشی!"
+   ],
+   [
+    "Härra Tamm tunneb end halvasti.",
+    "حالِ آقای تام خوب نیست."
+   ],
+   [
+    "Pole hullu, homme on parem.",
+    "اشکالی ندارد، فردا بهتر می‌شود."
+   ],
+   [
+    "Õhtul helistab Anna härra Tammele.",
+    "عصر آنا به آقای تام زنگ می‌زند."
+   ],
+   [
+    "Tere õhtust! Kuidas teil läheb?",
+    "عصر بخیر! حالتان چطور است؟"
+   ],
+   [
+    "Aitäh, nüüd juba paremini. Ja sul?",
+    "ممنون، حالا بهترم. و تو؟"
+   ],
+   [
+    "Mul läheb ka hästi.",
+    "حال من هم خوب است."
+   ],
+   [
+    "Nädalavahetusel sõidab Kati Tartusse.",
+    "آخر هفته کاتی به تارتو می‌رود."
+   ],
+   [
+    "Head reisi ja head nädalavahetust!",
+    "سفر به خیر و آخر هفتهٔ خوبی داشته باشی!"
+   ],
+   [
+    "Kõike head, Kati! Näeme esmaspäeval!",
+    "همه‌چیز به خیر، کاتی! دوشنبه می‌بینیمت!"
+   ],
+   [
+    "Poes näeb Anna jälle Peetrit.",
+    "در مغازه آنا دوباره پیتر را می‌بیند."
+   ],
+   [
+    "Tere jälle, Peeter!",
+    "دوباره سلام، پیتر!"
+   ],
+   [
+    "Müüja ütleb: tervist!",
+    "فروشنده می‌گوید: سلام!"
+   ],
+   [
+    "Kodus on Anna väsinud, aga rõõmus.",
+    "در خانه آنا خسته است، اما شاد."
+   ],
+   [
+    "Lõpuks ütleb ta: head ööd!",
+    "در آخر می‌گوید: شب بخیر!"
+   ]
+  ]
+ },
+ "grammar": {
+  "title_fa": "فرمول سلام، آرزوی خوب و احوال‌پرسی",
+  "explain_fa": [
+   "سلام‌های زمان‌دار این‌طور ساخته می‌شوند: [[Tere]] + اسمِ زمان + [[-st]]. مثلاً [[hommik]] (صبح) → [[Tere hommikust!]]",
+   "آرزوی خوب با [[Head]] + اسم در حالت «جزئی» است: [[päev]] → [[Head päeva!]]، [[õhtu]] → [[Head õhtut!]]، [[öö]] → [[Head ööd!]]",
+   "[[head]] شکلِ «جزئیِ» [[hea]] (خوب) است. یعنی کلمه‌به‌کلمه: «(روزِ) خوب (برایت آرزو می‌کنم)».",
+   "برای احوال‌پرسی: [[Kuidas sul läheb?]] (به تو) یا [[Kuidas teil läheb?]] (به شما، مؤدبانه).",
+   "جواب: [[Mul läheb hästi.]] = حالم خوب است. [[mul]] = برای من، [[sul]] = برای تو، [[teil]] = برای شما.",
+   "شکل‌های حالت جزئی را حدس نزنید؛ در هر درس با مثال یاد می‌گیرید: [[reis]] → [[reisi]]، [[nädalavahetus]] → [[nädalavahetust]]."
+  ],
+  "formula_fa": [
+   "سلام:  [[Tere]] + زمان + [[-st]]   ←  [[Tere õhtust!]]",
+   "آرزو:  [[Head]] + زمان (جزئی)   ←  [[Head päeva!]]",
+   "احوال‌پرسی:  [[Kuidas]] + [[sul / teil]] + [[läheb?]]",
+   "جواب:  [[Mul läheb]] + [[hästi / halvasti]]"
+  ],
+  "examples": [
+   [
+    "Tere hommikust, Peeter!",
+    "صبح بخیر، پیتر!"
+   ],
+   [
+    "Tere õhtust, Mart!",
+    "عصر بخیر، مارت!"
+   ],
+   [
+    "Head päeva, Kati!",
+    "روز خوبی داشته باشی، کاتی!"
+   ],
+   [
+    "Head õhtut, Peeter!",
+    "عصر خوبی داشته باشی، پیتر!"
+   ],
+   [
+    "Head ööd, lapsed!",
+    "شب بخیر، بچه‌ها!"
+   ],
+   [
+    "Head reisi, isa!",
+    "سفر به خیر، پدر!"
+   ],
+   [
+    "Kuidas sul läheb, Mart?",
+    "حالت چطور است، مارت؟"
+   ],
+   [
+    "Kuidas teil läheb, proua Kask?",
+    "حالتان چطور است، خانم کاسک؟"
+   ],
+   [
+    "Mul läheb hästi, aitäh.",
+    "حالم خوب است، ممنون."
+   ],
+   [
+    "Mul läheb halvasti, ma olen haige.",
+    "حالم بد است، مریضم."
    ]
   ]
  }

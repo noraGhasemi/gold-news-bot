@@ -33,34 +33,40 @@ If `review/state.json` says `answered: false` for the lesson asked at 00:00: rep
 ## 02:00 — build
 
 1. N = `progress.json` → `next_lesson`. If N's date is later than today, stop.
-2. If `lessons/lessonNN.json` is missing or not `"format": 2`, write/upgrade it (rules below).
+2. If `lessons/lessonNN.json` is missing or not `"format": 3`, write/upgrade it (rules below).
 3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems (Vabamorf spelling, 35 words, no repeated sentences).
    Then `python3 tools/verify_lesson.py N` (TartuNLP grammar correction + Estonian→English translation):
    - any sentence the grammar service would change must be fixed or justified;
    - read every English translation against the Persian meaning; rewrite any sentence that is ambiguous
      or means something else (e.g. «tee» = tea / road / "do!"), then re-run both checks;
    - if a TartuNLP service is down, retry later in the run; never claim a check passed when it did not run.
+   Then `python3 tools/pron_check.py N` → 0 collapsed long sounds for the isolated-word TTS form
+   (words are sent as one-word sentences, e.g. «Jää.»; bare lowercase words can lose vowel/consonant length).
 4. `python3 tools/video.py N /tmp/estonian_build` → must exit 0 (render, clip completeness and word-gap checks).
    Needs api.tartunlp.ai. If the TTS API fails, never use another voice; report at 07:45.
 5. Look at 3 frames (a word, a text and a grammar slide): spelling, Persian RTL, nothing cut off.
 6. Rebuild the book PDF (`tools/build_book.py` + `tools/print_pdf.js` → `Eesti_keel_kursus.pdf`).
 7. `next_lesson` = N+1. Commit video, timeline, lessons, review, PDF, progress; push.
 8. No message or notification at night.
-9. Buffer: make sure lessons N+1 … N+3 exist in format 2; write/upgrade missing ones, check, commit, push.
+9. Buffer: make sure lessons N+1 … N+3 exist in format 3; write/upgrade missing ones, check, commit, push.
 
 ## 07:45 — delivery
 
 Find today's lesson; send `videos/lessonNN.mp4` with SendUserFile (status: proactive, Persian caption with number and title), then PushNotification.
 If missing: build it now (02:00 steps); if that fails, explain in Persian and notify.
 
-## Writing a lesson (format 2)
+## Writing a lesson (format 3)
 
-- `"format": 2`, follow `syllabus.json` for title and grammar topic; beginner-friendly, cumulative.
-- Exactly 35 new words: `[emoji, et, fa, sentence_et, sentence_fa]`. Never repeat an example sentence
+- `"format": 3`, follow `syllabus.json` for title and grammar topic; beginner-friendly, cumulative.
+- Exactly 40 new words: `[emoji, et, fa, sentence_et, sentence_fa]`. Never repeat an example sentence
   (within the lesson or from earlier lessons). Recognisable emoji, no repeats inside a lesson.
-- `text`: title + 12–18 sentences `[et, fa]`, a connected story/letter/dialogue using this lesson's words and recycling earlier ones.
+- `text`: title + at least as many sentences as words (≥ 40, aim 45–70) `[et, fa]`; every lesson word appears
+  in at least one sentence (checked by lemma); a connected story/letter/dialogue that also recycles earlier words.
   From about lesson 30, model the text type on official Harno B1 sample tasks (personal letter, announcement, dialogue) and cite them.
-- `grammar`: `title_fa`, `formula_fa` (2–4 lines, Estonian in `[[...]]`), 3–5 `examples` `[et, fa]`.
-  Generate case and verb forms with Vabamorf `synthesize` instead of from memory.
+- `grammar`: `title_fa`, `explain_fa` (4–8 Persian explanation lines, Estonian in `[[...]]`), `formula_fa` (3–6 lines),
+  8–12 `examples` `[et, fa]`. Generate case and verb forms with Vabamorf `synthesize` instead of from memory.
+- Pronunciation guide lines are generated automatically by `tools/translit.py` (do not write them by hand).
+- Speech: isolated words at speed 0.75 as one-word sentences; all sentences at speed 0.65 (`tools/video.py`).
+- Avoid sentences whose meaning is ambiguous for a learner (homonyms like «tee», «taevas»); the translation check exposes them.
 - Keep `explain`, `dialogue`, `exercises` for the book.
 - No Persian in code or code comments.

@@ -426,16 +426,82 @@
    "en": "Thank you! - Please very much!"
   },
   {
-   "kind": "text",
-   "et": "On hommik. Anna läheb tööle.",
-   "fa": "صبح است. آنا سر کار می‌رود.",
-   "en": "It's morning. Anna's going to work."
+   "kind": "word",
+   "et": "Head reisi!",
+   "fa": "سفر به خیر!",
+   "en": "Good trip!"
+  },
+  {
+   "kind": "sentence",
+   "et": "Head reisi, Mari!",
+   "fa": "سفر به خیر، ماری!",
+   "en": "Good trip, Mari!"
+  },
+  {
+   "kind": "word",
+   "et": "tervist",
+   "fa": "سلام (مؤدبانه)",
+   "en": "health"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tervist, härra Tamm!",
+   "fa": "سلام، آقای تام!",
+   "en": "All right, Mr. Oak!"
+  },
+  {
+   "kind": "word",
+   "et": "Näeme!",
+   "fa": "می‌بینیمت!",
+   "en": "See you!"
+  },
+  {
+   "kind": "sentence",
+   "et": "Näeme homme!",
+   "fa": "فردا می‌بینیمت!",
+   "en": "See you tomorrow!"
+  },
+  {
+   "kind": "word",
+   "et": "Pole hullu.",
+   "fa": "اشکالی ندارد (خودمانی)",
+   "en": "That's okay."
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma unustasin. — Pole hullu.",
+   "fa": "یادم رفت. — اشکالی ندارد.",
+   "en": "I forgot. - That's okay."
+  },
+  {
+   "kind": "word",
+   "et": "Mis uudist?",
+   "fa": "چه خبر؟",
+   "en": "What news?"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere, Kati! Mis uudist?",
+   "fa": "سلام کاتی! چه خبر؟",
+   "en": "Hello, Kati! What news?"
   },
   {
    "kind": "text",
-   "et": "Ukse juures on härra Tamm.",
-   "fa": "کنار در آقای تام است.",
-   "en": "By the door is Mr. Oak."
+   "et": "On esmaspäeva hommik.",
+   "fa": "صبح دوشنبه است.",
+   "en": "It's Monday morning."
+  },
+  {
+   "kind": "text",
+   "et": "Anna läheb tööle.",
+   "fa": "آنا سر کار می‌رود.",
+   "en": "Anna's going to work."
+  },
+  {
+   "kind": "text",
+   "et": "Trepil on naaber, härra Tamm.",
+   "fa": "روی پله‌ها همسایه، آقای تام، است.",
+   "en": "There's a neighbor on the stairs, Mr. Oak."
   },
   {
    "kind": "text",
@@ -445,9 +511,9 @@
   },
   {
    "kind": "text",
-   "et": "Tere hommikust! Kuidas läheb?",
-   "fa": "صبح بخیر! حالتان چطور است؟",
-   "en": "Good morning! How are you?"
+   "et": "Tere hommikust, Anna! Kuidas läheb?",
+   "fa": "صبح بخیر، آنا! حالت چطور است؟",
+   "en": "Good morning, Anna! How are you?"
   },
   {
    "kind": "text",
@@ -457,15 +523,15 @@
   },
   {
    "kind": "text",
-   "et": "Nii ja naa. Täna on väga külm.",
-   "fa": "بد نیست. امروز خیلی سرد است.",
-   "en": "So and so. It's very cold today."
+   "et": "Nii ja naa. Mu jalg valutab.",
+   "fa": "بد نیست. پایم درد می‌کند.",
+   "en": "So and so. My leg hurts."
   },
   {
    "kind": "text",
-   "et": "Jah, kahjuks on õues jää.",
-   "fa": "بله، متأسفانه بیرون یخ است.",
-   "en": "Yeah, unfortunately there's ice outside."
+   "et": "Kahjuks on õues jää.",
+   "fa": "متأسفانه بیرون یخ است.",
+   "en": "Unfortunately, there's ice outside."
   },
   {
    "kind": "text",
@@ -475,63 +541,291 @@
   },
   {
    "kind": "text",
-   "et": "Aitäh! Jõudu tööle!",
-   "fa": "ممنون! خسته نباشید!",
-   "en": "Thank you! Power to work!"
+   "et": "Aitäh, Anna! Jõudu tööle!",
+   "fa": "ممنون، آنا! خسته نباشی!",
+   "en": "Thank you, Anna! Power to work!"
   },
   {
    "kind": "text",
-   "et": "Tööl on proua Kask.",
-   "fa": "سر کار خانم کاسک است.",
-   "en": "There's Mrs. Birch at work."
+   "et": "Bussis on Anna sõbranna Kati.",
+   "fa": "در اتوبوس دوستِ آنا، کاتی، است.",
+   "en": "There's Anna's girlfriend Kati on the bus."
   },
   {
    "kind": "text",
-   "et": "Vabandust, et hilinesin!",
-   "fa": "ببخشید که دیر کردم!",
-   "en": "Sorry to be late!"
+   "et": "Tšau, Kati! Mis uudist?",
+   "fa": "سلام کاتی! چه خبر؟",
+   "en": "Chau, Kati! What news?"
   },
   {
    "kind": "text",
-   "et": "Pole viga. Tere tulemast!",
-   "fa": "اشکالی ندارد. خوش آمدی!",
-   "en": "It's no mistake. Welcome!"
+   "et": "Tšau! Mul läheb väga hästi.",
+   "fa": "سلام! حالم خیلی خوب است.",
+   "en": "Chau! I'm doing really well."
   },
   {
    "kind": "text",
-   "et": "Õhtul on Anna väsinud, aga rõõmus.",
-   "fa": "عصر آنا خسته است، اما شاد.",
-   "en": "In the evening, Anna is tired, but glad."
+   "et": "Täna on minu sünnipäev.",
+   "fa": "امروز تولد من است.",
+   "en": "Today is my birthday."
   },
   {
    "kind": "text",
-   "et": "Head õhtut ja head ööd!",
-   "fa": "عصر بخیر و شب بخیر!",
-   "en": "Have a good night and a good night!"
+   "et": "Palju õnne, Kati!",
+   "fa": "تولدت مبارک، کاتی!",
+   "en": "Congratulations, Kati!"
   },
   {
-   "kind": "grammar",
+   "kind": "text",
+   "et": "Suur aitäh!",
+   "fa": "خیلی ممنون!",
+   "en": "Thank you very much!"
+  },
+  {
+   "kind": "text",
+   "et": "Tööl on uus kolleeg.",
+   "fa": "سر کار یک همکار جدید هست.",
+   "en": "There's a new colleague at work."
+  },
+  {
+   "kind": "text",
+   "et": "Tere! Mina olen Anna.",
+   "fa": "سلام! من آنا هستم.",
+   "en": "Hello! I'm Anna."
+  },
+  {
+   "kind": "text",
+   "et": "Tere! Mina olen Peeter. Meeldiv tutvuda!",
+   "fa": "سلام! من پیتر هستم. از آشنایی خوشبختم!",
+   "en": "Hello! I'm Peter. Pleasant to get to know!"
+  },
+  {
+   "kind": "text",
+   "et": "Väga meeldiv! Tere tulemast meie kontorisse!",
+   "fa": "خیلی خوشوقتم! به دفتر ما خوش آمدی!",
+   "en": "Very pleasant! Welcome to our office!"
+  },
+  {
+   "kind": "text",
+   "et": "Tänan!",
+   "fa": "متشکرم!",
+   "en": "Thank you!"
+  },
+  {
+   "kind": "text",
+   "et": "Palun väga!",
+   "fa": "خواهش می‌کنم!",
+   "en": "Please very much!"
+  },
+  {
+   "kind": "text",
+   "et": "Kell kümme tuleb proua Kask.",
+   "fa": "ساعت ده خانم کاسک می‌آید.",
+   "en": "At ten, Mrs. Birch comes."
+  },
+  {
+   "kind": "text",
    "et": "Tere päevast, proua Kask!",
    "fa": "روز بخیر، خانم کاسک!",
    "en": "Good afternoon, Mrs. Birch!"
   },
   {
-   "kind": "grammar",
-   "et": "Head nädalavahetust, Kati!",
-   "fa": "آخر هفتهٔ خوبی داشته باشی، کاتی!",
-   "en": "Happy weekend, Kati!"
+   "kind": "text",
+   "et": "Vabandust, et hilinesin.",
+   "fa": "ببخشید که دیر کردم.",
+   "en": "Sorry to be late."
+  },
+  {
+   "kind": "text",
+   "et": "Pole probleemi.",
+   "fa": "مشکلی نیست.",
+   "en": "No problem."
+  },
+  {
+   "kind": "text",
+   "et": "Lõunal sööb Anna suppi.",
+   "fa": "ظهر آنا سوپ می‌خورد.",
+   "en": "At lunch, Anna eats soup."
+  },
+  {
+   "kind": "text",
+   "et": "Peeter ütleb: head isu!",
+   "fa": "پیتر می‌گوید: نوش جان!",
+   "en": "Peter says: good appetite!"
+  },
+  {
+   "kind": "text",
+   "et": "Vabandust, ma ei leia tassi.",
+   "fa": "ببخشید، فنجان را پیدا نمی‌کنم.",
+   "en": "Sorry, I can't find a cup."
+  },
+  {
+   "kind": "text",
+   "et": "Pole viga, siin on klaas.",
+   "fa": "اشکالی ندارد، این‌جا لیوان هست.",
+   "en": "It's not wrong, here's the glass."
+  },
+  {
+   "kind": "text",
+   "et": "Õhtul ütleb Anna: head aega!",
+   "fa": "عصر آنا می‌گوید: خداحافظ!",
+   "en": "In the evening, Anna says: good bye!"
+  },
+  {
+   "kind": "text",
+   "et": "Homseni, Peeter!",
+   "fa": "تا فردا، پیتر!",
+   "en": "Until tomorrow, Peter!"
+  },
+  {
+   "kind": "text",
+   "et": "Nägemist, Anna! Head õhtut!",
+   "fa": "به امید دیدار، آنا! عصر خوبی داشته باشی!",
+   "en": "Bye, Anna! Have a good night!"
+  },
+  {
+   "kind": "text",
+   "et": "Härra Tamm tunneb end halvasti.",
+   "fa": "حالِ آقای تام خوب نیست.",
+   "en": "Mr. Tamm feels bad."
+  },
+  {
+   "kind": "text",
+   "et": "Pole hullu, homme on parem.",
+   "fa": "اشکالی ندارد، فردا بهتر می‌شود.",
+   "en": "That's fine, tomorrow's better."
+  },
+  {
+   "kind": "text",
+   "et": "Õhtul helistab Anna härra Tammele.",
+   "fa": "عصر آنا به آقای تام زنگ می‌زند.",
+   "en": "In the evening, Anna calls Mr. Oak."
+  },
+  {
+   "kind": "text",
+   "et": "Tere õhtust! Kuidas teil läheb?",
+   "fa": "عصر بخیر! حالتان چطور است؟",
+   "en": "Good evening! How are you?"
+  },
+  {
+   "kind": "text",
+   "et": "Aitäh, nüüd juba paremini. Ja sul?",
+   "fa": "ممنون، حالا بهترم. و تو؟",
+   "en": "Thank you, better now. And you?"
+  },
+  {
+   "kind": "text",
+   "et": "Mul läheb ka hästi.",
+   "fa": "حال من هم خوب است.",
+   "en": "I'm doing great too."
+  },
+  {
+   "kind": "text",
+   "et": "Nädalavahetusel sõidab Kati Tartusse.",
+   "fa": "آخر هفته کاتی به تارتو می‌رود.",
+   "en": "Over the weekend, Kati travels to Tartus."
+  },
+  {
+   "kind": "text",
+   "et": "Head reisi ja head nädalavahetust!",
+   "fa": "سفر به خیر و آخر هفتهٔ خوبی داشته باشی!",
+   "en": "Have a good trip and a good weekend!"
+  },
+  {
+   "kind": "text",
+   "et": "Kõike head, Kati! Näeme esmaspäeval!",
+   "fa": "همه‌چیز به خیر، کاتی! دوشنبه می‌بینیمت!",
+   "en": "All the best, Kati! See you on Monday!"
+  },
+  {
+   "kind": "text",
+   "et": "Poes näeb Anna jälle Peetrit.",
+   "fa": "در مغازه آنا دوباره پیتر را می‌بیند.",
+   "en": "In the shop, Anna sees Peter again."
+  },
+  {
+   "kind": "text",
+   "et": "Tere jälle, Peeter!",
+   "fa": "دوباره سلام، پیتر!",
+   "en": "Hello again, Peter!"
+  },
+  {
+   "kind": "text",
+   "et": "Müüja ütleb: tervist!",
+   "fa": "فروشنده می‌گوید: سلام!",
+   "en": "The seller says: health!"
+  },
+  {
+   "kind": "text",
+   "et": "Kodus on Anna väsinud, aga rõõmus.",
+   "fa": "در خانه آنا خسته است، اما شاد.",
+   "en": "At home, Anna is tired, but glad."
+  },
+  {
+   "kind": "text",
+   "et": "Lõpuks ütleb ta: head ööd!",
+   "fa": "در آخر می‌گوید: شب بخیر!",
+   "en": "Finally, he says: good night!"
   },
   {
    "kind": "grammar",
-   "et": "Mul läheb väga hästi.",
-   "fa": "حالم خیلی خوب است.",
-   "en": "I'm doing really well."
+   "et": "Tere hommikust, Peeter!",
+   "fa": "صبح بخیر، پیتر!",
+   "en": "Good morning, Peter!"
   },
   {
    "kind": "grammar",
-   "et": "Head ööd, Anna!",
-   "fa": "شب بخیر، آنا!",
-   "en": "Good night, Anna!"
+   "et": "Tere õhtust, Mart!",
+   "fa": "عصر بخیر، مارت!",
+   "en": "Good evening, Mart!"
+  },
+  {
+   "kind": "grammar",
+   "et": "Head päeva, Kati!",
+   "fa": "روز خوبی داشته باشی، کاتی!",
+   "en": "Good day, Kati!"
+  },
+  {
+   "kind": "grammar",
+   "et": "Head õhtut, Peeter!",
+   "fa": "عصر خوبی داشته باشی، پیتر!",
+   "en": "Good evening, Peter!"
+  },
+  {
+   "kind": "grammar",
+   "et": "Head ööd, lapsed!",
+   "fa": "شب بخیر، بچه‌ها!",
+   "en": "Good night, kids!"
+  },
+  {
+   "kind": "grammar",
+   "et": "Head reisi, isa!",
+   "fa": "سفر به خیر، پدر!",
+   "en": "Good trip, Dad!"
+  },
+  {
+   "kind": "grammar",
+   "et": "Kuidas sul läheb, Mart?",
+   "fa": "حالت چطور است، مارت؟",
+   "en": "How are you, Mart?"
+  },
+  {
+   "kind": "grammar",
+   "et": "Kuidas teil läheb, proua Kask?",
+   "fa": "حالتان چطور است، خانم کاسک؟",
+   "en": "How are you, Mrs. Birch?"
+  },
+  {
+   "kind": "grammar",
+   "et": "Mul läheb hästi, aitäh.",
+   "fa": "حالم خوب است، ممنون.",
+   "en": "I'm doing well, thank you."
+  },
+  {
+   "kind": "grammar",
+   "et": "Mul läheb halvasti, ma olen haige.",
+   "fa": "حالم بد است، مریضم.",
+   "en": "I'm doing bad, I'm sick."
   }
  ]
 }
