@@ -5,29 +5,40 @@ Lesson dates: `tools/build_book.py` → `lesson_dates` (lessons Monday–Friday)
 
 | Time | Days | Task |
 |---|---|---|
-| 00:00 | Tue–Sat | Ask which words of the lesson that just ended were hard |
-| 01:00 | Tue–Sat | If not answered since 00:00, ask again |
+| 00:00 | Tue–Sat | Quiz on the words of the lesson that just ended |
+| 01:00 | Tue–Sat | If the quiz is not answered, remind again |
 | 02:00 | Mon–Fri | Build today's lesson video |
 | 07:45 | Mon–Fri | Deliver today's video + push notification |
 
-## 00:00 — hard-words question
+## 00:00 — nightly quiz on the lesson that just ended
 
-1. Lesson L = the lesson whose date was yesterday. If none (e.g. weekend), do nothing.
-2. Write `review/state.json`: `{"asked_for_lesson": L, "asked_at": <ISO time>, "answered": false}`; commit, push.
-3. Send a short Persian message here listing L's 35 words (Estonian only, comma-separated) and asking which were hard.
-4. PushNotification (one line, e.g. "Which words from lesson L were hard? Reply in the chat.").
+1. Lesson L = the lesson whose date was yesterday. If none (weekend), do nothing.
+2. Build the quiz from L's 40 words (random choice, different every night) and save it with the answer key to
+   `review/quiz_LL.json` (`{"lesson": L, "asked_at": ..., "items": [...], "answered": false}`):
+   - Part A, 10 items — Persian meaning → write the Estonian word (spelling incl. õ ä ö ü and double letters counts).
+   - Part B, 8 items — Estonian word → Persian meaning.
+   - Part C, 3 items — short Persian sentence → write it in Estonian, using this lesson's words and grammar formula.
+     The key sentence must pass Vabamorf spell check; accept any other correct Estonian answer.
+   - Part D, 2 items — read a lesson sentence aloud, then compare with the video (self-check; Claude cannot hear audio).
+   Also write `review/state.json`: `{"asked_for_lesson": L, "asked_at": ..., "answered": false}`. Commit, push.
+3. Send the quiz here in Persian, numbered (A1…A10, B1…B8, C1…C3, D1–D2), asking for answers in one message
+   and, optionally, any other words that felt hard. Then PushNotification ("Lesson L quiz is ready").
 
 ## 01:00 — reminder
 
-If `review/state.json` says `answered: false` for the lesson asked at 00:00: repeat the question briefly and send a PushNotification. Otherwise do nothing.
+If `review/state.json` says `answered: false` for the quiz asked at 00:00: send a short reminder here and a PushNotification. Otherwise do nothing.
 
-## When the learner answers (any time)
+## When the learner answers the quiz (any time)
 
-1. Match each word they name against all lessons' `words` (Estonian, case-insensitive; accept Persian meanings too). Ask if something is unclear.
-2. Next lesson R = the next lesson after L by number. Write `review/lessonRR.json` as a list of
-   `[emoji, et, fa, NEW_sentence_et, NEW_sentence_fa]` — the sentence must differ from every earlier example sentence.
-   Spell-check the new sentences (Vabamorf, as in `tools/check_lesson.py`).
-3. Set `answered: true` in `review/state.json`. Commit, push. Confirm briefly in Persian.
+1. Grade every item against `review/quiz_LL.json`: case and final punctuation do not matter; a wrong letter,
+   missing ä/õ/ö/ü or a single letter where a double is needed (kas/kass) is wrong — say exactly what differs.
+   For Part C judge grammar and meaning; check the learner's sentence with Vabamorf and, if useful, the TartuNLP
+   grammar/translation services. Give the score per part and in total, and the correct form for every mistake
+   (with the Persian pronunciation guide from `tools/translit.py`).
+2. Review words for the next lesson R = every word answered wrong in Parts A–B, every lesson word misused in Part C,
+   plus any words the learner named as hard. Write `review/lessonRR.json` as `[emoji, et, fa, NEW_sentence_et, NEW_sentence_fa]`
+   (new sentence, never used before, spell-checked).
+3. Save the answers and score in `review/quiz_LL.json`, set `answered: true` there and in `review/state.json`; commit, push.
 4. If R's video was already built, rebuild it (02:00 steps 3–6).
 
 ## 02:00 — build
