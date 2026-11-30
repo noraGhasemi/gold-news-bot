@@ -1,43 +1,61 @@
-# Nightly lesson run (00:00 Europe/Tallinn, Monday–Friday)
+# Daily cycle (all times Europe/Tallinn)
 
-Goal: when the learner wakes up, today's lesson video is in the chat.
-Repository branch: `claude/estonian-vocab-video-lesson1-5tx3k3`.
+Repository branch: `claude/estonian-vocab-video-lesson1-5tx3k3`. Always fetch and fast-forward first.
+Lesson dates: `tools/build_book.py` → `lesson_dates` (lessons Monday–Friday).
 
-## Steps
+| Time | Days | Task |
+|---|---|---|
+| 00:00 | Tue–Sat | Ask which words of the lesson that just ended were hard |
+| 01:00 | Tue–Sat | If not answered since 00:00, ask again |
+| 02:00 | Mon–Fri | Build today's lesson video |
+| 07:45 | Mon–Fri | Deliver today's video + push notification |
 
-1. `cd` to the repo, `git fetch origin claude/estonian-vocab-video-lesson1-5tx3k3` and fast-forward to it.
-2. Read `estonian_course/progress.json` → `next_lesson` = N.
-   Compute today's date in Europe/Tallinn and the date of lesson N
-   (`tools/build_book.py` → `lesson_dates`). If lesson N's date is later than today, stop: nothing is due.
-3. If `estonian_course/lessons/lessonNN.json` does not exist, write it (see "Writing a lesson" below).
-4. Run `estonian_course/make_lesson.sh N` (needs api.tartunlp.ai; ~5–10 min).
-   It must exit 0: the lesson spell check and the silence check must both report 0 problems.
-   If the TTS API is unreachable: do NOT use any other voice. Report the failure (step 9).
-5. Look at 2 frames of `estonian_course/videos/lessonNN.mp4` (one early, one late): Estonian spelling, Persian RTL and joined letters, nothing cut off.
-6. Rebuild the book: `python3 tools/build_book.py /tmp/book.html && node tools/print_pdf.js /tmp/book.html estonian_course/Eesti_keel_kursus.pdf`.
-7. Set `next_lesson` to N+1. Commit the video, timeline, lesson JSON, PDF and progress file; push to the branch.
-8. Send the video to the user with SendUserFile (status: proactive), caption in Persian: lesson number and title.
-   Do not send a push notification at night; the 07:45 morning task does that.
-9. On any failure: do not send a broken video. Send a short Persian message saying what failed and that the lesson will be retried; leave `next_lesson` unchanged.
-10. Keep a buffer: lessons N+1 … N+5 should exist as JSON. Write any missing ones (rules below), check them, rebuild the PDF, commit and push.
+## 00:00 — hard-words question
 
-## Writing a lesson
+1. Lesson L = the lesson whose date was yesterday. If none (e.g. weekend), do nothing.
+2. Write `review/state.json`: `{"asked_for_lesson": L, "asked_at": <ISO time>, "answered": false}`; commit, push.
+3. Send a short Persian message here listing L's 35 words (Estonian only, comma-separated) and asking which were hard.
+4. PushNotification (one line, e.g. "Which words from lesson L were hard? Reply in the chat.").
 
-- Follow `syllabus.json` for title and grammar topic; keep the lesson self-contained for a beginner.
-- 20–25 words. Columns: emoji, Estonian, Persian, example sentence (Estonian), its Persian translation.
-- Example sentences: short, using words from this or earlier lessons where possible; natural Estonian.
-- Every emoji should be a recognisable picture of the word; avoid repeating an emoji inside a lesson.
-- Persian explanation sections (`explain`), a short dialogue, 2–3 exercises with answers.
-- Estonian inside Persian text goes in `[[...]]`. No Persian in code or code comments.
-- Run `python3 tools/check_lesson.py lessons/lessonNN.json`; it must report 0 problems.
-  Generated case/verb forms can be checked with Vabamorf `synthesize` (estnltk).
+## 01:00 — reminder
 
-# Morning delivery (07:45 Europe/Tallinn, Monday–Friday)
+If `review/state.json` says `answered: false` for the lesson asked at 00:00: repeat the question briefly and send a PushNotification. Otherwise do nothing.
 
-1. Fetch and fast-forward the branch.
-2. Find today's lesson number from the lesson dates (`tools/build_book.py` → `lesson_dates`).
-3. If `estonian_course/videos/lessonNN.mp4` exists: send it with SendUserFile (status: proactive),
-   caption in Persian with the lesson number and title, then PushNotification
-   (one line: lesson NN video is ready).
-4. If it does not exist: run the nightly steps now for that lesson, then deliver; if that fails,
-   send a short Persian message explaining the failure and a PushNotification.
+## When the learner answers (any time)
+
+1. Match each word they name against all lessons' `words` (Estonian, case-insensitive; accept Persian meanings too). Ask if something is unclear.
+2. Next lesson R = the next lesson after L by number. Write `review/lessonRR.json` as a list of
+   `[emoji, et, fa, NEW_sentence_et, NEW_sentence_fa]` — the sentence must differ from every earlier example sentence.
+   Spell-check the new sentences (Vabamorf, as in `tools/check_lesson.py`).
+3. Set `answered: true` in `review/state.json`. Commit, push. Confirm briefly in Persian.
+4. If R's video was already built, rebuild it (02:00 steps 3–6).
+
+## 02:00 — build
+
+1. N = `progress.json` → `next_lesson`. If N's date is later than today, stop.
+2. If `lessons/lessonNN.json` is missing or not `"format": 2`, write/upgrade it (rules below).
+3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems.
+4. `python3 tools/video.py N /tmp/estonian_build` → must exit 0 (render, clip completeness and word-gap checks).
+   Needs api.tartunlp.ai. If the TTS API fails, never use another voice; report at 07:45.
+5. Look at 3 frames (a word, a text and a grammar slide): spelling, Persian RTL, nothing cut off.
+6. Rebuild the book PDF (`tools/build_book.py` + `tools/print_pdf.js` → `Eesti_keel_kursus.pdf`).
+7. `next_lesson` = N+1. Commit video, timeline, lessons, review, PDF, progress; push.
+8. No message or notification at night.
+9. Buffer: make sure lessons N+1 … N+3 exist in format 2; write/upgrade missing ones, check, commit, push.
+
+## 07:45 — delivery
+
+Find today's lesson; send `videos/lessonNN.mp4` with SendUserFile (status: proactive, Persian caption with number and title), then PushNotification.
+If missing: build it now (02:00 steps); if that fails, explain in Persian and notify.
+
+## Writing a lesson (format 2)
+
+- `"format": 2`, follow `syllabus.json` for title and grammar topic; beginner-friendly, cumulative.
+- Exactly 35 new words: `[emoji, et, fa, sentence_et, sentence_fa]`. Never repeat an example sentence
+  (within the lesson or from earlier lessons). Recognisable emoji, no repeats inside a lesson.
+- `text`: title + 12–18 sentences `[et, fa]`, a connected story/letter/dialogue using this lesson's words and recycling earlier ones.
+  From about lesson 30, model the text type on official Harno B1 sample tasks (personal letter, announcement, dialogue) and cite them.
+- `grammar`: `title_fa`, `formula_fa` (2–4 lines, Estonian in `[[...]]`), 3–5 `examples` `[et, fa]`.
+  Generate case and verb forms with Vabamorf `synthesize` instead of from memory.
+- Keep `explain`, `dialogue`, `exercises` for the book.
+- No Persian in code or code comments.

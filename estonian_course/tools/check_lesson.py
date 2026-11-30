@@ -10,6 +10,7 @@ Exit code 1 if any problem is found.
 import json
 import re
 import sys
+from pathlib import Path
 
 from estnltk.vabamorf.morf import Vabamorf
 
@@ -35,6 +36,10 @@ def et_strings(lesson):
     for w in lesson["words"]:
         yield f"word {w[1]}", w[1]
         yield f"sentence of {w[1]}", w[3]
+    for et, _fa in lesson.get("text", {}).get("sentences", []):
+        yield "text", et
+    for et, _fa in lesson.get("grammar", {}).get("examples", []):
+        yield "grammar", et
     for line in lesson.get("dialogue", {}).get("lines", []):
         yield "dialogue", line[1]
     for ex in lesson.get("exercises", []):
@@ -67,6 +72,23 @@ def check(path):
         bad = unknown(toks)
         if bad:
             problems.append(f"{where}: unknown {bad} in {s!r}")
+    if lesson.get("format") == 2:
+        if len(lesson["words"]) != 35:
+            problems.append(f"format 2 needs 35 words, has {len(lesson['words'])}")
+        sents = [w[3] for w in lesson["words"]]
+        dup = sorted({s for s in sents if sents.count(s) > 1})
+        if dup:
+            problems.append(f"repeated example sentences: {dup}")
+        earlier = set()
+        for other in sorted(Path(path).parent.glob("lesson*.json")):
+            o = json.load(open(other, encoding="utf-8"))
+            if o.get("num", 0) < lesson["num"]:
+                earlier.update(w[3] for w in o["words"])
+        again = sorted(set(sents) & earlier)
+        if again:
+            problems.append(f"example sentences already used in earlier lessons: {again}")
+        if not lesson.get("text", {}).get("sentences") or not lesson.get("grammar", {}).get("examples"):
+            problems.append("format 2 needs text and grammar sections")
     print(f"{path}: {len(lesson['words'])} words, {len(problems)} problems")
     for p in problems:
         print("   ", p)

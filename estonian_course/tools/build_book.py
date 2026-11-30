@@ -69,6 +69,16 @@ def lesson_html(les, meta, date):
         parts.append(f"<tr><td class='emo'>{emo}</td><td class='w'>{et(w)}</td><td>{html.escape(fa)}</td>"
                      f"<td>{et(s_et)}<br><span class='sfa'>{html.escape(s_fa)}</span></td></tr>")
     parts.append("</table>")
+    txt = les.get("text")
+    if txt:
+        parts.append(f"<h3>متن: {html.escape(txt['title_fa'])} <small>{et(txt['title_et'])}</small></h3><table class='dlg'>")
+        for s_et, s_fa in txt["sentences"]:
+            parts.append(f"<tr><td>{et(s_et)}</td><td class='sfa'>{html.escape(s_fa)}</td></tr>")
+        parts.append("</table>")
+    g = les.get("grammar")
+    if g:
+        parts.append(f"<h3>{rich(g['title_fa'])}</h3><div class='formula'>" + "".join(f"<div>{rich(l)}</div>" for l in g["formula_fa"]) + "</div>")
+        parts.append("<table class='dlg'>" + "".join(f"<tr><td>{et(a)}</td><td class='sfa'>{html.escape(b)}</td></tr>" for a, b in g["examples"]) + "</table>")
     dlg = les.get("dialogue")
     if dlg:
         parts.append(f"<h3>{html.escape(dlg['title_fa'])}</h3><table class='dlg'>")
@@ -135,7 +145,7 @@ table.words td.emo {{ font-family: 'Noto Color Emoji'; font-size: 20pt; text-ali
 table.words td.w bdi {{ font-weight: 700; font-size: 13pt; }}
 .sfa {{ color: #444; font-size: 10.5pt; }} table.dlg td.who {{ width: 8mm; text-align: center; }}
 table.syl td {{ font-size: 9.5pt; padding: 1mm 2mm; }} table.syl td.d {{ white-space: nowrap; direction: ltr; }} table.syl tr.done td:first-child {{ background: #e3f3e6; }}
-.items {{ margin: 1mm 0 2mm; }} .answers {{ margin-top: 4mm; font-size: 9.5pt; color: #444; border-top: 1px dashed #aaa; padding-top: 2mm; }}
+.formula {{ background: #f1f6fb; border-radius: 3mm; padding: 2mm 4mm; margin: 2mm 0; font-size: 12pt; }} .items {{ margin: 1mm 0 2mm; }} .answers {{ margin-top: 4mm; font-size: 9.5pt; color: #444; border-top: 1px dashed #aaa; padding-top: 2mm; }}
 </style></head><body>{''.join(body)}</body></html>"""
     Path(sys.argv[1]).write_text(doc, encoding="utf-8")
     print("lessons in book:", sorted(lessons))
