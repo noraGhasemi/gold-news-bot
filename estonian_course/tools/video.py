@@ -288,7 +288,7 @@ def verify(video: Path, timeline, clips):
         first = seg["start"] + seg["regions"][0]["start"]
         last_end = seg["start"] + seg["regions"][-1]["start"] + seg["regions"][-1]["len"]
         expected = [g["len"] for g in seg["gaps"]
-                    if first < seg["start"] + g["start"] < last_end]
+                    if first + 0.01 < seg["start"] + g["start"] < last_end - 0.01]
         inside = [round(y - x, 2) for x, y in detected if x > first + 0.02 and y < last_end - 0.02]
         ok = len(inside) == len(expected) and all(abs(d - e - 0.02) <= 0.07 for d, e in zip(inside, expected))
         if not ok:
