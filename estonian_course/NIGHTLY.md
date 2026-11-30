@@ -5,19 +5,20 @@ Lesson dates: `tools/build_book.py` → `lesson_dates` (lessons Monday–Friday)
 
 | Time | Days | Task |
 |---|---|---|
-| 00:00 | Tue–Sat | Quiz on the words of the lesson that just ended |
-| 01:00 | Tue–Sat | If the quiz is not answered, remind again |
+| 20:00 | Mon–Fri | Quiz on today's lesson (B1-exam style) |
+| 23:00 | Mon–Fri | If the quiz is not answered, remind |
+| 00:00 | Tue–Sat | If still not answered, remind again |
 | 02:00 | Mon–Fri | Build today's lesson video |
 | 07:45 | Mon–Fri | Deliver today's video + push notification |
 
-## 00:00 — nightly quiz on the lesson that just ended (B1-exam style)
+## 20:00 — quiz on today's lesson (B1-exam style)
 
 The quiz looks like the Harno B1 exam: everything in Estonian, no Persian↔Estonian translation tasks.
 Exam conventions: multiple choice with 3 options (a/b/c, sometimes pictures), recordings played twice,
 gap-fill with a word bank, short writing tasks. Difficulty and length follow the lesson's level and only use
 words/grammar taught up to lesson L (plus the review words).
 
-1. Lesson L = the lesson whose date was yesterday. If none (weekend), do nothing.
+1. Lesson L = today's lesson. If none, or `review/quiz_LL.json` already exists, do nothing.
 2. Write `review/quiz_LL.json` with the answer key (`"answered": false`), choosing different items every night:
    - **I Kuulamine** (4–6 items): each item has `audio` (1–3 short sentences, natural speech) and a question with
      3 options; for early lessons options may be emoji pictures (like the exam's picture options).
@@ -39,9 +40,10 @@ words/grammar taught up to lesson L (plus the review words).
    asking for all answers in one message (e.g. «I.1 b, I.2 a, …»), plus any words that felt hard.
    Then PushNotification ("Lesson L quiz is ready").
 
-## 01:00 — reminder
+## 23:00 and 00:00 — reminders
 
-If `review/state.json` says `answered: false` for the quiz asked at 00:00: send a short reminder here and a PushNotification. Otherwise do nothing.
+L = today's lesson at 23:00, yesterday's lesson at 00:00. If `review/state.json` shows the quiz for L is
+still `answered: false`, send a short Persian reminder here and a PushNotification. Otherwise do nothing.
 
 ## When the learner answers the quiz (any time)
 

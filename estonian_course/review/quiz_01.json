@@ -1,0 +1,260 @@
+{
+ "lesson": 1,
+ "asked_at": "2026-11-30T20:05+02:00",
+ "answered": false,
+ "listening": [
+  {
+   "n": "I.1",
+   "audio": [
+    "See on kass."
+   ],
+   "q": "Mis see on?",
+   "options": {
+    "a": "🐕",
+    "b": "🐈",
+    "c": "🐟"
+   },
+   "key": "b"
+  },
+  {
+   "n": "I.2",
+   "audio": [
+    "Kas see on kohv?",
+    "Ei, see on tee."
+   ],
+   "q": "Mis see on?",
+   "options": {
+    "a": "kohv",
+    "b": "vesi",
+    "c": "tee"
+   },
+   "key": "c"
+  },
+  {
+   "n": "I.3",
+   "audio": [
+    "Ema on kodus, aga isa on tööl."
+   ],
+   "q": "Kus on isa?",
+   "options": {
+    "a": "kodus",
+    "b": "tööl",
+    "c": "koolis"
+   },
+   "key": "b"
+  },
+  {
+   "n": "I.4",
+   "audio": [
+    "Täna on külm. Õues on jää."
+   ],
+   "q": "Mis on õues?",
+   "options": {
+    "a": "🧊",
+    "b": "☀️",
+    "c": "🌸"
+   },
+   "key": "a"
+  },
+  {
+   "n": "I.5",
+   "audio": [
+    "Laual on leib, piim ja üks õun."
+   ],
+   "q": "Mis ei ole laual?",
+   "options": {
+    "a": "leib",
+    "b": "kala",
+    "c": "piim"
+   },
+   "key": "b"
+  }
+ ],
+ "reading": {
+  "text": [
+   "Tere! Minu nimi on Mari.",
+   "Ma elan Tallinnas.",
+   "Minu kodu on väike, aga soe.",
+   "Mul on kass ja koer.",
+   "Kass on must ja koer on suur.",
+   "Täna on hea päev ja päike paistab."
+  ],
+  "questions": [
+   {
+    "n": "II.1",
+    "q": "Mari elab …",
+    "options": {
+     "a": "Tartus",
+     "b": "Tallinnas",
+     "c": "Pärnus"
+    },
+    "key": "b"
+   },
+   {
+    "n": "II.2",
+    "q": "Mari kodu on …",
+    "options": {
+     "a": "suur",
+     "b": "väike",
+     "c": "vana"
+    },
+    "key": "b"
+   },
+   {
+    "n": "II.3",
+    "q": "Kass on …",
+    "options": {
+     "a": "must",
+     "b": "valge",
+     "c": "punane"
+    },
+    "key": "a"
+   },
+   {
+    "n": "II.4",
+    "q": "Täna …",
+    "options": {
+     "a": "on öö",
+     "b": "päike paistab",
+     "c": "on jää"
+    },
+    "key": "b"
+   }
+  ],
+  "bank": [
+   "on",
+   "kas",
+   "ei",
+   "see",
+   "palun",
+   "aitäh"
+  ],
+  "gaps": [
+   {
+    "n": "II.5",
+    "s": "___ see on raamat?",
+    "key": "kas"
+   },
+   {
+    "n": "II.6",
+    "s": "Jah, ___ on raamat.",
+    "key": "see"
+   },
+   {
+    "n": "II.7",
+    "s": "Üks tee, ___.",
+    "key": "palun"
+   },
+   {
+    "n": "II.8",
+    "s": "Ema ___ kodus.",
+    "key": "on"
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "n": "III.1",
+   "type": "order",
+   "words": [
+    "kass",
+    "on",
+    "see"
+   ],
+   "key": [
+    "See on kass."
+   ]
+  },
+  {
+   "n": "III.2",
+   "type": "order",
+   "words": [
+    "on",
+    "väike",
+    "maja"
+   ],
+   "key": [
+    "Maja on väike."
+   ]
+  },
+  {
+   "n": "III.3",
+   "type": "order",
+   "words": [
+    "kas",
+    "pood",
+    "lahti",
+    "on"
+   ],
+   "key": [
+    "Kas pood on lahti?"
+   ]
+  },
+  {
+   "n": "III.4",
+   "type": "negative",
+   "s": "Kass on suur.",
+   "key": [
+    "Kass ei ole suur.",
+    "Kass pole suur."
+   ]
+  },
+  {
+   "n": "III.5",
+   "type": "negative",
+   "s": "See on piim.",
+   "key": [
+    "See ei ole piim.",
+    "See pole piim."
+   ]
+  },
+  {
+   "n": "III.6",
+   "type": "question",
+   "s": "Isa on tööl.",
+   "key": [
+    "Kas isa on tööl?"
+   ]
+  },
+  {
+   "n": "III.7",
+   "type": "choice",
+   "q": "Jää on …",
+   "options": {
+    "a": "kuum",
+    "b": "külm",
+    "c": "punane"
+   },
+   "key": "b"
+  },
+  {
+   "n": "III.8",
+   "type": "choice",
+   "q": "Kas see on õun? — …",
+   "options": {
+    "a": "Jah, on.",
+    "b": "Jah, olen.",
+    "c": "Jah, oled."
+   },
+   "key": "a"
+  }
+ ],
+ "writing": {
+  "n": "IV",
+  "task": "Kirjutage 3–5 lauset: mis on teie kodus? Kasutage: See on … / … on … / … ei ole …"
+ },
+ "speaking": [
+  {
+   "n": "V.1",
+   "q": "Mis su nimi on?"
+  },
+  {
+   "n": "V.2",
+   "q": "Kas sa elad Eestis?"
+  },
+  {
+   "n": "V.3",
+   "q": "Kas sa oled täna kodus?"
+  }
+ ]
+}
