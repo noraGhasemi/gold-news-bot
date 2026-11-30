@@ -42,7 +42,7 @@ If `review/state.json` says `answered: false` for the lesson asked at 00:00: rep
    - if a TartuNLP service is down, retry later in the run; never claim a check passed when it did not run.
    (The long-sound pronunciation check runs inside `tools/video.py` on every clip.)
 4. `python3 tools/video.py N /tmp/estonian_build` → must exit 0 (pronunciation length check, render,
-   clip completeness, and every planned pause: 4.0 s / 1.5 s / 1.0 s between words in sentences).
+   clip completeness, and every planned pause: 4.0 s / 1.5 s / 0.5 s between words in sentences).
    Needs api.tartunlp.ai. If the TTS API fails, never use another voice; report at 07:45.
 5. Look at 3 frames (a word, a text and a grammar slide): spelling, Persian RTL, nothing cut off.
 6. Rebuild the book PDF (`tools/build_book.py` + `tools/print_pdf.js` → `Eesti_keel_kursus.pdf`).
@@ -67,7 +67,7 @@ If missing: build it now (02:00 steps); if that fails, explain in Persian and no
   8–12 `examples` `[et, fa]`. Generate case and verb forms with Vabamorf `synthesize` instead of from memory.
 - Pronunciation guide lines are generated automatically by `tools/translit.py` (do not write them by hand).
 - Speech (`tools/video.py`): normal speed (1.0) everywhere — slowing the voice down degraded its quality.
-  Sentences are read word by word with exactly 1.0 s between words; each word is synthesised as a
+  Sentences are read word by word with exactly 0.5 s between words; each word is synthesised as a
   one-word sentence («Jää.»). Every clip's TTS durations are checked for collapsed long sounds.
 - Avoid sentences whose meaning is ambiguous for a learner (homonyms like «tee», «taevas»); the translation check exposes them.
 - Keep `explain`, `dialogue`, `exercises` for the book.

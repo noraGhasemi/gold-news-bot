@@ -12,7 +12,7 @@ Title slides: 2.5 s silence; explanation slides: silent reading time by text len
 
 All speech is at normal speed (slowing the neural voice down degraded its quality).
 Sentences are read word by word: every word is synthesised on its own and words are
-joined with exactly 1.0 s of silence (cutting a fluent sentence at word boundaries
+joined with exactly 0.5 s of silence (cutting a fluent sentence at word boundaries
 would clip sounds, and comma-separated input did not pause reliably).
 Every word is sent as a one-word sentence ("Jää.") because bare lowercase input can
 collapse long vowels/consonants; each clip's durations from the TTS are checked for that.
@@ -39,7 +39,7 @@ SPEAKER = "mari"
 SPEED = 1.0
 SR, FPS = 44100, 30
 SPF = SR // FPS
-WORD_GAP, SENT_GAP, INWORD_GAP = 4.0, 1.5, 1.0
+WORD_GAP, SENT_GAP, INWORD_GAP = 4.0, 1.5, 0.5
 TRIM_DB, TRIM_MARGIN = -50.0, 0.01
 MIN_LONG_RATIO = 0.35
 TOKEN = re.compile(r"[0-9A-Za-zÕÄÖÜõäöüŠšŽž]+(?:[-'][0-9A-Za-zÕÄÖÜõäöüŠšŽž]+)*")
@@ -262,7 +262,7 @@ def main():
 
 def verify(video: Path, timeline, clips):
     """Check the final MP4: every spoken clip is complete, and every planned pause between
-    two spoken pieces is present with the planned length (4.0, 1.5 and 1.0 s gaps)."""
+    two spoken pieces is present with the planned length (4.0, 1.5 and 0.5 s gaps)."""
     a = decode(video, SR)
     problems = []
     dur = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)], text=True).stdout)
@@ -278,7 +278,7 @@ def verify(video: Path, timeline, clips):
             ratio = float(np.sum(got.astype(np.float64) ** 2) / max(refs[r["text"]], 1e-9))
             if not 0.85 < ratio < 1.15:
                 problems.append(f"slide {seg['i']} {r['text']!r}: energy ratio {ratio:.3f}")
-    err = subprocess.run(["ffmpeg", "-i", str(video), "-vn", "-af", "silencedetect=noise=-50dB:d=0.6", "-f", "null", "-"],
+    err = subprocess.run(["ffmpeg", "-i", str(video), "-vn", "-af", "silencedetect=noise=-50dB:d=0.3", "-f", "null", "-"],
                          capture_output=True, text=True).stderr
     detected = list(zip([float(x) for x in re.findall(r"silence_start: ([\d.]+)", err)],
                         [float(x) for x in re.findall(r"silence_end: ([\d.]+)", err)]))
