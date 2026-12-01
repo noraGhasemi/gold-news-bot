@@ -1,69 +1,783 @@
 {
  "num": 3,
  "explain": [
-  {"h": "ضمیرها: بلند و کوتاه",
-   "p": ["هر ضمیر یک شکل بلند و یک شکل کوتاه دارد. شکل کوتاه رایج‌تر است. شکل بلند برای تأکید است، مثل «من خودم»."],
-   "table": {"head": ["بلند", "کوتاه", "فارسی"],
+  {
+   "h": "ضمیرها: بلند و کوتاه",
+   "p": [
+    "هر ضمیر یک شکل بلند و یک شکل کوتاه دارد. شکل کوتاه رایج‌تر است. شکل بلند برای تأکید است، مثل «من خودم»."
+   ],
+   "table": {
+    "head": [
+     "بلند",
+     "کوتاه",
+     "فارسی"
+    ],
     "rows": [
-     ["[[mina]]", "[[ma]]", "من"],
-     ["[[sina]]", "[[sa]]", "تو"],
-     ["[[tema]]", "[[ta]]", "او (مرد و زن یکی است)"],
-     ["[[meie]]", "[[me]]", "ما"],
-     ["[[teie]]", "[[te]]", "شما (جمع یا مؤدبانه)"],
-     ["[[nemad]]", "[[nad]]", "آن‌ها"]
-    ]}},
-  {"h": "فعل «بودن»: olema",
-   "p": ["مصدر فعل «بودن» [[olema]] است. در زمان حال این‌طور صرف می‌شود. مثل فارسی، آخر فعل نشان می‌دهد فاعل کیست:"],
-   "table": {"head": ["استونیایی", "فارسی"],
+     [
+      "[[mina]]",
+      "[[ma]]",
+      "من"
+     ],
+     [
+      "[[sina]]",
+      "[[sa]]",
+      "تو"
+     ],
+     [
+      "[[tema]]",
+      "[[ta]]",
+      "او (مرد و زن یکی است)"
+     ],
+     [
+      "[[meie]]",
+      "[[me]]",
+      "ما"
+     ],
+     [
+      "[[teie]]",
+      "[[te]]",
+      "شما (جمع یا مؤدبانه)"
+     ],
+     [
+      "[[nemad]]",
+      "[[nad]]",
+      "آن‌ها"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "فعل «بودن»: olema",
+   "p": [
+    "مصدر فعل «بودن» [[olema]] است. در زمان حال این‌طور صرف می‌شود. مثل فارسی، آخر فعل نشان می‌دهد فاعل کیست:"
+   ],
+   "table": {
+    "head": [
+     "استونیایی",
+     "فارسی"
+    ],
     "rows": [
-     ["[[ma olen]]", "من هستم"],
-     ["[[sa oled]]", "تو هستی"],
-     ["[[ta on]]", "او است"],
-     ["[[me oleme]]", "ما هستیم"],
-     ["[[te olete]]", "شما هستید"],
-     ["[[nad on]]", "آن‌ها هستند"]
-    ]}},
-  {"h": "اهل کجا هستی؟",
-   "p": ["[[Ma olen pärit Iraanist.]] = من اهل ایران هستم. پسوند [[-st]] یعنی «از»: [[Iraan]] → [[Iraanist]]، [[Eesti]] → [[Eestist]]."]}
+     [
+      "[[ma olen]]",
+      "من هستم"
+     ],
+     [
+      "[[sa oled]]",
+      "تو هستی"
+     ],
+     [
+      "[[ta on]]",
+      "او است"
+     ],
+     [
+      "[[me oleme]]",
+      "ما هستیم"
+     ],
+     [
+      "[[te olete]]",
+      "شما هستید"
+     ],
+     [
+      "[[nad on]]",
+      "آن‌ها هستند"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "اهل کجا هستی؟",
+   "p": [
+    "[[Ma olen pärit Iraanist.]] = من اهل ایران هستم. پسوند [[-st]] یعنی «از»: [[Iraan]] → [[Iraanist]]، [[Eesti]] → [[Eestist]]."
+   ]
+  }
  ],
  "words": [
-  ["🙋", "ma olen", "من هستم", "Ma olen Anna.", "من آنا هستم."],
-  ["👉", "sa oled", "تو هستی", "Sa oled minu sõber.", "تو دوست من هستی."],
-  ["🧍", "ta on", "او است", "Ta on minu sõber.", "او دوست من است."],
-  ["👨‍👩‍👧", "me oleme", "ما هستیم", "Me oleme kodus.", "ما در خانه هستیم."],
-  ["👥", "te olete", "شما هستید", "Te olete väga lahke.", "شما خیلی مهربان هستید."],
-  ["👪", "nad on", "آن‌ها هستند", "Nad on tööl.", "آن‌ها سر کار هستند."],
-  ["🟰", "olema", "بودن", "Ma tahan olla õpetaja.", "می‌خواهم معلم باشم."],
-  ["🏷️", "nimi", "اسم", "Minu nimi on Anna.", "اسم من آناست."],
-  ["❔", "Mis su nimi on?", "اسمت چیست؟", "Tere! Mis su nimi on?", "سلام! اسمت چیست؟"],
-  ["🌐", "pärit", "اهلِ", "Ma olen pärit Iraanist.", "من اهل ایران هستم."],
-  ["🇮🇷", "Iraan", "ایران", "Iraan on suur maa.", "ایران کشور بزرگی است."],
-  ["🇪🇪", "Eestist", "از استونی", "Mart on pärit Eestist.", "مارت اهل استونی است."],
-  ["🏠", "kodus", "در خانه", "Ema on kodus.", "مادر در خانه است."],
-  ["💼", "tööl", "سر کار", "Isa on tööl.", "پدر سر کار است."],
-  ["🧑‍🎓", "õpilane", "زبان‌آموز، دانش‌آموز", "Ma olen õpilane.", "من زبان‌آموز هستم."],
-  ["🧑‍🏫", "õpetaja", "معلم", "Tema on õpetaja.", "او معلم است."],
-  ["🩺", "arst", "پزشک", "Mari on arst.", "ماری پزشک است."],
-  ["🥱", "väsinud", "خسته", "Ma olen väsinud.", "من خسته‌ام."],
-  ["😊", "rõõmus", "شاد", "Ma olen täna rõõmus.", "من امروز شادم."],
-  ["🤒", "haige", "مریض", "Kass on haige.", "گربه مریض است."],
-  ["📍", "siin", "این‌جا", "Ma olen siin.", "من این‌جا هستم."],
-  ["↗️", "seal", "آن‌جا", "Kool on seal.", "مدرسه آن‌جاست."],
-  ["➕", "ka", "هم", "Mina olen ka õpilane.", "من هم زبان‌آموز هستم."],
-  ["🤗", "lahke", "مهربان", "Õpetaja on lahke.", "معلم مهربان است."]
+  [
+   "🙋",
+   "mina",
+   "من",
+   "Mina olen Anna, sina oled Mart.",
+   "من آنا هستم، تو مارت هستی.",
+   "I, me",
+   "I am Anna, you are Mart."
+  ],
+  [
+   "🫵",
+   "sina",
+   "تو",
+   "Sina oled minu sõber.",
+   "تو دوست من هستی.",
+   "you",
+   "You are my friend."
+  ],
+  [
+   "🧍",
+   "tema",
+   "او",
+   "Tema on õpetaja.",
+   "او معلم است.",
+   "he, she",
+   "She is a teacher."
+  ],
+  [
+   "👨‍👩‍👧",
+   "meie",
+   "ما",
+   "Meie oleme kodus.",
+   "ما در خانه هستیم.",
+   "we",
+   "We are at home."
+  ],
+  [
+   "👥",
+   "teie",
+   "شما",
+   "Teie olete väga lahke.",
+   "شما خیلی مهربان هستید.",
+   "you (plural, polite)",
+   "You are very kind."
+  ],
+  [
+   "👪",
+   "nemad",
+   "آن‌ها",
+   "Nemad on tööl.",
+   "آن‌ها سر کار هستند.",
+   "they",
+   "They are at work."
+  ],
+  [
+   "🟰",
+   "olema",
+   "بودن",
+   "Ma tahan olla arst.",
+   "می‌خواهم پزشک باشم.",
+   "to be",
+   "I want to be a doctor."
+  ],
+  [
+   "✋",
+   "ma olen",
+   "من هستم",
+   "Ma olen väsinud.",
+   "من خسته‌ام.",
+   "I am",
+   "I am tired."
+  ],
+  [
+   "👉",
+   "sa oled",
+   "تو هستی",
+   "Sa oled täna rõõmus.",
+   "تو امروز شادی.",
+   "you are",
+   "You are happy today."
+  ],
+  [
+   "🧍‍♀️",
+   "ta on",
+   "او هست",
+   "Ta on minu õde.",
+   "او خواهر من است.",
+   "he/she is",
+   "She is my sister."
+  ],
+  [
+   "👫",
+   "me oleme",
+   "ما هستیم",
+   "Me oleme Eestis.",
+   "ما در استونی هستیم.",
+   "we are",
+   "We are in Estonia."
+  ],
+  [
+   "🧑‍🤝‍🧑",
+   "te olete",
+   "شما هستید",
+   "Kas te olete õpetaja?",
+   "آیا شما معلم هستید؟",
+   "you are",
+   "Are you a teacher?"
+  ],
+  [
+   "👨‍👩‍👦",
+   "nad on",
+   "آن‌ها هستند",
+   "Nad on Tartus.",
+   "آن‌ها در تارتو هستند.",
+   "they are",
+   "They are in Tartu."
+  ],
+  [
+   "🏷️",
+   "nimi",
+   "اسم",
+   "Minu nimi on Mart.",
+   "اسم من مارت است.",
+   "name",
+   "My name is Mart."
+  ],
+  [
+   "❔",
+   "Mis su nimi on?",
+   "اسمت چیست؟",
+   "Vabandust, mis su nimi on?",
+   "ببخشید، اسمت چیست؟",
+   "What is your name?",
+   "Excuse me, what is your name?"
+  ],
+  [
+   "🌐",
+   "pärit",
+   "اهلِ",
+   "Ma olen pärit Iraanist.",
+   "من اهل ایرانم.",
+   "from (origin)",
+   "I am from Iran."
+  ],
+  [
+   "🇮🇷",
+   "Iraan",
+   "ایران",
+   "Iraan on suur maa.",
+   "ایران کشور بزرگی است.",
+   "Iran",
+   "Iran is a big country."
+  ],
+  [
+   "🇪🇪",
+   "eestlane",
+   "استونیایی (آدم)",
+   "Mart on eestlane.",
+   "مارت استونیایی است.",
+   "Estonian (person)",
+   "Mart is Estonian."
+  ],
+  [
+   "🧑",
+   "iraanlane",
+   "ایرانی (آدم)",
+   "Ma olen iraanlane.",
+   "من ایرانی هستم.",
+   "Iranian (person)",
+   "I am Iranian."
+  ],
+  [
+   "🏙️",
+   "Tallinnas",
+   "در تالین",
+   "Ma elan Tallinnas.",
+   "من در تالین زندگی می‌کنم.",
+   "in Tallinn",
+   "I live in Tallinn."
+  ],
+  [
+   "🏠",
+   "kodus",
+   "در خانه",
+   "Isa on kodus.",
+   "پدر در خانه است.",
+   "at home",
+   "Dad is at home."
+  ],
+  [
+   "💼",
+   "tööl",
+   "سر کار",
+   "Ema on tööl.",
+   "مادر سر کار است.",
+   "at work",
+   "Mom is at work."
+  ],
+  [
+   "🧑‍🎓",
+   "õpilane",
+   "دانش‌آموز، زبان‌آموز",
+   "Ma olen eesti keele õpilane.",
+   "من زبان‌آموزِ زبان استونیایی هستم.",
+   "student, learner",
+   "I am a student of Estonian."
+  ],
+  [
+   "🧑‍🏫",
+   "õpetaja",
+   "معلم",
+   "Õpetaja on klassis.",
+   "معلم در کلاس است.",
+   "teacher",
+   "The teacher is in the classroom."
+  ],
+  [
+   "🩺",
+   "arst",
+   "پزشک",
+   "Arst on haiglas.",
+   "پزشک در بیمارستان است.",
+   "doctor",
+   "The doctor is at the hospital."
+  ],
+  [
+   "🛒",
+   "müüja",
+   "فروشنده",
+   "Müüja on poes.",
+   "فروشنده در مغازه است.",
+   "shop assistant",
+   "The shop assistant is in the shop."
+  ],
+  [
+   "👷",
+   "insener",
+   "مهندس",
+   "Minu isa on insener.",
+   "پدرم مهندس است.",
+   "engineer",
+   "My father is an engineer."
+  ],
+  [
+   "🥱",
+   "väsinud",
+   "خسته",
+   "Õhtul olen ma väsinud.",
+   "عصرها خسته‌ام.",
+   "tired",
+   "In the evening I am tired."
+  ],
+  [
+   "😊",
+   "rõõmus",
+   "شاد",
+   "Laps on rõõmus.",
+   "بچه شاد است.",
+   "happy, glad",
+   "The child is happy."
+  ],
+  [
+   "😢",
+   "kurb",
+   "غمگین",
+   "Miks sa oled kurb?",
+   "چرا غمگینی؟",
+   "sad",
+   "Why are you sad?"
+  ],
+  [
+   "🤒",
+   "haige",
+   "مریض",
+   "Minu vend on haige.",
+   "برادرم مریض است.",
+   "ill, sick",
+   "My brother is ill."
+  ],
+  [
+   "🍽️",
+   "näljane",
+   "گرسنه",
+   "Ma olen näljane.",
+   "من گرسنه‌ام.",
+   "hungry",
+   "I am hungry."
+  ],
+  [
+   "🥤",
+   "janune",
+   "تشنه",
+   "Koer on janune.",
+   "سگ تشنه است.",
+   "thirsty",
+   "The dog is thirsty."
+  ],
+  [
+   "📍",
+   "siin",
+   "این‌جا",
+   "Minu kool on siin.",
+   "مدرسهٔ من این‌جاست.",
+   "here",
+   "My school is here."
+  ],
+  [
+   "↗️",
+   "seal",
+   "آن‌جا",
+   "Pank on seal.",
+   "بانک آن‌جاست.",
+   "there",
+   "The bank is there."
+  ],
+  [
+   "➕",
+   "ka",
+   "هم",
+   "Mina olen ka iraanlane.",
+   "من هم ایرانی هستم.",
+   "also, too",
+   "I am Iranian too."
+  ],
+  [
+   "🤗",
+   "lahke",
+   "مهربان",
+   "Minu naaber on lahke.",
+   "همسایه‌ام مهربان است.",
+   "kind",
+   "My neighbour is kind."
+  ],
+  [
+   "💍",
+   "abielus",
+   "متأهل",
+   "Ma olen abielus.",
+   "من متأهلم.",
+   "married",
+   "I am married."
+  ],
+  [
+   "🙋‍♂️",
+   "vallaline",
+   "مجرد",
+   "Mart on vallaline.",
+   "مارت مجرد است.",
+   "single (unmarried)",
+   "Mart is single."
+  ],
+  [
+   "🗣️",
+   "keel",
+   "زبان",
+   "Eesti keel on ilus.",
+   "زبان استونیایی قشنگ است.",
+   "language",
+   "The Estonian language is beautiful."
+  ]
  ],
- "dialogue": {"title_fa": "گفتگو: روز اول کلاس زبان",
+ "dialogue": {
+  "title_fa": "گفتگو: روز اول کلاس زبان",
   "lines": [
-   ["A", "Tere! Mina olen Mart. Mis su nimi on?", "سلام! من مارت هستم. اسمت چیست؟"],
-   ["B", "Tere! Minu nimi on Anna.", "سلام! اسم من آناست."],
-   ["A", "Meeldiv tutvuda! Kust sa pärit oled?", "از آشنایی خوشبختم! اهل کجایی؟"],
-   ["B", "Ma olen pärit Iraanist. Ja sina?", "من اهل ایرانم. و تو؟"],
-   ["A", "Mina olen pärit Eestist. Ma olen õpetaja.", "من اهل استونی هستم. من معلمم."],
-   ["B", "Mina olen õpilane.", "من زبان‌آموزم."]
-  ]},
+   [
+    "A",
+    "Tere! Mina olen Mart. Mis su nimi on?",
+    "سلام! من مارت هستم. اسمت چیست؟"
+   ],
+   [
+    "B",
+    "Tere! Minu nimi on Anna.",
+    "سلام! اسم من آناست."
+   ],
+   [
+    "A",
+    "Meeldiv tutvuda! Kust sa pärit oled?",
+    "از آشنایی خوشبختم! اهل کجایی؟"
+   ],
+   [
+    "B",
+    "Ma olen pärit Iraanist. Ja sina?",
+    "من اهل ایرانم. و تو؟"
+   ],
+   [
+    "A",
+    "Mina olen pärit Eestist. Ma olen õpetaja.",
+    "من اهل استونی هستم. من معلمم."
+   ],
+   [
+    "B",
+    "Mina olen õpilane.",
+    "من زبان‌آموزم."
+   ]
+  ]
+ },
  "exercises": [
-  {"q_fa": "شکل درست olema را بنویسید:", "items": ["Ma ___ kodus.", "Nad ___ tööl.", "Sa ___ väsinud.", "Me ___ siin."],
-   "answers": ["olen", "on", "oled", "oleme"]},
-  {"q_fa": "دربارهٔ خودتان سه جمله بنویسید: اسم، اهل کجا، و شغل یا حال‌تان.", "items": []}
- ]
+  {
+   "q_fa": "شکل درست olema را بنویسید:",
+   "items": [
+    "Ma ___ kodus.",
+    "Nad ___ tööl.",
+    "Sa ___ väsinud.",
+    "Me ___ siin."
+   ],
+   "answers": [
+    "olen",
+    "on",
+    "oled",
+    "oleme"
+   ]
+  },
+  {
+   "q_fa": "دربارهٔ خودتان سه جمله بنویسید: اسم، اهل کجا، و شغل یا حال‌تان.",
+   "items": []
+  }
+ ],
+ "format": 4,
+ "text": {
+  "title_et": "Esimene tund",
+  "title_fa": "اولین جلسهٔ کلاس",
+  "sentences": [
+   [
+    "Täna on keelekursuse esimene päev.",
+    "امروز اولین روز کلاس زبان است.",
+    "Today is the first day of the language course."
+   ],
+   [
+    "Klassis on kümme õpilast.",
+    "در کلاس ده زبان‌آموز هست.",
+    "There are ten students in the class."
+   ],
+   [
+    "Õpetaja ütleb: tere! Mina olen Liisa.",
+    "معلم می‌گوید: سلام! من لیزا هستم.",
+    "The teacher says: hello! I am Liisa."
+   ],
+   [
+    "Ma olen teie õpetaja.",
+    "من معلم شما هستم.",
+    "I am your teacher."
+   ],
+   [
+    "Ma olen eestlane ja ma elan Tallinnas.",
+    "من استونیایی هستم و در تالین زندگی می‌کنم.",
+    "I am Estonian and I live in Tallinn."
+   ],
+   [
+    "Siis küsib ta: mis su nimi on?",
+    "بعد می‌پرسد: اسمت چیست؟",
+    "Then she asks: what is your name?"
+   ],
+   [
+    "Minu nimi on Sara.",
+    "اسم من سارا است.",
+    "My name is Sara."
+   ],
+   [
+    "Ma olen iraanlane, ma olen pärit Teheranist.",
+    "من ایرانی‌ام، اهل تهرانم.",
+    "I am Iranian, I am from Tehran."
+   ],
+   [
+    "Iraan on kaugel, aga Eesti on nüüd minu kodu.",
+    "ایران دور است، اما استونی حالا خانهٔ من است.",
+    "Iran is far away, but Estonia is now my home."
+   ],
+   [
+    "Kas sina oled ka iraanlane?",
+    "تو هم ایرانی هستی؟",
+    "Are you Iranian too?"
+   ],
+   [
+    "Ei, mina olen pärit Ukrainast.",
+    "نه، من اهل اوکراین هستم.",
+    "No, I am from Ukraine."
+   ],
+   [
+    "Tema nimi on Olga.",
+    "اسم او اولگا است.",
+    "Her name is Olga."
+   ],
+   [
+    "Olga on arst.",
+    "اولگا پزشک است.",
+    "Olga is a doctor."
+   ],
+   [
+    "Ta on haiglas tööl, aga täna on ta siin.",
+    "او در بیمارستان کار می‌کند، اما امروز این‌جاست.",
+    "She works at the hospital, but today she is here."
+   ],
+   [
+    "Klassis on ka üks mees.",
+    "در کلاس یک مرد هم هست.",
+    "There is also a man in the class."
+   ],
+   [
+    "Ta on insener.",
+    "او مهندس است.",
+    "He is an engineer."
+   ],
+   [
+    "Tema naine on müüja.",
+    "همسرش فروشنده است.",
+    "His wife is a shop assistant."
+   ],
+   [
+    "Nad on abielus.",
+    "آن‌ها متأهل هستند.",
+    "They are married."
+   ],
+   [
+    "Sara on vallaline.",
+    "سارا مجرد است.",
+    "Sara is single."
+   ],
+   [
+    "Õpetaja küsib: kas te olete väsinud?",
+    "معلم می‌پرسد: خسته هستید؟",
+    "The teacher asks: are you tired?"
+   ],
+   [
+    "Ei, me oleme rõõmsad!",
+    "نه، ما شادیم!",
+    "No, we are happy!"
+   ],
+   [
+    "Olga on veidi kurb.",
+    "اولگا کمی غمگین است.",
+    "Olga is a little sad."
+   ],
+   [
+    "Tema laps on kodus haige.",
+    "بچه‌اش در خانه مریض است.",
+    "Her child is ill at home."
+   ],
+   [
+    "Õpetaja on väga lahke.",
+    "معلم خیلی مهربان است.",
+    "The teacher is very kind."
+   ],
+   [
+    "Kell on üksteist ja me oleme näljased.",
+    "ساعت یازده است و ما گرسنه‌ایم.",
+    "It is eleven o'clock and we are hungry."
+   ],
+   [
+    "Sara on ka janune.",
+    "سارا هم تشنه است.",
+    "Sara is thirsty too."
+   ],
+   [
+    "Kohvik on seal.",
+    "کافه آن‌جاست.",
+    "The café is there."
+   ],
+   [
+    "Nemad lähevad kohvikusse.",
+    "آن‌ها به کافه می‌روند.",
+    "They go to the café."
+   ],
+   [
+    "Meie jääme klassi.",
+    "ما در کلاس می‌مانیم.",
+    "We stay in the classroom."
+   ],
+   [
+    "Õpetaja küsib: mis keel see on?",
+    "معلم می‌پرسد: این چه زبانی است؟",
+    "The teacher asks: what language is this?"
+   ],
+   [
+    "See on eesti keel.",
+    "این زبان استونیایی است.",
+    "This is the Estonian language."
+   ],
+   [
+    "Eesti keel on raske, aga ilus.",
+    "زبان استونیایی سخت اما قشنگ است.",
+    "Estonian is difficult but beautiful."
+   ],
+   [
+    "Olema on väga tähtis tegusõna.",
+    "«بودن» فعل خیلی مهمی است.",
+    "\"To be\" is a very important verb."
+   ],
+   [
+    "Ma olen, sa oled, ta on.",
+    "من هستم، تو هستی، او هست.",
+    "I am, you are, he/she is."
+   ],
+   [
+    "Me oleme, te olete, nad on.",
+    "ما هستیم، شما هستید، آن‌ها هستند.",
+    "We are, you are, they are."
+   ],
+   [
+    "Pärast tundi küsib Sara: kas sa oled homme siin?",
+    "بعد از کلاس سارا می‌پرسد: فردا این‌جا هستی؟",
+    "After class Sara asks: will you be here tomorrow?"
+   ],
+   [
+    "Jah, olen. Ja sina?",
+    "بله، هستم. و تو؟",
+    "Yes, I will. And you?"
+   ],
+   [
+    "Mina ka.",
+    "من هم.",
+    "Me too."
+   ],
+   [
+    "Head aega, õpetaja!",
+    "خداحافظ، معلم!",
+    "Goodbye, teacher!"
+   ],
+   [
+    "Head aega, õpilased! Homseni!",
+    "خداحافظ، زبان‌آموزها! تا فردا!",
+    "Goodbye, students! See you tomorrow!"
+   ],
+   [
+    "Sara on väsinud, aga õnnelik.",
+    "سارا خسته است، اما خوشحال.",
+    "Sara is tired but happy."
+   ]
+  ]
+ },
+ "grammar": {
+  "title_fa": "فرمول فعل «بودن»: olema",
+  "explain_fa": [
+   "هر ضمیر یک شکل بلند و یک شکل کوتاه دارد: [[mina/ma]]، [[sina/sa]]، [[tema/ta]]، [[meie/me]]، [[teie/te]]، [[nemad/nad]]. شکل کوتاه رایج‌تر است و شکل بلند برای تأکید.",
+   "مصدر «بودن» [[olema]] است. در زمان حال، آخر فعل نشان می‌دهد فاعل کیست: [[-n]] = من، [[-d]] = تو، [[-me]] = ما، [[-te]] = شما.",
+   "برای «او» و «آن‌ها» شکل فعل یکی است: [[ta on]]، [[nad on]].",
+   "منفی برای همهٔ اشخاص یکی است: [[ei ole]] (یا [[pole]]): [[ma ei ole]]، [[sa ei ole]]، [[nad ei ole]].",
+   "[[te olete]] هم برای جمع است، هم برای «شمای» مؤدبانه به یک نفر.",
+   "برای «اهلِ …»: [[olen pärit]] + اسم کشور با [[-st]]: [[Iraan → Iraanist]]، [[Eesti → Eestist]]."
+  ],
+  "formula_fa": [
+   "[[ma olen]] · [[sa oled]] · [[ta on]]",
+   "[[me oleme]] · [[te olete]] · [[nad on]]",
+   "منفی: ضمیر + [[ei ole]]  ←  [[Ma ei ole väsinud.]]",
+   "اهلِ: [[olen pärit]] + کشور + [[-st]]"
+  ],
+  "examples": [
+   [
+    "Ma olen õpetaja.",
+    "من معلم هستم."
+   ],
+   [
+    "Sa oled minu õde.",
+    "تو خواهر من هستی."
+   ],
+   [
+    "Ta on pärit Eestist.",
+    "او اهل استونی است."
+   ],
+   [
+    "Me oleme õpilased.",
+    "ما زبان‌آموز هستیم."
+   ],
+   [
+    "Kas te olete arst?",
+    "آیا شما پزشک هستید؟"
+   ],
+   [
+    "Nad on Tallinnas.",
+    "آن‌ها در تالین هستند."
+   ],
+   [
+    "Ma ei ole väsinud.",
+    "من خسته نیستم."
+   ],
+   [
+    "Nad ei ole kodus.",
+    "آن‌ها خانه نیستند."
+   ],
+   [
+    "Sa ei ole haige.",
+    "تو مریض نیستی."
+   ],
+   [
+    "Ta on pärit Iraanist.",
+    "او اهل ایران است."
+   ]
+  ]
+ }
 }

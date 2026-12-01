@@ -1,0 +1,825 @@
+{
+ "status": {
+  "gec": "unavailable: HTTP Error 500: Internal Server Error",
+  "mt": "ok"
+ },
+ "gec_flagged": 0,
+ "items": [
+  {
+   "kind": "word",
+   "et": "kes",
+   "fa": "چه کسی | EN: who",
+   "en": "who"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kes on sinu õpetaja?",
+   "fa": "معلمت کیست؟ | EN: Who is your teacher?",
+   "en": "Who's your teacher?"
+  },
+  {
+   "kind": "word",
+   "et": "mis",
+   "fa": "چه، چی | EN: what",
+   "en": "the"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis see on?",
+   "fa": "این چیست؟ | EN: What is this?",
+   "en": "What is it?"
+  },
+  {
+   "kind": "word",
+   "et": "kus",
+   "fa": "کجا | EN: where",
+   "en": "where"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kus on haigla?",
+   "fa": "بیمارستان کجاست؟ | EN: Where is the hospital?",
+   "en": "Where's the hospital?"
+  },
+  {
+   "kind": "word",
+   "et": "kust",
+   "fa": "از کجا | EN: where from",
+   "en": "where"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kust sa pärit oled?",
+   "fa": "اهل کجایی؟ | EN: Where are you from?",
+   "en": "Where are you from?"
+  },
+  {
+   "kind": "word",
+   "et": "kuhu",
+   "fa": "به کجا | EN: where to",
+   "en": "where"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuhu sa lähed?",
+   "fa": "کجا می‌روی؟ | EN: Where are you going?",
+   "en": "Where are you going?"
+  },
+  {
+   "kind": "word",
+   "et": "millal",
+   "fa": "کی (چه وقت) | EN: when",
+   "en": "when"
+  },
+  {
+   "kind": "sentence",
+   "et": "Millal on tund?",
+   "fa": "کلاس کی است؟ | EN: When is the lesson?",
+   "en": "When is the hour?"
+  },
+  {
+   "kind": "word",
+   "et": "miks",
+   "fa": "چرا | EN: why",
+   "en": "why"
+  },
+  {
+   "kind": "sentence",
+   "et": "Miks sa täna kodus oled?",
+   "fa": "چرا امروز خانه‌ای؟ | EN: Why are you at home today?",
+   "en": "Why are you home today?"
+  },
+  {
+   "kind": "word",
+   "et": "kuidas",
+   "fa": "چطور | EN: how",
+   "en": "how"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuidas on ilm?",
+   "fa": "هوا چطور است؟ | EN: How is the weather?",
+   "en": "How is the weather?"
+  },
+  {
+   "kind": "word",
+   "et": "mitu",
+   "fa": "چند تا | EN: how many",
+   "en": "multiple"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mitu last sul on?",
+   "fa": "چند تا بچه داری؟ | EN: How many children do you have?",
+   "en": "How many kids do you have?"
+  },
+  {
+   "kind": "word",
+   "et": "milline",
+   "fa": "کدام، چه جور | EN: which, what kind",
+   "en": "which"
+  },
+  {
+   "kind": "sentence",
+   "et": "Milline maja on sinu oma?",
+   "fa": "کدام خانه مال توست؟ | EN: Which house is yours?",
+   "en": "What kind of house is yours?"
+  },
+  {
+   "kind": "word",
+   "et": "kelle",
+   "fa": "مالِ چه کسی | EN: whose",
+   "en": "whose"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kelle raamat see on?",
+   "fa": "این کتاب مال کیست؟ | EN: Whose book is this?",
+   "en": "Whose book is this?"
+  },
+  {
+   "kind": "word",
+   "et": "ei ole",
+   "fa": "نیست، نیستم … | EN: is not, am not",
+   "en": "is not"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ta ei ole täna tööl.",
+   "fa": "او امروز سر کار نیست. | EN: He is not at work today.",
+   "en": "He's not at work today."
+  },
+  {
+   "kind": "word",
+   "et": "pole",
+   "fa": "نیست (کوتاه) | EN: is not (short form)",
+   "en": "pole"
+  },
+  {
+   "kind": "sentence",
+   "et": "Piima pole.",
+   "fa": "شیر نیست. | EN: There is no milk.",
+   "en": "No milk."
+  },
+  {
+   "kind": "word",
+   "et": "Ma ei tea.",
+   "fa": "نمی‌دانم. | EN: I don't know.",
+   "en": "I don't know."
+  },
+  {
+   "kind": "sentence",
+   "et": "Kus on Mart? — Ma ei tea.",
+   "fa": "مارت کجاست؟ — نمی‌دانم. | EN: Where is Mart? — I don't know.",
+   "en": "Where's Mart? - I don't know."
+  },
+  {
+   "kind": "word",
+   "et": "Ma tean.",
+   "fa": "می‌دانم. | EN: I know.",
+   "en": "I know."
+  },
+  {
+   "kind": "sentence",
+   "et": "Jah, ma tean, kus pank on.",
+   "fa": "بله، می‌دانم بانک کجاست. | EN: Yes, I know where the bank is.",
+   "en": "Yeah, I know where the bank is."
+  },
+  {
+   "kind": "word",
+   "et": "eesti keeles",
+   "fa": "به (زبان) استونیایی | EN: in Estonian",
+   "en": "in English"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis see eesti keeles on?",
+   "fa": "این به استونیایی چه می‌شود؟ | EN: What is this in Estonian?",
+   "en": "What is it in English?"
+  },
+  {
+   "kind": "word",
+   "et": "Palun korrake!",
+   "fa": "لطفاً تکرار کنید! | EN: Please repeat!",
+   "en": "Please repeat!"
+  },
+  {
+   "kind": "sentence",
+   "et": "Vabandust, palun korrake!",
+   "fa": "ببخشید، لطفاً تکرار کنید! | EN: Sorry, please repeat!",
+   "en": "Sorry, please repeat!"
+  },
+  {
+   "kind": "word",
+   "et": "aeglasemalt",
+   "fa": "آهسته‌تر | EN: more slowly",
+   "en": "slower"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun rääkige aeglasemalt!",
+   "fa": "لطفاً آهسته‌تر صحبت کنید! | EN: Please speak more slowly!",
+   "en": "Please talk slower!"
+  },
+  {
+   "kind": "word",
+   "et": "Ma saan aru.",
+   "fa": "می‌فهمم. | EN: I understand.",
+   "en": "I understand."
+  },
+  {
+   "kind": "sentence",
+   "et": "Jah, nüüd ma saan aru.",
+   "fa": "بله، حالا می‌فهمم. | EN: Yes, now I understand.",
+   "en": "Yeah, now I get it."
+  },
+  {
+   "kind": "word",
+   "et": "Ma ei saa aru.",
+   "fa": "نمی‌فهمم. | EN: I don't understand.",
+   "en": "I don't understand."
+  },
+  {
+   "kind": "sentence",
+   "et": "Vabandust, ma ei saa aru.",
+   "fa": "ببخشید، نمی‌فهمم. | EN: Sorry, I don't understand.",
+   "en": "Sorry, I don't understand."
+  },
+  {
+   "kind": "word",
+   "et": "küsimus",
+   "fa": "سؤال | EN: question",
+   "en": "question"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mul on üks küsimus.",
+   "fa": "یک سؤال دارم. | EN: I have a question.",
+   "en": "I have one question."
+  },
+  {
+   "kind": "word",
+   "et": "vastus",
+   "fa": "جواب | EN: answer",
+   "en": "the answer"
+  },
+  {
+   "kind": "sentence",
+   "et": "Vastus on lihtne.",
+   "fa": "جواب ساده است. | EN: The answer is simple.",
+   "en": "The answer is simple."
+  },
+  {
+   "kind": "word",
+   "et": "õige",
+   "fa": "درست | EN: correct, right",
+   "en": "correct"
+  },
+  {
+   "kind": "sentence",
+   "et": "See vastus on õige.",
+   "fa": "این جواب درست است. | EN: This answer is correct.",
+   "en": "This answer is correct."
+  },
+  {
+   "kind": "word",
+   "et": "vale",
+   "fa": "غلط | EN: wrong",
+   "en": "false"
+  },
+  {
+   "kind": "sentence",
+   "et": "See sõna on vale.",
+   "fa": "این کلمه غلط است. | EN: This word is wrong.",
+   "en": "That word is wrong."
+  },
+  {
+   "kind": "word",
+   "et": "sõna",
+   "fa": "کلمه | EN: word",
+   "en": "word"
+  },
+  {
+   "kind": "sentence",
+   "et": "Uus sõna on raske.",
+   "fa": "کلمهٔ جدید سخت است. | EN: The new word is difficult.",
+   "en": "The new word is hard."
+  },
+  {
+   "kind": "word",
+   "et": "lause",
+   "fa": "جمله | EN: sentence",
+   "en": "sentence"
+  },
+  {
+   "kind": "sentence",
+   "et": "Lause on pikk.",
+   "fa": "جمله طولانی است. | EN: The sentence is long.",
+   "en": "The sentence is long."
+  },
+  {
+   "kind": "word",
+   "et": "Mida see tähendab?",
+   "fa": "این یعنی چه؟ | EN: What does it mean?",
+   "en": "What does that mean?"
+  },
+  {
+   "kind": "sentence",
+   "et": "Vabandust, mida see sõna tähendab?",
+   "fa": "ببخشید، این کلمه یعنی چه؟ | EN: Excuse me, what does this word mean?",
+   "en": "Sorry, what does the word mean?"
+  },
+  {
+   "kind": "word",
+   "et": "pank",
+   "fa": "بانک | EN: bank",
+   "en": "bank"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pank on kesklinnas.",
+   "fa": "بانک در مرکز شهر است. | EN: The bank is in the city centre.",
+   "en": "The bank is in the city center."
+  },
+  {
+   "kind": "word",
+   "et": "lahti",
+   "fa": "باز | EN: open",
+   "en": "loose"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas apteek on lahti?",
+   "fa": "داروخانه باز است؟ | EN: Is the pharmacy open?",
+   "en": "Is the pharmacy open?"
+  },
+  {
+   "kind": "word",
+   "et": "kinni",
+   "fa": "بسته | EN: closed",
+   "en": "the"
+  },
+  {
+   "kind": "sentence",
+   "et": "Raamatukogu on pühapäeval kinni.",
+   "fa": "کتابخانه یکشنبه‌ها بسته است. | EN: The library is closed on Sundays.",
+   "en": "The library is shut on Sunday."
+  },
+  {
+   "kind": "word",
+   "et": "haigla",
+   "fa": "بیمارستان | EN: hospital",
+   "en": "hospital"
+  },
+  {
+   "kind": "sentence",
+   "et": "Haigla on suur.",
+   "fa": "بیمارستان بزرگ است. | EN: The hospital is big.",
+   "en": "The hospital is big."
+  },
+  {
+   "kind": "word",
+   "et": "apteek",
+   "fa": "داروخانه | EN: pharmacy",
+   "en": "pharmacy"
+  },
+  {
+   "kind": "sentence",
+   "et": "Apteek on panga kõrval.",
+   "fa": "داروخانه کنار بانک است. | EN: The pharmacy is next to the bank.",
+   "en": "The pharmacy is next to the bank."
+  },
+  {
+   "kind": "word",
+   "et": "raamatukogu",
+   "fa": "کتابخانه | EN: library",
+   "en": "library"
+  },
+  {
+   "kind": "sentence",
+   "et": "Raamatukogu on vaikne.",
+   "fa": "کتابخانه ساکت است. | EN: The library is quiet.",
+   "en": "The library is quiet."
+  },
+  {
+   "kind": "word",
+   "et": "bussipeatus",
+   "fa": "ایستگاه اتوبوس | EN: bus stop",
+   "en": "bus stop"
+  },
+  {
+   "kind": "sentence",
+   "et": "Bussipeatus on lähedal.",
+   "fa": "ایستگاه اتوبوس نزدیک است. | EN: The bus stop is nearby.",
+   "en": "The bus stop is nearby."
+  },
+  {
+   "kind": "word",
+   "et": "buss",
+   "fa": "اتوبوس | EN: bus",
+   "en": "bus"
+  },
+  {
+   "kind": "sentence",
+   "et": "Buss tuleb kohe.",
+   "fa": "اتوبوس الان می‌آید. | EN: The bus is coming right away.",
+   "en": "The bus's coming right now."
+  },
+  {
+   "kind": "word",
+   "et": "rong",
+   "fa": "قطار | EN: train",
+   "en": "train"
+  },
+  {
+   "kind": "sentence",
+   "et": "Rong on kiire.",
+   "fa": "قطار سریع است. | EN: The train is fast.",
+   "en": "The train is fast."
+  },
+  {
+   "kind": "word",
+   "et": "homme",
+   "fa": "فردا | EN: tomorrow",
+   "en": "tomorrow"
+  },
+  {
+   "kind": "sentence",
+   "et": "Homme on reede.",
+   "fa": "فردا جمعه است. | EN: Tomorrow is Friday.",
+   "en": "Tomorrow is Friday."
+  },
+  {
+   "kind": "word",
+   "et": "eile",
+   "fa": "دیروز | EN: yesterday",
+   "en": "yesterday"
+  },
+  {
+   "kind": "sentence",
+   "et": "Eile oli pühapäev.",
+   "fa": "دیروز یکشنبه بود. | EN: Yesterday was Sunday.",
+   "en": "Yesterday was Sunday."
+  },
+  {
+   "kind": "word",
+   "et": "nüüd",
+   "fa": "حالا | EN: now",
+   "en": "now"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nüüd on kell kaks.",
+   "fa": "حالا ساعت دو است. | EN: Now it is two o'clock.",
+   "en": "Now it's two o'clock."
+  },
+  {
+   "kind": "word",
+   "et": "sest",
+   "fa": "چون | EN: because",
+   "en": "because"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen kodus, sest ma olen haige.",
+   "fa": "من خانه‌ام، چون مریضم. | EN: I am at home because I am ill.",
+   "en": "I'm home because I'm sick."
+  },
+  {
+   "kind": "text",
+   "et": "Sara on uues linnas.",
+   "fa": "سارا در یک شهر جدید است. | EN: Sara is in a new town.",
+   "en": "Sara's in the new city."
+  },
+  {
+   "kind": "text",
+   "et": "Ta ei tea, kus on bussipeatus.",
+   "fa": "نمی‌داند ایستگاه اتوبوس کجاست. | EN: She doesn't know where the bus stop is.",
+   "en": "He doesn't know where the bus stop is."
+  },
+  {
+   "kind": "text",
+   "et": "Ta küsib ühelt mehelt: vabandust, kus on bussipeatus?",
+   "fa": "از یک مرد می‌پرسد: ببخشید، ایستگاه اتوبوس کجاست؟ | EN: She asks a man: excuse me, where is the bus stop?",
+   "en": "He asks one man: sorry, where's the bus stop?"
+  },
+  {
+   "kind": "text",
+   "et": "Mees vastab: bussipeatus on seal, panga kõrval.",
+   "fa": "مرد جواب می‌دهد: ایستگاه آن‌جاست، کنار بانک. | EN: The man answers: the bus stop is there, next to the bank.",
+   "en": "The man replies: the bus stop is there, next to the bank."
+  },
+  {
+   "kind": "text",
+   "et": "Vabandust, ma ei saa aru. Palun korrake!",
+   "fa": "ببخشید، نمی‌فهمم. لطفاً تکرار کنید! | EN: Sorry, I don't understand. Please repeat!",
+   "en": "Sorry, I don't understand. Please repeat!"
+  },
+  {
+   "kind": "text",
+   "et": "Mees räägib nüüd aeglasemalt.",
+   "fa": "مرد حالا آهسته‌تر صحبت می‌کند. | EN: Now the man speaks more slowly.",
+   "en": "The man is talking slower now."
+  },
+  {
+   "kind": "text",
+   "et": "Bussipeatus on panga kõrval.",
+   "fa": "ایستگاه اتوبوس کنار بانک است. | EN: The bus stop is next to the bank.",
+   "en": "The bus stop is next to the bank."
+  },
+  {
+   "kind": "text",
+   "et": "Jah, nüüd ma saan aru! Aitäh!",
+   "fa": "بله، حالا می‌فهمم! ممنون! | EN: Yes, now I understand! Thank you!",
+   "en": "Yeah, now I get it! Thank you!"
+  },
+  {
+   "kind": "text",
+   "et": "Mis kell buss tuleb?",
+   "fa": "اتوبوس ساعت چند می‌آید؟ | EN: What time does the bus come?",
+   "en": "What time does the bus come?"
+  },
+  {
+   "kind": "text",
+   "et": "Ma ei tea, aga buss tuleb tihti.",
+   "fa": "نمی‌دانم، اما اتوبوس زیاد می‌آید. | EN: I don't know, but the bus comes often.",
+   "en": "I don't know, but the bus comes often."
+  },
+  {
+   "kind": "text",
+   "et": "Kuhu sa lähed? küsib mees.",
+   "fa": "مرد می‌پرسد: کجا می‌روی؟ | EN: Where are you going? asks the man.",
+   "en": "Where are you going? asks the man."
+  },
+  {
+   "kind": "text",
+   "et": "Ma lähen haiglasse, sest mu poeg on haige.",
+   "fa": "به بیمارستان می‌روم، چون پسرم مریض است. | EN: I am going to the hospital because my son is ill.",
+   "en": "I'm going to the hospital because my son is sick."
+  },
+  {
+   "kind": "text",
+   "et": "Haigla on kesklinnas.",
+   "fa": "بیمارستان در مرکز شهر است. | EN: The hospital is in the city centre.",
+   "en": "The hospital is in the city center."
+  },
+  {
+   "kind": "text",
+   "et": "Kas apteek on ka seal?",
+   "fa": "آیا داروخانه هم آن‌جاست؟ | EN: Is the pharmacy there too?",
+   "en": "Is the pharmacy there, too?"
+  },
+  {
+   "kind": "text",
+   "et": "Jah, apteek on haigla kõrval.",
+   "fa": "بله، داروخانه کنار بیمارستان است. | EN: Yes, the pharmacy is next to the hospital.",
+   "en": "Yes, the pharmacy is next to the hospital."
+  },
+  {
+   "kind": "text",
+   "et": "Kas apteek on täna lahti?",
+   "fa": "داروخانه امروز باز است؟ | EN: Is the pharmacy open today?",
+   "en": "Is the pharmacy open today?"
+  },
+  {
+   "kind": "text",
+   "et": "Jah, apteek on lahti, aga pank on kinni.",
+   "fa": "بله، داروخانه باز است، اما بانک بسته است. | EN: Yes, the pharmacy is open, but the bank is closed.",
+   "en": "Yeah, the pharmacy's open, but the bank's stuck."
+  },
+  {
+   "kind": "text",
+   "et": "Miks on pank kinni?",
+   "fa": "چرا بانک بسته است؟ | EN: Why is the bank closed?",
+   "en": "Why is the bank stuck?"
+  },
+  {
+   "kind": "text",
+   "et": "Sest täna on pühapäev.",
+   "fa": "چون امروز یکشنبه است. | EN: Because today is Sunday.",
+   "en": "Because it's Sunday."
+  },
+  {
+   "kind": "text",
+   "et": "Eile oli pank lahti.",
+   "fa": "دیروز بانک باز بود. | EN: Yesterday the bank was open.",
+   "en": "Yesterday, the bank was loose."
+  },
+  {
+   "kind": "text",
+   "et": "Homme on pank jälle lahti.",
+   "fa": "فردا بانک دوباره باز است. | EN: Tomorrow the bank is open again.",
+   "en": "Tomorrow the bank will be open again."
+  },
+  {
+   "kind": "text",
+   "et": "Mees küsib: kes te olete?",
+   "fa": "مرد می‌پرسد: شما کی هستید؟ | EN: The man asks: who are you?",
+   "en": "The man asks: who are you?"
+  },
+  {
+   "kind": "text",
+   "et": "Mina olen Sara. Ma olen iraanlane.",
+   "fa": "من سارا هستم. ایرانی‌ام. | EN: I am Sara. I am Iranian.",
+   "en": "I'm Sara. I'm Iranian."
+  },
+  {
+   "kind": "text",
+   "et": "Kust te tulete?",
+   "fa": "از کجا می‌آیید؟ | EN: Where are you coming from?",
+   "en": "Where are you coming from?"
+  },
+  {
+   "kind": "text",
+   "et": "Ma tulen Tartust rongiga.",
+   "fa": "با قطار از تارتو می‌آیم. | EN: I am coming from Tartu by train.",
+   "en": "I'm coming from Tartus by train."
+  },
+  {
+   "kind": "text",
+   "et": "Millal teie rong läheb?",
+   "fa": "قطارتان کی حرکت می‌کند؟ | EN: When does your train leave?",
+   "en": "When is your train going?"
+  },
+  {
+   "kind": "text",
+   "et": "Kell kolm.",
+   "fa": "ساعت سه. | EN: At three o'clock.",
+   "en": "Three o'clock."
+  },
+  {
+   "kind": "text",
+   "et": "Mees küsib: kuidas teil läheb?",
+   "fa": "مرد می‌پرسد: حالتان چطور است؟ | EN: The man asks: how are you?",
+   "en": "The man asks: how are you?"
+  },
+  {
+   "kind": "text",
+   "et": "Hästi, aitäh, aga mul on üks küsimus.",
+   "fa": "خوب، ممنون، اما یک سؤال دارم. | EN: Fine, thank you, but I have a question.",
+   "en": "Well, thank you, but I have one question."
+  },
+  {
+   "kind": "text",
+   "et": "Mida tähendab sõna haigla?",
+   "fa": "کلمهٔ haigla یعنی چه؟ | EN: What does the word haigla mean?",
+   "en": "What does the word hospital mean?"
+  },
+  {
+   "kind": "text",
+   "et": "Haigla on koht, kus on arstid.",
+   "fa": "بیمارستان جایی است که پزشک‌ها هستند. | EN: A hospital is a place where there are doctors.",
+   "en": "The hospital is where the doctors are."
+  },
+  {
+   "kind": "text",
+   "et": "Teie vastus on õige.",
+   "fa": "جواب شما درست است. | EN: Your answer is correct.",
+   "en": "Your answer is correct."
+  },
+  {
+   "kind": "text",
+   "et": "Ja mis on raamatukogu?",
+   "fa": "و کتابخانه چیست؟ | EN: And what is a library?",
+   "en": "And what is the library?"
+  },
+  {
+   "kind": "text",
+   "et": "Raamatukogus on palju raamatuid.",
+   "fa": "در کتابخانه کتاب‌های زیادی هست. | EN: There are many books in a library.",
+   "en": "There are many books in the library."
+  },
+  {
+   "kind": "text",
+   "et": "Mitu raamatut seal on?",
+   "fa": "آن‌جا چند کتاب هست؟ | EN: How many books are there?",
+   "en": "How many books are there?"
+  },
+  {
+   "kind": "text",
+   "et": "Ma ei tea, väga palju!",
+   "fa": "نمی‌دانم، خیلی زیاد! | EN: I don't know, very many!",
+   "en": "I don't know, very much!"
+  },
+  {
+   "kind": "text",
+   "et": "Kõik sildid on siin eesti keeles.",
+   "fa": "همهٔ تابلوهای این‌جا به زبان استونیایی است. | EN: All the signs here are in Estonian.",
+   "en": "All labels are here in English."
+  },
+  {
+   "kind": "text",
+   "et": "Milline buss läheb haiglasse?",
+   "fa": "کدام اتوبوس به بیمارستان می‌رود؟ | EN: Which bus goes to the hospital?",
+   "en": "Which bus is going to the hospital?"
+  },
+  {
+   "kind": "text",
+   "et": "Buss number viis.",
+   "fa": "اتوبوس شمارهٔ پنج. | EN: Bus number five.",
+   "en": "Bus number five."
+  },
+  {
+   "kind": "text",
+   "et": "Kelle kott see on?",
+   "fa": "این کیف مال کیست؟ | EN: Whose bag is this?",
+   "en": "Whose bag is that?"
+  },
+  {
+   "kind": "text",
+   "et": "See ei ole minu kott.",
+   "fa": "این کیف من نیست. | EN: This is not my bag.",
+   "en": "It's not my bag."
+  },
+  {
+   "kind": "text",
+   "et": "Siin pole midagi.",
+   "fa": "این‌جا چیزی نیست. | EN: There is nothing here.",
+   "en": "There's nothing here."
+  },
+  {
+   "kind": "text",
+   "et": "Kas see lause on vale?",
+   "fa": "آیا این جمله غلط است؟ | EN: Is this sentence wrong?",
+   "en": "Is that sentence wrong?"
+  },
+  {
+   "kind": "text",
+   "et": "Ei, see lause on õige.",
+   "fa": "نه، این جمله درست است. | EN: No, this sentence is correct.",
+   "en": "No, that sentence is correct."
+  },
+  {
+   "kind": "text",
+   "et": "Sara ütleb: aitäh, nüüd ma tean, kus haigla on!",
+   "fa": "سارا می‌گوید: ممنون، حالا می‌دانم بیمارستان کجاست! | EN: Sara says: thank you, now I know where the hospital is!",
+   "en": "Sara says: thank you, now I know where the hospital is!"
+  },
+  {
+   "kind": "text",
+   "et": "Ta läheb bussipeatusesse ja ootab bussi.",
+   "fa": "به ایستگاه اتوبوس می‌رود و منتظر اتوبوس می‌ماند. | EN: She goes to the bus stop and waits for the bus.",
+   "en": "He goes to the bus stop and waits for the bus."
+  },
+  {
+   "kind": "grammar",
+   "et": "Kas sa tead, kus apteek on?",
+   "fa": "می‌دانی داروخانه کجاست؟",
+   "en": "Do you know where the pharmacy is?"
+  },
+  {
+   "kind": "grammar",
+   "et": "Ei, ma ei tea.",
+   "fa": "نه، نمی‌دانم.",
+   "en": "No, I don't know."
+  },
+  {
+   "kind": "grammar",
+   "et": "Kus on raamatukogu?",
+   "fa": "کتابخانه کجاست؟",
+   "en": "Where's the library?"
+  },
+  {
+   "kind": "grammar",
+   "et": "Millal buss tuleb?",
+   "fa": "اتوبوس کی می‌آید؟",
+   "en": "When does the bus come?"
+  },
+  {
+   "kind": "grammar",
+   "et": "Miks sa ei tule?",
+   "fa": "چرا نمی‌آیی؟",
+   "en": "Why don't you come?"
+  },
+  {
+   "kind": "grammar",
+   "et": "Kes see on?",
+   "fa": "این کیست؟",
+   "en": "Who is that?"
+  },
+  {
+   "kind": "grammar",
+   "et": "Mitu õpilast on klassis?",
+   "fa": "چند زبان‌آموز در کلاس است؟",
+   "en": "How many students are in class?"
+  },
+  {
+   "kind": "grammar",
+   "et": "Ma saan aru. — Ma ei saa aru.",
+   "fa": "می‌فهمم. — نمی‌فهمم.",
+   "en": "I understand. - I don't understand."
+  },
+  {
+   "kind": "grammar",
+   "et": "Pank ei ole lahti.",
+   "fa": "بانک باز نیست.",
+   "en": "The bank is not loose."
+  },
+  {
+   "kind": "grammar",
+   "et": "Kelle auto see on?",
+   "fa": "این ماشین مال کیست؟",
+   "en": "Whose car is this?"
+  }
+ ]
+}

@@ -1,58 +1,806 @@
 {
  "num": 4,
  "explain": [
-  {"h": "سؤال بله/نه با kas",
-   "p": ["برای سؤال بله/نه، فقط [[kas]] را اول جمله بگذارید. ترتیب بقیهٔ کلمه‌ها عوض نمی‌شود:",
-         "[[Sa oled kodus.]] = تو خانه‌ای. ← [[Kas sa oled kodus?]] = خانه‌ای؟",
-         "جواب کوتاه: [[Jah, olen.]] = بله، هستم. [[Ei, ei ole.]] = نه، نیستم."]},
-  {"h": "کلمه‌های پرسشی",
-   "table": {"head": ["استونیایی", "فارسی"],
-    "rows": [["[[kes]]", "چه کسی"], ["[[mis]]", "چه، چی"], ["[[kus]]", "کجا"], ["[[kust]]", "از کجا"], ["[[kuhu]]", "به کجا"],
-             ["[[millal]]", "کی (چه وقت)"], ["[[miks]]", "چرا"], ["[[kuidas]]", "چطور"], ["[[mitu]]", "چند تا"]]}},
-  {"h": "جملهٔ منفی: ei",
-   "p": ["منفی‌کردن خیلی ساده است: [[ei]] قبل از فعل، و فعل برای همهٔ اشخاص یک شکل دارد:",
-         "[[ma ei ole]]، [[sa ei ole]]، [[ta ei ole]]، [[me ei ole]] … = نیستم، نیستی، نیست، نیستیم …",
-         "[[ei ole]] را کوتاه هم می‌گویند: [[pole]]. [[Ta ei ole kodus.]] = [[Ta pole kodus.]] = او خانه نیست."]}
+  {
+   "h": "سؤال بله/نه با kas",
+   "p": [
+    "برای سؤال بله/نه، فقط [[kas]] را اول جمله بگذارید. ترتیب بقیهٔ کلمه‌ها عوض نمی‌شود:",
+    "[[Sa oled kodus.]] = تو خانه‌ای. ← [[Kas sa oled kodus?]] = خانه‌ای؟",
+    "جواب کوتاه: [[Jah, olen.]] = بله، هستم. [[Ei, ei ole.]] = نه، نیستم."
+   ]
+  },
+  {
+   "h": "کلمه‌های پرسشی",
+   "table": {
+    "head": [
+     "استونیایی",
+     "فارسی"
+    ],
+    "rows": [
+     [
+      "[[kes]]",
+      "چه کسی"
+     ],
+     [
+      "[[mis]]",
+      "چه، چی"
+     ],
+     [
+      "[[kus]]",
+      "کجا"
+     ],
+     [
+      "[[kust]]",
+      "از کجا"
+     ],
+     [
+      "[[kuhu]]",
+      "به کجا"
+     ],
+     [
+      "[[millal]]",
+      "کی (چه وقت)"
+     ],
+     [
+      "[[miks]]",
+      "چرا"
+     ],
+     [
+      "[[kuidas]]",
+      "چطور"
+     ],
+     [
+      "[[mitu]]",
+      "چند تا"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "جملهٔ منفی: ei",
+   "p": [
+    "منفی‌کردن خیلی ساده است: [[ei]] قبل از فعل، و فعل برای همهٔ اشخاص یک شکل دارد:",
+    "[[ma ei ole]]، [[sa ei ole]]، [[ta ei ole]]، [[me ei ole]] … = نیستم، نیستی، نیست، نیستیم …",
+    "[[ei ole]] را کوتاه هم می‌گویند: [[pole]]. [[Ta ei ole kodus.]] = [[Ta pole kodus.]] = او خانه نیست."
+   ]
+  }
  ],
  "words": [
-  ["🕵️", "kes", "چه کسی", "Kes see on?", "این کیست؟"],
-  ["🔤", "mis", "چه، چی", "Mis see on?", "این چیست؟"],
-  ["📍", "kus", "کجا", "Kus on pank?", "بانک کجاست؟"],
-  ["🧭", "kust", "از کجا", "Kust sa pärit oled?", "اهل کجایی؟"],
-  ["➡️", "kuhu", "به کجا", "Kuhu sa lähed?", "کجا می‌روی؟"],
-  ["⏰", "millal", "کی (چه وقت)", "Millal sa oled kodus?", "کی خانه هستی؟"],
-  ["💭", "miks", "چرا", "Miks sa oled väsinud?", "چرا خسته‌ای؟"],
-  ["🤔", "kuidas", "چطور", "Kuidas sul läheb?", "حالت چطور است؟"],
-  ["🔢", "mitu", "چند تا", "Mitu õpilast on klassis?", "چند زبان‌آموز در کلاس است؟"],
-  ["🚫", "ei", "نه؛ (منفی)", "Ei, ma ei ole väsinud.", "نه، خسته نیستم."],
-  ["⛔", "ei ole", "نیست", "Ta ei ole kodus.", "او خانه نیست."],
-  ["🙅", "pole", "نیست (کوتاه)", "Pank pole lahti.", "بانک باز نیست."],
-  ["🤷", "Ma ei tea.", "نمی‌دانم.", "Kus on Mari? — Ma ei tea.", "ماری کجاست؟ — نمی‌دانم."],
-  ["💡", "Ma tean.", "می‌دانم.", "Jah, ma tean.", "بله، می‌دانم."],
-  ["🗣️", "eesti keeles", "به استونیایی", "Mis see eesti keeles on?", "این به استونیایی چه می‌شود؟"],
-  ["🔁", "Palun korrake!", "لطفاً تکرار کنید!", "Vabandust, palun korrake!", "ببخشید، لطفاً تکرار کنید!"],
-  ["🐢", "aeglasemalt", "آهسته‌تر", "Palun rääkige aeglasemalt!", "لطفاً آهسته‌تر صحبت کنید!"],
-  ["🧠", "Ma saan aru.", "می‌فهمم.", "Jah, ma saan aru.", "بله، می‌فهمم."],
-  ["😕", "Ma ei saa aru.", "نمی‌فهمم.", "Vabandust, ma ei saa aru.", "ببخشید، نمی‌فهمم."],
-  ["🏦", "pank", "بانک", "Pank on seal.", "بانک آن‌جاست."],
-  ["🏪", "pood", "مغازه", "Kas pood on lahti?", "مغازه باز است؟"],
-  ["🔓", "lahti", "باز", "Uks on lahti.", "در باز است."],
-  ["🔒", "kinni", "بسته", "Pank on täna kinni.", "بانک امروز بسته است."]
+  [
+   "🕵️",
+   "kes",
+   "چه کسی",
+   "Kes on sinu õpetaja?",
+   "معلمت کیست؟",
+   "who",
+   "Who is your teacher?"
+  ],
+  [
+   "🔤",
+   "mis",
+   "چه، چی",
+   "Mis see on?",
+   "این چیست؟",
+   "what",
+   "What is this?"
+  ],
+  [
+   "📍",
+   "kus",
+   "کجا",
+   "Kus on haigla?",
+   "بیمارستان کجاست؟",
+   "where",
+   "Where is the hospital?"
+  ],
+  [
+   "🧭",
+   "kust",
+   "از کجا",
+   "Kust sa pärit oled?",
+   "اهل کجایی؟",
+   "where from",
+   "Where are you from?"
+  ],
+  [
+   "➡️",
+   "kuhu",
+   "به کجا",
+   "Kuhu sa lähed?",
+   "کجا می‌روی؟",
+   "where to",
+   "Where are you going?"
+  ],
+  [
+   "⏰",
+   "millal",
+   "کی (چه وقت)",
+   "Millal on eesti keele tund?",
+   "کلاس زبان استونیایی کی است؟",
+   "when",
+   "When is the Estonian lesson?"
+  ],
+  [
+   "💭",
+   "miks",
+   "چرا",
+   "Miks sa täna kodus oled?",
+   "چرا امروز خانه‌ای؟",
+   "why",
+   "Why are you at home today?"
+  ],
+  [
+   "🤔",
+   "kuidas",
+   "چطور",
+   "Kuidas on ilm?",
+   "هوا چطور است؟",
+   "how",
+   "How is the weather?"
+  ],
+  [
+   "🔢",
+   "mitu",
+   "چند تا",
+   "Mitu last sul on?",
+   "چند تا بچه داری؟",
+   "how many",
+   "How many children do you have?"
+  ],
+  [
+   "🎨",
+   "milline",
+   "کدام، چه جور",
+   "Milline maja on sinu oma?",
+   "کدام خانه مال توست؟",
+   "which, what kind",
+   "Which house is yours?"
+  ],
+  [
+   "👤",
+   "kelle",
+   "مالِ چه کسی",
+   "Kelle raamat see on?",
+   "این کتاب مال کیست؟",
+   "whose",
+   "Whose book is this?"
+  ],
+  [
+   "⛔",
+   "ei ole",
+   "نیست، نیستم …",
+   "Ta ei ole täna tööl.",
+   "او امروز سر کار نیست.",
+   "is not, am not",
+   "He is not at work today."
+  ],
+  [
+   "🙅",
+   "pole",
+   "نیست (کوتاه)",
+   "Piima pole.",
+   "شیر نیست.",
+   "is not (short form)",
+   "There is no milk."
+  ],
+  [
+   "🤷",
+   "Ma ei tea.",
+   "نمی‌دانم.",
+   "Kus on Mart? — Ma ei tea.",
+   "مارت کجاست؟ — نمی‌دانم.",
+   "I don't know.",
+   "Where is Mart? — I don't know."
+  ],
+  [
+   "💡",
+   "Ma tean.",
+   "می‌دانم.",
+   "Jah, ma tean, kus pank on.",
+   "بله، می‌دانم بانک کجاست.",
+   "I know.",
+   "Yes, I know where the bank is."
+  ],
+  [
+   "🗣️",
+   "eesti keeles",
+   "به (زبان) استونیایی",
+   "Mis see eesti keeles on?",
+   "این به استونیایی چه می‌شود؟",
+   "in Estonian",
+   "What is this in Estonian?"
+  ],
+  [
+   "🔁",
+   "Palun korrake!",
+   "لطفاً تکرار کنید!",
+   "Vabandust, palun korrake!",
+   "ببخشید، لطفاً تکرار کنید!",
+   "Please repeat!",
+   "Sorry, please repeat!"
+  ],
+  [
+   "🐢",
+   "aeglasemalt",
+   "آهسته‌تر",
+   "Palun rääkige aeglasemalt!",
+   "لطفاً آهسته‌تر صحبت کنید!",
+   "more slowly",
+   "Please speak more slowly!"
+  ],
+  [
+   "🧠",
+   "Ma saan aru.",
+   "می‌فهمم.",
+   "Jah, nüüd ma saan aru.",
+   "بله، حالا می‌فهمم.",
+   "I understand.",
+   "Yes, now I understand."
+  ],
+  [
+   "😕",
+   "Ma ei saa aru.",
+   "نمی‌فهمم.",
+   "Vabandust, ma ei saa aru.",
+   "ببخشید، نمی‌فهمم.",
+   "I don't understand.",
+   "Sorry, I don't understand."
+  ],
+  [
+   "❓",
+   "küsimus",
+   "سؤال",
+   "Mul on üks küsimus.",
+   "یک سؤال دارم.",
+   "question",
+   "I have a question."
+  ],
+  [
+   "💬",
+   "vastus",
+   "جواب",
+   "Vastus on lihtne.",
+   "جواب ساده است.",
+   "answer",
+   "The answer is simple."
+  ],
+  [
+   "✅",
+   "õige",
+   "درست",
+   "See vastus on õige.",
+   "این جواب درست است.",
+   "correct, right",
+   "This answer is correct."
+  ],
+  [
+   "❌",
+   "vale",
+   "غلط",
+   "See sõna on vale.",
+   "این کلمه غلط است.",
+   "wrong",
+   "This word is wrong."
+  ],
+  [
+   "📝",
+   "sõna",
+   "کلمه",
+   "Uus sõna on raske.",
+   "کلمهٔ جدید سخت است.",
+   "word",
+   "The new word is difficult."
+  ],
+  [
+   "🧾",
+   "lause",
+   "جمله",
+   "Lause on pikk.",
+   "جمله طولانی است.",
+   "sentence",
+   "The sentence is long."
+  ],
+  [
+   "📖",
+   "Mida see tähendab?",
+   "این یعنی چه؟",
+   "Vabandust, mida see sõna tähendab?",
+   "ببخشید، این کلمه یعنی چه؟",
+   "What does it mean?",
+   "Excuse me, what does this word mean?"
+  ],
+  [
+   "🏦",
+   "pank",
+   "بانک",
+   "Pank on kesklinnas.",
+   "بانک در مرکز شهر است.",
+   "bank",
+   "The bank is in the city centre."
+  ],
+  [
+   "🔓",
+   "lahti",
+   "باز",
+   "Kas apteek on lahti?",
+   "داروخانه باز است؟",
+   "open",
+   "Is the pharmacy open?"
+  ],
+  [
+   "🔒",
+   "kinni",
+   "بسته",
+   "Raamatukogu on pühapäeval kinni.",
+   "کتابخانه یکشنبه‌ها بسته است.",
+   "closed",
+   "The library is closed on Sundays."
+  ],
+  [
+   "🏥",
+   "haigla",
+   "بیمارستان",
+   "Haigla on suur.",
+   "بیمارستان بزرگ است.",
+   "hospital",
+   "The hospital is big."
+  ],
+  [
+   "💊",
+   "apteek",
+   "داروخانه",
+   "Apteek on panga kõrval.",
+   "داروخانه کنار بانک است.",
+   "pharmacy",
+   "The pharmacy is next to the bank."
+  ],
+  [
+   "📚",
+   "raamatukogu",
+   "کتابخانه",
+   "Raamatukogu on vaikne.",
+   "کتابخانه ساکت است.",
+   "library",
+   "The library is quiet."
+  ],
+  [
+   "🚏",
+   "bussipeatus",
+   "ایستگاه اتوبوس",
+   "Bussipeatus on lähedal.",
+   "ایستگاه اتوبوس نزدیک است.",
+   "bus stop",
+   "The bus stop is nearby."
+  ],
+  [
+   "🚌",
+   "buss",
+   "اتوبوس",
+   "Buss tuleb kohe.",
+   "اتوبوس الان می‌آید.",
+   "bus",
+   "The bus is coming right away."
+  ],
+  [
+   "🚆",
+   "rong",
+   "قطار",
+   "Rong on kiire.",
+   "قطار سریع است.",
+   "train",
+   "The train is fast."
+  ],
+  [
+   "📆",
+   "homme",
+   "فردا",
+   "Homme on reede.",
+   "فردا جمعه است.",
+   "tomorrow",
+   "Tomorrow is Friday."
+  ],
+  [
+   "⬅️",
+   "eile",
+   "دیروز",
+   "Eile oli pühapäev.",
+   "دیروز یکشنبه بود.",
+   "yesterday",
+   "Yesterday was Sunday."
+  ],
+  [
+   "⏱️",
+   "nüüd",
+   "حالا",
+   "Nüüd on kell kaks.",
+   "حالا ساعت دو است.",
+   "now",
+   "Now it is two o'clock."
+  ],
+  [
+   "🔗",
+   "sest",
+   "چون",
+   "Ma olen kodus, sest ma olen haige.",
+   "من خانه‌ام، چون مریضم.",
+   "because",
+   "I am at home because I am ill."
+  ]
  ],
- "dialogue": {"title_fa": "گفتگو: در خیابان",
+ "dialogue": {
+  "title_fa": "گفتگو: در خیابان",
   "lines": [
-   ["A", "Vabandust, kas see on pank?", "ببخشید، این بانک است؟"],
-   ["B", "Ei, see ei ole pank. See on pood.", "نه، این بانک نیست. این مغازه است."],
-   ["A", "Kus on pank?", "بانک کجاست؟"],
-   ["B", "Pank on seal.", "بانک آن‌جاست."],
-   ["A", "Kas pank on lahti?", "بانک باز است؟"],
-   ["B", "Ei, täna on pank kinni.", "نه، امروز بانک بسته است."],
-   ["A", "Aitäh!", "ممنون!"],
-   ["B", "Palun!", "خواهش می‌کنم!"]
-  ]},
+   [
+    "A",
+    "Vabandust, kas see on pank?",
+    "ببخشید، این بانک است؟"
+   ],
+   [
+    "B",
+    "Ei, see ei ole pank. See on pood.",
+    "نه، این بانک نیست. این مغازه است."
+   ],
+   [
+    "A",
+    "Kus on pank?",
+    "بانک کجاست؟"
+   ],
+   [
+    "B",
+    "Pank on seal.",
+    "بانک آن‌جاست."
+   ],
+   [
+    "A",
+    "Kas pank on lahti?",
+    "بانک باز است؟"
+   ],
+   [
+    "B",
+    "Ei, täna on pank kinni.",
+    "نه، امروز بانک بسته است."
+   ],
+   [
+    "A",
+    "Aitäh!",
+    "ممنون!"
+   ],
+   [
+    "B",
+    "Palun!",
+    "خواهش می‌کنم!"
+   ]
+  ]
+ },
  "exercises": [
-  {"q_fa": "سؤالی کنید:", "items": ["Sa oled väsinud.", "Pood on lahti."], "answers": ["Kas sa oled väsinud?", "Kas pood on lahti?"]},
-  {"q_fa": "منفی کنید:", "items": ["Ma olen kodus.", "Pank on lahti."], "answers": ["Ma ei ole kodus.", "Pank ei ole lahti."]},
-  {"q_fa": "کلمهٔ پرسشی درست را بگذارید:", "items": ["___ see on? — See on Mari.", "___ on pank? — Seal."], "answers": ["Kes", "Kus"]}
- ]
+  {
+   "q_fa": "سؤالی کنید:",
+   "items": [
+    "Sa oled väsinud.",
+    "Pood on lahti."
+   ],
+   "answers": [
+    "Kas sa oled väsinud?",
+    "Kas pood on lahti?"
+   ]
+  },
+  {
+   "q_fa": "منفی کنید:",
+   "items": [
+    "Ma olen kodus.",
+    "Pank on lahti."
+   ],
+   "answers": [
+    "Ma ei ole kodus.",
+    "Pank ei ole lahti."
+   ]
+  },
+  {
+   "q_fa": "کلمهٔ پرسشی درست را بگذارید:",
+   "items": [
+    "___ see on? — See on Mari.",
+    "___ on pank? — Seal."
+   ],
+   "answers": [
+    "Kes",
+    "Kus"
+   ]
+  }
+ ],
+ "format": 4,
+ "text": {
+  "title_et": "Sara uues linnas",
+  "title_fa": "سارا در شهر جدید",
+  "sentences": [
+   [
+    "Sara on uues linnas.",
+    "سارا در یک شهر جدید است.",
+    "Sara is in a new town."
+   ],
+   [
+    "Ta ei tea, kus on bussipeatus.",
+    "نمی‌داند ایستگاه اتوبوس کجاست.",
+    "She doesn't know where the bus stop is."
+   ],
+   [
+    "Ta küsib ühelt mehelt: vabandust, kus on bussipeatus?",
+    "از یک مرد می‌پرسد: ببخشید، ایستگاه اتوبوس کجاست؟",
+    "She asks a man: excuse me, where is the bus stop?"
+   ],
+   [
+    "Mees vastab: bussipeatus on seal, panga kõrval.",
+    "مرد جواب می‌دهد: ایستگاه آن‌جاست، کنار بانک.",
+    "The man answers: the bus stop is there, next to the bank."
+   ],
+   [
+    "Vabandust, ma ei saa aru. Palun korrake!",
+    "ببخشید، نمی‌فهمم. لطفاً تکرار کنید!",
+    "Sorry, I don't understand. Please repeat!"
+   ],
+   [
+    "Mees räägib nüüd aeglasemalt.",
+    "مرد حالا آهسته‌تر صحبت می‌کند.",
+    "Now the man speaks more slowly."
+   ],
+   [
+    "Bussipeatus on panga kõrval.",
+    "ایستگاه اتوبوس کنار بانک است.",
+    "The bus stop is next to the bank."
+   ],
+   [
+    "Jah, nüüd ma saan aru! Aitäh!",
+    "بله، حالا می‌فهمم! ممنون!",
+    "Yes, now I understand! Thank you!"
+   ],
+   [
+    "Mis kell buss tuleb?",
+    "اتوبوس ساعت چند می‌آید؟",
+    "What time does the bus come?"
+   ],
+   [
+    "Ma ei tea, aga buss tuleb tihti.",
+    "نمی‌دانم، اما اتوبوس زیاد می‌آید.",
+    "I don't know, but the bus comes often."
+   ],
+   [
+    "Kuhu sa lähed? küsib mees.",
+    "مرد می‌پرسد: کجا می‌روی؟",
+    "Where are you going? asks the man."
+   ],
+   [
+    "Ma lähen haiglasse, sest mu poeg on haige.",
+    "به بیمارستان می‌روم، چون پسرم مریض است.",
+    "I am going to the hospital because my son is ill."
+   ],
+   [
+    "Haigla on kesklinnas.",
+    "بیمارستان در مرکز شهر است.",
+    "The hospital is in the city centre."
+   ],
+   [
+    "Kas apteek on ka seal?",
+    "آیا داروخانه هم آن‌جاست؟",
+    "Is the pharmacy there too?"
+   ],
+   [
+    "Jah, apteek on haigla kõrval.",
+    "بله، داروخانه کنار بیمارستان است.",
+    "Yes, the pharmacy is next to the hospital."
+   ],
+   [
+    "Kas apteek on täna lahti?",
+    "داروخانه امروز باز است؟",
+    "Is the pharmacy open today?"
+   ],
+   [
+    "Jah, apteek on lahti, aga pank on kinni.",
+    "بله، داروخانه باز است، اما بانک بسته است.",
+    "Yes, the pharmacy is open, but the bank is closed."
+   ],
+   [
+    "Miks on pank kinni?",
+    "چرا بانک بسته است؟",
+    "Why is the bank closed?"
+   ],
+   [
+    "Sest täna on pühapäev.",
+    "چون امروز یکشنبه است.",
+    "Because today is Sunday."
+   ],
+   [
+    "Eile oli pank lahti.",
+    "دیروز بانک باز بود.",
+    "Yesterday the bank was open."
+   ],
+   [
+    "Homme on pank jälle lahti.",
+    "فردا بانک دوباره باز است.",
+    "Tomorrow the bank is open again."
+   ],
+   [
+    "Mees küsib: kes te olete?",
+    "مرد می‌پرسد: شما کی هستید؟",
+    "The man asks: who are you?"
+   ],
+   [
+    "Mina olen Sara. Ma olen iraanlane.",
+    "من سارا هستم. ایرانی‌ام.",
+    "I am Sara. I am Iranian."
+   ],
+   [
+    "Kust te tulete?",
+    "از کجا می‌آیید؟",
+    "Where are you coming from?"
+   ],
+   [
+    "Ma tulen Tartust rongiga.",
+    "با قطار از تارتو می‌آیم.",
+    "I am coming from Tartu by train."
+   ],
+   [
+    "Millal teie rong läheb?",
+    "قطارتان کی حرکت می‌کند؟",
+    "When does your train leave?"
+   ],
+   [
+    "Kell kolm.",
+    "ساعت سه.",
+    "At three o'clock."
+   ],
+   [
+    "Mees küsib: kuidas teil läheb?",
+    "مرد می‌پرسد: حالتان چطور است؟",
+    "The man asks: how are you?"
+   ],
+   [
+    "Hästi, aitäh, aga mul on üks küsimus.",
+    "خوب، ممنون، اما یک سؤال دارم.",
+    "Fine, thank you, but I have a question."
+   ],
+   [
+    "Mida tähendab sõna haigla?",
+    "کلمهٔ haigla یعنی چه؟",
+    "What does the word haigla mean?"
+   ],
+   [
+    "Haigla on koht, kus on arstid.",
+    "بیمارستان جایی است که پزشک‌ها هستند.",
+    "A hospital is a place where there are doctors."
+   ],
+   [
+    "Teie vastus on õige.",
+    "جواب شما درست است.",
+    "Your answer is correct."
+   ],
+   [
+    "Ja mis on raamatukogu?",
+    "و کتابخانه چیست؟",
+    "And what is a library?"
+   ],
+   [
+    "Raamatukogus on palju raamatuid.",
+    "در کتابخانه کتاب‌های زیادی هست.",
+    "There are many books in a library."
+   ],
+   [
+    "Mitu raamatut seal on?",
+    "آن‌جا چند کتاب هست؟",
+    "How many books are there?"
+   ],
+   [
+    "Ma ei tea, väga palju!",
+    "نمی‌دانم، خیلی زیاد!",
+    "I don't know, very many!"
+   ],
+   [
+    "Kõik sildid on siin eesti keeles.",
+    "همهٔ تابلوهای این‌جا به زبان استونیایی است.",
+    "All the signs here are in Estonian."
+   ],
+   [
+    "Milline buss läheb haiglasse?",
+    "کدام اتوبوس به بیمارستان می‌رود؟",
+    "Which bus goes to the hospital?"
+   ],
+   [
+    "Buss number viis.",
+    "اتوبوس شمارهٔ پنج.",
+    "Bus number five."
+   ],
+   [
+    "Kelle kott see on?",
+    "این کیف مال کیست؟",
+    "Whose bag is this?"
+   ],
+   [
+    "See ei ole minu kott.",
+    "این کیف من نیست.",
+    "This is not my bag."
+   ],
+   [
+    "Siin pole midagi.",
+    "این‌جا چیزی نیست.",
+    "There is nothing here."
+   ],
+   [
+    "Kas see lause on vale?",
+    "آیا این جمله غلط است؟",
+    "Is this sentence wrong?"
+   ],
+   [
+    "Ei, see lause on õige.",
+    "نه، این جمله درست است.",
+    "No, this sentence is correct."
+   ],
+   [
+    "Sara ütleb: aitäh, nüüd ma tean, kus haigla on!",
+    "سارا می‌گوید: ممنون، حالا می‌دانم بیمارستان کجاست!",
+    "Sara says: thank you, now I know where the hospital is!"
+   ],
+   [
+    "Ta läheb bussipeatusesse ja ootab bussi.",
+    "به ایستگاه اتوبوس می‌رود و منتظر اتوبوس می‌ماند.",
+    "She goes to the bus stop and waits for the bus."
+   ]
+  ]
+ },
+ "grammar": {
+  "title_fa": "فرمول سؤال و جملهٔ منفی",
+  "explain_fa": [
+   "سؤال بله/نه: [[Kas]] + جملهٔ عادی. ترتیب کلمه‌ها عوض نمی‌شود: [[Sa oled kodus.]] ← [[Kas sa oled kodus?]]",
+   "با کلمهٔ پرسشی، کلمهٔ پرسشی اول می‌آید و فعل معمولاً بلافاصله بعدش: [[Kus on pank?]]، [[Miks on pank kinni?]]",
+   "منفی‌کردن: [[ei]] + ریشهٔ فعل، بدون پایانهٔ شخصی؛ برای همهٔ اشخاص یکی است: [[ma ei tea]]، [[sa ei tea]]، [[nad ei tea]].",
+   "[[ei ole]] یعنی نیست/نیستم/…؛ شکل کوتاهش [[pole]] است.",
+   "جواب کوتاه: [[Jah, olen.]] / [[Ei, ei ole.]] — [[Jah, tean.]] / [[Ei, ei tea.]]",
+   "بعد از [[mitu]] (چند تا) اسم در حالت «جزئی» می‌آید: [[mitu raamatut]]، [[mitu last]]."
+  ],
+  "formula_fa": [
+   "[[Kas]] + جمله + ؟",
+   "کلمهٔ پرسشی + فعل + …   ←  [[Kus on pank?]]",
+   "منفی:  [[ei]] + ریشهٔ فعل   ←  [[ma tean → ma ei tea]]",
+   "[[on → ei ole / pole]]"
+  ],
+  "examples": [
+   [
+    "Kas sa tead, kus apteek on?",
+    "می‌دانی داروخانه کجاست؟"
+   ],
+   [
+    "Ei, ma ei tea.",
+    "نه، نمی‌دانم."
+   ],
+   [
+    "Kus on raamatukogu?",
+    "کتابخانه کجاست؟"
+   ],
+   [
+    "Millal buss tuleb?",
+    "اتوبوس کی می‌آید؟"
+   ],
+   [
+    "Miks sa ei tule?",
+    "چرا نمی‌آیی؟"
+   ],
+   [
+    "Kes see on?",
+    "این کیست؟"
+   ],
+   [
+    "Mitu õpilast on klassis?",
+    "چند زبان‌آموز در کلاس است؟"
+   ],
+   [
+    "Ma saan aru. — Ma ei saa aru.",
+    "می‌فهمم. — نمی‌فهمم."
+   ],
+   [
+    "Pank ei ole lahti.",
+    "بانک باز نیست."
+   ],
+   [
+    "Kelle auto see on?",
+    "این ماشین مال کیست؟"
+   ]
+  ]
+ }
 }

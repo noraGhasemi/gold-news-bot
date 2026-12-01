@@ -1,0 +1,795 @@
+{
+ "status": {
+  "gec": "unavailable: HTTP Error 500: Internal Server Error",
+  "mt": "ok"
+ },
+ "gec_flagged": 0,
+ "items": [
+  {
+   "kind": "word",
+   "et": "mina",
+   "fa": "من | EN: I, me",
+   "en": "I"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina olen Anna, sina oled Mart.",
+   "fa": "من آنا هستم، تو مارت هستی. | EN: I am Anna, you are Mart.",
+   "en": "I'm Anna, you're Mart."
+  },
+  {
+   "kind": "word",
+   "et": "sina",
+   "fa": "تو | EN: you",
+   "en": "you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Sina oled minu sõber.",
+   "fa": "تو دوست من هستی. | EN: You are my friend.",
+   "en": "You're my friend."
+  },
+  {
+   "kind": "word",
+   "et": "tema",
+   "fa": "او | EN: he, she",
+   "en": "his"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tema on õpetaja.",
+   "fa": "او معلم است. | EN: She is a teacher.",
+   "en": "He's the teacher."
+  },
+  {
+   "kind": "word",
+   "et": "meie",
+   "fa": "ما | EN: we",
+   "en": "our"
+  },
+  {
+   "kind": "sentence",
+   "et": "Meie oleme kodus.",
+   "fa": "ما در خانه هستیم. | EN: We are at home.",
+   "en": "We're at home."
+  },
+  {
+   "kind": "word",
+   "et": "teie",
+   "fa": "شما | EN: you (plural, polite)",
+   "en": "your"
+  },
+  {
+   "kind": "sentence",
+   "et": "Teie olete väga lahke.",
+   "fa": "شما خیلی مهربان هستید. | EN: You are very kind.",
+   "en": "You guys are very kind."
+  },
+  {
+   "kind": "word",
+   "et": "nemad",
+   "fa": "آن‌ها | EN: they",
+   "en": "they"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nemad on tööl.",
+   "fa": "آن‌ها سر کار هستند. | EN: They are at work.",
+   "en": "They're at work."
+  },
+  {
+   "kind": "word",
+   "et": "olema",
+   "fa": "بودن | EN: to be",
+   "en": "be"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma tahan olla arst.",
+   "fa": "می‌خواهم پزشک باشم. | EN: I want to be a doctor.",
+   "en": "I want to be a doctor."
+  },
+  {
+   "kind": "word",
+   "et": "ma olen",
+   "fa": "من هستم | EN: I am",
+   "en": "I am"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen väsinud.",
+   "fa": "من خسته‌ام. | EN: I am tired.",
+   "en": "I'm tired."
+  },
+  {
+   "kind": "word",
+   "et": "sa oled",
+   "fa": "تو هستی | EN: you are",
+   "en": "you are"
+  },
+  {
+   "kind": "sentence",
+   "et": "Sa oled täna rõõmus.",
+   "fa": "تو امروز شادی. | EN: You are happy today.",
+   "en": "You're glad today."
+  },
+  {
+   "kind": "word",
+   "et": "ta on",
+   "fa": "او هست | EN: he/she is",
+   "en": "he is"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ta on minu õde.",
+   "fa": "او خواهر من است. | EN: She is my sister.",
+   "en": "She's my sister."
+  },
+  {
+   "kind": "word",
+   "et": "me oleme",
+   "fa": "ما هستیم | EN: we are",
+   "en": "we are"
+  },
+  {
+   "kind": "sentence",
+   "et": "Me oleme Eestis.",
+   "fa": "ما در استونی هستیم. | EN: We are in Estonia.",
+   "en": "We're in Estonia."
+  },
+  {
+   "kind": "word",
+   "et": "te olete",
+   "fa": "شما هستید | EN: you are",
+   "en": "you are"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te olete õpetaja?",
+   "fa": "آیا شما معلم هستید؟ | EN: Are you a teacher?",
+   "en": "Are you a teacher?"
+  },
+  {
+   "kind": "word",
+   "et": "nad on",
+   "fa": "آن‌ها هستند | EN: they are",
+   "en": "they are"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nad on Tartus.",
+   "fa": "آن‌ها در تارتو هستند. | EN: They are in Tartu.",
+   "en": "They're in Tartu."
+  },
+  {
+   "kind": "word",
+   "et": "nimi",
+   "fa": "اسم | EN: name",
+   "en": "name"
+  },
+  {
+   "kind": "sentence",
+   "et": "Minu nimi on Mart.",
+   "fa": "اسم من مارت است. | EN: My name is Mart.",
+   "en": "My name is Mart."
+  },
+  {
+   "kind": "word",
+   "et": "Mis su nimi on?",
+   "fa": "اسمت چیست؟ | EN: What is your name?",
+   "en": "What's your name?"
+  },
+  {
+   "kind": "sentence",
+   "et": "Vabandust, mis su nimi on?",
+   "fa": "ببخشید، اسمت چیست؟ | EN: Excuse me, what is your name?",
+   "en": "Sorry, what's your name?"
+  },
+  {
+   "kind": "word",
+   "et": "pärit",
+   "fa": "اهلِ | EN: from (origin)",
+   "en": "from"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen pärit Iraanist.",
+   "fa": "من اهل ایرانم. | EN: I am from Iran.",
+   "en": "I'm from Iran."
+  },
+  {
+   "kind": "word",
+   "et": "Iraan",
+   "fa": "ایران | EN: Iran",
+   "en": "Iran"
+  },
+  {
+   "kind": "sentence",
+   "et": "Iraan on suur maa.",
+   "fa": "ایران کشور بزرگی است. | EN: Iran is a big country.",
+   "en": "Iran is a great land."
+  },
+  {
+   "kind": "word",
+   "et": "eestlane",
+   "fa": "استونیایی (آدم) | EN: Estonian (person)",
+   "en": "the Estonian"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mart on eestlane.",
+   "fa": "مارت استونیایی است. | EN: Mart is Estonian.",
+   "en": "Mart is an Estonian."
+  },
+  {
+   "kind": "word",
+   "et": "iraanlane",
+   "fa": "ایرانی (آدم) | EN: Iranian (person)",
+   "en": "the Iranian"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen iraanlane.",
+   "fa": "من ایرانی هستم. | EN: I am Iranian.",
+   "en": "I'm Iranian."
+  },
+  {
+   "kind": "word",
+   "et": "Tallinnas",
+   "fa": "در تالین | EN: in Tallinn",
+   "en": "Tallinn"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Tallinnas.",
+   "fa": "من در تالین زندگی می‌کنم. | EN: I live in Tallinn.",
+   "en": "I live in Tallinn."
+  },
+  {
+   "kind": "word",
+   "et": "kodus",
+   "fa": "در خانه | EN: at home",
+   "en": "home"
+  },
+  {
+   "kind": "sentence",
+   "et": "Isa on kodus.",
+   "fa": "پدر در خانه است. | EN: Dad is at home.",
+   "en": "Dad's home."
+  },
+  {
+   "kind": "word",
+   "et": "tööl",
+   "fa": "سر کار | EN: at work",
+   "en": "at work"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema on tööl.",
+   "fa": "مادر سر کار است. | EN: Mom is at work.",
+   "en": "Mom's at work."
+  },
+  {
+   "kind": "word",
+   "et": "õpilane",
+   "fa": "دانش‌آموز، زبان‌آموز | EN: student, learner",
+   "en": "student"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen eesti keele õpilane.",
+   "fa": "من زبان‌آموزِ زبان استونیایی هستم. | EN: I am a student of Estonian.",
+   "en": "I'm a student of Estonian."
+  },
+  {
+   "kind": "word",
+   "et": "õpetaja",
+   "fa": "معلم | EN: teacher",
+   "en": "teacher"
+  },
+  {
+   "kind": "sentence",
+   "et": "Õpetaja on klassis.",
+   "fa": "معلم در کلاس است. | EN: The teacher is in the classroom.",
+   "en": "The teacher is in class."
+  },
+  {
+   "kind": "word",
+   "et": "arst",
+   "fa": "پزشک | EN: doctor",
+   "en": "doctor"
+  },
+  {
+   "kind": "sentence",
+   "et": "Arst on haiglas.",
+   "fa": "پزشک در بیمارستان است. | EN: The doctor is at the hospital.",
+   "en": "The doctor is in the hospital."
+  },
+  {
+   "kind": "word",
+   "et": "müüja",
+   "fa": "فروشنده | EN: shop assistant",
+   "en": "seller"
+  },
+  {
+   "kind": "sentence",
+   "et": "Müüja on poes.",
+   "fa": "فروشنده در مغازه است. | EN: The shop assistant is in the shop.",
+   "en": "The seller is in the store."
+  },
+  {
+   "kind": "word",
+   "et": "insener",
+   "fa": "مهندس | EN: engineer",
+   "en": "engineer"
+  },
+  {
+   "kind": "sentence",
+   "et": "Minu isa on insener.",
+   "fa": "پدرم مهندس است. | EN: My father is an engineer.",
+   "en": "My father is an engineer."
+  },
+  {
+   "kind": "word",
+   "et": "väsinud",
+   "fa": "خسته | EN: tired",
+   "en": "tired"
+  },
+  {
+   "kind": "sentence",
+   "et": "Õhtul olen ma väsinud.",
+   "fa": "عصرها خسته‌ام. | EN: In the evening I am tired.",
+   "en": "In the evening I'm tired."
+  },
+  {
+   "kind": "word",
+   "et": "rõõmus",
+   "fa": "شاد | EN: happy, glad",
+   "en": "joyful"
+  },
+  {
+   "kind": "sentence",
+   "et": "Laps on rõõmus.",
+   "fa": "بچه شاد است. | EN: The child is happy.",
+   "en": "The child is delighted."
+  },
+  {
+   "kind": "word",
+   "et": "kurb",
+   "fa": "غمگین | EN: sad",
+   "en": "sad"
+  },
+  {
+   "kind": "sentence",
+   "et": "Miks sa oled kurb?",
+   "fa": "چرا غمگینی؟ | EN: Why are you sad?",
+   "en": "Why are you sad?"
+  },
+  {
+   "kind": "word",
+   "et": "haige",
+   "fa": "مریض | EN: ill, sick",
+   "en": "sick"
+  },
+  {
+   "kind": "sentence",
+   "et": "Minu vend on haige.",
+   "fa": "برادرم مریض است. | EN: My brother is ill.",
+   "en": "My brother is sick."
+  },
+  {
+   "kind": "word",
+   "et": "näljane",
+   "fa": "گرسنه | EN: hungry",
+   "en": "hungry"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen näljane.",
+   "fa": "من گرسنه‌ام. | EN: I am hungry.",
+   "en": "I'm hungry."
+  },
+  {
+   "kind": "word",
+   "et": "janune",
+   "fa": "تشنه | EN: thirsty",
+   "en": "thirsty"
+  },
+  {
+   "kind": "sentence",
+   "et": "Koer on janune.",
+   "fa": "سگ تشنه است. | EN: The dog is thirsty.",
+   "en": "The dog is thirsty."
+  },
+  {
+   "kind": "word",
+   "et": "siin",
+   "fa": "این‌جا | EN: here",
+   "en": "here"
+  },
+  {
+   "kind": "sentence",
+   "et": "Minu kool on siin.",
+   "fa": "مدرسهٔ من این‌جاست. | EN: My school is here.",
+   "en": "My school is here."
+  },
+  {
+   "kind": "word",
+   "et": "seal",
+   "fa": "آن‌جا | EN: there",
+   "en": "there"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pank on seal.",
+   "fa": "بانک آن‌جاست. | EN: The bank is there.",
+   "en": "The bank is there."
+  },
+  {
+   "kind": "word",
+   "et": "ka",
+   "fa": "هم | EN: also, too",
+   "en": "also"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina olen ka iraanlane.",
+   "fa": "من هم ایرانی هستم. | EN: I am Iranian too.",
+   "en": "I'm Iranian, too."
+  },
+  {
+   "kind": "word",
+   "et": "lahke",
+   "fa": "مهربان | EN: kind",
+   "en": "kind"
+  },
+  {
+   "kind": "sentence",
+   "et": "Minu naaber on lahke.",
+   "fa": "همسایه‌ام مهربان است. | EN: My neighbour is kind.",
+   "en": "My neighbor is kind."
+  },
+  {
+   "kind": "word",
+   "et": "abielus",
+   "fa": "متأهل | EN: married",
+   "en": "married"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen abielus.",
+   "fa": "من متأهلم. | EN: I am married.",
+   "en": "I'm married."
+  },
+  {
+   "kind": "word",
+   "et": "vallaline",
+   "fa": "مجرد | EN: single (unmarried)",
+   "en": "single"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mart on vallaline.",
+   "fa": "مارت مجرد است. | EN: Mart is single.",
+   "en": "Mart is single."
+  },
+  {
+   "kind": "word",
+   "et": "keel",
+   "fa": "زبان | EN: language",
+   "en": "language"
+  },
+  {
+   "kind": "sentence",
+   "et": "Eesti keel on ilus.",
+   "fa": "زبان استونیایی قشنگ است. | EN: The Estonian language is beautiful.",
+   "en": "Estonian is beautiful."
+  },
+  {
+   "kind": "text",
+   "et": "Täna on keelekursuse esimene päev.",
+   "fa": "امروز اولین روز کلاس زبان است. | EN: Today is the first day of the language course.",
+   "en": "Today is the first day of the language course."
+  },
+  {
+   "kind": "text",
+   "et": "Klassis on kümme õpilast.",
+   "fa": "در کلاس ده زبان‌آموز هست. | EN: There are ten students in the class.",
+   "en": "There are ten students in the class."
+  },
+  {
+   "kind": "text",
+   "et": "Õpetaja ütleb: tere! Mina olen Liisa.",
+   "fa": "معلم می‌گوید: سلام! من لیزا هستم. | EN: The teacher says: hello! I am Liisa.",
+   "en": "The teacher says: hello! I'm Liisa."
+  },
+  {
+   "kind": "text",
+   "et": "Ma olen teie õpetaja.",
+   "fa": "من معلم شما هستم. | EN: I am your teacher.",
+   "en": "I'm your teacher."
+  },
+  {
+   "kind": "text",
+   "et": "Ma olen eestlane ja ma elan Tallinnas.",
+   "fa": "من استونیایی هستم و در تالین زندگی می‌کنم. | EN: I am Estonian and I live in Tallinn.",
+   "en": "I'm Estonian and I live in Tallinn."
+  },
+  {
+   "kind": "text",
+   "et": "Siis küsib ta: mis su nimi on?",
+   "fa": "بعد می‌پرسد: اسمت چیست؟ | EN: Then she asks: what is your name?",
+   "en": "Then he asks: what's your name?"
+  },
+  {
+   "kind": "text",
+   "et": "Minu nimi on Sara.",
+   "fa": "اسم من سارا است. | EN: My name is Sara.",
+   "en": "My name is Sara."
+  },
+  {
+   "kind": "text",
+   "et": "Ma olen iraanlane, ma olen pärit Teheranist.",
+   "fa": "من ایرانی‌ام، اهل تهرانم. | EN: I am Iranian, I am from Tehran.",
+   "en": "I'm Iranian, I'm from Tehran."
+  },
+  {
+   "kind": "text",
+   "et": "Iraan on kaugel, aga Eesti on nüüd minu kodu.",
+   "fa": "ایران دور است، اما استونی حالا خانهٔ من است. | EN: Iran is far away, but Estonia is now my home.",
+   "en": "Iran is far away, but Estonia is my home now."
+  },
+  {
+   "kind": "text",
+   "et": "Kas sina oled ka iraanlane?",
+   "fa": "تو هم ایرانی هستی؟ | EN: Are you Iranian too?",
+   "en": "Are you an Iranian, too?"
+  },
+  {
+   "kind": "text",
+   "et": "Ei, mina olen pärit Ukrainast.",
+   "fa": "نه، من اهل اوکراین هستم. | EN: No, I am from Ukraine.",
+   "en": "No, I come from Ukraine."
+  },
+  {
+   "kind": "text",
+   "et": "Tema nimi on Olga.",
+   "fa": "اسم او اولگا است. | EN: Her name is Olga.",
+   "en": "Her name is Olga."
+  },
+  {
+   "kind": "text",
+   "et": "Olga on arst.",
+   "fa": "اولگا پزشک است. | EN: Olga is a doctor.",
+   "en": "Olga is a doctor."
+  },
+  {
+   "kind": "text",
+   "et": "Ta on haiglas tööl, aga täna on ta siin.",
+   "fa": "او در بیمارستان کار می‌کند، اما امروز این‌جاست. | EN: She works at the hospital, but today she is here.",
+   "en": "He's at work in the hospital, but today he's here."
+  },
+  {
+   "kind": "text",
+   "et": "Klassis on ka üks mees.",
+   "fa": "در کلاس یک مرد هم هست. | EN: There is also a man in the class.",
+   "en": "There's a guy in the class, too."
+  },
+  {
+   "kind": "text",
+   "et": "Ta on insener.",
+   "fa": "او مهندس است. | EN: He is an engineer.",
+   "en": "He's an engineer."
+  },
+  {
+   "kind": "text",
+   "et": "Tema naine on müüja.",
+   "fa": "همسرش فروشنده است. | EN: His wife is a shop assistant.",
+   "en": "His wife is a seller."
+  },
+  {
+   "kind": "text",
+   "et": "Nad on abielus.",
+   "fa": "آن‌ها متأهل هستند. | EN: They are married.",
+   "en": "They're married."
+  },
+  {
+   "kind": "text",
+   "et": "Sara on vallaline.",
+   "fa": "سارا مجرد است. | EN: Sara is single.",
+   "en": "Sara's single."
+  },
+  {
+   "kind": "text",
+   "et": "Õpetaja küsib: kas te olete väsinud?",
+   "fa": "معلم می‌پرسد: خسته هستید؟ | EN: The teacher asks: are you tired?",
+   "en": "The teacher asks: are you tired?"
+  },
+  {
+   "kind": "text",
+   "et": "Ei, me oleme rõõmsad!",
+   "fa": "نه، ما شادیم! | EN: No, we are happy!",
+   "en": "No, we're glad!"
+  },
+  {
+   "kind": "text",
+   "et": "Olga on veidi kurb.",
+   "fa": "اولگا کمی غمگین است. | EN: Olga is a little sad.",
+   "en": "Olga is a little sad."
+  },
+  {
+   "kind": "text",
+   "et": "Tema laps on kodus haige.",
+   "fa": "بچه‌اش در خانه مریض است. | EN: Her child is ill at home.",
+   "en": "His child is sick at home."
+  },
+  {
+   "kind": "text",
+   "et": "Õpetaja on väga lahke.",
+   "fa": "معلم خیلی مهربان است. | EN: The teacher is very kind.",
+   "en": "The teacher is very kind."
+  },
+  {
+   "kind": "text",
+   "et": "Kell on üksteist ja me oleme näljased.",
+   "fa": "ساعت یازده است و ما گرسنه‌ایم. | EN: It is eleven o'clock and we are hungry.",
+   "en": "It's eleven o'clock and we're hungry."
+  },
+  {
+   "kind": "text",
+   "et": "Sara on ka janune.",
+   "fa": "سارا هم تشنه است. | EN: Sara is thirsty too.",
+   "en": "Sara's thirsty too."
+  },
+  {
+   "kind": "text",
+   "et": "Kohvik on seal.",
+   "fa": "کافه آن‌جاست. | EN: The café is there.",
+   "en": "The cafeteria is there."
+  },
+  {
+   "kind": "text",
+   "et": "Nemad lähevad kohvikusse.",
+   "fa": "آن‌ها به کافه می‌روند. | EN: They go to the café.",
+   "en": "They're the ones going to the cafe."
+  },
+  {
+   "kind": "text",
+   "et": "Meie jääme klassi.",
+   "fa": "ما در کلاس می‌مانیم. | EN: We stay in the classroom.",
+   "en": "We'll stay in class."
+  },
+  {
+   "kind": "text",
+   "et": "Õpetaja küsib: mis keel see on?",
+   "fa": "معلم می‌پرسد: این چه زبانی است؟ | EN: The teacher asks: what language is this?",
+   "en": "The teacher asks: what language is that?"
+  },
+  {
+   "kind": "text",
+   "et": "See on eesti keel.",
+   "fa": "این زبان استونیایی است. | EN: This is the Estonian language.",
+   "en": "It's Estonian."
+  },
+  {
+   "kind": "text",
+   "et": "Eesti keel on raske, aga ilus.",
+   "fa": "زبان استونیایی سخت اما قشنگ است. | EN: Estonian is difficult but beautiful.",
+   "en": "Estonian is hard, but beautiful."
+  },
+  {
+   "kind": "text",
+   "et": "Olema on väga tähtis tegusõna.",
+   "fa": "«بودن» فعل خیلی مهمی است. | EN: \"To be\" is a very important verb.",
+   "en": "To be a very important verb."
+  },
+  {
+   "kind": "text",
+   "et": "Ma olen, sa oled, ta on.",
+   "fa": "من هستم، تو هستی، او هست. | EN: I am, you are, he/she is.",
+   "en": "I am, you are, he is."
+  },
+  {
+   "kind": "text",
+   "et": "Me oleme, te olete, nad on.",
+   "fa": "ما هستیم، شما هستید، آن‌ها هستند. | EN: We are, you are, they are.",
+   "en": "We are, you are, they are."
+  },
+  {
+   "kind": "text",
+   "et": "Pärast tundi küsib Sara: kas sa oled homme siin?",
+   "fa": "بعد از کلاس سارا می‌پرسد: فردا این‌جا هستی؟ | EN: After class Sara asks: will you be here tomorrow?",
+   "en": "After class, Sara asks: are you here tomorrow?"
+  },
+  {
+   "kind": "text",
+   "et": "Jah, olen. Ja sina?",
+   "fa": "بله، هستم. و تو؟ | EN: Yes, I will. And you?",
+   "en": "Yes, I am. And you?"
+  },
+  {
+   "kind": "text",
+   "et": "Mina ka.",
+   "fa": "من هم. | EN: Me too.",
+   "en": "Me too."
+  },
+  {
+   "kind": "text",
+   "et": "Head aega, õpetaja!",
+   "fa": "خداحافظ، معلم! | EN: Goodbye, teacher!",
+   "en": "Good bye, teacher!"
+  },
+  {
+   "kind": "text",
+   "et": "Head aega, õpilased! Homseni!",
+   "fa": "خداحافظ، زبان‌آموزها! تا فردا! | EN: Goodbye, students! See you tomorrow!",
+   "en": "Good bye, students! Until tomorrow!"
+  },
+  {
+   "kind": "text",
+   "et": "Sara on väsinud, aga õnnelik.",
+   "fa": "سارا خسته است، اما خوشحال. | EN: Sara is tired but happy.",
+   "en": "Sara's tired, but happy."
+  },
+  {
+   "kind": "grammar",
+   "et": "Ma olen õpetaja.",
+   "fa": "من معلم هستم.",
+   "en": "I'm a teacher."
+  },
+  {
+   "kind": "grammar",
+   "et": "Sa oled minu õde.",
+   "fa": "تو خواهر من هستی.",
+   "en": "You're my sister."
+  },
+  {
+   "kind": "grammar",
+   "et": "Ta on pärit Eestist.",
+   "fa": "او اهل استونی است.",
+   "en": "He's from Estonia."
+  },
+  {
+   "kind": "grammar",
+   "et": "Me oleme õpilased.",
+   "fa": "ما زبان‌آموز هستیم.",
+   "en": "We're students."
+  },
+  {
+   "kind": "grammar",
+   "et": "Kas te olete arst?",
+   "fa": "آیا شما پزشک هستید؟",
+   "en": "Are you a doctor?"
+  },
+  {
+   "kind": "grammar",
+   "et": "Nad on Tallinnas.",
+   "fa": "آن‌ها در تالین هستند.",
+   "en": "They're in Tallinn."
+  },
+  {
+   "kind": "grammar",
+   "et": "Ma ei ole väsinud.",
+   "fa": "من خسته نیستم.",
+   "en": "I'm not tired."
+  },
+  {
+   "kind": "grammar",
+   "et": "Nad ei ole kodus.",
+   "fa": "آن‌ها خانه نیستند.",
+   "en": "They're not home."
+  },
+  {
+   "kind": "grammar",
+   "et": "Sa ei ole haige.",
+   "fa": "تو مریض نیستی.",
+   "en": "You're not sick."
+  },
+  {
+   "kind": "grammar",
+   "et": "Ta on pärit Iraanist.",
+   "fa": "او اهل ایران است.",
+   "en": "He's from Iran."
+  }
+ ]
+}
