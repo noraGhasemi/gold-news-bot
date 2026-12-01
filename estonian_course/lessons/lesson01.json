@@ -183,7 +183,15 @@
    "Vesi on külm.",
    "آب سرد است.",
    "water",
-   "The water is cold."
+   "The water is cold.",
+   {
+    "opp": "kuum",
+    "opp_fa": "داغ",
+    "opp_en": "hot",
+    "sent_et": "Vesi on kuum.",
+    "sent_fa": "آب داغ است.",
+    "sent_en": "The water is hot."
+   }
   ],
   [
    "🍵",
@@ -192,7 +200,15 @@
    "Tee on kuum.",
    "چای داغ است.",
    "tea; road",
-   "The tea is hot."
+   "The tea is hot.",
+   {
+    "opp": "külm",
+    "opp_fa": "سرد",
+    "opp_en": "cold",
+    "sent_et": "Tee on külm.",
+    "sent_fa": "چای سرد است.",
+    "sent_en": "The tea is cold."
+   }
   ],
   [
    "❓",
@@ -210,7 +226,15 @@
    "Kass on väike.",
    "گربه کوچک است.",
    "cat",
-   "The cat is small."
+   "The cat is small.",
+   {
+    "opp": "suur",
+    "opp_fa": "بزرگ",
+    "opp_en": "big",
+    "sent_et": "Kass on suur.",
+    "sent_fa": "گربه بزرگ است.",
+    "sent_en": "The cat is big."
+   }
   ],
   [
    "🍎",
@@ -237,7 +261,15 @@
    "Käsi on puhas.",
    "دست تمیز است.",
    "hand",
-   "The hand is clean."
+   "The hand is clean.",
+   {
+    "opp": "räpane",
+    "opp_fa": "کثیف",
+    "opp_en": "dirty",
+    "sent_et": "Käsi on räpane.",
+    "sent_fa": "دست کثیف است.",
+    "sent_en": "The hand is dirty."
+   }
   ],
   [
    "📅",
@@ -246,7 +278,15 @@
    "Täna on hea päev.",
    "امروز روز خوبی است.",
    "today",
-   "Today is a good day."
+   "Today is a good day.",
+   {
+    "opp": "halb",
+    "opp_fa": "بد",
+    "opp_en": "bad",
+    "sent_et": "Täna on halb päev.",
+    "sent_fa": "امروز روز بدی است.",
+    "sent_en": "Today is a bad day."
+   }
   ],
   [
    "🌙",
@@ -255,7 +295,15 @@
    "Öö on pikk.",
    "شب طولانی است.",
    "night",
-   "The night is long."
+   "The night is long.",
+   {
+    "opp": "lühike",
+    "opp_fa": "کوتاه",
+    "opp_en": "short",
+    "sent_et": "Öö on lühike.",
+    "sent_fa": "شب کوتاه است.",
+    "sent_en": "The night is short."
+   }
   ],
   [
    "💼",
@@ -264,7 +312,15 @@
    "Töö on raske.",
    "کار سخت است.",
    "work",
-   "The work is hard."
+   "The work is hard.",
+   {
+    "opp": "kerge",
+    "opp_fa": "آسان، سبک",
+    "opp_en": "easy",
+    "sent_et": "Töö on kerge.",
+    "sent_fa": "کار آسان است.",
+    "sent_en": "The work is easy."
+   }
   ],
   [
    "1️⃣",
@@ -300,7 +356,15 @@
    "Kool on suur.",
    "مدرسه بزرگ است.",
    "school",
-   "The school is big."
+   "The school is big.",
+   {
+    "opp": "väike",
+    "opp_fa": "کوچک",
+    "opp_en": "small",
+    "sent_et": "Kool on väike.",
+    "sent_fa": "مدرسه کوچک است.",
+    "sent_en": "The school is small."
+   }
   ],
   [
    "🇪🇪",
@@ -318,7 +382,15 @@
    "Koer on must.",
    "سگ سیاه است.",
    "dog",
-   "The dog is black."
+   "The dog is black.",
+   {
+    "opp": "valge",
+    "opp_fa": "سفید",
+    "opp_en": "white",
+    "sent_et": "Koer on valge.",
+    "sent_fa": "سگ سفید است.",
+    "sent_en": "The dog is white."
+   }
   ],
   [
    "🏠",
@@ -327,7 +399,15 @@
    "Kodu on soe.",
    "خانه گرم است.",
    "home",
-   "The home is warm."
+   "The home is warm.",
+   {
+    "opp": "külm",
+    "opp_fa": "سرد",
+    "opp_en": "cold",
+    "sent_et": "Kodu on külm.",
+    "sent_fa": "خانه سرد است.",
+    "sent_en": "The home is cold."
+   }
   ],
   [
    "🚪",
@@ -336,7 +416,15 @@
    "Uks on lahti.",
    "در باز است.",
    "door",
-   "The door is open."
+   "The door is open.",
+   {
+    "opp": "kinni",
+    "opp_fa": "بسته",
+    "opp_en": "closed",
+    "sent_et": "Uks on kinni.",
+    "sent_fa": "در بسته است.",
+    "sent_en": "The door is closed."
+   }
   ],
   [
    "🪟",
@@ -345,7 +433,15 @@
    "Aken on kinni.",
    "پنجره بسته است.",
    "window",
-   "The window is closed."
+   "The window is closed.",
+   {
+    "opp": "lahti",
+    "opp_fa": "باز",
+    "opp_en": "open",
+    "sent_et": "Aken on lahti.",
+    "sent_fa": "پنجره باز است.",
+    "sent_en": "The window is open."
+   }
   ],
   [
    "📖",
@@ -354,7 +450,15 @@
    "Raamat on huvitav.",
    "کتاب جالب است.",
    "book",
-   "The book is interesting."
+   "The book is interesting.",
+   {
+    "opp": "igav",
+    "opp_fa": "خسته‌کننده",
+    "opp_en": "boring",
+    "sent_et": "Raamat on igav.",
+    "sent_fa": "کتاب خسته‌کننده است.",
+    "sent_en": "The book is boring."
+   }
   ],
   [
    "🥛",
@@ -417,7 +521,15 @@
    "Auto on uus.",
    "ماشین نو است.",
    "car",
-   "The car is new."
+   "The car is new.",
+   {
+    "opp": "vana",
+    "opp_fa": "کهنه، قدیمی",
+    "opp_en": "old",
+    "sent_et": "Auto on vana.",
+    "sent_fa": "ماشین کهنه است.",
+    "sent_en": "The car is old."
+   }
   ],
   [
    "🏢",
@@ -426,7 +538,15 @@
    "Maja on vana.",
    "ساختمان قدیمی است.",
    "house, building",
-   "The house is old."
+   "The house is old.",
+   {
+    "opp": "uus",
+    "opp_fa": "نو، جدید",
+    "opp_en": "new",
+    "sent_et": "Maja on uus.",
+    "sent_fa": "ساختمان نو است.",
+    "sent_en": "The house is new."
+   }
   ],
   [
    "🌸",
@@ -444,7 +564,15 @@
    "Pood on täna kinni.",
    "مغازه امروز بسته است.",
    "shop",
-   "The shop is closed today."
+   "The shop is closed today.",
+   {
+    "opp": "lahti",
+    "opp_fa": "باز",
+    "opp_en": "open",
+    "sent_et": "Pood on täna lahti.",
+    "sent_fa": "مغازه امروز باز است.",
+    "sent_en": "The shop is open today."
+   }
   ],
   [
    "🌕",

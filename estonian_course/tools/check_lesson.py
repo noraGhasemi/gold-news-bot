@@ -50,6 +50,9 @@ def et_strings(lesson):
     for w in lesson["words"]:
         yield f"word {w[1]}", w[1]
         yield f"sentence of {w[1]}", w[3]
+        if isinstance(w[-1], dict):
+            yield f"opposite of {w[1]}", w[-1]["opp"]
+            yield f"opposite sentence of {w[1]}", w[-1]["sent_et"]
     for t in lesson.get("text", {}).get("sentences", []):
         yield "text", t[0]
     for et, _fa in lesson.get("grammar", {}).get("examples", []):
@@ -74,7 +77,10 @@ def check(path):
     problems = []
     for i, w in enumerate(lesson["words"], 1):
         want = 7 if lesson.get("format", 0) >= 4 else 5
-        if len(w) != want or not all(x.strip() for x in w):
+        opp = w[7] if len(w) == want + 1 and isinstance(w[-1], dict) else None
+        base = w[:want] if opp else w
+        if len(base) != want or not all(isinstance(x, str) and x.strip() for x in base) or \
+                (opp is not None and not all(opp.get(k, "").strip() for k in ("opp", "opp_fa", "opp_en", "sent_et", "sent_fa", "sent_en"))):
             problems.append(f"word row {i}: expected {want} non-empty fields: {w}")
     ets = [w[1] for w in lesson["words"]]
     if len(ets) != len(set(ets)):

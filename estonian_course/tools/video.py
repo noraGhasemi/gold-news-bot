@@ -40,6 +40,7 @@ SPEED = 1.0
 SR, FPS = 44100, 30
 SPF = SR // FPS
 WORD_GAP, SENT_GAP, INWORD_GAP = 4.0, 1.5, 0.5
+REPEAT_GAP = 4.0  # between the two readings of the same sentence
 TRIM_DB, TRIM_MARGIN = -50.0, 0.01
 MIN_LONG_RATIO = 0.35
 TOKEN = re.compile(r"[0-9A-Za-zÕÄÖÜõäöüŠšŽž]+(?:[-'][0-9A-Za-zÕÄÖÜõäöüŠšŽž]+)*")
@@ -155,13 +156,20 @@ def build_items(n: int):
         items.append({"slide": {"type": "title", "title_fa": title_fa, "title_et": title_et, "sub_fa": sub_fa},
                       "plan": [("sil", 2.5)], "kind": "title"})
 
+    def twice(sentence):
+        return say_sentence(sentence) + [("sil", REPEAT_GAP)] + say_sentence(sentence)
+
     def word(w, counter, tag=""):
         emo, et, fa, s_et, s_fa = w[:5]
-        en, s_en = (w[5], w[6]) if len(w) >= 7 else ("", "")
+        en, s_en = (w[5], w[6]) if len(w) >= 7 and isinstance(w[6], str) else ("", "")
+        opp = w[-1] if isinstance(w[-1], dict) else None
         slide = {"type": "word", "emoji": emo, "et": et, "pron": pron(et), "fa": fa, "en": en, "sent_et": s_et,
                  "sent_pron": pron(s_et), "sent_fa": s_fa, "sent_en": s_en, "counter": counter, "tag": tag}
-        plan = [("sil", 0.8)] + say_word(et) + [("sil", WORD_GAP)] + say_word(et) + [("sil", SENT_GAP)] \
-            + say_sentence(s_et) + [("sil", 2.0)]
+        plan = [("sil", 0.8)] + say_word(et) + [("sil", WORD_GAP)] + say_word(et) + [("sil", SENT_GAP)] + twice(s_et)
+        if opp:
+            slide["opp"] = dict(opp, opp_pron=pron(opp["opp"]), sent_pron=pron(opp["sent_et"]))
+            plan += [("sil", SENT_GAP)] + twice(opp["sent_et"])
+        plan += [("sil", 2.0)]
         items.append({"slide": slide, "kind": "word", "plan": plan})
 
     meta = syl[n]
@@ -180,7 +188,7 @@ def build_items(n: int):
         en = row[2] if len(row) > 2 else ""
         items.append({"slide": {"type": "text", "et": et, "pron": pron(et), "fa": fa, "en": en,
                                 "counter": f"{i} / {len(txt['sentences'])}", "tag": ui["text_tag"]},
-                      "plan": [("sil", 0.8)] + say_sentence(et) + [("sil", 2.5)], "kind": "text"})
+                      "plan": [("sil", 0.8)] + twice(et) + [("sil", 2.5)], "kind": "text"})
     g = les["grammar"]
     title(ui["grammar_title"], "Grammatika", g["title_fa"])
     expl = g.get("explain_fa", [])
@@ -193,7 +201,7 @@ def build_items(n: int):
         items.append({"slide": {"type": "grammar", "title_fa": g["title_fa"], "formula_fa": g["formula_fa"],
                                 "et": et, "pron": pron(et), "fa": fa, "counter": f"{i} / {len(g['examples'])}",
                                 "tag": ui["grammar_tag"]},
-                      "plan": [("sil", 0.8)] + say_sentence(et) + [("sil", 3.0)], "kind": "grammar"})
+                      "plan": [("sil", 0.8)] + twice(et) + [("sil", 3.0)], "kind": "grammar"})
     return items
 
 

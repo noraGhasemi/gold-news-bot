@@ -28,7 +28,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 .bar i{display:block;height:100%;width:0;background:var(--blue);transition:width .2s}
 .track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .track::-webkit-scrollbar{display:none}
-.page{flex:0 0 100%;scroll-snap-align:center;overflow-y:auto;display:flex;align-items:center;justify-content:center;padding:18px max(5vw,16px,env(safe-area-inset-left,0px))}
+.page{flex:0 0 100%;scroll-snap-align:center;overflow-y:auto;display:flex;align-items:center;justify-content:center;padding:12px max(5vw,16px,env(safe-area-inset-left,0px))}
 .card{width:100%;max-width:760px;text-align:center;display:flex;flex-direction:column;gap:6px}
 .emo{font-size:clamp(84px,15vh,150px);line-height:1.1}
 .w{font-size:clamp(42px,8vh,78px);font-weight:700;line-height:1.1;overflow-wrap:anywhere}
@@ -41,6 +41,20 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 .sfa{font-size:clamp(18px,2.7vh,24px)}
 .sen{font-size:clamp(16px,2.4vh,21px)}
 .big{font-size:clamp(28px,5vh,46px);font-weight:700;line-height:1.25}
+.opp{margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--soft);display:flex;flex-direction:column;gap:2px}
+.oh{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:2px 12px;font-size:clamp(17px,2.5vh,21px)}
+.ow{font-weight:700;font-size:clamp(22px,3.3vh,30px)}
+.arrow{color:var(--blue);font-weight:700}
+.has-opp{gap:3px}
+.has-opp .emo{font-size:clamp(46px,7.5vh,96px)}
+.has-opp .w{font-size:clamp(32px,5.4vh,58px)}
+.has-opp .wpr,.has-opp .wen{font-size:clamp(16px,2.3vh,24px)}
+.has-opp .wfa{font-size:clamp(19px,2.9vh,30px)}
+.has-opp .sent{margin-top:6px;padding-top:6px;gap:2px}
+.has-opp .s{font-size:clamp(18px,2.7vh,28px)}
+.has-opp .spr,.has-opp .sen{font-size:clamp(14px,2vh,19px)}
+.has-opp .sfa{font-size:clamp(15px,2.3vh,22px)}
+.has-opp .opp{margin-top:6px;padding:6px 10px}
 .ttl{font-size:clamp(34px,6vh,56px);font-weight:700}
 .sub{font-size:clamp(18px,2.8vh,24px);color:var(--pr)}
 .formula{background:var(--soft);border-radius:14px;padding:12px 16px;font-size:clamp(16px,2.4vh,20px);line-height:1.7}
@@ -50,6 +64,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 .ctl button{font:700 16px Vazirmatn,sans-serif;min-height:52px;border-radius:14px;border:1px solid var(--line);background:var(--soft);color:var(--ink);padding:0 18px;cursor:pointer}
 .ctl button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .ctl button:active{transform:translateY(1px)}
+.ctl .nb{display:flex;flex-direction:row;direction:ltr;align-items:center;gap:8px}
 .ctl .play{background:var(--blue);border-color:var(--blue);color:#fff;min-width:124px}
 .ctl button:disabled{opacity:.4}
 .start{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:var(--bg);text-align:center;padding:24px}
@@ -65,9 +80,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 <div class="bar"><i id="prog"></i></div>
 <main class="track" id="track"></main>
 <nav class="ctl">
-  <button id="prev" dir="ltr" aria-label="previous">‹&nbsp; قبلی</button>
+  <button id="prev" class="nb" aria-label="previous"><span aria-hidden="true">←</span><span class="fa">قبلی</span></button>
   <button id="play" class="play fa">⏸ توقف</button>
-  <button id="next" dir="ltr" aria-label="next">بعدی &nbsp;›</button>
+  <button id="next" class="nb" aria-label="next"><span class="fa">بعدی</span><span aria-hidden="true">→</span></button>
 </nav>
 <div class="start" id="start">
   <div class="ttl fa" id="startTitle"></div>
@@ -93,12 +108,14 @@ document.getElementById('startTitle').textContent = D.meta.title_fa;
 
 function card(p) {
   if (p.kind === 'title') return `<div class="card"><div class="ttl fa">${rich(p.title_fa)}</div><div class="big et">${esc(p.title_et)}</div><div class="sub fa">${rich(p.sub_fa)}</div></div>`;
-  if (p.kind === 'word') return `<div class="card">
+  if (p.kind === 'word') return `<div class="card${p.opp ? ' has-opp' : ''}">
     <div class="emo">${esc(p.emoji)}</div><div class="w et">${esc(p.et)}</div>
     <div class="wpr pr">${esc(p.pron)}</div><div class="wfa fa">${esc(p.fa)}</div>
     ${p.en ? `<div class="wen en">${esc(p.en)}</div>` : ''}
     <div class="sent"><div class="s et">${esc(p.sent_et)}</div><div class="spr pr">${esc(p.sent_pron)}</div>
-    <div class="sfa fa">${esc(p.sent_fa)}</div>${p.sent_en ? `<div class="sen en">${esc(p.sent_en)}</div>` : ''}</div></div>`;
+    <div class="sfa fa">${esc(p.sent_fa)}</div>${p.sent_en ? `<div class="sen en">${esc(p.sent_en)}</div>` : ''}</div>
+    ${p.opp ? `<div class="opp"><div class="oh"><span class="arrow">↔</span><span class="ow et">${esc(p.opp.opp)}</span><span class="pr">${esc(p.opp.opp_pron)}</span><span class="fa">${esc(p.opp.opp_fa)}</span><span class="en">${esc(p.opp.opp_en)}</span></div>
+    <div class="s et">${esc(p.opp.sent_et)}</div><div class="spr pr">${esc(p.opp.sent_pron)}</div><div class="sfa fa">${esc(p.opp.sent_fa)}</div><div class="sen en">${esc(p.opp.sent_en)}</div></div>` : ''}</div>`;
   if (p.kind === 'text') return `<div class="card"><div class="big et">${esc(p.et)}</div><div class="spr pr">${esc(p.pron)}</div>
     <div class="sfa fa">${esc(p.fa)}</div>${p.en ? `<div class="sen en">${esc(p.en)}</div>` : ''}</div>`;
   if (p.kind === 'explain') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div><div class="ex fa">${p.lines.map(l => `<p>${rich(l)}</p>`).join('')}</div></div>`;
