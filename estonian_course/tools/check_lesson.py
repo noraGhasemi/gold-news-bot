@@ -32,6 +32,39 @@ def unknown(tokens):
     return [(t, r["suggestions"][:3]) for t, r in zip(toks, res) if not r["spelling"]]
 
 
+def taught_forms(path, lesson):
+    """Every word form the learner has been taught up to and including this lesson."""
+    forms = set()
+    for other in sorted(Path(path).parent.glob("lesson*.json")):
+        o = json.load(open(other, encoding="utf-8"))
+        if o.get("format") != 5 or o["num"] > lesson["num"]:
+            continue
+        for w in o["words"] + o.get("work", []):
+            forms.update(t.lower() for t in et_tokens(w[1]))
+            if isinstance(w[-1], dict):
+                forms.update(t.lower() for t in et_tokens(w[-1]["opp"]))
+        forms.update(f.lower() for f in o.get("taught_forms", []))
+    return forms
+
+
+def controlled_vocabulary(path, lesson):
+    """Teach before use: sentences may only contain taught word forms (or names)."""
+    forms = taught_forms(path, lesson)
+    sentences = []
+    for w in lesson["words"] + lesson.get("work", []):
+        sentences.append(w[3])
+        if isinstance(w[-1], dict):
+            sentences.append(w[-1]["sent_et"])
+    sentences += [t[0] for t in lesson["text"]["sentences"]]
+    sentences += [e[0] for e in lesson["grammar"]["examples"]]
+    bad = {}
+    for s in sentences:
+        for t in et_tokens(s):
+            if t not in ALLOWED and t.lower() not in forms:
+                bad.setdefault(t, s)
+    return [f"untaught form {t!r} in {s!r}" for t, s in bad.items()]
+
+
 def lemmas(text):
     """All candidate lemmas (lowercase) of the Estonian tokens in text."""
     toks = [t for t in et_tokens(text)]
@@ -112,20 +145,25 @@ def check(path):
             problems.append(f"example sentences already used in earlier lessons: {again}")
         if not lesson.get("text", {}).get("sentences") or not lesson.get("grammar", {}).get("examples"):
             problems.append("format 2 needs text and grammar sections")
-    if fmt in (3, 4):
+    if fmt in (3, 4, 5):
         sents_t = lesson["text"]["sentences"]
-        if fmt == 4 and any(len(x) != 3 or not x[2].strip() for x in sents_t):
+        if fmt >= 4 and any(len(x) != 3 or not x[2].strip() for x in sents_t):
             problems.append("format 4: every text sentence needs [et, fa, en]")
-        if len(sents_t) < max(20, len(lesson["words"])):
-            problems.append(f"text needs at least {max(20, len(lesson['words']))} sentences, has {len(sents_t)}")
+        n_all = len(lesson["words"]) + len(lesson.get("work", []))
+        if len(sents_t) < max(20, n_all):
+            problems.append(f"text needs at least {max(20, n_all)} sentences, has {len(sents_t)}")
         text_lemmas = lemmas(" ".join(t[0] for t in sents_t))
-        missing = [w[1] for w in lesson["words"]
+        missing = [w[1] for w in lesson["words"] + lesson.get("work", [])
                    if not all(lemmas(t) & text_lemmas for t in et_tokens(w[1]))]
         if missing:
             problems.append(f"words not used in the text: {missing}")
         g = lesson["grammar"]
         if len(g.get("examples", [])) < 8 or not g.get("explain_fa"):
             problems.append("grammar needs explain_fa and at least 8 examples")
+    if fmt == 5:
+        problems += controlled_vocabulary(path, lesson)
+        if len(lesson["words"]) != 35 or len(lesson.get("work", [])) != 10:
+            problems.append("format 5 needs 35 general words and 10 work words")
     print(f"{path}: {len(lesson['words'])} words, {len(problems)} problems")
     for p in problems:
         print("   ", p)

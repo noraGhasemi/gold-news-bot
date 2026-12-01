@@ -4,7 +4,7 @@ Usage: python3 video.py <lesson_number> <work_dir>
 Reads:  lessons/lessonNN.json, review/lessonNN.json (optional), ui.json
 Writes: videos/lessonNN.mp4, videos/lessonNN_timeline.json
 
-Sections: [review words] -> new words -> text -> grammar (explanation, formula examples).
+Sections: grammar rules first (explanation, formula examples) -> [review words] -> new words -> work words -> text.
 Word slide audio:    0.8 s | word | 4.0 s | word | 1.5 s | sentence | 2.0 s
 Text slide audio:    0.8 s | sentence | 2.5 s
 Grammar slide audio: 0.8 s | example | 3.0 s
@@ -174,6 +174,19 @@ def build_items(n: int):
 
     meta = syl[n]
     title(f"{ui['lesson']} {n}", meta["title_et"], meta["title_fa"])
+    g = les["grammar"]
+    title(ui["grammar_title"], "Grammatika", g["title_fa"])
+    expl = g.get("explain_fa", [])
+    for i in range(0, len(expl), 2):
+        chunk = expl[i:i + 2]
+        secs = round(5 + 0.07 * sum(len(x) for x in chunk), 1)
+        items.append({"slide": {"type": "explain", "title_fa": g["title_fa"], "lines": chunk, "tag": ui["grammar_tag"]},
+                      "plan": [("sil", secs)], "kind": "explain"})
+    for i, (et, fa) in enumerate(g["examples"], 1):
+        items.append({"slide": {"type": "grammar", "title_fa": g["title_fa"], "formula_fa": g["formula_fa"],
+                                "et": et, "pron": pron(et), "fa": fa, "counter": f"{i} / {len(g['examples'])}",
+                                "tag": ui["grammar_tag"]},
+                      "plan": [("sil", 0.8)] + twice(et) + [("sil", 3.0)], "kind": "grammar"})
     if review:
         title(ui["review_title"], "Kordamine", ui["review_sub"])
         for i, w in enumerate(review, 1):
@@ -194,19 +207,6 @@ def build_items(n: int):
         items.append({"slide": {"type": "text", "et": et, "pron": pron(et), "fa": fa, "en": en,
                                 "counter": f"{i} / {len(txt['sentences'])}", "tag": ui["text_tag"]},
                       "plan": [("sil", 0.8)] + twice(et) + [("sil", 2.5)], "kind": "text"})
-    g = les["grammar"]
-    title(ui["grammar_title"], "Grammatika", g["title_fa"])
-    expl = g.get("explain_fa", [])
-    for i in range(0, len(expl), 2):
-        chunk = expl[i:i + 2]
-        secs = round(5 + 0.07 * sum(len(x) for x in chunk), 1)
-        items.append({"slide": {"type": "explain", "title_fa": g["title_fa"], "lines": chunk, "tag": ui["grammar_tag"]},
-                      "plan": [("sil", secs)], "kind": "explain"})
-    for i, (et, fa) in enumerate(g["examples"], 1):
-        items.append({"slide": {"type": "grammar", "title_fa": g["title_fa"], "formula_fa": g["formula_fa"],
-                                "et": et, "pron": pron(et), "fa": fa, "counter": f"{i} / {len(g['examples'])}",
-                                "tag": ui["grammar_tag"]},
-                      "plan": [("sil", 0.8)] + twice(et) + [("sil", 3.0)], "kind": "grammar"})
     return items
 
 
