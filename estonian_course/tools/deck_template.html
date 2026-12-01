@@ -126,6 +126,18 @@ function card(p) {
 }
 track.innerHTML = P.map((p, i) => `<section class="page" data-i="${i}">${card(p)}</section>`).join('');
 const pages = [...track.children];
+function fitAll() {
+  pages.forEach(pg => {
+    const c = pg.firstElementChild;
+    if (!c) return;
+    c.style.zoom = '';
+    let z = 1;
+    while (pg.scrollHeight > pg.clientHeight && z > 0.55) { z -= 0.03; c.style.zoom = z; }
+  });
+}
+let fitTimer = null;
+window.addEventListener('resize', () => { clearTimeout(fitTimer); fitTimer = setTimeout(fitAll, 150); });
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(fitAll);
 
 function stop() { clearTimeout(timer); timer = null; audio.pause(); }
 function loop(i) {

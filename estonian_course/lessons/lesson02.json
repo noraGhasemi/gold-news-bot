@@ -141,7 +141,15 @@
    "Mul läheb hästi.",
    "حالم خوب است.",
    "well, fine",
-   "I'm fine."
+   "I'm fine.",
+   {
+    "opp": "halvasti",
+    "opp_fa": "بد",
+    "opp_en": "badly",
+    "sent_et": "Mul läheb halvasti.",
+    "sent_fa": "حالم بد است.",
+    "sent_en": "I'm not well."
+   }
   ],
   [
    "😄",
@@ -165,10 +173,10 @@
    "😞",
    "halvasti",
    "بد",
-   "Mul läheb halvasti.",
-   "حالم بد است.",
+   "Kahjuks läheb mul täna halvasti.",
+   "متأسفانه امروز حالم بد است.",
    "badly",
-   "I'm not well."
+   "Unfortunately I'm not well today."
   ],
   [
    "🫵",
@@ -769,5 +777,52 @@
     "حالم بد است، مریضم."
    ]
   ]
- }
+ },
+ "work": [
+  [
+   "🍕",
+   "pitsabaar",
+   "پیتزافروشی",
+   "Tere tulemast meie pitsabaari!",
+   "به پیتزافروشی ما خوش آمدید!",
+   "pizzeria",
+   "Welcome to our pizzeria!"
+  ],
+  [
+   "📋",
+   "menüü",
+   "منو",
+   "Kas ma saan menüüd näha?",
+   "می‌توانم منو را ببینم؟",
+   "menu",
+   "Can I see the menu?"
+  ],
+  [
+   "🕙",
+   "avatud",
+   "باز (روی تابلو)",
+   "Pitsabaar on avatud kella kümneni.",
+   "پیتزافروشی تا ساعت ده باز است.",
+   "open",
+   "The pizzeria is open until ten o'clock."
+  ],
+  [
+   "🧀",
+   "juust",
+   "پنیر",
+   "Palun rohkem juustu.",
+   "لطفاً پنیر بیشتر.",
+   "cheese",
+   "More cheese, please."
+  ],
+  [
+   "🥡",
+   "kaasa",
+   "با خود؛ بیرون‌بر",
+   "Kas sööte siin või võtate kaasa?",
+   "این‌جا میل می‌کنید یا با خودتان می‌برید؟",
+   "along; to go (takeaway)",
+   "Will you eat here or take it away?"
+  ]
+ ]
 }
