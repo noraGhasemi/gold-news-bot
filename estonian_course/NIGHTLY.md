@@ -8,8 +8,8 @@ Lesson dates: `tools/build_book.py` → `lesson_dates` (lessons Monday–Friday)
 | 20:00 | Mon–Fri | Quiz on today's lesson (B1-exam style) |
 | 23:00 | Mon–Fri | If the quiz is not answered, remind |
 | 00:00 | Tue–Sat | If still not answered, remind again |
-| 02:00 | Mon–Fri | Build today's lesson video |
-| 07:45 | Mon–Fri | Deliver today's video + push notification |
+| 02:00 | Mon–Fri | Build today's interactive lesson deck (replaces the video) |
+| 07:45 | Mon–Fri | Send today's deck link + push notification |
 
 ## 20:00 — quiz on today's lesson (B1-exam style)
 
@@ -69,10 +69,15 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
      or means something else (e.g. «tee» = tea / road / "do!"), then re-run both checks;
    - if a TartuNLP service is down, retry later in the run; never claim a check passed when it did not run.
    (The long-sound pronunciation check runs inside `tools/video.py` on every clip.)
-4. `python3 tools/video.py N /tmp/estonian_build` → must exit 0 (pronunciation length check, render,
-   clip completeness, and every planned pause: 4.0 s / 1.5 s / 0.5 s between words in sentences).
+4. The learner asked for an interactive deck instead of a video (2026-12-01). Build it:
+   `python3 tools/deck.py N /tmp/estonian_build` → must finish without errors (it runs the per-clip
+   long-sound pronunciation check). Each page loops: word, 4 s, word, 1.5 s, sentence (0.5 s between words),
+   then 5 s of silence while the page stays open. Publish `deck/lessonNN/index.html` as a new Artifact
+   (icon "book", `root` = deck/lessonNN, `files` = every a/*.mp3) and add its URL to `deck/links.json`.
+   Make a video with `tools/video.py` only if the learner asks for one.
    Needs api.tartunlp.ai. If the TTS API fails, never use another voice; report at 07:45.
-5. Look at 3 frames (a word, a text and a grammar slide): spelling, Persian RTL, nothing cut off.
+5. Open the deck at 390x844 in Playwright (wrap it in a doctype/charset/viewport page): no page errors,
+   no horizontal scroll; screenshot a word, a text and a grammar page and look at them.
 6. Rebuild the book PDF (`tools/build_book.py` + `tools/print_pdf.js` → `Eesti_keel_kursus.pdf`).
 7. `next_lesson` = N+1. Commit video, timeline, lessons, review, PDF, progress; push.
 8. No message or notification at night.
@@ -80,8 +85,8 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
 
 ## 07:45 — delivery
 
-Find today's lesson; send `videos/lessonNN.mp4` with SendUserFile (status: proactive, Persian caption with number and title), then PushNotification.
-If missing: build it now (02:00 steps); if that fails, explain in Persian and notify.
+Find today's lesson; send its deck link from `deck/links.json` here (Persian, with number and title), then
+PushNotification. If it is missing: build it now (02:00 steps); if that fails, explain in Persian and notify.
 
 ## Writing a lesson (format 4)
 

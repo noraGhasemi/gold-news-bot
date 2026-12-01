@@ -1,0 +1,74 @@
+"""Build the interactive lesson deck: one page per slide, each with its own looping audio.
+
+Usage: python3 deck.py <lesson_number> <work_dir>
+Writes: deck/lessonNN/index.html and deck/lessonNN/a/NNN.mp3
+
+Audio per page (the page repeats it, with 5 s of silence in between, while it is open):
+  word page:            word | 4.0 s | word | 1.5 s | sentence (word by word, 0.5 s gaps)
+  text / grammar page:  sentence (word by word)
+Uses exactly the clips (and checks) of tools/video.py.
+"""
+import json
+import sys
+import wave
+from pathlib import Path
+
+import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import video  # noqa: E402
+from translit import pron  # noqa: E402
+
+COURSE = Path(__file__).resolve().parent.parent
+
+
+def main():
+    n, work = int(sys.argv[1]), Path(sys.argv[2])
+    (work / "tts_cache").mkdir(parents=True, exist_ok=True)
+    (work / "clips").mkdir(parents=True, exist_ok=True)
+    out = COURSE / "deck" / f"lesson{n:02d}"
+    (out / "a").mkdir(parents=True, exist_ok=True)
+    items = video.build_items(n)
+    texts = list(dict.fromkeys(x for it in items for k, x in it["plan"] if k == "tts"))
+    clips, bad = {}, []
+    for t in texts:
+        path, info = video.tts(t, work / "tts_cache")
+        clips[t] = path
+        if video.collapsed(info["normalized_text"], info["duration_frames"]):
+            bad.append(t)
+    if bad:
+        raise SystemExit(f"pronunciation check failed: {bad}")
+    pages = []
+    for i, it in enumerate(items):
+        plan = it["plan"]
+        while plan and plan[0][0] == "sil":
+            plan = plan[1:]
+        while plan and plan[-1][0] == "sil":
+            plan = plan[:-1]
+        page = dict(it["slide"])
+        page.pop("type", None)
+        page["kind"] = it["kind"]
+        if it["kind"] in ("explain",):
+            page["lines"] = it["slide"]["lines"]
+        if plan:
+            audio = np.concatenate([video.sil(v) if k == "sil" else video.load_clip(clips[v], work) for k, v in plan])
+            wav = work / f"deck_{n:02d}_{i:03d}.wav"
+            with wave.open(str(wav), "wb") as w:
+                w.setnchannels(1); w.setsampwidth(2); w.setframerate(video.SR)
+                w.writeframes(audio.tobytes())
+            mp3 = out / "a" / f"{i:03d}.mp3"
+            video.run(["ffmpeg", "-y", "-i", str(wav), "-ac", "1", "-c:a", "libmp3lame", "-b:a", "56k", str(mp3)])
+            page["audio"] = f"a/{i:03d}.mp3"
+        pages.append(page)
+    syl = {m["num"]: m for m in json.load(open(COURSE / "syllabus.json", encoding="utf-8"))["lessons"]}
+    meta = {"num": n, "title_et": syl[n]["title_et"], "title_fa": syl[n]["title_fa"]}
+    tpl = (COURSE / "tools" / "deck_template.html").read_text(encoding="utf-8")
+    data = json.dumps({"meta": meta, "pages": pages}, ensure_ascii=False).replace("</", "<\\/")
+    html = tpl.replace("__TITLE__", f"Eesti keel – tund {n}").replace("__DATA__", data)
+    (out / "index.html").write_text(html, encoding="utf-8")
+    size = sum(f.stat().st_size for f in (out / "a").glob("*.mp3"))
+    print(f"deck lesson {n}: {len(pages)} pages, {len(list((out / 'a').glob('*.mp3')))} audio files, {size / 1e6:.1f} MB")
+
+
+if __name__ == "__main__":
+    main()

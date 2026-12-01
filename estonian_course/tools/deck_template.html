@@ -1,0 +1,170 @@
+<title>__TITLE__</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study tool, calm and clear
+   IDEA a flashcard deck you leaf through while the teacher's voice repeats the current card
+   PICTURE the current card itself: picture, word, pronunciation, meanings, example
+   COLOUR white or night ground, ink, Estonian green for Estonian text, flag blue for controls, grey guide
+   TYPE Noto Sans for Estonian and English, Vazirmatn for Persian
+   LAYOUT one screen: slim top bar, the card filling the middle, three big buttons at the bottom */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10161c);--ink:light-dark(#111418,#eef2f6);--et:light-dark(#1b6e2a,#79d38e);--en:light-dark(#2b5d8a,#8cc2f5);--pr:light-dark(#6a6f75,#a3abb4);--blue:light-dark(#0072ce,#4ea6f0);--line:light-dark(#e3e7ec,#26313b);--soft:light-dark(#f1f6fb,#18222c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",system-ui,sans-serif;overflow:hidden;display:flex;flex-direction:column}
+.fa{font-family:Vazirmatn,"Noto Sans",sans-serif;direction:rtl;unicode-bidi:isolate}
+.et,bdi.et{color:var(--et);direction:ltr;unicode-bidi:isolate;font-family:"Noto Sans",sans-serif}
+.pr{color:var(--pr);font-family:Vazirmatn,"Noto Sans",sans-serif;direction:rtl;unicode-bidi:isolate}
+.en{color:var(--en);font-style:italic}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(5vw,16px,env(safe-area-inset-right,0px)) 8px max(5vw,16px,env(safe-area-inset-left,0px));padding-top:calc(10px + env(safe-area-inset-top,0px));border-bottom:1px solid var(--line)}
+.top h1{font-size:16px;margin:0;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .meta{display:flex;gap:10px;align-items:center;color:var(--pr);font-size:14px;white-space:nowrap}
+.tag{font-family:Vazirmatn,sans-serif}
+.bar{height:3px;background:var(--line)}
+.bar i{display:block;height:100%;width:0;background:var(--blue);transition:width .2s}
+.track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.page{flex:0 0 100%;scroll-snap-align:center;overflow-y:auto;display:flex;align-items:center;justify-content:center;padding:18px max(5vw,16px,env(safe-area-inset-left,0px))}
+.card{width:100%;max-width:760px;text-align:center;display:flex;flex-direction:column;gap:6px}
+.emo{font-size:clamp(84px,15vh,150px);line-height:1.1}
+.w{font-size:clamp(42px,8vh,78px);font-weight:700;line-height:1.1;overflow-wrap:anywhere}
+.wpr{font-size:clamp(20px,3vh,28px)}
+.wfa{font-size:clamp(24px,3.6vh,34px);font-weight:700}
+.wen{font-size:clamp(18px,2.6vh,24px)}
+.sent{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.s{font-size:clamp(21px,3.2vh,30px)}
+.spr{font-size:clamp(16px,2.4vh,21px)}
+.sfa{font-size:clamp(18px,2.7vh,24px)}
+.sen{font-size:clamp(16px,2.4vh,21px)}
+.big{font-size:clamp(28px,5vh,46px);font-weight:700;line-height:1.25}
+.ttl{font-size:clamp(34px,6vh,56px);font-weight:700}
+.sub{font-size:clamp(18px,2.8vh,24px);color:var(--pr)}
+.formula{background:var(--soft);border-radius:14px;padding:12px 16px;font-size:clamp(16px,2.4vh,20px);line-height:1.7}
+.gt{font-size:clamp(20px,3vh,26px);font-weight:700;color:var(--blue)}
+.ex p{margin:0 0 10px;font-size:clamp(17px,2.6vh,21px);line-height:1.8;text-align:right}
+.ctl{display:flex;gap:12px;justify-content:center;align-items:center;padding:10px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+.ctl button{font:700 16px Vazirmatn,sans-serif;min-height:52px;border-radius:14px;border:1px solid var(--line);background:var(--soft);color:var(--ink);padding:0 18px;cursor:pointer}
+.ctl button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.ctl button:active{transform:translateY(1px)}
+.ctl .play{background:var(--blue);border-color:var(--blue);color:#fff;min-width:124px}
+.ctl button:disabled{opacity:.4}
+.start{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:var(--bg);text-align:center;padding:24px}
+.start p{margin:0;max-width:420px;color:var(--pr)}
+.start button{font:700 20px Vazirmatn,sans-serif;min-height:60px;padding:0 34px;border-radius:16px;border:0;background:var(--blue);color:#fff;cursor:pointer}
+.note{font-size:13px;color:var(--pr)}
+</style>
+
+<header class="top">
+  <h1 id="title"></h1>
+  <div class="meta"><span class="tag" id="tag"></span><span id="count"></span></div>
+</header>
+<div class="bar"><i id="prog"></i></div>
+<main class="track" id="track"></main>
+<nav class="ctl">
+  <button id="prev" dir="ltr" aria-label="previous">‹&nbsp; قبلی</button>
+  <button id="play" class="play fa">⏸ توقف</button>
+  <button id="next" dir="ltr" aria-label="next">بعدی &nbsp;›</button>
+</nav>
+<div class="start" id="start">
+  <div class="ttl fa" id="startTitle"></div>
+  <p class="fa">تا وقتی روی هر صفحه هستید، صدا تکرار می‌شود: کلمه، دوباره کلمه، بعد جمله؛ سپس ۵ ثانیه مکث و دوباره از اول. با دکمه‌ها یا کشیدن انگشت صفحه را عوض کنید.</p>
+  <button id="go" class="fa">▶ شروع</button>
+  <span class="note fa">صدا: صدای مصنوعی استونیایی دانشگاه تارتو (گوینده: mari)</span>
+</div>
+
+<script type="application/json" id="data">__DATA__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const P = D.pages;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rich = s => esc(s).replace(/\[\[(.+?)\]\]/g, '<bdi class="et">$1</bdi>');
+const track = document.getElementById('track');
+const audio = new Audio();
+const KEY = 'eesti-deck-' + D.meta.num;
+let cur = 0, playing = true, started = false, timer = null;
+
+document.getElementById('title').textContent = 'Tund ' + D.meta.num + ' · ' + D.meta.title_et;
+document.getElementById('startTitle').textContent = D.meta.title_fa;
+
+function card(p) {
+  if (p.kind === 'title') return `<div class="card"><div class="ttl fa">${rich(p.title_fa)}</div><div class="big et">${esc(p.title_et)}</div><div class="sub fa">${rich(p.sub_fa)}</div></div>`;
+  if (p.kind === 'word') return `<div class="card">
+    <div class="emo">${esc(p.emoji)}</div><div class="w et">${esc(p.et)}</div>
+    <div class="wpr pr">${esc(p.pron)}</div><div class="wfa fa">${esc(p.fa)}</div>
+    ${p.en ? `<div class="wen en">${esc(p.en)}</div>` : ''}
+    <div class="sent"><div class="s et">${esc(p.sent_et)}</div><div class="spr pr">${esc(p.sent_pron)}</div>
+    <div class="sfa fa">${esc(p.sent_fa)}</div>${p.sent_en ? `<div class="sen en">${esc(p.sent_en)}</div>` : ''}</div></div>`;
+  if (p.kind === 'text') return `<div class="card"><div class="big et">${esc(p.et)}</div><div class="spr pr">${esc(p.pron)}</div>
+    <div class="sfa fa">${esc(p.fa)}</div>${p.en ? `<div class="sen en">${esc(p.en)}</div>` : ''}</div>`;
+  if (p.kind === 'explain') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div><div class="ex fa">${p.lines.map(l => `<p>${rich(l)}</p>`).join('')}</div></div>`;
+  if (p.kind === 'grammar') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div>
+    <div class="formula fa">${p.formula_fa.map(l => `<div>${rich(l)}</div>`).join('')}</div>
+    <div class="big et" style="margin-top:12px">${esc(p.et)}</div><div class="spr pr">${esc(p.pron)}</div><div class="sfa fa">${esc(p.fa)}</div></div>`;
+  return '';
+}
+track.innerHTML = P.map((p, i) => `<section class="page" data-i="${i}">${card(p)}</section>`).join('');
+const pages = [...track.children];
+
+function stop() { clearTimeout(timer); timer = null; audio.pause(); }
+function loop(i) {
+  stop();
+  const p = P[i];
+  if (!started || !playing || !p.audio) return;
+  audio.src = p.audio;
+  audio.currentTime = 0;
+  audio.play().catch(e => { if (e && e.name === 'NotAllowedError') { playing = false; ui(); } });
+}
+audio.addEventListener('ended', () => {
+  const i = cur;
+  timer = setTimeout(() => { if (i === cur && playing) loop(i); }, 5000);
+});
+function ui() {
+  const p = P[cur];
+  document.getElementById('count').textContent = (cur + 1) + ' / ' + P.length;
+  document.getElementById('tag').textContent = p.tag || '';
+  document.getElementById('prog').style.width = ((cur + 1) / P.length * 100) + '%';
+  document.getElementById('prev').disabled = cur === 0;
+  document.getElementById('next').disabled = cur === P.length - 1;
+  document.getElementById('play').textContent = playing ? '⏸ توقف' : '▶ پخش';
+}
+function setCur(i) {
+  if (i === cur && audio.src) return;
+  cur = i;
+  try { localStorage.setItem(KEY, String(i)); } catch (e) {}
+  ui();
+  loop(i);
+}
+function go(i) {
+  i = Math.max(0, Math.min(P.length - 1, i));
+  pages[i].scrollIntoView({behavior: 'instant', inline: 'center', block: 'nearest'});
+  setCur(i);
+}
+const io = new IntersectionObserver(es => {
+  es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > 0.6) setCur(Number(e.target.dataset.i)); });
+}, {root: track, threshold: [0.6]});
+pages.forEach(p => io.observe(p));
+
+document.getElementById('prev').onclick = () => go(cur - 1);
+document.getElementById('next').onclick = () => go(cur + 1);
+document.getElementById('play').onclick = () => { playing = !playing; ui(); playing ? loop(cur) : stop(); };
+document.getElementById('go').onclick = () => {
+  started = true; playing = true;
+  document.getElementById('start').hidden = true;
+  ui(); loop(cur);
+};
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') go(cur + 1);
+  if (e.key === 'ArrowLeft') go(cur - 1);
+  if (e.key === ' ') { e.preventDefault(); document.getElementById('play').click(); }
+});
+let saved = 0;
+try { saved = Number(localStorage.getItem(KEY)) || 0; } catch (e) {}
+cur = Math.min(saved, P.length - 1);
+requestAnimationFrame(() => { pages[cur].scrollIntoView({inline: 'center', block: 'nearest'}); ui(); });
+}
+</script>
