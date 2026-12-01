@@ -1,0 +1,5614 @@
+[
+{
+"i": 0,
+"kind": "title",
+"start": 0.0,
+"len": 2.5,
+"regions": [],
+"gaps": [
+{
+"start": 0.0,
+"len": 2.5
+}
+],
+"label": "درس 2"
+},
+{
+"i": 1,
+"kind": "title",
+"start": 2.5,
+"len": 2.5,
+"regions": [],
+"gaps": [
+{
+"start": 0.0,
+"len": 2.5
+}
+],
+"label": "لغت‌های جدید"
+},
+{
+"i": 2,
+"kind": "word",
+"start": 5.0,
+"len": 13.8667,
+"regions": [
+{
+"text": "Tere hommikust.",
+"start": 0.8,
+"len": 1.239
+},
+{
+"text": "Tere hommikust.",
+"start": 6.039,
+"len": 1.239
+},
+{
+"text": "Tere.",
+"start": 8.778,
+"len": 0.7166
+},
+{
+"text": "Hommikust.",
+"start": 9.9946,
+"len": 0.8434
+},
+{
+"text": "Ema!",
+"start": 11.3379,
+"len": 0.5076
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 2.039,
+"len": 4.0
+},
+{
+"start": 7.278,
+"len": 1.5
+},
+{
+"start": 9.4946,
+"len": 0.5
+},
+{
+"start": 10.8379,
+"len": 0.5
+},
+{
+"start": 11.8455,
+"len": 2.0
+}
+],
+"label": "tere hommikust"
+},
+{
+"i": 3,
+"kind": "word",
+"start": 18.8667,
+"len": 14.9333,
+"regions": [
+{
+"text": "Tere päevast.",
+"start": 0.8,
+"len": 1.1113
+},
+{
+"text": "Tere päevast.",
+"start": 5.9113,
+"len": 1.1113
+},
+{
+"text": "Tere.",
+"start": 8.5227,
+"len": 0.7166
+},
+{
+"text": "Päevast.",
+"start": 9.7392,
+"len": 0.8791
+},
+{
+"text": "Härra.",
+"start": 11.1184,
+"len": 0.6005
+},
+{
+"text": "Tamm!",
+"start": 12.2189,
+"len": 0.6891
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.9113,
+"len": 4.0
+},
+{
+"start": 7.0227,
+"len": 1.5
+},
+{
+"start": 9.2392,
+"len": 0.5
+},
+{
+"start": 10.6184,
+"len": 0.5
+},
+{
+"start": 11.7189,
+"len": 0.5
+},
+{
+"start": 12.908,
+"len": 2.0
+}
+],
+"label": "tere päevast"
+},
+{
+"i": 4,
+"kind": "word",
+"start": 33.8,
+"len": 13.8667,
+"regions": [
+{
+"text": "Tere õhtust.",
+"start": 0.8,
+"len": 1.1926
+},
+{
+"text": "Tere õhtust.",
+"start": 5.9926,
+"len": 1.1926
+},
+{
+"text": "Tere.",
+"start": 8.6851,
+"len": 0.7166
+},
+{
+"text": "Õhtust.",
+"start": 9.9017,
+"len": 0.7514
+},
+{
+"text": "Anna!",
+"start": 11.1531,
+"len": 0.7032
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.9926,
+"len": 4.0
+},
+{
+"start": 7.1851,
+"len": 1.5
+},
+{
+"start": 9.4017,
+"len": 0.5
+},
+{
+"start": 10.6531,
+"len": 0.5
+},
+{
+"start": 11.8563,
+"len": 2.0
+}
+],
+"label": "tere õhtust"
+},
+{
+"i": 5,
+"kind": "word",
+"start": 47.6667,
+"len": 12.3667,
+"regions": [
+{
+"text": "Head ööd.",
+"start": 0.8,
+"len": 0.7391
+},
+{
+"text": "Head ööd.",
+"start": 5.5391,
+"len": 0.7391
+},
+{
+"text": "Head.",
+"start": 7.7782,
+"len": 0.5185
+},
+{
+"text": "Ööd.",
+"start": 8.7967,
+"len": 0.5192
+},
+{
+"text": "Isa!",
+"start": 9.816,
+"len": 0.5424
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5391,
+"len": 4.0
+},
+{
+"start": 6.2782,
+"len": 1.5
+},
+{
+"start": 8.2967,
+"len": 0.5
+},
+{
+"start": 9.316,
+"len": 0.5
+},
+{
+"start": 10.3584,
+"len": 2.0
+}
+],
+"label": "head ööd"
+},
+{
+"i": 6,
+"kind": "word",
+"start": 60.0333,
+"len": 12.9333,
+"regions": [
+{
+"text": "Head aega.",
+"start": 0.8,
+"len": 0.8675
+},
+{
+"text": "Head aega.",
+"start": 5.6675,
+"len": 0.8675
+},
+{
+"text": "Head.",
+"start": 8.035,
+"len": 0.5185
+},
+{
+"text": "Aega.",
+"start": 9.0535,
+"len": 0.6465
+},
+{
+"text": "Mari!",
+"start": 10.2,
+"len": 0.7049
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.6675,
+"len": 4.0
+},
+{
+"start": 6.535,
+"len": 1.5
+},
+{
+"start": 8.5535,
+"len": 0.5
+},
+{
+"start": 9.7,
+"len": 0.5
+},
+{
+"start": 10.9049,
+"len": 2.0
+}
+],
+"label": "head aega"
+},
+{
+"i": 7,
+"kind": "word",
+"start": 72.9667,
+"len": 12.5667,
+"regions": [
+{
+"text": "Nägemist.",
+"start": 0.8,
+"len": 0.9836
+},
+{
+"text": "Nägemist.",
+"start": 5.7836,
+"len": 0.9836
+},
+{
+"text": "Nägemist.",
+"start": 8.2673,
+"len": 0.9836
+},
+{
+"text": "Homseni!",
+"start": 9.7509,
+"len": 0.7857
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.7836,
+"len": 4.0
+},
+{
+"start": 6.7673,
+"len": 1.5
+},
+{
+"start": 9.2509,
+"len": 0.5
+},
+{
+"start": 10.5366,
+"len": 2.0
+}
+],
+"label": "nägemist"
+},
+{
+"i": 8,
+"kind": "word",
+"start": 85.5333,
+"len": 12.7333,
+"regions": [
+{
+"text": "Homseni.",
+"start": 0.8,
+"len": 0.7394
+},
+{
+"text": "Homseni.",
+"start": 5.5394,
+"len": 0.7394
+},
+{
+"text": "Head.",
+"start": 7.7787,
+"len": 0.5185
+},
+{
+"text": "Aega.",
+"start": 8.7973,
+"len": 0.6465
+},
+{
+"text": "Homseni!",
+"start": 9.9438,
+"len": 0.7857
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5394,
+"len": 4.0
+},
+{
+"start": 6.2787,
+"len": 1.5
+},
+{
+"start": 8.2973,
+"len": 0.5
+},
+{
+"start": 9.4438,
+"len": 0.5
+},
+{
+"start": 10.7295,
+"len": 2.0
+}
+],
+"label": "homseni"
+},
+{
+"i": 9,
+"kind": "word",
+"start": 98.2667,
+"len": 11.4,
+"regions": [
+{
+"text": "Tšau.",
+"start": 0.8,
+"len": 0.608
+},
+{
+"text": "Tšau.",
+"start": 5.408,
+"len": 0.608
+},
+{
+"text": "Tšau.",
+"start": 7.516,
+"len": 0.608
+},
+{
+"text": "Kati!",
+"start": 8.6239,
+"len": 0.7514
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.408,
+"len": 4.0
+},
+{
+"start": 6.016,
+"len": 1.5
+},
+{
+"start": 8.1239,
+"len": 0.5
+},
+{
+"start": 9.3753,
+"len": 2.0
+}
+],
+"label": "tšau"
+},
+{
+"i": 10,
+"kind": "word",
+"start": 109.6667,
+"len": 14.7,
+"regions": [
+{
+"text": "Kuidas läheb?",
+"start": 0.8,
+"len": 0.9952
+},
+{
+"text": "Kuidas läheb?",
+"start": 5.7952,
+"len": 0.9952
+},
+{
+"text": "Tere.",
+"start": 8.2905,
+"len": 0.7166
+},
+{
+"text": "Anna.",
+"start": 9.507,
+"len": 0.6354
+},
+{
+"text": "Kuidas.",
+"start": 10.6424,
+"len": 0.8094
+},
+{
+"text": "Läheb?",
+"start": 11.9518,
+"len": 0.7283
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.7952,
+"len": 4.0
+},
+{
+"start": 6.7905,
+"len": 1.5
+},
+{
+"start": 9.007,
+"len": 0.5
+},
+{
+"start": 10.1424,
+"len": 0.5
+},
+{
+"start": 11.4518,
+"len": 0.5
+},
+{
+"start": 12.6801,
+"len": 2.0
+}
+],
+"label": "Kuidas läheb?"
+},
+{
+"i": 11,
+"kind": "word",
+"start": 124.3667,
+"len": 12.7333,
+"regions": [
+{
+"text": "Hästi.",
+"start": 0.8,
+"len": 0.6814
+},
+{
+"text": "Hästi.",
+"start": 5.4814,
+"len": 0.6814
+},
+{
+"text": "Mul.",
+"start": 7.6628,
+"len": 0.5735
+},
+{
+"text": "Läheb.",
+"start": 8.7363,
+"len": 0.7863
+},
+{
+"text": "Hästi.",
+"start": 10.0226,
+"len": 0.6814
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.4814,
+"len": 4.0
+},
+{
+"start": 6.1628,
+"len": 1.5
+},
+{
+"start": 8.2363,
+"len": 0.5
+},
+{
+"start": 9.5226,
+"len": 0.5
+},
+{
+"start": 10.704,
+"len": 2.0
+}
+],
+"label": "hästi"
+},
+{
+"i": 12,
+"kind": "word",
+"start": 137.1,
+"len": 13.2667,
+"regions": [
+{
+"text": "Väga hästi.",
+"start": 0.8,
+"len": 0.972
+},
+{
+"text": "Väga hästi.",
+"start": 5.772,
+"len": 0.972
+},
+{
+"text": "Väga.",
+"start": 8.244,
+"len": 0.6804
+},
+{
+"text": "Hästi.",
+"start": 9.4244,
+"len": 0.6814
+},
+{
+"text": "Aitäh!",
+"start": 10.6059,
+"len": 0.6466
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.772,
+"len": 4.0
+},
+{
+"start": 6.744,
+"len": 1.5
+},
+{
+"start": 8.9244,
+"len": 0.5
+},
+{
+"start": 10.1059,
+"len": 0.5
+},
+{
+"start": 11.2525,
+"len": 2.0
+}
+],
+"label": "väga hästi"
+},
+{
+"i": 13,
+"kind": "word",
+"start": 150.3667,
+"len": 15.5,
+"regions": [
+{
+"text": "Nii ja naa.",
+"start": 0.8,
+"len": 0.9604
+},
+{
+"text": "Nii ja naa.",
+"start": 5.7604,
+"len": 0.9604
+},
+{
+"text": "Kuidas.",
+"start": 8.2208,
+"len": 0.8094
+},
+{
+"text": "Läheb.",
+"start": 9.5302,
+"len": 0.7863
+},
+{
+"text": "Nii.",
+"start": 10.8166,
+"len": 0.6005
+},
+{
+"text": "Ja.",
+"start": 11.9171,
+"len": 0.4496
+},
+{
+"text": "Naa.",
+"start": 12.8666,
+"len": 0.6224
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.7604,
+"len": 4.0
+},
+{
+"start": 6.7208,
+"len": 1.5
+},
+{
+"start": 9.0302,
+"len": 0.5
+},
+{
+"start": 10.3166,
+"len": 0.5
+},
+{
+"start": 11.4171,
+"len": 0.5
+},
+{
+"start": 12.3666,
+"len": 0.5
+},
+{
+"start": 13.4891,
+"len": 2.0
+}
+],
+"label": "nii ja naa"
+},
+{
+"i": 14,
+"kind": "word",
+"start": 165.8667,
+"len": 12.8667,
+"regions": [
+{
+"text": "Halvasti.",
+"start": 0.8,
+"len": 0.7277
+},
+{
+"text": "Halvasti.",
+"start": 5.5277,
+"len": 0.7277
+},
+{
+"text": "Mul.",
+"start": 7.7553,
+"len": 0.5735
+},
+{
+"text": "Läheb.",
+"start": 8.8288,
+"len": 0.7863
+},
+{
+"text": "Halvasti.",
+"start": 10.1151,
+"len": 0.7277
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5277,
+"len": 4.0
+},
+{
+"start": 6.2553,
+"len": 1.5
+},
+{
+"start": 8.3288,
+"len": 0.5
+},
+{
+"start": 9.6151,
+"len": 0.5
+},
+{
+"start": 10.8428,
+"len": 2.0
+}
+],
+"label": "halvasti"
+},
+{
+"i": 15,
+"kind": "word",
+"start": 178.7333,
+"len": 13.8333,
+"regions": [
+{
+"text": "Ja sul?",
+"start": 0.8,
+"len": 0.763
+},
+{
+"text": "Ja sul?",
+"start": 5.563,
+"len": 0.763
+},
+{
+"text": "Hästi.",
+"start": 7.826,
+"len": 0.6814
+},
+{
+"text": "Aitäh.",
+"start": 9.0074,
+"len": 0.8559
+},
+{
+"text": "Ja.",
+"start": 10.3633,
+"len": 0.4496
+},
+{
+"text": "Sul?",
+"start": 11.3128,
+"len": 0.496
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.563,
+"len": 4.0
+},
+{
+"start": 6.326,
+"len": 1.5
+},
+{
+"start": 8.5074,
+"len": 0.5
+},
+{
+"start": 9.8633,
+"len": 0.5
+},
+{
+"start": 10.8128,
+"len": 0.5
+},
+{
+"start": 11.8088,
+"len": 2.0
+}
+],
+"label": "Ja sul?"
+},
+{
+"i": 16,
+"kind": "word",
+"start": 192.5667,
+"len": 13.8333,
+"regions": [
+{
+"text": "Ja teil?",
+"start": 0.8,
+"len": 0.6237
+},
+{
+"text": "Ja teil?",
+"start": 5.4237,
+"len": 0.6237
+},
+{
+"text": "Hästi.",
+"start": 7.5473,
+"len": 0.6814
+},
+{
+"text": "Aitäh.",
+"start": 8.7288,
+"len": 0.8559
+},
+{
+"text": "Ja.",
+"start": 10.0846,
+"len": 0.4496
+},
+{
+"text": "Teil?",
+"start": 11.0342,
+"len": 0.7862
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.4237,
+"len": 4.0
+},
+{
+"start": 6.0473,
+"len": 1.5
+},
+{
+"start": 8.2288,
+"len": 0.5
+},
+{
+"start": 9.5846,
+"len": 0.5
+},
+{
+"start": 10.5342,
+"len": 0.5
+},
+{
+"start": 11.8204,
+"len": 2.0
+}
+],
+"label": "Ja teil?"
+},
+{
+"i": 17,
+"kind": "word",
+"start": 206.4,
+"len": 14.4,
+"regions": [
+{
+"text": "Vabandust.",
+"start": 0.8,
+"len": 0.9024
+},
+{
+"text": "Vabandust.",
+"start": 5.7024,
+"len": 0.9024
+},
+{
+"text": "Vabandust.",
+"start": 8.1047,
+"len": 0.9024
+},
+{
+"text": "Kus.",
+"start": 9.5071,
+"len": 0.6817
+},
+{
+"text": "On.",
+"start": 10.6888,
+"len": 0.5182
+},
+{
+"text": "Kool?",
+"start": 11.707,
+"len": 0.6702
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.7024,
+"len": 4.0
+},
+{
+"start": 6.6047,
+"len": 1.5
+},
+{
+"start": 9.0071,
+"len": 0.5
+},
+{
+"start": 10.1888,
+"len": 0.5
+},
+{
+"start": 11.207,
+"len": 0.5
+},
+{
+"start": 12.3772,
+"len": 2.0
+}
+],
+"label": "vabandust"
+},
+{
+"i": 18,
+"kind": "word",
+"start": 220.8,
+"len": 13.1333,
+"regions": [
+{
+"text": "Pole viga.",
+"start": 0.8,
+"len": 0.8327
+},
+{
+"text": "Pole viga.",
+"start": 5.6327,
+"len": 0.8327
+},
+{
+"text": "Vabandust.",
+"start": 7.9653,
+"len": 0.9024
+},
+{
+"text": "Pole.",
+"start": 9.3677,
+"len": 0.5416
+},
+{
+"text": "Viga.",
+"start": 10.4093,
+"len": 0.6933
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.6327,
+"len": 4.0
+},
+{
+"start": 6.4653,
+"len": 1.5
+},
+{
+"start": 8.8677,
+"len": 0.5
+},
+{
+"start": 9.9093,
+"len": 0.5
+},
+{
+"start": 11.1026,
+"len": 2.0
+}
+],
+"label": "pole viga"
+},
+{
+"i": 19,
+"kind": "word",
+"start": 233.9333,
+"len": 14.0,
+"regions": [
+{
+"text": "Suur aitäh.",
+"start": 0.8,
+"len": 1.1461
+},
+{
+"text": "Suur aitäh.",
+"start": 5.9461,
+"len": 1.1461
+},
+{
+"text": "Suur.",
+"start": 8.5922,
+"len": 0.7834
+},
+{
+"text": "Aitäh.",
+"start": 9.8757,
+"len": 0.8559
+},
+{
+"text": "Palun!",
+"start": 11.2316,
+"len": 0.7514
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.9461,
+"len": 4.0
+},
+{
+"start": 7.0922,
+"len": 1.5
+},
+{
+"start": 9.3757,
+"len": 0.5
+},
+{
+"start": 10.7316,
+"len": 0.5
+},
+{
+"start": 11.9829,
+"len": 2.0
+}
+],
+"label": "suur aitäh"
+},
+{
+"i": 20,
+"kind": "word",
+"start": 247.9333,
+"len": 14.0,
+"regions": [
+{
+"text": "Tere tulemast!",
+"start": 0.8,
+"len": 1.1229
+},
+{
+"text": "Tere tulemast!",
+"start": 5.9229,
+"len": 1.1229
+},
+{
+"text": "Tere.",
+"start": 8.5459,
+"len": 0.7166
+},
+{
+"text": "Tulemast.",
+"start": 9.7624,
+"len": 0.8559
+},
+{
+"text": "Eestisse!",
+"start": 11.1183,
+"len": 0.8558
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.9229,
+"len": 4.0
+},
+{
+"start": 7.0459,
+"len": 1.5
+},
+{
+"start": 9.2624,
+"len": 0.5
+},
+{
+"start": 10.6183,
+"len": 0.5
+},
+{
+"start": 11.9741,
+"len": 2.0
+}
+],
+"label": "Tere tulemast!"
+},
+{
+"i": 21,
+"kind": "word",
+"start": 261.9333,
+"len": 14.8333,
+"regions": [
+{
+"text": "Head isu!",
+"start": 0.8,
+"len": 0.7742
+},
+{
+"text": "Head isu!",
+"start": 5.5742,
+"len": 0.7742
+},
+{
+"text": "Supp.",
+"start": 7.8484,
+"len": 0.7399
+},
+{
+"text": "On.",
+"start": 9.0883,
+"len": 0.5182
+},
+{
+"text": "Laual.",
+"start": 10.1064,
+"len": 0.7166
+},
+{
+"text": "Head.",
+"start": 11.323,
+"len": 0.5185
+},
+{
+"text": "Isu!",
+"start": 12.3415,
+"len": 0.4844
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5742,
+"len": 4.0
+},
+{
+"start": 6.3484,
+"len": 1.5
+},
+{
+"start": 8.5883,
+"len": 0.5
+},
+{
+"start": 9.6064,
+"len": 0.5
+},
+{
+"start": 10.823,
+"len": 0.5
+},
+{
+"start": 11.8415,
+"len": 0.5
+},
+{
+"start": 12.8259,
+"len": 2.0
+}
+],
+"label": "Head isu!"
+},
+{
+"i": 22,
+"kind": "word",
+"start": 276.7667,
+"len": 12.5333,
+"regions": [
+{
+"text": "Härra.",
+"start": 0.8,
+"len": 0.6005
+},
+{
+"text": "Härra.",
+"start": 5.4005,
+"len": 0.6005
+},
+{
+"text": "Tere.",
+"start": 7.5011,
+"len": 0.7166
+},
+{
+"text": "Härra.",
+"start": 8.7176,
+"len": 0.6005
+},
+{
+"text": "Tamm!",
+"start": 9.8182,
+"len": 0.6891
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.4005,
+"len": 4.0
+},
+{
+"start": 6.0011,
+"len": 1.5
+},
+{
+"start": 8.2176,
+"len": 0.5
+},
+{
+"start": 9.3182,
+"len": 0.5
+},
+{
+"start": 10.5073,
+"len": 2.0
+}
+],
+"label": "härra"
+},
+{
+"i": 23,
+"kind": "word",
+"start": 289.3,
+"len": 13.1333,
+"regions": [
+{
+"text": "Proua.",
+"start": 0.8,
+"len": 0.7746
+},
+{
+"text": "Proua.",
+"start": 5.5746,
+"len": 0.7746
+},
+{
+"text": "Tere.",
+"start": 7.8492,
+"len": 0.7166
+},
+{
+"text": "Proua.",
+"start": 9.0658,
+"len": 0.7746
+},
+{
+"text": "Kask!",
+"start": 10.3404,
+"len": 0.763
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5746,
+"len": 4.0
+},
+{
+"start": 6.3492,
+"len": 1.5
+},
+{
+"start": 8.5658,
+"len": 0.5
+},
+{
+"start": 9.8404,
+"len": 0.5
+},
+{
+"start": 11.1034,
+"len": 2.0
+}
+],
+"label": "proua"
+},
+{
+"i": 24,
+"kind": "word",
+"start": 302.4333,
+"len": 16.7,
+"regions": [
+{
+"text": "Meeldiv tutvuda!",
+"start": 0.8,
+"len": 1.2854
+},
+{
+"text": "Meeldiv tutvuda!",
+"start": 6.0854,
+"len": 1.2854
+},
+{
+"text": "Mina.",
+"start": 8.8709,
+"len": 0.6818
+},
+{
+"text": "Olen.",
+"start": 10.0527,
+"len": 0.7282
+},
+{
+"text": "Anna.",
+"start": 11.2809,
+"len": 0.6354
+},
+{
+"text": "Meeldiv.",
+"start": 12.4162,
+"len": 0.8657
+},
+{
+"text": "Tutvuda!",
+"start": 13.7819,
+"len": 0.8907
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 2.0854,
+"len": 4.0
+},
+{
+"start": 7.3709,
+"len": 1.5
+},
+{
+"start": 9.5527,
+"len": 0.5
+},
+{
+"start": 10.7809,
+"len": 0.5
+},
+{
+"start": 11.9162,
+"len": 0.5
+},
+{
+"start": 13.2819,
+"len": 0.5
+},
+{
+"start": 14.6727,
+"len": 2.0
+}
+],
+"label": "Meeldiv tutvuda!"
+},
+{
+"i": 25,
+"kind": "word",
+"start": 319.1333,
+"len": 13.7,
+"regions": [
+{
+"text": "Tere jälle.",
+"start": 0.8,
+"len": 1.0766
+},
+{
+"text": "Tere jälle.",
+"start": 5.8766,
+"len": 1.0766
+},
+{
+"text": "Tere.",
+"start": 8.4531,
+"len": 0.7166
+},
+{
+"text": "Jälle.",
+"start": 9.6697,
+"len": 0.763
+},
+{
+"text": "Mart!",
+"start": 10.9327,
+"len": 0.763
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.8766,
+"len": 4.0
+},
+{
+"start": 6.9531,
+"len": 1.5
+},
+{
+"start": 9.1697,
+"len": 0.5
+},
+{
+"start": 10.4327,
+"len": 0.5
+},
+{
+"start": 11.6956,
+"len": 2.0
+}
+],
+"label": "tere jälle"
+},
+{
+"i": 26,
+"kind": "word",
+"start": 332.8333,
+"len": 15.9333,
+"regions": [
+{
+"text": "Väga meeldiv!",
+"start": 0.8,
+"len": 0.9372
+},
+{
+"text": "Väga meeldiv!",
+"start": 5.7372,
+"len": 0.9372
+},
+{
+"text": "Mina.",
+"start": 8.1744,
+"len": 0.6818
+},
+{
+"text": "Olen.",
+"start": 9.3562,
+"len": 0.7282
+},
+{
+"text": "Kati.",
+"start": 10.5844,
+"len": 0.7746
+},
+{
+"text": "Väga.",
+"start": 11.859,
+"len": 0.6804
+},
+{
+"text": "Meeldiv!",
+"start": 13.0394,
+"len": 0.8675
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.7372,
+"len": 4.0
+},
+{
+"start": 6.6744,
+"len": 1.5
+},
+{
+"start": 8.8562,
+"len": 0.5
+},
+{
+"start": 10.0844,
+"len": 0.5
+},
+{
+"start": 11.359,
+"len": 0.5
+},
+{
+"start": 12.5394,
+"len": 0.5
+},
+{
+"start": 13.9068,
+"len": 2.0
+}
+],
+"label": "Väga meeldiv!"
+},
+{
+"i": 27,
+"kind": "word",
+"start": 348.7667,
+"len": 14.4,
+"regions": [
+{
+"text": "Kahjuks.",
+"start": 0.8,
+"len": 0.9024
+},
+{
+"text": "Kahjuks.",
+"start": 5.7024,
+"len": 0.9024
+},
+{
+"text": "Kahjuks.",
+"start": 8.1047,
+"len": 0.9024
+},
+{
+"text": "Ma.",
+"start": 9.5071,
+"len": 0.564
+},
+{
+"text": "Ei.",
+"start": 10.5711,
+"len": 0.5889
+},
+{
+"text": "Tea.",
+"start": 11.66,
+"len": 0.7282
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.7024,
+"len": 4.0
+},
+{
+"start": 6.6047,
+"len": 1.5
+},
+{
+"start": 9.0071,
+"len": 0.5
+},
+{
+"start": 10.0711,
+"len": 0.5
+},
+{
+"start": 11.16,
+"len": 0.5
+},
+{
+"start": 12.3881,
+"len": 2.0
+}
+],
+"label": "kahjuks"
+},
+{
+"i": 28,
+"kind": "word",
+"start": 363.1667,
+"len": 13.7667,
+"regions": [
+{
+"text": "Palju õnne!",
+"start": 0.8,
+"len": 0.972
+},
+{
+"text": "Palju õnne!",
+"start": 5.772,
+"len": 0.972
+},
+{
+"text": "Palju.",
+"start": 8.244,
+"len": 0.7805
+},
+{
+"text": "Õnne.",
+"start": 9.5245,
+"len": 0.5416
+},
+{
+"text": "Sünnipäevaks!",
+"start": 10.5662,
+"len": 1.181
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.772,
+"len": 4.0
+},
+{
+"start": 6.744,
+"len": 1.5
+},
+{
+"start": 9.0245,
+"len": 0.5
+},
+{
+"start": 10.0662,
+"len": 0.5
+},
+{
+"start": 11.7471,
+"len": 2.0
+}
+],
+"label": "Palju õnne!"
+},
+{
+"i": 29,
+"kind": "word",
+"start": 376.9333,
+"len": 14.6333,
+"regions": [
+{
+"text": "Kõike head!",
+"start": 0.8,
+"len": 1.0301
+},
+{
+"text": "Kõike head!",
+"start": 5.8301,
+"len": 1.0301
+},
+{
+"text": "Kõike.",
+"start": 8.3601,
+"len": 0.821
+},
+{
+"text": "Head.",
+"start": 9.6812,
+"len": 0.5185
+},
+{
+"text": "Ja.",
+"start": 10.6997,
+"len": 0.4496
+},
+{
+"text": "Nägemist!",
+"start": 11.6493,
+"len": 0.9836
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.8301,
+"len": 4.0
+},
+{
+"start": 6.8601,
+"len": 1.5
+},
+{
+"start": 9.1812,
+"len": 0.5
+},
+{
+"start": 10.1997,
+"len": 0.5
+},
+{
+"start": 11.1493,
+"len": 0.5
+},
+{
+"start": 12.6329,
+"len": 2.0
+}
+],
+"label": "Kõike head!"
+},
+{
+"i": 30,
+"kind": "word",
+"start": 391.5667,
+"len": 14.5667,
+"regions": [
+{
+"text": "Head nädalavahetust!",
+"start": 0.8,
+"len": 1.2968
+},
+{
+"text": "Head nädalavahetust!",
+"start": 6.0968,
+"len": 1.2968
+},
+{
+"text": "Aitäh.",
+"start": 8.8936,
+"len": 0.8559
+},
+{
+"text": "Head.",
+"start": 10.2494,
+"len": 0.5185
+},
+{
+"text": "Nädalavahetust!",
+"start": 11.268,
+"len": 1.2854
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 2.0968,
+"len": 4.0
+},
+{
+"start": 7.3936,
+"len": 1.5
+},
+{
+"start": 9.7494,
+"len": 0.5
+},
+{
+"start": 10.768,
+"len": 0.5
+},
+{
+"start": 12.5534,
+"len": 2.0
+}
+],
+"label": "Head nädalavahetust!"
+},
+{
+"i": 31,
+"kind": "word",
+"start": 406.1333,
+"len": 14.0333,
+"regions": [
+{
+"text": "Head päeva.",
+"start": 0.8,
+"len": 0.7862
+},
+{
+"text": "Head päeva.",
+"start": 5.5862,
+"len": 0.7862
+},
+{
+"text": "Aitäh.",
+"start": 7.8724,
+"len": 0.8559
+},
+{
+"text": "Ja.",
+"start": 9.2283,
+"len": 0.4496
+},
+{
+"text": "Head.",
+"start": 10.1779,
+"len": 0.5185
+},
+{
+"text": "Päeva!",
+"start": 11.1964,
+"len": 0.821
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5862,
+"len": 4.0
+},
+{
+"start": 6.3724,
+"len": 1.5
+},
+{
+"start": 8.7283,
+"len": 0.5
+},
+{
+"start": 9.6779,
+"len": 0.5
+},
+{
+"start": 10.6964,
+"len": 0.5
+},
+{
+"start": 12.0175,
+"len": 2.0
+}
+],
+"label": "head päeva"
+},
+{
+"i": 32,
+"kind": "word",
+"start": 420.1667,
+"len": 14.3667,
+"regions": [
+{
+"text": "Head õhtut.",
+"start": 0.8,
+"len": 0.9256
+},
+{
+"text": "Head õhtut.",
+"start": 5.7256,
+"len": 0.9256
+},
+{
+"text": "Head.",
+"start": 8.1512,
+"len": 0.5185
+},
+{
+"text": "Õhtut.",
+"start": 9.1697,
+"len": 0.6581
+},
+{
+"text": "Proua.",
+"start": 10.3278,
+"len": 0.7746
+},
+{
+"text": "Kask!",
+"start": 11.6024,
+"len": 0.763
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.7256,
+"len": 4.0
+},
+{
+"start": 6.6512,
+"len": 1.5
+},
+{
+"start": 8.6697,
+"len": 0.5
+},
+{
+"start": 9.8278,
+"len": 0.5
+},
+{
+"start": 11.1024,
+"len": 0.5
+},
+{
+"start": 12.3654,
+"len": 2.0
+}
+],
+"label": "head õhtut"
+},
+{
+"i": 33,
+"kind": "word",
+"start": 434.5333,
+"len": 11.9667,
+"regions": [
+{
+"text": "Jõudu!",
+"start": 0.8,
+"len": 0.7862
+},
+{
+"text": "Jõudu!",
+"start": 5.5862,
+"len": 0.7862
+},
+{
+"text": "Jõudu.",
+"start": 7.8724,
+"len": 0.7049
+},
+{
+"text": "Tööle!",
+"start": 9.0774,
+"len": 0.8675
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5862,
+"len": 4.0
+},
+{
+"start": 6.3724,
+"len": 1.5
+},
+{
+"start": 8.5774,
+"len": 0.5
+},
+{
+"start": 9.9449,
+"len": 2.0
+}
+],
+"label": "Jõudu!"
+},
+{
+"i": 34,
+"kind": "word",
+"start": 446.5,
+"len": 16.4333,
+"regions": [
+{
+"text": "Pole probleemi.",
+"start": 0.8,
+"len": 1.239
+},
+{
+"text": "Pole probleemi.",
+"start": 6.039,
+"len": 1.239
+},
+{
+"text": "Vabandust.",
+"start": 8.778,
+"len": 0.9024
+},
+{
+"text": "Et.",
+"start": 10.1804,
+"len": 0.4728
+},
+{
+"text": "Hilinesin.",
+"start": 11.1532,
+"len": 0.7862
+},
+{
+"text": "Pole.",
+"start": 12.4394,
+"len": 0.5416
+},
+{
+"text": "Probleemi.",
+"start": 13.481,
+"len": 0.9488
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 2.039,
+"len": 4.0
+},
+{
+"start": 7.278,
+"len": 1.5
+},
+{
+"start": 9.6804,
+"len": 0.5
+},
+{
+"start": 10.6532,
+"len": 0.5
+},
+{
+"start": 11.9394,
+"len": 0.5
+},
+{
+"start": 12.981,
+"len": 0.5
+},
+{
+"start": 14.4298,
+"len": 2.0
+}
+],
+"label": "Pole probleemi."
+},
+{
+"i": 35,
+"kind": "word",
+"start": 462.9333,
+"len": 12.9,
+"regions": [
+{
+"text": "Tänan.",
+"start": 0.8,
+"len": 0.763
+},
+{
+"text": "Tänan.",
+"start": 5.563,
+"len": 0.763
+},
+{
+"text": "Tänan.",
+"start": 7.826,
+"len": 0.763
+},
+{
+"text": "Abi.",
+"start": 9.089,
+"len": 0.6353
+},
+{
+"text": "Eest!",
+"start": 10.2243,
+"len": 0.6683
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.563,
+"len": 4.0
+},
+{
+"start": 6.326,
+"len": 1.5
+},
+{
+"start": 8.589,
+"len": 0.5
+},
+{
+"start": 9.7243,
+"len": 0.5
+},
+{
+"start": 10.8926,
+"len": 2.0
+}
+],
+"label": "tänan"
+},
+{
+"i": 36,
+"kind": "word",
+"start": 475.8333,
+"len": 13.6,
+"regions": [
+{
+"text": "Palun väga!",
+"start": 0.8,
+"len": 1.0301
+},
+{
+"text": "Palun väga!",
+"start": 5.8301,
+"len": 1.0301
+},
+{
+"text": "Tänan.",
+"start": 8.3601,
+"len": 0.763
+},
+{
+"text": "Palun.",
+"start": 9.6231,
+"len": 0.7514
+},
+{
+"text": "Väga!",
+"start": 10.8745,
+"len": 0.7166
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.8301,
+"len": 4.0
+},
+{
+"start": 6.8601,
+"len": 1.5
+},
+{
+"start": 9.1231,
+"len": 0.5
+},
+{
+"start": 10.3745,
+"len": 0.5
+},
+{
+"start": 11.5911,
+"len": 2.0
+}
+],
+"label": "Palun väga!"
+},
+{
+"i": 37,
+"kind": "word",
+"start": 489.4333,
+"len": 13.2333,
+"regions": [
+{
+"text": "Head reisi!",
+"start": 0.8,
+"len": 0.9481
+},
+{
+"text": "Head reisi!",
+"start": 5.7481,
+"len": 0.9481
+},
+{
+"text": "Head.",
+"start": 8.1962,
+"len": 0.5185
+},
+{
+"text": "Reisi.",
+"start": 9.2148,
+"len": 0.8094
+},
+{
+"text": "Mari!",
+"start": 10.5242,
+"len": 0.7049
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.7481,
+"len": 4.0
+},
+{
+"start": 6.6962,
+"len": 1.5
+},
+{
+"start": 8.7148,
+"len": 0.5
+},
+{
+"start": 10.0242,
+"len": 0.5
+},
+{
+"start": 11.2292,
+"len": 2.0
+}
+],
+"label": "Head reisi!"
+},
+{
+"i": 38,
+"kind": "word",
+"start": 502.6667,
+"len": 13.6333,
+"regions": [
+{
+"text": "Tervist.",
+"start": 0.8,
+"len": 1.0068
+},
+{
+"text": "Tervist.",
+"start": 5.8068,
+"len": 1.0068
+},
+{
+"text": "Tervist.",
+"start": 8.3137,
+"len": 1.0068
+},
+{
+"text": "Härra.",
+"start": 9.8205,
+"len": 0.6005
+},
+{
+"text": "Tamm!",
+"start": 10.9211,
+"len": 0.6891
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.8068,
+"len": 4.0
+},
+{
+"start": 6.8137,
+"len": 1.5
+},
+{
+"start": 9.3205,
+"len": 0.5
+},
+{
+"start": 10.4211,
+"len": 0.5
+},
+{
+"start": 11.6102,
+"len": 2.0
+}
+],
+"label": "tervist"
+},
+{
+"i": 39,
+"kind": "word",
+"start": 516.3,
+"len": 11.6333,
+"regions": [
+{
+"text": "Näeme!",
+"start": 0.8,
+"len": 0.7282
+},
+{
+"text": "Näeme!",
+"start": 5.5282,
+"len": 0.7282
+},
+{
+"text": "Näeme.",
+"start": 7.7563,
+"len": 0.7746
+},
+{
+"text": "Homme!",
+"start": 9.0309,
+"len": 0.5885
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5282,
+"len": 4.0
+},
+{
+"start": 6.2563,
+"len": 1.5
+},
+{
+"start": 8.5309,
+"len": 0.5
+},
+{
+"start": 9.6195,
+"len": 2.0
+}
+],
+"label": "Näeme!"
+},
+{
+"i": 40,
+"kind": "word",
+"start": 527.9333,
+"len": 14.0667,
+"regions": [
+{
+"text": "Pole hullu.",
+"start": 0.8,
+"len": 0.8559
+},
+{
+"text": "Pole hullu.",
+"start": 5.6559,
+"len": 0.8559
+},
+{
+"text": "Ma.",
+"start": 8.0117,
+"len": 0.564
+},
+{
+"text": "Unustasin.",
+"start": 9.0757,
+"len": 0.84
+},
+{
+"text": "Pole.",
+"start": 10.4157,
+"len": 0.5416
+},
+{
+"text": "Hullu.",
+"start": 11.4574,
+"len": 0.5886
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.6559,
+"len": 4.0
+},
+{
+"start": 6.5117,
+"len": 1.5
+},
+{
+"start": 8.5757,
+"len": 0.5
+},
+{
+"start": 9.9157,
+"len": 0.5
+},
+{
+"start": 10.9574,
+"len": 0.5
+},
+{
+"start": 12.0459,
+"len": 2.0
+}
+],
+"label": "Pole hullu."
+},
+{
+"i": 41,
+"kind": "word",
+"start": 542.0,
+"len": 14.8,
+"regions": [
+{
+"text": "Mis uudist?",
+"start": 0.8,
+"len": 1.0533
+},
+{
+"text": "Mis uudist?",
+"start": 5.8533,
+"len": 1.0533
+},
+{
+"text": "Tere.",
+"start": 8.4066,
+"len": 0.7166
+},
+{
+"text": "Kati.",
+"start": 9.6231,
+"len": 0.7746
+},
+{
+"text": "Mis.",
+"start": 10.8977,
+"len": 0.7166
+},
+{
+"text": "Uudist?",
+"start": 12.1143,
+"len": 0.6811
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.8533,
+"len": 4.0
+},
+{
+"start": 6.9066,
+"len": 1.5
+},
+{
+"start": 9.1231,
+"len": 0.5
+},
+{
+"start": 10.3977,
+"len": 0.5
+},
+{
+"start": 11.6143,
+"len": 0.5
+},
+{
+"start": 12.7954,
+"len": 2.0
+}
+],
+"label": "Mis uudist?"
+},
+{
+"i": 42,
+"kind": "title",
+"start": 556.8,
+"len": 2.5,
+"regions": [],
+"gaps": [
+{
+"start": 0.0,
+"len": 2.5
+}
+],
+"label": "متن"
+},
+{
+"i": 43,
+"kind": "text",
+"start": 559.3,
+"len": 6.5333,
+"regions": [
+{
+"text": "On.",
+"start": 0.8,
+"len": 0.5182
+},
+{
+"text": "Esmaspäeva.",
+"start": 1.8182,
+"len": 1.0068
+},
+{
+"text": "Hommik.",
+"start": 3.325,
+"len": 0.6929
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.3182,
+"len": 0.5
+},
+{
+"start": 2.825,
+"len": 0.5
+},
+{
+"start": 4.018,
+"len": 2.5
+}
+],
+"label": "On esmaspäeva hommik."
+},
+{
+"i": 44,
+"kind": "text",
+"start": 565.8333,
+"len": 6.6333,
+"regions": [
+{
+"text": "Anna.",
+"start": 0.8,
+"len": 0.6354
+},
+{
+"text": "Läheb.",
+"start": 1.9354,
+"len": 0.7863
+},
+{
+"text": "Tööle.",
+"start": 3.2217,
+"len": 0.8907
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.4354,
+"len": 0.5
+},
+{
+"start": 2.7217,
+"len": 0.5
+},
+{
+"start": 4.1124,
+"len": 2.5
+}
+],
+"label": "Anna läheb tööle."
+},
+{
+"i": 45,
+"kind": "text",
+"start": 572.4667,
+"len": 8.7667,
+"regions": [
+{
+"text": "Trepil.",
+"start": 0.8,
+"len": 0.8791
+},
+{
+"text": "On.",
+"start": 2.1791,
+"len": 0.5182
+},
+{
+"text": "Naaber.",
+"start": 3.1973,
+"len": 0.8327
+},
+{
+"text": "Härra.",
+"start": 4.53,
+"len": 0.6005
+},
+{
+"text": "Tamm.",
+"start": 5.6305,
+"len": 0.6353
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.6791,
+"len": 0.5
+},
+{
+"start": 2.6973,
+"len": 0.5
+},
+{
+"start": 4.03,
+"len": 0.5
+},
+{
+"start": 5.1305,
+"len": 0.5
+},
+{
+"start": 6.2658,
+"len": 2.5
+}
+],
+"label": "Trepil on naaber, härra Tamm."
+},
+{
+"i": 46,
+"kind": "text",
+"start": 581.2333,
+"len": 7.6667,
+"regions": [
+{
+"text": "Tere.",
+"start": 0.8,
+"len": 0.7166
+},
+{
+"text": "Hommikust.",
+"start": 2.0166,
+"len": 0.8434
+},
+{
+"text": "Härra.",
+"start": 3.3599,
+"len": 0.6005
+},
+{
+"text": "Tamm!",
+"start": 4.4605,
+"len": 0.6891
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5166,
+"len": 0.5
+},
+{
+"start": 2.8599,
+"len": 0.5
+},
+{
+"start": 3.9605,
+"len": 0.5
+},
+{
+"start": 5.1495,
+"len": 2.5
+}
+],
+"label": "Tere hommikust, härra Tamm!"
+},
+{
+"i": 47,
+"kind": "text",
+"start": 588.9,
+"len": 9.0333,
+"regions": [
+{
+"text": "Tere.",
+"start": 0.8,
+"len": 0.7166
+},
+{
+"text": "Hommikust.",
+"start": 2.0166,
+"len": 0.8434
+},
+{
+"text": "Anna.",
+"start": 3.3599,
+"len": 0.6354
+},
+{
+"text": "Kuidas.",
+"start": 4.4953,
+"len": 0.8094
+},
+{
+"text": "Läheb?",
+"start": 5.8047,
+"len": 0.7283
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5166,
+"len": 0.5
+},
+{
+"start": 2.8599,
+"len": 0.5
+},
+{
+"start": 3.9953,
+"len": 0.5
+},
+{
+"start": 5.3047,
+"len": 0.5
+},
+{
+"start": 6.533,
+"len": 2.5
+}
+],
+"label": "Tere hommikust, Anna! Kuidas läheb?"
+},
+{
+"i": 48,
+"kind": "text",
+"start": 597.9333,
+"len": 7.6,
+"regions": [
+{
+"text": "Hästi.",
+"start": 0.8,
+"len": 0.6814
+},
+{
+"text": "Aitäh.",
+"start": 1.9814,
+"len": 0.8559
+},
+{
+"text": "Ja.",
+"start": 3.3373,
+"len": 0.4496
+},
+{
+"text": "Teil?",
+"start": 4.2868,
+"len": 0.7862
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.4814,
+"len": 0.5
+},
+{
+"start": 2.8373,
+"len": 0.5
+},
+{
+"start": 3.7868,
+"len": 0.5
+},
+{
+"start": 5.0731,
+"len": 2.5
+}
+],
+"label": "Hästi, aitäh. Ja teil?"
+},
+{
+"i": 49,
+"kind": "text",
+"start": 605.5333,
+"len": 9.5333,
+"regions": [
+{
+"text": "Nii.",
+"start": 0.8,
+"len": 0.6005
+},
+{
+"text": "Ja.",
+"start": 1.9005,
+"len": 0.4496
+},
+{
+"text": "Naa.",
+"start": 2.8501,
+"len": 0.6224
+},
+{
+"text": "Mu.",
+"start": 3.9725,
+"len": 0.4844
+},
+{
+"text": "Jalg.",
+"start": 4.9569,
+"len": 0.6817
+},
+{
+"text": "Valutab.",
+"start": 6.1386,
+"len": 0.8907
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.4005,
+"len": 0.5
+},
+{
+"start": 2.3501,
+"len": 0.5
+},
+{
+"start": 3.4725,
+"len": 0.5
+},
+{
+"start": 4.4569,
+"len": 0.5
+},
+{
+"start": 5.6386,
+"len": 0.5
+},
+{
+"start": 7.0294,
+"len": 2.5
+}
+],
+"label": "Nii ja naa. Mu jalg valutab."
+},
+{
+"i": 50,
+"kind": "text",
+"start": 615.0667,
+"len": 7.5,
+"regions": [
+{
+"text": "Kahjuks.",
+"start": 0.8,
+"len": 0.9024
+},
+{
+"text": "On.",
+"start": 2.2024,
+"len": 0.5182
+},
+{
+"text": "Õues.",
+"start": 3.2205,
+"len": 0.763
+},
+{
+"text": "Jää.",
+"start": 4.4835,
+"len": 0.5058
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.7024,
+"len": 0.5
+},
+{
+"start": 2.7205,
+"len": 0.5
+},
+{
+"start": 3.9835,
+"len": 0.5
+},
+{
+"start": 4.9893,
+"len": 2.5
+}
+],
+"label": "Kahjuks on õues jää."
+},
+{
+"i": 51,
+"kind": "text",
+"start": 622.5667,
+"len": 7.4333,
+"regions": [
+{
+"text": "Head.",
+"start": 0.8,
+"len": 0.5185
+},
+{
+"text": "Päeva.",
+"start": 1.8185,
+"len": 0.821
+},
+{
+"text": "Härra.",
+"start": 3.1396,
+"len": 0.6005
+},
+{
+"text": "Tamm!",
+"start": 4.2401,
+"len": 0.6891
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.3185,
+"len": 0.5
+},
+{
+"start": 2.6396,
+"len": 0.5
+},
+{
+"start": 3.7401,
+"len": 0.5
+},
+{
+"start": 4.9292,
+"len": 2.5
+}
+],
+"label": "Head päeva, härra Tamm!"
+},
+{
+"i": 52,
+"kind": "text",
+"start": 630.0,
+"len": 7.8667,
+"regions": [
+{
+"text": "Aitäh.",
+"start": 0.8,
+"len": 0.8559
+},
+{
+"text": "Anna.",
+"start": 2.1559,
+"len": 0.6354
+},
+{
+"text": "Jõudu.",
+"start": 3.2912,
+"len": 0.7049
+},
+{
+"text": "Tööle!",
+"start": 4.4962,
+"len": 0.8675
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.6559,
+"len": 0.5
+},
+{
+"start": 2.7912,
+"len": 0.5
+},
+{
+"start": 3.9962,
+"len": 0.5
+},
+{
+"start": 5.3637,
+"len": 2.5
+}
+],
+"label": "Aitäh, Anna! Jõudu tööle!"
+},
+{
+"i": 53,
+"kind": "text",
+"start": 637.8667,
+"len": 8.8333,
+"regions": [
+{
+"text": "Bussis.",
+"start": 0.8,
+"len": 0.6786
+},
+{
+"text": "On.",
+"start": 1.9786,
+"len": 0.5182
+},
+{
+"text": "Anna.",
+"start": 2.9968,
+"len": 0.6354
+},
+{
+"text": "Sõbranna.",
+"start": 4.1322,
+"len": 0.9024
+},
+{
+"text": "Kati.",
+"start": 5.5345,
+"len": 0.7746
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.4786,
+"len": 0.5
+},
+{
+"start": 2.4968,
+"len": 0.5
+},
+{
+"start": 3.6322,
+"len": 0.5
+},
+{
+"start": 5.0345,
+"len": 0.5
+},
+{
+"start": 6.3091,
+"len": 2.5
+}
+],
+"label": "Bussis on Anna sõbranna Kati."
+},
+{
+"i": 54,
+"kind": "text",
+"start": 646.7,
+"len": 7.6,
+"regions": [
+{
+"text": "Tšau.",
+"start": 0.8,
+"len": 0.608
+},
+{
+"text": "Kati.",
+"start": 1.908,
+"len": 0.7746
+},
+{
+"text": "Mis.",
+"start": 3.1826,
+"len": 0.7166
+},
+{
+"text": "Uudist?",
+"start": 4.3991,
+"len": 0.6811
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.408,
+"len": 0.5
+},
+{
+"start": 2.6826,
+"len": 0.5
+},
+{
+"start": 3.8991,
+"len": 0.5
+},
+{
+"start": 5.0802,
+"len": 2.5
+}
+],
+"label": "Tšau, Kati! Mis uudist?"
+},
+{
+"i": 55,
+"kind": "text",
+"start": 654.3,
+"len": 8.6333,
+"regions": [
+{
+"text": "Tšau.",
+"start": 0.8,
+"len": 0.608
+},
+{
+"text": "Mul.",
+"start": 1.908,
+"len": 0.5735
+},
+{
+"text": "Läheb.",
+"start": 2.9815,
+"len": 0.7863
+},
+{
+"text": "Väga.",
+"start": 4.2678,
+"len": 0.6804
+},
+{
+"text": "Hästi.",
+"start": 5.4482,
+"len": 0.6814
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.408,
+"len": 0.5
+},
+{
+"start": 2.4815,
+"len": 0.5
+},
+{
+"start": 3.7678,
+"len": 0.5
+},
+{
+"start": 4.9482,
+"len": 0.5
+},
+{
+"start": 6.1296,
+"len": 2.5
+}
+],
+"label": "Tšau! Mul läheb väga hästi."
+},
+{
+"i": 56,
+"kind": "text",
+"start": 662.9333,
+"len": 7.6333,
+"regions": [
+{
+"text": "Täna.",
+"start": 0.8,
+"len": 0.6585
+},
+{
+"text": "On.",
+"start": 1.9585,
+"len": 0.5182
+},
+{
+"text": "Minu.",
+"start": 2.9767,
+"len": 0.6586
+},
+{
+"text": "Sünnipäev.",
+"start": 4.1353,
+"len": 0.972
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.4585,
+"len": 0.5
+},
+{
+"start": 2.4767,
+"len": 0.5
+},
+{
+"start": 3.6353,
+"len": 0.5
+},
+{
+"start": 5.1073,
+"len": 2.5
+}
+],
+"label": "Täna on minu sünnipäev."
+},
+{
+"i": 57,
+"kind": "text",
+"start": 670.5667,
+"len": 6.4,
+"regions": [
+{
+"text": "Palju.",
+"start": 0.8,
+"len": 0.7805
+},
+{
+"text": "Õnne.",
+"start": 2.0805,
+"len": 0.5416
+},
+{
+"text": "Kati!",
+"start": 3.1221,
+"len": 0.7514
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5805,
+"len": 0.5
+},
+{
+"start": 2.6221,
+"len": 0.5
+},
+{
+"start": 3.8735,
+"len": 2.5
+}
+],
+"label": "Palju õnne, Kati!"
+},
+{
+"i": 58,
+"kind": "text",
+"start": 676.9667,
+"len": 5.2333,
+"regions": [
+{
+"text": "Suur.",
+"start": 0.8,
+"len": 0.7834
+},
+{
+"text": "Aitäh!",
+"start": 2.0834,
+"len": 0.6466
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5834,
+"len": 0.5
+},
+{
+"start": 2.7301,
+"len": 2.5
+}
+],
+"label": "Suur aitäh!"
+},
+{
+"i": 59,
+"kind": "text",
+"start": 682.2,
+"len": 7.7667,
+"regions": [
+{
+"text": "Tööl.",
+"start": 0.8,
+"len": 0.8276
+},
+{
+"text": "On.",
+"start": 2.1276,
+"len": 0.5182
+},
+{
+"text": "Uus.",
+"start": 3.1458,
+"len": 0.6449
+},
+{
+"text": "Kolleeg.",
+"start": 4.2907,
+"len": 0.972
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.6276,
+"len": 0.5
+},
+{
+"start": 2.6458,
+"len": 0.5
+},
+{
+"start": 3.7907,
+"len": 0.5
+},
+{
+"start": 5.2627,
+"len": 2.5
+}
+],
+"label": "Tööl on uus kolleeg."
+},
+{
+"i": 60,
+"kind": "text",
+"start": 689.9667,
+"len": 7.5667,
+"regions": [
+{
+"text": "Tere.",
+"start": 0.8,
+"len": 0.7166
+},
+{
+"text": "Mina.",
+"start": 2.0166,
+"len": 0.6818
+},
+{
+"text": "Olen.",
+"start": 3.1984,
+"len": 0.7282
+},
+{
+"text": "Anna.",
+"start": 4.4265,
+"len": 0.6354
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5166,
+"len": 0.5
+},
+{
+"start": 2.6984,
+"len": 0.5
+},
+{
+"start": 3.9265,
+"len": 0.5
+},
+{
+"start": 5.0619,
+"len": 2.5
+}
+],
+"label": "Tere! Mina olen Anna."
+},
+{
+"i": 61,
+"kind": "text",
+"start": 697.5333,
+"len": 10.6,
+"regions": [
+{
+"text": "Tere.",
+"start": 0.8,
+"len": 0.7166
+},
+{
+"text": "Mina.",
+"start": 2.0166,
+"len": 0.6818
+},
+{
+"text": "Olen.",
+"start": 3.1984,
+"len": 0.7282
+},
+{
+"text": "Peeter.",
+"start": 4.4265,
+"len": 0.914
+},
+{
+"text": "Meeldiv.",
+"start": 5.8405,
+"len": 0.8657
+},
+{
+"text": "Tutvuda!",
+"start": 7.2062,
+"len": 0.8907
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5166,
+"len": 0.5
+},
+{
+"start": 2.6984,
+"len": 0.5
+},
+{
+"start": 3.9265,
+"len": 0.5
+},
+{
+"start": 5.3405,
+"len": 0.5
+},
+{
+"start": 6.7062,
+"len": 0.5
+},
+{
+"start": 8.0969,
+"len": 2.5
+}
+],
+"label": "Tere! Mina olen Peeter. Meeldiv tutvuda!"
+},
+{
+"i": 62,
+"kind": "text",
+"start": 708.1333,
+"len": 10.7333,
+"regions": [
+{
+"text": "Väga.",
+"start": 0.8,
+"len": 0.6804
+},
+{
+"text": "Meeldiv.",
+"start": 1.9804,
+"len": 0.8657
+},
+{
+"text": "Tere.",
+"start": 3.3461,
+"len": 0.7166
+},
+{
+"text": "Tulemast.",
+"start": 4.5626,
+"len": 0.8559
+},
+{
+"text": "Meie.",
+"start": 5.9185,
+"len": 0.7398
+},
+{
+"text": "Kontorisse!",
+"start": 7.1583,
+"len": 1.0649
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.4804,
+"len": 0.5
+},
+{
+"start": 2.8461,
+"len": 0.5
+},
+{
+"start": 4.0626,
+"len": 0.5
+},
+{
+"start": 5.4185,
+"len": 0.5
+},
+{
+"start": 6.6583,
+"len": 0.5
+},
+{
+"start": 8.2232,
+"len": 2.5
+}
+],
+"label": "Väga meeldiv! Tere tulemast meie kontorisse!"
+},
+{
+"i": 63,
+"kind": "text",
+"start": 718.8667,
+"len": 4.1,
+"regions": [
+{
+"text": "Tänan!",
+"start": 0.8,
+"len": 0.7746
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5746,
+"len": 2.5
+}
+],
+"label": "Tänan!"
+},
+{
+"i": 64,
+"kind": "text",
+"start": 722.9667,
+"len": 5.3,
+"regions": [
+{
+"text": "Palun.",
+"start": 0.8,
+"len": 0.7514
+},
+{
+"text": "Väga!",
+"start": 2.0514,
+"len": 0.7166
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5514,
+"len": 0.5
+},
+{
+"start": 2.7679,
+"len": 2.5
+}
+],
+"label": "Palun väga!"
+},
+{
+"i": 65,
+"kind": "text",
+"start": 728.2667,
+"len": 8.9667,
+"regions": [
+{
+"text": "Kell.",
+"start": 0.8,
+"len": 0.7282
+},
+{
+"text": "Kümme.",
+"start": 2.0282,
+"len": 0.6701
+},
+{
+"text": "Tuleb.",
+"start": 3.1983,
+"len": 0.7515
+},
+{
+"text": "Proua.",
+"start": 4.4498,
+"len": 0.7746
+},
+{
+"text": "Kask.",
+"start": 5.7244,
+"len": 0.7282
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5282,
+"len": 0.5
+},
+{
+"start": 2.6983,
+"len": 0.5
+},
+{
+"start": 3.9498,
+"len": 0.5
+},
+{
+"start": 5.2244,
+"len": 0.5
+},
+{
+"start": 6.4525,
+"len": 2.5
+}
+],
+"label": "Kell kümme tuleb proua Kask."
+},
+{
+"i": 66,
+"kind": "text",
+"start": 737.2333,
+"len": 7.9333,
+"regions": [
+{
+"text": "Tere.",
+"start": 0.8,
+"len": 0.7166
+},
+{
+"text": "Päevast.",
+"start": 2.0166,
+"len": 0.8791
+},
+{
+"text": "Proua.",
+"start": 3.3957,
+"len": 0.7746
+},
+{
+"text": "Kask!",
+"start": 4.6703,
+"len": 0.763
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5166,
+"len": 0.5
+},
+{
+"start": 2.8957,
+"len": 0.5
+},
+{
+"start": 4.1703,
+"len": 0.5
+},
+{
+"start": 5.4333,
+"len": 2.5
+}
+],
+"label": "Tere päevast, proua Kask!"
+},
+{
+"i": 67,
+"kind": "text",
+"start": 745.1667,
+"len": 6.4667,
+"regions": [
+{
+"text": "Vabandust.",
+"start": 0.8,
+"len": 0.9024
+},
+{
+"text": "Et.",
+"start": 2.2024,
+"len": 0.4728
+},
+{
+"text": "Hilinesin.",
+"start": 3.1751,
+"len": 0.7862
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.7024,
+"len": 0.5
+},
+{
+"start": 2.6751,
+"len": 0.5
+},
+{
+"start": 3.9614,
+"len": 2.5
+}
+],
+"label": "Vabandust, et hilinesin."
+},
+{
+"i": 68,
+"kind": "text",
+"start": 751.6333,
+"len": 5.3,
+"regions": [
+{
+"text": "Pole.",
+"start": 0.8,
+"len": 0.5416
+},
+{
+"text": "Probleemi.",
+"start": 1.8416,
+"len": 0.9488
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.3416,
+"len": 0.5
+},
+{
+"start": 2.7904,
+"len": 2.5
+}
+],
+"label": "Pole probleemi."
+},
+{
+"i": 69,
+"kind": "text",
+"start": 756.9333,
+"len": 7.6,
+"regions": [
+{
+"text": "Lõunal.",
+"start": 0.8,
+"len": 0.7398
+},
+{
+"text": "Sööb.",
+"start": 2.0398,
+"len": 0.7282
+},
+{
+"text": "Anna.",
+"start": 3.2679,
+"len": 0.6354
+},
+{
+"text": "Suppi.",
+"start": 4.4033,
+"len": 0.6817
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5398,
+"len": 0.5
+},
+{
+"start": 2.7679,
+"len": 0.5
+},
+{
+"start": 3.9033,
+"len": 0.5
+},
+{
+"start": 5.085,
+"len": 2.5
+}
+],
+"label": "Lõunal sööb Anna suppi."
+},
+{
+"i": 70,
+"kind": "text",
+"start": 764.5333,
+"len": 7.3,
+"regions": [
+{
+"text": "Peeter.",
+"start": 0.8,
+"len": 0.914
+},
+{
+"text": "Ütleb.",
+"start": 2.214,
+"len": 0.5773
+},
+{
+"text": "Head.",
+"start": 3.2912,
+"len": 0.5185
+},
+{
+"text": "Isu!",
+"start": 4.3098,
+"len": 0.4844
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.714,
+"len": 0.5
+},
+{
+"start": 2.7912,
+"len": 0.5
+},
+{
+"start": 3.8098,
+"len": 0.5
+},
+{
+"start": 4.7942,
+"len": 2.5
+}
+],
+"label": "Peeter ütleb: head isu!"
+},
+{
+"i": 71,
+"kind": "text",
+"start": 771.8333,
+"len": 9.0333,
+"regions": [
+{
+"text": "Vabandust.",
+"start": 0.8,
+"len": 0.9024
+},
+{
+"text": "Ma.",
+"start": 2.2024,
+"len": 0.564
+},
+{
+"text": "Ei.",
+"start": 3.2663,
+"len": 0.5889
+},
+{
+"text": "Leia.",
+"start": 4.3552,
+"len": 0.8094
+},
+{
+"text": "Tassi.",
+"start": 5.6647,
+"len": 0.8443
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.7024,
+"len": 0.5
+},
+{
+"start": 2.7663,
+"len": 0.5
+},
+{
+"start": 3.8552,
+"len": 0.5
+},
+{
+"start": 5.1647,
+"len": 0.5
+},
+{
+"start": 6.5089,
+"len": 2.5
+}
+],
+"label": "Vabandust, ma ei leia tassi."
+},
+{
+"i": 72,
+"kind": "text",
+"start": 780.8667,
+"len": 8.7333,
+"regions": [
+{
+"text": "Pole.",
+"start": 0.8,
+"len": 0.5416
+},
+{
+"text": "Viga.",
+"start": 1.8416,
+"len": 0.6933
+},
+{
+"text": "Siin.",
+"start": 3.035,
+"len": 0.7978
+},
+{
+"text": "On.",
+"start": 4.3328,
+"len": 0.5182
+},
+{
+"text": "Klaas.",
+"start": 5.351,
+"len": 0.8791
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.3416,
+"len": 0.5
+},
+{
+"start": 2.535,
+"len": 0.5
+},
+{
+"start": 3.8328,
+"len": 0.5
+},
+{
+"start": 4.851,
+"len": 0.5
+},
+{
+"start": 6.2301,
+"len": 2.5
+}
+],
+"label": "Pole viga, siin on klaas."
+},
+{
+"i": 73,
+"kind": "text",
+"start": 789.6,
+"len": 8.4,
+"regions": [
+{
+"text": "Õhtul.",
+"start": 0.8,
+"len": 0.6139
+},
+{
+"text": "Ütleb.",
+"start": 1.9139,
+"len": 0.5773
+},
+{
+"text": "Anna.",
+"start": 2.9912,
+"len": 0.6354
+},
+{
+"text": "Head.",
+"start": 4.1266,
+"len": 0.5185
+},
+{
+"text": "Aega!",
+"start": 5.1451,
+"len": 0.7485
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.4139,
+"len": 0.5
+},
+{
+"start": 2.4912,
+"len": 0.5
+},
+{
+"start": 3.6266,
+"len": 0.5
+},
+{
+"start": 4.6451,
+"len": 0.5
+},
+{
+"start": 5.8937,
+"len": 2.5
+}
+],
+"label": "Õhtul ütleb Anna: head aega!"
+},
+{
+"i": 74,
+"kind": "text",
+"start": 798.0,
+"len": 5.4333,
+"regions": [
+{
+"text": "Homseni.",
+"start": 0.8,
+"len": 0.7394
+},
+{
+"text": "Peeter!",
+"start": 2.0394,
+"len": 0.8675
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5394,
+"len": 0.5
+},
+{
+"start": 2.9069,
+"len": 2.5
+}
+],
+"label": "Homseni, Peeter!"
+},
+{
+"i": 75,
+"kind": "text",
+"start": 803.4333,
+"len": 7.6333,
+"regions": [
+{
+"text": "Nägemist.",
+"start": 0.8,
+"len": 0.9836
+},
+{
+"text": "Anna.",
+"start": 2.2836,
+"len": 0.6354
+},
+{
+"text": "Head.",
+"start": 3.419,
+"len": 0.5185
+},
+{
+"text": "Õhtut!",
+"start": 4.4376,
+"len": 0.6694
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.7836,
+"len": 0.5
+},
+{
+"start": 2.919,
+"len": 0.5
+},
+{
+"start": 3.9376,
+"len": 0.5
+},
+{
+"start": 5.107,
+"len": 2.5
+}
+],
+"label": "Nägemist, Anna! Head õhtut!"
+},
+{
+"i": 76,
+"kind": "text",
+"start": 811.0667,
+"len": 8.6667,
+"regions": [
+{
+"text": "Härra.",
+"start": 0.8,
+"len": 0.6005
+},
+{
+"text": "Tamm.",
+"start": 1.9005,
+"len": 0.6353
+},
+{
+"text": "Tunneb.",
+"start": 3.0358,
+"len": 0.8443
+},
+{
+"text": "End.",
+"start": 4.3801,
+"len": 0.5541
+},
+{
+"text": "Halvasti.",
+"start": 5.4341,
+"len": 0.7277
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.4005,
+"len": 0.5
+},
+{
+"start": 2.5358,
+"len": 0.5
+},
+{
+"start": 3.8801,
+"len": 0.5
+},
+{
+"start": 4.9341,
+"len": 0.5
+},
+{
+"start": 6.1618,
+"len": 2.5
+}
+],
+"label": "Härra Tamm tunneb end halvasti."
+},
+{
+"i": 77,
+"kind": "text",
+"start": 819.7333,
+"len": 8.3333,
+"regions": [
+{
+"text": "Pole.",
+"start": 0.8,
+"len": 0.5416
+},
+{
+"text": "Hullu.",
+"start": 1.8416,
+"len": 0.5886
+},
+{
+"text": "Homme.",
+"start": 2.9302,
+"len": 0.5885
+},
+{
+"text": "On.",
+"start": 4.0187,
+"len": 0.5182
+},
+{
+"text": "Parem.",
+"start": 5.0369,
+"len": 0.7747
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.3416,
+"len": 0.5
+},
+{
+"start": 2.4302,
+"len": 0.5
+},
+{
+"start": 3.5187,
+"len": 0.5
+},
+{
+"start": 4.5369,
+"len": 0.5
+},
+{
+"start": 5.8116,
+"len": 2.5
+}
+],
+"label": "Pole hullu, homme on parem."
+},
+{
+"i": 78,
+"kind": "text",
+"start": 828.0667,
+"len": 8.8,
+"regions": [
+{
+"text": "Õhtul.",
+"start": 0.8,
+"len": 0.6139
+},
+{
+"text": "Helistab.",
+"start": 1.9139,
+"len": 0.705
+},
+{
+"text": "Anna.",
+"start": 3.119,
+"len": 0.6354
+},
+{
+"text": "Härra.",
+"start": 4.2543,
+"len": 0.6005
+},
+{
+"text": "Tammele.",
+"start": 5.3549,
+"len": 0.9256
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.4139,
+"len": 0.5
+},
+{
+"start": 2.619,
+"len": 0.5
+},
+{
+"start": 3.7543,
+"len": 0.5
+},
+{
+"start": 4.8549,
+"len": 0.5
+},
+{
+"start": 6.2805,
+"len": 2.5
+}
+],
+"label": "Õhtul helistab Anna härra Tammele."
+},
+{
+"i": 79,
+"kind": "text",
+"start": 836.8667,
+"len": 9.1,
+"regions": [
+{
+"text": "Tere.",
+"start": 0.8,
+"len": 0.7166
+},
+{
+"text": "Õhtust.",
+"start": 2.0166,
+"len": 0.7514
+},
+{
+"text": "Kuidas.",
+"start": 3.2679,
+"len": 0.8094
+},
+{
+"text": "Teil.",
+"start": 4.5774,
+"len": 0.7746
+},
+{
+"text": "Läheb?",
+"start": 5.852,
+"len": 0.7283
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5166,
+"len": 0.5
+},
+{
+"start": 2.7679,
+"len": 0.5
+},
+{
+"start": 4.0774,
+"len": 0.5
+},
+{
+"start": 5.352,
+"len": 0.5
+},
+{
+"start": 6.5802,
+"len": 2.5
+}
+],
+"label": "Tere õhtust! Kuidas teil läheb?"
+},
+{
+"i": 80,
+"kind": "text",
+"start": 845.9667,
+"len": 9.7667,
+"regions": [
+{
+"text": "Aitäh.",
+"start": 0.8,
+"len": 0.8559
+},
+{
+"text": "Nüüd.",
+"start": 2.1559,
+"len": 0.7746
+},
+{
+"text": "Juba.",
+"start": 3.4305,
+"len": 0.7148
+},
+{
+"text": "Paremini.",
+"start": 4.6453,
+"len": 0.6542
+},
+{
+"text": "Ja.",
+"start": 5.7995,
+"len": 0.4496
+},
+{
+"text": "Sul?",
+"start": 6.7491,
+"len": 0.496
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.6559,
+"len": 0.5
+},
+{
+"start": 2.9305,
+"len": 0.5
+},
+{
+"start": 4.1453,
+"len": 0.5
+},
+{
+"start": 5.2995,
+"len": 0.5
+},
+{
+"start": 6.2491,
+"len": 0.5
+},
+{
+"start": 7.2451,
+"len": 2.5
+}
+],
+"label": "Aitäh, nüüd juba paremini. Ja sul?"
+},
+{
+"i": 81,
+"kind": "text",
+"start": 855.7333,
+"len": 7.4667,
+"regions": [
+{
+"text": "Mul.",
+"start": 0.8,
+"len": 0.5735
+},
+{
+"text": "Läheb.",
+"start": 1.8735,
+"len": 0.7863
+},
+{
+"text": "Ka.",
+"start": 3.1598,
+"len": 0.6121
+},
+{
+"text": "Hästi.",
+"start": 4.2719,
+"len": 0.6814
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.3735,
+"len": 0.5
+},
+{
+"start": 2.6598,
+"len": 0.5
+},
+{
+"start": 3.7719,
+"len": 0.5
+},
+{
+"start": 4.9533,
+"len": 2.5
+}
+],
+"label": "Mul läheb ka hästi."
+},
+{
+"i": 82,
+"kind": "text",
+"start": 863.2,
+"len": 8.4667,
+"regions": [
+{
+"text": "Nädalavahetusel.",
+"start": 0.8,
+"len": 1.0174
+},
+{
+"text": "Sõidab.",
+"start": 2.3174,
+"len": 0.821
+},
+{
+"text": "Kati.",
+"start": 3.6385,
+"len": 0.7746
+},
+{
+"text": "Tartusse.",
+"start": 4.9131,
+"len": 1.0533
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.8174,
+"len": 0.5
+},
+{
+"start": 3.1385,
+"len": 0.5
+},
+{
+"start": 4.4131,
+"len": 0.5
+},
+{
+"start": 5.9663,
+"len": 2.5
+}
+],
+"label": "Nädalavahetusel sõidab Kati Tartusse."
+},
+{
+"i": 83,
+"kind": "text",
+"start": 871.6667,
+"len": 8.9,
+"regions": [
+{
+"text": "Head.",
+"start": 0.8,
+"len": 0.5185
+},
+{
+"text": "Reisi.",
+"start": 1.8185,
+"len": 0.8094
+},
+{
+"text": "Ja.",
+"start": 3.128,
+"len": 0.4496
+},
+{
+"text": "Head.",
+"start": 4.0776,
+"len": 0.5185
+},
+{
+"text": "Nädalavahetust!",
+"start": 5.0961,
+"len": 1.2854
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.3185,
+"len": 0.5
+},
+{
+"start": 2.628,
+"len": 0.5
+},
+{
+"start": 3.5776,
+"len": 0.5
+},
+{
+"start": 4.5961,
+"len": 0.5
+},
+{
+"start": 6.3815,
+"len": 2.5
+}
+],
+"label": "Head reisi ja head nädalavahetust!"
+},
+{
+"i": 84,
+"kind": "text",
+"start": 880.5667,
+"len": 9.2,
+"regions": [
+{
+"text": "Kõike.",
+"start": 0.8,
+"len": 0.821
+},
+{
+"text": "Head.",
+"start": 2.121,
+"len": 0.5185
+},
+{
+"text": "Kati.",
+"start": 3.1396,
+"len": 0.7746
+},
+{
+"text": "Näeme.",
+"start": 4.4142,
+"len": 0.7746
+},
+{
+"text": "Esmaspäeval!",
+"start": 5.6888,
+"len": 1.0068
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.621,
+"len": 0.5
+},
+{
+"start": 2.6396,
+"len": 0.5
+},
+{
+"start": 3.9142,
+"len": 0.5
+},
+{
+"start": 5.1888,
+"len": 0.5
+},
+{
+"start": 6.6956,
+"len": 2.5
+}
+],
+"label": "Kõike head, Kati! Näeme esmaspäeval!"
+},
+{
+"i": 85,
+"kind": "text",
+"start": 889.7667,
+"len": 9.2333,
+"regions": [
+{
+"text": "Poes.",
+"start": 0.8,
+"len": 0.763
+},
+{
+"text": "Näeb.",
+"start": 2.063,
+"len": 0.7399
+},
+{
+"text": "Anna.",
+"start": 3.3029,
+"len": 0.6354
+},
+{
+"text": "Jälle.",
+"start": 4.4382,
+"len": 0.763
+},
+{
+"text": "Peetrit.",
+"start": 5.7012,
+"len": 1.0068
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.563,
+"len": 0.5
+},
+{
+"start": 2.8029,
+"len": 0.5
+},
+{
+"start": 3.9382,
+"len": 0.5
+},
+{
+"start": 5.2012,
+"len": 0.5
+},
+{
+"start": 6.7081,
+"len": 2.5
+}
+],
+"label": "Poes näeb Anna jälle Peetrit."
+},
+{
+"i": 86,
+"kind": "text",
+"start": 899.0,
+"len": 6.6667,
+"regions": [
+{
+"text": "Tere.",
+"start": 0.8,
+"len": 0.7166
+},
+{
+"text": "Jälle.",
+"start": 2.0166,
+"len": 0.763
+},
+{
+"text": "Peeter!",
+"start": 3.2795,
+"len": 0.8675
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5166,
+"len": 0.5
+},
+{
+"start": 2.7795,
+"len": 0.5
+},
+{
+"start": 4.1471,
+"len": 2.5
+}
+],
+"label": "Tere jälle, Peeter!"
+},
+{
+"i": 87,
+"kind": "text",
+"start": 905.6667,
+"len": 6.8333,
+"regions": [
+{
+"text": "Müüja.",
+"start": 0.8,
+"len": 0.8791
+},
+{
+"text": "Ütleb.",
+"start": 2.1791,
+"len": 0.5773
+},
+{
+"text": "Tervist!",
+"start": 3.2564,
+"len": 1.0533
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.6791,
+"len": 0.5
+},
+{
+"start": 2.7564,
+"len": 0.5
+},
+{
+"start": 4.3097,
+"len": 2.5
+}
+],
+"label": "Müüja ütleb: tervist!"
+},
+{
+"i": 88,
+"kind": "text",
+"start": 912.5,
+"len": 10.0333,
+"regions": [
+{
+"text": "Kodus.",
+"start": 0.8,
+"len": 0.7398
+},
+{
+"text": "On.",
+"start": 2.0398,
+"len": 0.5182
+},
+{
+"text": "Anna.",
+"start": 3.058,
+"len": 0.6354
+},
+{
+"text": "Väsinud.",
+"start": 4.1933,
+"len": 0.8907
+},
+{
+"text": "Aga.",
+"start": 5.5841,
+"len": 0.5298
+},
+{
+"text": "Rõõmus.",
+"start": 6.6139,
+"len": 0.9024
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5398,
+"len": 0.5
+},
+{
+"start": 2.558,
+"len": 0.5
+},
+{
+"start": 3.6933,
+"len": 0.5
+},
+{
+"start": 5.0841,
+"len": 0.5
+},
+{
+"start": 6.1139,
+"len": 0.5
+},
+{
+"start": 7.5162,
+"len": 2.5
+}
+],
+"label": "Kodus on Anna väsinud, aga rõõmus."
+},
+{
+"i": 89,
+"kind": "text",
+"start": 922.5333,
+"len": 8.4,
+"regions": [
+{
+"text": "Lõpuks.",
+"start": 0.8,
+"len": 0.821
+},
+{
+"text": "Ütleb.",
+"start": 2.121,
+"len": 0.5773
+},
+{
+"text": "Ta.",
+"start": 3.1983,
+"len": 0.6238
+},
+{
+"text": "Head.",
+"start": 4.3221,
+"len": 0.5185
+},
+{
+"text": "Ööd!",
+"start": 5.3406,
+"len": 0.5424
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.621,
+"len": 0.5
+},
+{
+"start": 2.6983,
+"len": 0.5
+},
+{
+"start": 3.8221,
+"len": 0.5
+},
+{
+"start": 4.8406,
+"len": 0.5
+},
+{
+"start": 5.8831,
+"len": 2.5
+}
+],
+"label": "Lõpuks ütleb ta: head ööd!"
+},
+{
+"i": 90,
+"kind": "title",
+"start": 930.9333,
+"len": 2.5,
+"regions": [],
+"gaps": [
+{
+"start": 0.0,
+"len": 2.5
+}
+],
+"label": "دستور زبان"
+},
+{
+"i": 91,
+"kind": "explain",
+"start": 933.4333,
+"len": 22.0,
+"regions": [],
+"gaps": [
+{
+"start": 0.0,
+"len": 22.0
+}
+],
+"label": "فرمول سلام، آرزوی خوب و احوال‌پرسی"
+},
+{
+"i": 92,
+"kind": "explain",
+"start": 955.4333,
+"len": 17.9,
+"regions": [],
+"gaps": [
+{
+"start": 0.0,
+"len": 17.9
+}
+],
+"label": "فرمول سلام، آرزوی خوب و احوال‌پرسی"
+},
+{
+"i": 93,
+"kind": "explain",
+"start": 973.3333,
+"len": 20.8,
+"regions": [],
+"gaps": [
+{
+"start": 0.0,
+"len": 20.8
+}
+],
+"label": "فرمول سلام، آرزوی خوب و احوال‌پرسی"
+},
+{
+"i": 94,
+"kind": "grammar",
+"start": 994.1333,
+"len": 7.2333,
+"regions": [
+{
+"text": "Tere.",
+"start": 0.8,
+"len": 0.7166
+},
+{
+"text": "Hommikust.",
+"start": 2.0166,
+"len": 0.8434
+},
+{
+"text": "Peeter!",
+"start": 3.3599,
+"len": 0.8675
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5166,
+"len": 0.5
+},
+{
+"start": 2.8599,
+"len": 0.5
+},
+{
+"start": 4.2274,
+"len": 3.0
+}
+],
+"label": "Tere hommikust, Peeter!"
+},
+{
+"i": 95,
+"kind": "grammar",
+"start": 1001.3667,
+"len": 7.0333,
+"regions": [
+{
+"text": "Tere.",
+"start": 0.8,
+"len": 0.7166
+},
+{
+"text": "Õhtust.",
+"start": 2.0166,
+"len": 0.7514
+},
+{
+"text": "Mart!",
+"start": 3.2679,
+"len": 0.763
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.5166,
+"len": 0.5
+},
+{
+"start": 2.7679,
+"len": 0.5
+},
+{
+"start": 4.0309,
+"len": 3.0
+}
+],
+"label": "Tere õhtust, Mart!"
+},
+{
+"i": 96,
+"kind": "grammar",
+"start": 1008.4,
+"len": 6.9,
+"regions": [
+{
+"text": "Head.",
+"start": 0.8,
+"len": 0.5185
+},
+{
+"text": "Päeva.",
+"start": 1.8185,
+"len": 0.821
+},
+{
+"text": "Kati!",
+"start": 3.1396,
+"len": 0.7514
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.3185,
+"len": 0.5
+},
+{
+"start": 2.6396,
+"len": 0.5
+},
+{
+"start": 3.891,
+"len": 3.0
+}
+],
+"label": "Head päeva, Kati!"
+},
+{
+"i": 97,
+"kind": "grammar",
+"start": 1015.3,
+"len": 6.8667,
+"regions": [
+{
+"text": "Head.",
+"start": 0.8,
+"len": 0.5185
+},
+{
+"text": "Õhtut.",
+"start": 1.8185,
+"len": 0.6581
+},
+{
+"text": "Peeter!",
+"start": 2.9766,
+"len": 0.8675
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.3185,
+"len": 0.5
+},
+{
+"start": 2.4766,
+"len": 0.5
+},
+{
+"start": 3.8442,
+"len": 3.0
+}
+],
+"label": "Head õhtut, Peeter!"
+},
+{
+"i": 98,
+"kind": "grammar",
+"start": 1022.1667,
+"len": 6.6667,
+"regions": [
+{
+"text": "Head.",
+"start": 0.8,
+"len": 0.5185
+},
+{
+"text": "Ööd.",
+"start": 1.8185,
+"len": 0.5192
+},
+{
+"text": "Lapsed!",
+"start": 2.8378,
+"len": 0.821
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.3185,
+"len": 0.5
+},
+{
+"start": 2.3378,
+"len": 0.5
+},
+{
+"start": 3.6588,
+"len": 3.0
+}
+],
+"label": "Head ööd, lapsed!"
+},
+{
+"i": 99,
+"kind": "grammar",
+"start": 1028.8333,
+"len": 6.7,
+"regions": [
+{
+"text": "Head.",
+"start": 0.8,
+"len": 0.5185
+},
+{
+"text": "Reisi.",
+"start": 1.8185,
+"len": 0.8094
+},
+{
+"text": "Isa!",
+"start": 3.128,
+"len": 0.5424
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.3185,
+"len": 0.5
+},
+{
+"start": 2.628,
+"len": 0.5
+},
+{
+"start": 3.6704,
+"len": 3.0
+}
+],
+"label": "Head reisi, isa!"
+},
+{
+"i": 100,
+"kind": "grammar",
+"start": 1035.5333,
+"len": 8.2333,
+"regions": [
+{
+"text": "Kuidas.",
+"start": 0.8,
+"len": 0.8094
+},
+{
+"text": "Sul.",
+"start": 2.1094,
+"len": 0.5885
+},
+{
+"text": "Läheb.",
+"start": 3.198,
+"len": 0.7863
+},
+{
+"text": "Mart?",
+"start": 4.4843,
+"len": 0.7387
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.6094,
+"len": 0.5
+},
+{
+"start": 2.698,
+"len": 0.5
+},
+{
+"start": 3.9843,
+"len": 0.5
+},
+{
+"start": 5.223,
+"len": 3.0
+}
+],
+"label": "Kuidas sul läheb, Mart?"
+},
+{
+"i": 101,
+"kind": "grammar",
+"start": 1043.7667,
+"len": 9.7333,
+"regions": [
+{
+"text": "Kuidas.",
+"start": 0.8,
+"len": 0.8094
+},
+{
+"text": "Teil.",
+"start": 2.1094,
+"len": 0.7746
+},
+{
+"text": "Läheb.",
+"start": 3.384,
+"len": 0.7863
+},
+{
+"text": "Proua.",
+"start": 4.6703,
+"len": 0.7746
+},
+{
+"text": "Kask?",
+"start": 5.9449,
+"len": 0.7746
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.6094,
+"len": 0.5
+},
+{
+"start": 2.884,
+"len": 0.5
+},
+{
+"start": 4.1703,
+"len": 0.5
+},
+{
+"start": 5.4449,
+"len": 0.5
+},
+{
+"start": 6.7195,
+"len": 3.0
+}
+],
+"label": "Kuidas teil läheb, proua Kask?"
+},
+{
+"i": 102,
+"kind": "grammar",
+"start": 1053.5,
+"len": 8.2,
+"regions": [
+{
+"text": "Mul.",
+"start": 0.8,
+"len": 0.5735
+},
+{
+"text": "Läheb.",
+"start": 1.8735,
+"len": 0.7863
+},
+{
+"text": "Hästi.",
+"start": 3.1598,
+"len": 0.6814
+},
+{
+"text": "Aitäh.",
+"start": 4.3412,
+"len": 0.8559
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.3735,
+"len": 0.5
+},
+{
+"start": 2.6598,
+"len": 0.5
+},
+{
+"start": 3.8412,
+"len": 0.5
+},
+{
+"start": 5.1971,
+"len": 3.0
+}
+],
+"label": "Mul läheb hästi, aitäh."
+},
+{
+"i": 103,
+"kind": "grammar",
+"start": 1061.7,
+"len": 10.3333,
+"regions": [
+{
+"text": "Mul.",
+"start": 0.8,
+"len": 0.5735
+},
+{
+"text": "Läheb.",
+"start": 1.8735,
+"len": 0.7863
+},
+{
+"text": "Halvasti.",
+"start": 3.1598,
+"len": 0.7277
+},
+{
+"text": "Ma.",
+"start": 4.3875,
+"len": 0.564
+},
+{
+"text": "Olen.",
+"start": 5.4515,
+"len": 0.7282
+},
+{
+"text": "Haige.",
+"start": 6.6796,
+"len": 0.6233
+}
+],
+"gaps": [
+{
+"start": 0.0,
+"len": 0.8
+},
+{
+"start": 1.3735,
+"len": 0.5
+},
+{
+"start": 2.6598,
+"len": 0.5
+},
+{
+"start": 3.8875,
+"len": 0.5
+},
+{
+"start": 4.9515,
+"len": 0.5
+},
+{
+"start": 6.1796,
+"len": 0.5
+},
+{
+"start": 7.3029,
+"len": 3.0
+}
+],
+"label": "Mul läheb halvasti, ma olen haige."
+}
+]
