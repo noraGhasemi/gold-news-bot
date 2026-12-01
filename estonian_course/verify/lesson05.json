@@ -1,0 +1,789 @@
+{
+ "status": {
+  "gec": "unavailable: HTTP Error 500: Internal Server Error",
+  "mt": "ok"
+ },
+ "gec_flagged": 0,
+ "items": [
+  {
+   "kind": "word",
+   "et": "null",
+   "fa": "صفر | EN: zero",
+   "en": "zero"
+  },
+  {
+   "kind": "sentence",
+   "et": "Täna on null kraadi.",
+   "fa": "امروز صفر درجه است. | EN: Today it is zero degrees.",
+   "en": "It's zero degrees today."
+  },
+  {
+   "kind": "word",
+   "et": "üks",
+   "fa": "یک | EN: one",
+   "en": "one"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mul on üks vend.",
+   "fa": "من یک برادر دارم. | EN: I have one brother.",
+   "en": "I have one brother."
+  },
+  {
+   "kind": "word",
+   "et": "kaks",
+   "fa": "دو | EN: two",
+   "en": "two"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kaks kohvi, palun.",
+   "fa": "دو قهوه، لطفاً. | EN: Two coffees, please.",
+   "en": "Two coffees, please."
+  },
+  {
+   "kind": "word",
+   "et": "kolm",
+   "fa": "سه | EN: three",
+   "en": "three"
+  },
+  {
+   "kind": "sentence",
+   "et": "Meil on kolm last.",
+   "fa": "ما سه بچه داریم. | EN: We have three children.",
+   "en": "We have three children."
+  },
+  {
+   "kind": "word",
+   "et": "neli",
+   "fa": "چهار | EN: four",
+   "en": "four"
+  },
+  {
+   "kind": "sentence",
+   "et": "Laual on neli õuna.",
+   "fa": "روی میز چهار سیب هست. | EN: There are four apples on the table.",
+   "en": "There are four apples on the table."
+  },
+  {
+   "kind": "word",
+   "et": "viis",
+   "fa": "پنج | EN: five",
+   "en": "five"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma töötan viis päeva nädalas.",
+   "fa": "هفته‌ای پنج روز کار می‌کنم. | EN: I work five days a week.",
+   "en": "I work five days a week."
+  },
+  {
+   "kind": "word",
+   "et": "kuus",
+   "fa": "شش | EN: six",
+   "en": "six"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kell on kuus.",
+   "fa": "ساعت شش است. | EN: It is six o'clock.",
+   "en": "It is six o'clock."
+  },
+  {
+   "kind": "word",
+   "et": "seitse",
+   "fa": "هفت | EN: seven",
+   "en": "seven"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nädalas on seitse päeva.",
+   "fa": "هفته هفت روز دارد. | EN: A week has seven days.",
+   "en": "There are seven days a week."
+  },
+  {
+   "kind": "word",
+   "et": "kaheksa",
+   "fa": "هشت | EN: eight",
+   "en": "eight"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tund algab kell kaheksa.",
+   "fa": "کلاس ساعت هشت شروع می‌شود. | EN: The lesson starts at eight o'clock.",
+   "en": "The hour starts at eight."
+  },
+  {
+   "kind": "word",
+   "et": "üheksa",
+   "fa": "نُه | EN: nine",
+   "en": "nine"
+  },
+  {
+   "kind": "sentence",
+   "et": "Buss number üheksa läheb kesklinna.",
+   "fa": "اتوبوس شمارهٔ نُه به مرکز شهر می‌رود. | EN: Bus number nine goes to the city centre.",
+   "en": "Bus number nine goes downtown."
+  },
+  {
+   "kind": "word",
+   "et": "kümme",
+   "fa": "ده | EN: ten",
+   "en": "ten"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pilet maksab kümme eurot.",
+   "fa": "بلیت ده یورو است. | EN: The ticket costs ten euros.",
+   "en": "The ticket costs ten euros."
+  },
+  {
+   "kind": "word",
+   "et": "number",
+   "fa": "شماره | EN: number",
+   "en": "number"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis number see on?",
+   "fa": "این چه شماره‌ای است؟ | EN: What number is this?",
+   "en": "What number is that?"
+  },
+  {
+   "kind": "word",
+   "et": "telefon",
+   "fa": "تلفن | EN: phone",
+   "en": "phone"
+  },
+  {
+   "kind": "sentence",
+   "et": "Minu telefon on uus.",
+   "fa": "تلفنم نو است. | EN: My phone is new.",
+   "en": "My phone is new."
+  },
+  {
+   "kind": "word",
+   "et": "telefoninumber",
+   "fa": "شماره تلفن | EN: phone number",
+   "en": "phone number"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis on sinu telefoninumber?",
+   "fa": "شماره تلفنت چیست؟ | EN: What is your phone number?",
+   "en": "What's your phone number?"
+  },
+  {
+   "kind": "word",
+   "et": "euro",
+   "fa": "یورو | EN: euro",
+   "en": "euro"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kohv maksab kolm eurot.",
+   "fa": "قهوه سه یورو است. | EN: The coffee costs three euros.",
+   "en": "Coffee costs three euros."
+  },
+  {
+   "kind": "word",
+   "et": "sent",
+   "fa": "سنت | EN: cent",
+   "en": "cent"
+  },
+  {
+   "kind": "sentence",
+   "et": "Üks euro on sada senti.",
+   "fa": "یک یورو صد سنت است. | EN: One euro is a hundred cents.",
+   "en": "One euro is a hundred cents."
+  },
+  {
+   "kind": "word",
+   "et": "hind",
+   "fa": "قیمت | EN: price",
+   "en": "price"
+  },
+  {
+   "kind": "sentence",
+   "et": "Hind on hea.",
+   "fa": "قیمت خوب است. | EN: The price is good.",
+   "en": "The price is good."
+  },
+  {
+   "kind": "word",
+   "et": "ostma",
+   "fa": "خریدن | EN: to buy",
+   "en": "buy"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma ostan leiba.",
+   "fa": "من نان می‌خرم. | EN: I buy bread.",
+   "en": "I buy bread."
+  },
+  {
+   "kind": "word",
+   "et": "maksma",
+   "fa": "پرداختن؛ قیمت داشتن | EN: to pay; to cost",
+   "en": "pay"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma maksan kaardiga.",
+   "fa": "با کارت پرداخت می‌کنم. | EN: I pay by card.",
+   "en": "I'll pay with the card."
+  },
+  {
+   "kind": "word",
+   "et": "Kui palju?",
+   "fa": "چقدر؟ | EN: How much?",
+   "en": "How much?"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kui palju see maksab?",
+   "fa": "این چند است؟ | EN: How much does this cost?",
+   "en": "How much does it cost?"
+  },
+  {
+   "kind": "word",
+   "et": "kallis",
+   "fa": "گران | EN: expensive",
+   "en": "expensive"
+  },
+  {
+   "kind": "sentence",
+   "et": "Hotell on kallis.",
+   "fa": "هتل گران است. | EN: The hotel is expensive.",
+   "en": "The hotel is expensive."
+  },
+  {
+   "kind": "word",
+   "et": "odav",
+   "fa": "ارزان | EN: cheap",
+   "en": "cheap"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kartul on odav.",
+   "fa": "سیب‌زمینی ارزان است. | EN: Potatoes are cheap.",
+   "en": "Potatoes are cheap."
+  },
+  {
+   "kind": "word",
+   "et": "raha",
+   "fa": "پول | EN: money",
+   "en": "money"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mul ei ole raha.",
+   "fa": "پول ندارم. | EN: I have no money.",
+   "en": "I don't have money."
+  },
+  {
+   "kind": "word",
+   "et": "kaart",
+   "fa": "کارت | EN: card",
+   "en": "map"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas ma saan maksta kaardiga?",
+   "fa": "می‌توانم با کارت پرداخت کنم؟ | EN: Can I pay by card?",
+   "en": "Can I pay by card?"
+  },
+  {
+   "kind": "word",
+   "et": "sularaha",
+   "fa": "پول نقد | EN: cash",
+   "en": "cash"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mul on ainult sularaha.",
+   "fa": "فقط پول نقد دارم. | EN: I only have cash.",
+   "en": "I only have cash."
+  },
+  {
+   "kind": "word",
+   "et": "kassa",
+   "fa": "صندوق (پرداخت) | EN: checkout, till",
+   "en": "checkout"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kassa on seal.",
+   "fa": "صندوق آن‌جاست. | EN: The checkout is there.",
+   "en": "The box office is there."
+  },
+  {
+   "kind": "word",
+   "et": "kohv",
+   "fa": "قهوه | EN: coffee",
+   "en": "coffee"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kohv on kuum ja hea.",
+   "fa": "قهوه داغ و خوب است. | EN: The coffee is hot and good.",
+   "en": "Coffee is hot and good."
+  },
+  {
+   "kind": "word",
+   "et": "kilo",
+   "fa": "کیلو | EN: kilo",
+   "en": "kilo"
+  },
+  {
+   "kind": "sentence",
+   "et": "Üks kilo õunu, palun.",
+   "fa": "یک کیلو سیب، لطفاً. | EN: One kilo of apples, please.",
+   "en": "One kilo of apples, please."
+  },
+  {
+   "kind": "word",
+   "et": "liiter",
+   "fa": "لیتر | EN: litre",
+   "en": "liter"
+  },
+  {
+   "kind": "sentence",
+   "et": "Üks liiter piima, palun.",
+   "fa": "یک لیتر شیر، لطفاً. | EN: One litre of milk, please.",
+   "en": "One liter of milk, please."
+  },
+  {
+   "kind": "word",
+   "et": "tükk",
+   "fa": "عدد، تکه | EN: piece",
+   "en": "piece"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kaks tükki kooki, palun.",
+   "fa": "دو تکه کیک، لطفاً. | EN: Two pieces of cake, please.",
+   "en": "Two pieces of cake, please."
+  },
+  {
+   "kind": "word",
+   "et": "pudel",
+   "fa": "بطری | EN: bottle",
+   "en": "bottle"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pudel on tühi.",
+   "fa": "بطری خالی است. | EN: The bottle is empty.",
+   "en": "The bottle is empty."
+  },
+  {
+   "kind": "word",
+   "et": "tass",
+   "fa": "فنجان | EN: cup",
+   "en": "cup"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tass on laual.",
+   "fa": "فنجان روی میز است. | EN: The cup is on the table.",
+   "en": "The cup is on the table."
+  },
+  {
+   "kind": "word",
+   "et": "klaas",
+   "fa": "لیوان | EN: glass",
+   "en": "glass"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun klaas vett!",
+   "fa": "یک لیوان آب، لطفاً! | EN: A glass of water, please!",
+   "en": "Please a glass of water!"
+  },
+  {
+   "kind": "word",
+   "et": "pool",
+   "fa": "نیم، نصف | EN: half",
+   "en": "half"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kell on pool kuus.",
+   "fa": "ساعت پنج و نیم است. | EN: It is half past five.",
+   "en": "It's half six o'clock."
+  },
+  {
+   "kind": "word",
+   "et": "palju",
+   "fa": "زیاد | EN: much, many",
+   "en": "much"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mul on palju tööd.",
+   "fa": "خیلی کار دارم. | EN: I have a lot of work.",
+   "en": "I have a lot of work to do."
+  },
+  {
+   "kind": "word",
+   "et": "vähe",
+   "fa": "کم | EN: little, few",
+   "en": "little"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mul on vähe aega.",
+   "fa": "وقت کمی دارم. | EN: I have little time.",
+   "en": "I have little time."
+  },
+  {
+   "kind": "word",
+   "et": "rohkem",
+   "fa": "بیشتر | EN: more",
+   "en": "more"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun natuke rohkem.",
+   "fa": "لطفاً کمی بیشتر. | EN: A little more, please.",
+   "en": "Please a little more."
+  },
+  {
+   "kind": "word",
+   "et": "kokku",
+   "fa": "جمعاً، روی هم | EN: in total",
+   "en": "total"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kokku kaheksa eurot.",
+   "fa": "جمعاً هشت یورو. | EN: Eight euros in total.",
+   "en": "Total eight euros."
+  },
+  {
+   "kind": "word",
+   "et": "tasuta",
+   "fa": "مجانی | EN: free (of charge)",
+   "en": "free"
+  },
+  {
+   "kind": "sentence",
+   "et": "Vesi on tasuta.",
+   "fa": "آب مجانی است. | EN: Water is free.",
+   "en": "The water is free."
+  },
+  {
+   "kind": "word",
+   "et": "kõik",
+   "fa": "همه، همه‌چیز | EN: all, everything",
+   "en": "all"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas see on kõik? — Jah, see on kõik.",
+   "fa": "همین بود؟ — بله، همین. | EN: Is that all? — Yes, that's all.",
+   "en": "Is that all? - Yeah, that's it."
+  },
+  {
+   "kind": "text",
+   "et": "Täna läheb Sara poodi.",
+   "fa": "امروز سارا به مغازه می‌رود. | EN: Today Sara goes to the shop.",
+   "en": "Today, Sara goes to the store."
+  },
+  {
+   "kind": "text",
+   "et": "Tal on kaart ja natuke sularaha.",
+   "fa": "او کارت و کمی پول نقد دارد. | EN: She has a card and a little cash.",
+   "en": "He's got a card and a little cash."
+  },
+  {
+   "kind": "text",
+   "et": "Poes on palju inimesi.",
+   "fa": "در مغازه آدم‌های زیادی هست. | EN: There are a lot of people in the shop.",
+   "en": "There's a lot of people in the store."
+  },
+  {
+   "kind": "text",
+   "et": "Sara ostab leiba, piima ja õunu.",
+   "fa": "سارا نان، شیر و سیب می‌خرد. | EN: Sara buys bread, milk and apples.",
+   "en": "Sara buys bread, milk and apples."
+  },
+  {
+   "kind": "text",
+   "et": "Üks kilo õunu maksab kaks eurot.",
+   "fa": "یک کیلو سیب دو یورو است. | EN: One kilo of apples costs two euros.",
+   "en": "One kilo of apples costs two euros."
+  },
+  {
+   "kind": "text",
+   "et": "See on odav.",
+   "fa": "این ارزان است. | EN: That is cheap.",
+   "en": "It's cheap."
+  },
+  {
+   "kind": "text",
+   "et": "Sara võtab ühe liitri piima.",
+   "fa": "سارا یک لیتر شیر برمی‌دارد. | EN: Sara takes one litre of milk.",
+   "en": "Sara takes one liter of milk."
+  },
+  {
+   "kind": "text",
+   "et": "Piima hind on üks euro.",
+   "fa": "قیمت شیر یک یورو است. | EN: The price of milk is one euro.",
+   "en": "The price of milk is one euro."
+  },
+  {
+   "kind": "text",
+   "et": "Kohv on kallis.",
+   "fa": "قهوه گران است. | EN: Coffee is expensive.",
+   "en": "Coffee is expensive."
+  },
+  {
+   "kind": "text",
+   "et": "Üks pakk kohvi maksab kuus eurot.",
+   "fa": "یک بسته قهوه شش یورو است. | EN: One packet of coffee costs six euros.",
+   "en": "One packet of coffee costs six euros."
+  },
+  {
+   "kind": "text",
+   "et": "Sara võtab kaks pudelit vett.",
+   "fa": "سارا دو بطری آب برمی‌دارد. | EN: Sara takes two bottles of water.",
+   "en": "Sara takes two bottles of water."
+  },
+  {
+   "kind": "text",
+   "et": "Ta võtab ka neli tükki kooki.",
+   "fa": "چهار تکه کیک هم برمی‌دارد. | EN: She also takes four pieces of cake.",
+   "en": "He also takes four pieces of cake."
+  },
+  {
+   "kind": "text",
+   "et": "Sara tahab rohkem kooki, aga raha on vähe.",
+   "fa": "سارا کیک بیشتری می‌خواهد، اما پول کم است. | EN: Sara wants more cake, but there is little money.",
+   "en": "Sara wants more cake, but there's little money."
+  },
+  {
+   "kind": "text",
+   "et": "Kus on kassa?",
+   "fa": "صندوق کجاست؟ | EN: Where is the checkout?",
+   "en": "Where's the box office?"
+  },
+  {
+   "kind": "text",
+   "et": "Kassa on ukse juures.",
+   "fa": "صندوق کنار در است. | EN: The checkout is by the door.",
+   "en": "The box office is by the door."
+  },
+  {
+   "kind": "text",
+   "et": "Müüja ütleb: tere!",
+   "fa": "فروشنده می‌گوید: سلام! | EN: The shop assistant says: hello!",
+   "en": "The seller says: hello!"
+  },
+  {
+   "kind": "text",
+   "et": "Kas see on kõik?",
+   "fa": "همین است؟ | EN: Is that all?",
+   "en": "Is that all?"
+  },
+  {
+   "kind": "text",
+   "et": "Jah, see on kõik, aitäh.",
+   "fa": "بله، همین است، ممنون. | EN: Yes, that's all, thank you.",
+   "en": "Yeah, that's it, thank you."
+  },
+  {
+   "kind": "text",
+   "et": "Kokku on kümme eurot.",
+   "fa": "جمعاً ده یورو است. | EN: That is ten euros in total.",
+   "en": "There are ten euros in total."
+  },
+  {
+   "kind": "text",
+   "et": "Sara maksab kaardiga.",
+   "fa": "سارا با کارت پرداخت می‌کند. | EN: Sara pays by card.",
+   "en": "Sara pays by card."
+  },
+  {
+   "kind": "text",
+   "et": "Kott on tasuta.",
+   "fa": "کیسه مجانی است. | EN: The bag is free.",
+   "en": "The bag is free."
+  },
+  {
+   "kind": "text",
+   "et": "Kodus loeb Sara oma raha.",
+   "fa": "در خانه سارا پولش را می‌شمارد. | EN: At home Sara counts her money.",
+   "en": "At home, Sara reads her money."
+  },
+  {
+   "kind": "text",
+   "et": "Tal on veel seitse eurot ja kaheksa senti.",
+   "fa": "او هنوز هفت یورو و هشت سنت دارد. | EN: She still has seven euros and eight cents.",
+   "en": "He still has seven euros and eight cents."
+  },
+  {
+   "kind": "text",
+   "et": "Siis helistab ta sõbrale.",
+   "fa": "بعد به دوستش زنگ می‌زند. | EN: Then she calls a friend.",
+   "en": "Then he calls a friend."
+  },
+  {
+   "kind": "text",
+   "et": "Sõbra telefoninumber on telefonis.",
+   "fa": "شماره تلفن دوستش در گوشی است. | EN: The friend's phone number is in the phone.",
+   "en": "A friend's phone number is on the phone."
+  },
+  {
+   "kind": "text",
+   "et": "Number on viis, null, üheksa, kolm.",
+   "fa": "شماره: پنج، صفر، نُه، سه. | EN: The number is five, zero, nine, three.",
+   "en": "The number is five, zero, nine, three."
+  },
+  {
+   "kind": "text",
+   "et": "Tere, Kati! Kas sa tuled kohvikusse?",
+   "fa": "سلام کاتی! به کافه می‌آیی؟ | EN: Hi, Kati! Are you coming to the café?",
+   "en": "Hello, Kati! Are you coming to the cafe?"
+  },
+  {
+   "kind": "text",
+   "et": "Kohvikus maksab tass kohvi kaks eurot.",
+   "fa": "در کافه یک فنجان قهوه دو یورو است. | EN: In the café a cup of coffee costs two euros.",
+   "en": "In the café, a cup of coffee costs two euros."
+  },
+  {
+   "kind": "text",
+   "et": "Klaas vett on tasuta.",
+   "fa": "یک لیوان آب مجانی است. | EN: A glass of water is free.",
+   "en": "A glass of water is free."
+  },
+  {
+   "kind": "text",
+   "et": "Kell on pool viis.",
+   "fa": "ساعت چهار و نیم است. | EN: It is half past four.",
+   "en": "It's half past five."
+  },
+  {
+   "kind": "text",
+   "et": "Kati tuleb kohe.",
+   "fa": "کاتی الان می‌آید. | EN: Kati is coming right away.",
+   "en": "Kati's coming right now."
+  },
+  {
+   "kind": "text",
+   "et": "Kaks tassi kohvi, palun!",
+   "fa": "دو فنجان قهوه، لطفاً! | EN: Two cups of coffee, please!",
+   "en": "Two cups of coffee, please!"
+  },
+  {
+   "kind": "text",
+   "et": "Kui palju kokku?",
+   "fa": "جمعاً چقدر؟ | EN: How much in total?",
+   "en": "How much in total?"
+  },
+  {
+   "kind": "text",
+   "et": "Neli eurot.",
+   "fa": "چهار یورو. | EN: Four euros.",
+   "en": "Four euros."
+  },
+  {
+   "kind": "text",
+   "et": "See ei ole kallis.",
+   "fa": "این گران نیست. | EN: That is not expensive.",
+   "en": "It's not expensive."
+  },
+  {
+   "kind": "text",
+   "et": "Kati maksab sularahas.",
+   "fa": "کاتی نقد پرداخت می‌کند. | EN: Kati pays in cash.",
+   "en": "Kati pays in cash."
+  },
+  {
+   "kind": "text",
+   "et": "Sõbrad räägivad palju.",
+   "fa": "دوست‌ها زیاد حرف می‌زنند. | EN: The friends talk a lot.",
+   "en": "Friends talk a lot."
+  },
+  {
+   "kind": "text",
+   "et": "Kolm tundi on nagu üks tund!",
+   "fa": "سه ساعت مثل یک ساعت است! | EN: Three hours are like one hour!",
+   "en": "Three hours is like one hour!"
+  },
+  {
+   "kind": "text",
+   "et": "Õhtul on Saral vähe raha, aga palju rõõmu.",
+   "fa": "عصر سارا پول کمی دارد، اما خوشحالی زیادی. | EN: In the evening Sara has little money but a lot of joy.",
+   "en": "In the evening, Sara has little money, but a lot of joy."
+  },
+  {
+   "kind": "text",
+   "et": "Head ööd, Sara!",
+   "fa": "شب بخیر، سارا! | EN: Good night, Sara!",
+   "en": "Good night, Sara!"
+  },
+  {
+   "kind": "grammar",
+   "et": "Üks euro, kaks eurot.",
+   "fa": "یک یورو، دو یورو.",
+   "en": "One euro, two euros."
+  },
+  {
+   "kind": "grammar",
+   "et": "Üks päev, viis päeva.",
+   "fa": "یک روز، پنج روز.",
+   "en": "One day, five days."
+  },
+  {
+   "kind": "grammar",
+   "et": "Tass kohvi, palun.",
+   "fa": "یک فنجان قهوه، لطفاً.",
+   "en": "A cup of coffee, please."
+  },
+  {
+   "kind": "grammar",
+   "et": "Kilo õunu maksab kaks eurot.",
+   "fa": "یک کیلو سیب دو یورو است.",
+   "en": "A kilo of apples costs two euros."
+  },
+  {
+   "kind": "grammar",
+   "et": "Mitu tükki? — Kolm tükki.",
+   "fa": "چند تا؟ — سه تا.",
+   "en": "How many pieces? - Three pieces."
+  },
+  {
+   "kind": "grammar",
+   "et": "Kui palju leib maksab?",
+   "fa": "نان چند است؟",
+   "en": "How much does bread cost?"
+  },
+  {
+   "kind": "grammar",
+   "et": "Kell on pool kaheksa.",
+   "fa": "ساعت هفت و نیم است.",
+   "en": "It's half past eight."
+  },
+  {
+   "kind": "grammar",
+   "et": "Mul on kümme senti.",
+   "fa": "ده سنت دارم.",
+   "en": "I got ten cents."
+  },
+  {
+   "kind": "grammar",
+   "et": "Kaks pudelit vett.",
+   "fa": "دو بطری آب.",
+   "en": "Two bottles of water."
+  },
+  {
+   "kind": "grammar",
+   "et": "Neli klaasi piima.",
+   "fa": "چهار لیوان شیر.",
+   "en": "Four glasses of milk."
+  }
+ ]
+}

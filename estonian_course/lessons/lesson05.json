@@ -1,52 +1,766 @@
 {
  "num": 5,
  "explain": [
-  {"h": "اعداد ۰ تا ۱۰",
-   "table": {"head": ["عدد", "استونیایی"],
-    "rows": [["۰", "[[null]]"], ["۱", "[[üks]]"], ["۲", "[[kaks]]"], ["۳", "[[kolm]]"], ["۴", "[[neli]]"], ["۵", "[[viis]]"],
-             ["۶", "[[kuus]]"], ["۷", "[[seitse]]"], ["۸", "[[kaheksa]]"], ["۹", "[[üheksa]]"], ["۱۰", "[[kümme]]"]]}},
-  {"h": "بعد از عدد: شکل «جزئی» اسم",
-   "p": ["بعد از اعداد بزرگ‌تر از یک، اسم شکل خاصی می‌گیرد (حالت جزئی). فعلاً فقط این الگوها را حفظ کنید:",
-         "[[üks kohv]] ولی [[kaks kohvi]]؛ [[üks euro]] ولی [[kolm eurot]]؛ [[üks päev]] ولی [[viis päeva]].",
-         "قاعدهٔ کامل این حالت را در درس ۱۳ یاد می‌گیرید."]},
-  {"h": "شماره تلفن",
-   "p": ["شماره تلفن را رقم‌به‌رقم یا دوتا دوتا می‌خوانند: [[viis, kaks, null, üks …]]",
-         "[[Mis on sinu telefoninumber?]] = شماره تلفنت چیست؟"]}
+  {
+   "h": "اعداد ۰ تا ۱۰",
+   "table": {
+    "head": [
+     "عدد",
+     "استونیایی"
+    ],
+    "rows": [
+     [
+      "۰",
+      "[[null]]"
+     ],
+     [
+      "۱",
+      "[[üks]]"
+     ],
+     [
+      "۲",
+      "[[kaks]]"
+     ],
+     [
+      "۳",
+      "[[kolm]]"
+     ],
+     [
+      "۴",
+      "[[neli]]"
+     ],
+     [
+      "۵",
+      "[[viis]]"
+     ],
+     [
+      "۶",
+      "[[kuus]]"
+     ],
+     [
+      "۷",
+      "[[seitse]]"
+     ],
+     [
+      "۸",
+      "[[kaheksa]]"
+     ],
+     [
+      "۹",
+      "[[üheksa]]"
+     ],
+     [
+      "۱۰",
+      "[[kümme]]"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "بعد از عدد: شکل «جزئی» اسم",
+   "p": [
+    "بعد از اعداد بزرگ‌تر از یک، اسم شکل خاصی می‌گیرد (حالت جزئی). فعلاً فقط این الگوها را حفظ کنید:",
+    "[[üks kohv]] ولی [[kaks kohvi]]؛ [[üks euro]] ولی [[kolm eurot]]؛ [[üks päev]] ولی [[viis päeva]].",
+    "قاعدهٔ کامل این حالت را در درس ۱۳ یاد می‌گیرید."
+   ]
+  },
+  {
+   "h": "شماره تلفن",
+   "p": [
+    "شماره تلفن را رقم‌به‌رقم یا دوتا دوتا می‌خوانند: [[viis, kaks, null, üks …]]",
+    "[[Mis on sinu telefoninumber?]] = شماره تلفنت چیست؟"
+   ]
+  }
  ],
  "words": [
-  ["0️⃣", "null", "صفر", "Täna on null kraadi.", "امروز صفر درجه است."],
-  ["1️⃣", "üks", "یک", "Üks kohv, palun.", "یک قهوه، لطفاً."],
-  ["2️⃣", "kaks", "دو", "Kaks kohvi, palun.", "دو قهوه، لطفاً."],
-  ["3️⃣", "kolm", "سه", "Meil on kolm last.", "ما سه بچه داریم."],
-  ["4️⃣", "neli", "چهار", "Laual on neli õuna.", "روی میز چهار سیب هست."],
-  ["5️⃣", "viis", "پنج", "Ma töötan viis päeva nädalas.", "من هفته‌ای پنج روز کار می‌کنم."],
-  ["6️⃣", "kuus", "شش", "Kell on kuus.", "ساعت شش است."],
-  ["7️⃣", "seitse", "هفت", "Nädalas on seitse päeva.", "هفته هفت روز دارد."],
-  ["8️⃣", "kaheksa", "هشت", "Tund algab kell kaheksa.", "کلاس ساعت هشت شروع می‌شود."],
-  ["9️⃣", "üheksa", "نُه", "Bussi number on üheksa.", "شمارهٔ اتوبوس نُه است."],
-  ["🔟", "kümme", "ده", "Pilet maksab kümme eurot.", "بلیت ده یورو است."],
-  ["🔢", "Mitu?", "چند تا؟", "Mitu kohvi? — Kaks.", "چند قهوه؟ — دوتا."],
-  ["#️⃣", "number", "شماره", "Mis on sinu telefoninumber?", "شماره تلفنت چیست؟"],
-  ["📱", "telefon", "تلفن", "Minu telefon on uus.", "تلفن من نو است."],
-  ["💶", "euro", "یورو", "Kohv maksab kolm eurot.", "قهوه سه یورو است."],
-  ["🏷️", "maksab", "قیمتش … است", "Leib maksab kaks eurot.", "نان دو یورو است."],
-  ["💰", "Kui palju?", "چقدر؟", "Kui palju see maksab?", "این چند است؟"],
-  ["🕐", "kell", "ساعت", "Kell on kaks.", "ساعت دو است."],
-  ["☕", "kohv", "قهوه", "Kohv on kuum.", "قهوه داغ است."],
-  ["🍞", "leib", "نان (سیاه)", "Leib on värske.", "نان تازه است."]
+  [
+   "0️⃣",
+   "null",
+   "صفر",
+   "Täna on null kraadi.",
+   "امروز صفر درجه است.",
+   "zero",
+   "Today it is zero degrees."
+  ],
+  [
+   "1️⃣",
+   "üks",
+   "یک",
+   "Mul on üks vend.",
+   "من یک برادر دارم.",
+   "one",
+   "I have one brother."
+  ],
+  [
+   "2️⃣",
+   "kaks",
+   "دو",
+   "Kaks kohvi, palun.",
+   "دو قهوه، لطفاً.",
+   "two",
+   "Two coffees, please."
+  ],
+  [
+   "3️⃣",
+   "kolm",
+   "سه",
+   "Meil on kolm last.",
+   "ما سه بچه داریم.",
+   "three",
+   "We have three children."
+  ],
+  [
+   "4️⃣",
+   "neli",
+   "چهار",
+   "Laual on neli õuna.",
+   "روی میز چهار سیب هست.",
+   "four",
+   "There are four apples on the table."
+  ],
+  [
+   "5️⃣",
+   "viis",
+   "پنج",
+   "Ma töötan viis päeva nädalas.",
+   "هفته‌ای پنج روز کار می‌کنم.",
+   "five",
+   "I work five days a week."
+  ],
+  [
+   "6️⃣",
+   "kuus",
+   "شش",
+   "Kell on kuus.",
+   "ساعت شش است.",
+   "six",
+   "It is six o'clock."
+  ],
+  [
+   "7️⃣",
+   "seitse",
+   "هفت",
+   "Nädalas on seitse päeva.",
+   "هفته هفت روز دارد.",
+   "seven",
+   "A week has seven days."
+  ],
+  [
+   "8️⃣",
+   "kaheksa",
+   "هشت",
+   "Tund algab kell kaheksa.",
+   "کلاس ساعت هشت شروع می‌شود.",
+   "eight",
+   "The lesson starts at eight o'clock."
+  ],
+  [
+   "9️⃣",
+   "üheksa",
+   "نُه",
+   "Buss number üheksa läheb kesklinna.",
+   "اتوبوس شمارهٔ نُه به مرکز شهر می‌رود.",
+   "nine",
+   "Bus number nine goes to the city centre."
+  ],
+  [
+   "🔟",
+   "kümme",
+   "ده",
+   "Pilet maksab kümme eurot.",
+   "بلیت ده یورو است.",
+   "ten",
+   "The ticket costs ten euros."
+  ],
+  [
+   "#️⃣",
+   "number",
+   "شماره",
+   "Mis number see on?",
+   "این چه شماره‌ای است؟",
+   "number",
+   "What number is this?"
+  ],
+  [
+   "📱",
+   "telefon",
+   "تلفن",
+   "Minu telefon on uus.",
+   "تلفنم نو است.",
+   "phone",
+   "My phone is new."
+  ],
+  [
+   "☎️",
+   "telefoninumber",
+   "شماره تلفن",
+   "Mis on sinu telefoninumber?",
+   "شماره تلفنت چیست؟",
+   "phone number",
+   "What is your phone number?"
+  ],
+  [
+   "💶",
+   "euro",
+   "یورو",
+   "Kohv maksab kolm eurot.",
+   "قهوه سه یورو است.",
+   "euro",
+   "The coffee costs three euros."
+  ],
+  [
+   "🪙",
+   "sent",
+   "سنت",
+   "Üks euro on sada senti.",
+   "یک یورو صد سنت است.",
+   "cent",
+   "One euro is a hundred cents."
+  ],
+  [
+   "🏷️",
+   "hind",
+   "قیمت",
+   "Hind on hea.",
+   "قیمت خوب است.",
+   "price",
+   "The price is good."
+  ],
+  [
+   "🛍️",
+   "ostma",
+   "خریدن",
+   "Ma ostan leiba.",
+   "من نان می‌خرم.",
+   "to buy",
+   "I buy bread."
+  ],
+  [
+   "💳",
+   "maksma",
+   "پرداختن؛ قیمت داشتن",
+   "Ma maksan kaardiga.",
+   "با کارت پرداخت می‌کنم.",
+   "to pay; to cost",
+   "I pay by card."
+  ],
+  [
+   "💰",
+   "Kui palju?",
+   "چقدر؟",
+   "Kui palju see maksab?",
+   "این چند است؟",
+   "How much?",
+   "How much does this cost?"
+  ],
+  [
+   "💎",
+   "kallis",
+   "گران",
+   "Hotell on kallis.",
+   "هتل گران است.",
+   "expensive",
+   "The hotel is expensive."
+  ],
+  [
+   "🥔",
+   "odav",
+   "ارزان",
+   "Kartul on odav.",
+   "سیب‌زمینی ارزان است.",
+   "cheap",
+   "Potatoes are cheap."
+  ],
+  [
+   "💵",
+   "raha",
+   "پول",
+   "Mul ei ole raha.",
+   "پول ندارم.",
+   "money",
+   "I have no money."
+  ],
+  [
+   "🪪",
+   "kaart",
+   "کارت",
+   "Kas ma saan maksta kaardiga?",
+   "می‌توانم با کارت پرداخت کنم؟",
+   "card",
+   "Can I pay by card?"
+  ],
+  [
+   "💴",
+   "sularaha",
+   "پول نقد",
+   "Mul on ainult sularaha.",
+   "فقط پول نقد دارم.",
+   "cash",
+   "I only have cash."
+  ],
+  [
+   "🧾",
+   "kassa",
+   "صندوق (پرداخت)",
+   "Kassa on seal.",
+   "صندوق آن‌جاست.",
+   "checkout, till",
+   "The checkout is there."
+  ],
+  [
+   "☕",
+   "kohv",
+   "قهوه",
+   "Kohv on kuum ja hea.",
+   "قهوه داغ و خوب است.",
+   "coffee",
+   "The coffee is hot and good."
+  ],
+  [
+   "⚖️",
+   "kilo",
+   "کیلو",
+   "Üks kilo õunu, palun.",
+   "یک کیلو سیب، لطفاً.",
+   "kilo",
+   "One kilo of apples, please."
+  ],
+  [
+   "🥛",
+   "liiter",
+   "لیتر",
+   "Üks liiter piima, palun.",
+   "یک لیتر شیر، لطفاً.",
+   "litre",
+   "One litre of milk, please."
+  ],
+  [
+   "🍰",
+   "tükk",
+   "عدد، تکه",
+   "Kaks tükki kooki, palun.",
+   "دو تکه کیک، لطفاً.",
+   "piece",
+   "Two pieces of cake, please."
+  ],
+  [
+   "🍾",
+   "pudel",
+   "بطری",
+   "Pudel on tühi.",
+   "بطری خالی است.",
+   "bottle",
+   "The bottle is empty."
+  ],
+  [
+   "🍵",
+   "tass",
+   "فنجان",
+   "Tass on laual.",
+   "فنجان روی میز است.",
+   "cup",
+   "The cup is on the table."
+  ],
+  [
+   "🥃",
+   "klaas",
+   "لیوان",
+   "Palun klaas vett!",
+   "یک لیوان آب، لطفاً!",
+   "glass",
+   "A glass of water, please!"
+  ],
+  [
+   "🌗",
+   "pool",
+   "نیم، نصف",
+   "Kell on pool kuus.",
+   "ساعت پنج و نیم است.",
+   "half",
+   "It is half past five."
+  ],
+  [
+   "➕",
+   "palju",
+   "زیاد",
+   "Mul on palju tööd.",
+   "خیلی کار دارم.",
+   "much, many",
+   "I have a lot of work."
+  ],
+  [
+   "➖",
+   "vähe",
+   "کم",
+   "Mul on vähe aega.",
+   "وقت کمی دارم.",
+   "little, few",
+   "I have little time."
+  ],
+  [
+   "🔼",
+   "rohkem",
+   "بیشتر",
+   "Palun natuke rohkem.",
+   "لطفاً کمی بیشتر.",
+   "more",
+   "A little more, please."
+  ],
+  [
+   "🧮",
+   "kokku",
+   "جمعاً، روی هم",
+   "Kokku kaheksa eurot.",
+   "جمعاً هشت یورو.",
+   "in total",
+   "Eight euros in total."
+  ],
+  [
+   "🆓",
+   "tasuta",
+   "مجانی",
+   "Vesi on tasuta.",
+   "آب مجانی است.",
+   "free (of charge)",
+   "Water is free."
+  ],
+  [
+   "✔️",
+   "kõik",
+   "همه، همه‌چیز",
+   "Kas see on kõik? — Jah, see on kõik.",
+   "همین بود؟ — بله، همین.",
+   "all, everything",
+   "Is that all? — Yes, that's all."
+  ]
  ],
- "dialogue": {"title_fa": "گفتگو: در کافه",
+ "dialogue": {
+  "title_fa": "گفتگو: در کافه",
   "lines": [
-   ["A", "Tere! Kaks kohvi, palun.", "سلام! دو قهوه، لطفاً."],
-   ["B", "Palun.", "بفرمایید."],
-   ["A", "Kui palju see maksab?", "چقدر می‌شود؟"],
-   ["B", "Kuus eurot.", "شش یورو."],
-   ["A", "Palun.", "بفرمایید."],
-   ["B", "Aitäh! Head päeva!", "ممنون! روز خوبی داشته باشید!"]
-  ]},
+   [
+    "A",
+    "Tere! Kaks kohvi, palun.",
+    "سلام! دو قهوه، لطفاً."
+   ],
+   [
+    "B",
+    "Palun.",
+    "بفرمایید."
+   ],
+   [
+    "A",
+    "Kui palju see maksab?",
+    "چقدر می‌شود؟"
+   ],
+   [
+    "B",
+    "Kuus eurot.",
+    "شش یورو."
+   ],
+   [
+    "A",
+    "Palun.",
+    "بفرمایید."
+   ],
+   [
+    "B",
+    "Aitäh! Head päeva!",
+    "ممنون! روز خوبی داشته باشید!"
+   ]
+  ]
+ },
  "exercises": [
-  {"q_fa": "با حروف بنویسید:", "items": ["۳", "۷", "۹", "۱۰"], "answers": ["kolm", "seitse", "üheksa", "kümme"]},
-  {"q_fa": "شماره تلفن خودتان را به استونیایی بلند بخوانید.", "items": []},
-  {"q_fa": "به استونیایی بنویسید: «دو قهوه، لطفاً. چقدر می‌شود؟»", "items": [], "answers": ["Kaks kohvi, palun. Kui palju see maksab?"]}
- ]
+  {
+   "q_fa": "با حروف بنویسید:",
+   "items": [
+    "۳",
+    "۷",
+    "۹",
+    "۱۰"
+   ],
+   "answers": [
+    "kolm",
+    "seitse",
+    "üheksa",
+    "kümme"
+   ]
+  },
+  {
+   "q_fa": "شماره تلفن خودتان را به استونیایی بلند بخوانید.",
+   "items": []
+  },
+  {
+   "q_fa": "به استونیایی بنویسید: «دو قهوه، لطفاً. چقدر می‌شود؟»",
+   "items": [],
+   "answers": [
+    "Kaks kohvi, palun. Kui palju see maksab?"
+   ]
+  }
+ ],
+ "format": 4,
+ "text": {
+  "title_et": "Sara poes",
+  "title_fa": "سارا در مغازه",
+  "sentences": [
+   [
+    "Täna läheb Sara poodi.",
+    "امروز سارا به مغازه می‌رود.",
+    "Today Sara goes to the shop."
+   ],
+   [
+    "Tal on kaart ja natuke sularaha.",
+    "او کارت و کمی پول نقد دارد.",
+    "She has a card and a little cash."
+   ],
+   [
+    "Poes on palju inimesi.",
+    "در مغازه آدم‌های زیادی هست.",
+    "There are a lot of people in the shop."
+   ],
+   [
+    "Sara ostab leiba, piima ja õunu.",
+    "سارا نان، شیر و سیب می‌خرد.",
+    "Sara buys bread, milk and apples."
+   ],
+   [
+    "Üks kilo õunu maksab kaks eurot.",
+    "یک کیلو سیب دو یورو است.",
+    "One kilo of apples costs two euros."
+   ],
+   [
+    "See on odav.",
+    "این ارزان است.",
+    "That is cheap."
+   ],
+   [
+    "Sara võtab ühe liitri piima.",
+    "سارا یک لیتر شیر برمی‌دارد.",
+    "Sara takes one litre of milk."
+   ],
+   [
+    "Piima hind on üks euro.",
+    "قیمت شیر یک یورو است.",
+    "The price of milk is one euro."
+   ],
+   [
+    "Kohv on kallis.",
+    "قهوه گران است.",
+    "Coffee is expensive."
+   ],
+   [
+    "Üks pakk kohvi maksab kuus eurot.",
+    "یک بسته قهوه شش یورو است.",
+    "One packet of coffee costs six euros."
+   ],
+   [
+    "Sara võtab kaks pudelit vett.",
+    "سارا دو بطری آب برمی‌دارد.",
+    "Sara takes two bottles of water."
+   ],
+   [
+    "Ta võtab ka neli tükki kooki.",
+    "چهار تکه کیک هم برمی‌دارد.",
+    "She also takes four pieces of cake."
+   ],
+   [
+    "Sara tahab rohkem kooki, aga raha on vähe.",
+    "سارا کیک بیشتری می‌خواهد، اما پول کم است.",
+    "Sara wants more cake, but there is little money."
+   ],
+   [
+    "Kus on kassa?",
+    "صندوق کجاست؟",
+    "Where is the checkout?"
+   ],
+   [
+    "Kassa on ukse juures.",
+    "صندوق کنار در است.",
+    "The checkout is by the door."
+   ],
+   [
+    "Müüja ütleb: tere!",
+    "فروشنده می‌گوید: سلام!",
+    "The shop assistant says: hello!"
+   ],
+   [
+    "Kas see on kõik?",
+    "همین است؟",
+    "Is that all?"
+   ],
+   [
+    "Jah, see on kõik, aitäh.",
+    "بله، همین است، ممنون.",
+    "Yes, that's all, thank you."
+   ],
+   [
+    "Kokku on kümme eurot.",
+    "جمعاً ده یورو است.",
+    "That is ten euros in total."
+   ],
+   [
+    "Sara maksab kaardiga.",
+    "سارا با کارت پرداخت می‌کند.",
+    "Sara pays by card."
+   ],
+   [
+    "Kott on tasuta.",
+    "کیسه مجانی است.",
+    "The bag is free."
+   ],
+   [
+    "Kodus loeb Sara oma raha.",
+    "در خانه سارا پولش را می‌شمارد.",
+    "At home Sara counts her money."
+   ],
+   [
+    "Tal on veel seitse eurot ja kaheksa senti.",
+    "او هنوز هفت یورو و هشت سنت دارد.",
+    "She still has seven euros and eight cents."
+   ],
+   [
+    "Siis helistab ta sõbrale.",
+    "بعد به دوستش زنگ می‌زند.",
+    "Then she calls a friend."
+   ],
+   [
+    "Sõbra telefoninumber on telefonis.",
+    "شماره تلفن دوستش در گوشی است.",
+    "The friend's phone number is in the phone."
+   ],
+   [
+    "Number on viis, null, üheksa, kolm.",
+    "شماره: پنج، صفر، نُه، سه.",
+    "The number is five, zero, nine, three."
+   ],
+   [
+    "Tere, Kati! Kas sa tuled kohvikusse?",
+    "سلام کاتی! به کافه می‌آیی؟",
+    "Hi, Kati! Are you coming to the café?"
+   ],
+   [
+    "Kohvikus maksab tass kohvi kaks eurot.",
+    "در کافه یک فنجان قهوه دو یورو است.",
+    "In the café a cup of coffee costs two euros."
+   ],
+   [
+    "Klaas vett on tasuta.",
+    "یک لیوان آب مجانی است.",
+    "A glass of water is free."
+   ],
+   [
+    "Kell on pool viis.",
+    "ساعت چهار و نیم است.",
+    "It is half past four."
+   ],
+   [
+    "Kati tuleb kohe.",
+    "کاتی الان می‌آید.",
+    "Kati is coming right away."
+   ],
+   [
+    "Kaks tassi kohvi, palun!",
+    "دو فنجان قهوه، لطفاً!",
+    "Two cups of coffee, please!"
+   ],
+   [
+    "Kui palju kokku?",
+    "جمعاً چقدر؟",
+    "How much in total?"
+   ],
+   [
+    "Neli eurot.",
+    "چهار یورو.",
+    "Four euros."
+   ],
+   [
+    "See ei ole kallis.",
+    "این گران نیست.",
+    "That is not expensive."
+   ],
+   [
+    "Kati maksab sularahas.",
+    "کاتی نقد پرداخت می‌کند.",
+    "Kati pays in cash."
+   ],
+   [
+    "Sõbrad räägivad palju.",
+    "دوست‌ها زیاد حرف می‌زنند.",
+    "The friends talk a lot."
+   ],
+   [
+    "Kolm tundi on nagu üks tund!",
+    "سه ساعت مثل یک ساعت است!",
+    "Three hours are like one hour!"
+   ],
+   [
+    "Õhtul on Saral vähe raha, aga palju rõõmu.",
+    "عصر سارا پول کمی دارد، اما خوشحالی زیادی.",
+    "In the evening Sara has little money but a lot of joy."
+   ],
+   [
+    "Head ööd, Sara!",
+    "شب بخیر، سارا!",
+    "Good night, Sara!"
+   ]
+  ]
+ },
+ "grammar": {
+  "title_fa": "فرمول عدد + اسم، قیمت و ساعت نیمه",
+  "explain_fa": [
+   "بعد از عددهای بزرگ‌تر از یک، اسم در حالت «جزئی» مفرد می‌آید: [[üks euro]] ولی [[kaks eurot]]؛ [[üks päev]] ولی [[viis päeva]].",
+   "شکل جزئی همیشه قاعدهٔ ساده ندارد؛ با هر کلمه حفظش کنید: [[euro → eurot]]، [[kohv → kohvi]]، [[tükk → tükki]]، [[pudel → pudelit]].",
+   "بعد از کلمه‌های مقدار هم اسم جزئی است: [[kilo õunu]]، [[liiter piima]]، [[tass kohvi]]، [[klaas vett]].",
+   "[[Kui palju?]] برای قیمت و مقدار است: [[Kui palju see maksab?]]؛ [[Mitu?]] برای شمردن: [[Mitu õuna?]]",
+   "ساعتِ نیمه با ساعتِ بعدی گفته می‌شود: [[pool viis]] یعنی ساعت چهار و نیم، نه پنج و نیم!",
+   "شماره تلفن را رقم‌به‌رقم می‌خوانند: [[viis, null, üheksa, kolm …]]"
+  ],
+  "formula_fa": [
+   "عدد (۲ به بالا) + اسم جزئی   ←  [[kaks eurot]]",
+   "مقدار + اسم جزئی   ←  [[tass kohvi]]، [[kilo õunu]]",
+   "[[Kui palju?]] = چقدر   ·   [[Mitu?]] = چند تا",
+   "[[pool]] + ساعتِ بعد   ←  [[pool viis]] = ۴:۳۰"
+  ],
+  "examples": [
+   [
+    "Üks euro, kaks eurot.",
+    "یک یورو، دو یورو."
+   ],
+   [
+    "Üks päev, viis päeva.",
+    "یک روز، پنج روز."
+   ],
+   [
+    "Tass kohvi, palun.",
+    "یک فنجان قهوه، لطفاً."
+   ],
+   [
+    "Kilo õunu maksab kaks eurot.",
+    "یک کیلو سیب دو یورو است."
+   ],
+   [
+    "Mitu tükki? — Kolm tükki.",
+    "چند تا؟ — سه تا."
+   ],
+   [
+    "Kui palju leib maksab?",
+    "نان چند است؟"
+   ],
+   [
+    "Kell on pool kaheksa.",
+    "ساعت هفت و نیم است."
+   ],
+   [
+    "Mul on kümme senti.",
+    "ده سنت دارم."
+   ],
+   [
+    "Kaks pudelit vett.",
+    "دو بطری آب."
+   ],
+   [
+    "Neli klaasi piima.",
+    "چهار لیوان شیر."
+   ]
+  ]
+ }
 }
