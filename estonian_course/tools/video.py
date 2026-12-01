@@ -39,8 +39,8 @@ SPEAKER = "mari"
 SPEED = 1.0
 SR, FPS = 44100, 30
 SPF = SR // FPS
-WORD_GAP, SENT_GAP, INWORD_GAP = 4.0, 1.5, 0.5
-REPEAT_GAP = 4.0  # between the two readings of the same sentence
+WORD_GAP, SENT_GAP, INWORD_GAP = 1.0, 1.0, 0.25
+REPEAT_GAP = 1.0  # between the two readings of the same sentence
 TRIM_DB, TRIM_MARGIN = -50.0, 0.01
 MIN_LONG_RATIO = 0.35
 TOKEN = re.compile(r"[0-9A-Za-zÕÄÖÜõäöüŠšŽž]+(?:[-'][0-9A-Za-zÕÄÖÜõäöüŠšŽž]+)*")
@@ -181,6 +181,11 @@ def build_items(n: int):
     title(ui["words_title"], "Uued sõnad", f"{len(les['words'])} {ui['words_unit']}")
     for i, w in enumerate(les["words"], 1):
         word(w, f"{i} / {len(les['words'])}")
+    work = les.get("work", [])
+    if work:
+        title(ui["work_title"], "Pitsabaaris", ui["work_sub"])
+        for i, w in enumerate(work, 1):
+            word(w, f"{i} / {len(work)}", ui["work_tag"])
     txt = les["text"]
     title(ui["text_title"], txt["title_et"], txt["title_fa"])
     for i, row in enumerate(txt["sentences"], 1):

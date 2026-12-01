@@ -91,7 +91,13 @@ PushNotification. If it is missing: build it now (02:00 steps); if that fails, e
 ## Writing a lesson (format 4)
 
 - `"format": 4`, follow `syllabus.json` for title and grammar topic; beginner-friendly, cumulative.
-- Exactly 40 new words: `[emoji, et, fa, sentence_et, sentence_fa, en, sentence_en]`. Never repeat an example sentence
+- Exactly 40 new words: `[emoji, et, fa, sentence_et, sentence_fa, en, sentence_en]`, plus an optional 8th element
+  `{"opp","opp_fa","opp_en","sent_et","sent_fa","sent_en"}` when the example sentence has an adjective with a clear
+  opposite (hot/cold, big/small, open/closed, new/old, long/short, hard/easy, good/bad, clean/dirty, black/white,
+  interesting/boring …): same sentence with the opposite adjective. Avoid ambiguous opposites (e.g. «must» = black/dirty).
+- `work`: exactly 5 extra words for the learner's job in a pizzeria (ordering, opening hours, waiting time, toppings,
+  «without …», payment, delivery …), same 7-field rows, practical sentences a customer or colleague would say.
+  Never repeat earlier work words; build up a pizzeria vocabulary over the course. Never repeat an example sentence
   (within the lesson or from earlier lessons). Recognisable emoji, no repeats inside a lesson.
 - `text`: title + at least as many sentences as words (≥ 40, aim 45–70) `[et, fa, en]`; every lesson word appears
   in at least one sentence (checked by lemma); a connected story/letter/dialogue that also recycles earlier words.

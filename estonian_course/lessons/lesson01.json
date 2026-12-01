@@ -951,5 +951,52 @@
     "گربه کوچک نیست."
    ]
   ]
- }
+ },
+ "work": [
+  [
+   "🍕",
+   "pitsa",
+   "پیتزا",
+   "Üks suur pitsa, palun.",
+   "یک پیتزای بزرگ، لطفاً.",
+   "pizza",
+   "One large pizza, please."
+  ],
+  [
+   "📝",
+   "tellima",
+   "سفارش دادن",
+   "Kas ma saan pitsat tellida?",
+   "می‌توانم پیتزا سفارش بدهم؟",
+   "to order",
+   "Can I order a pizza?"
+  ],
+  [
+   "⏲️",
+   "valmis",
+   "آماده",
+   "Pitsa on kahekümne minuti pärast valmis.",
+   "پیتزا بیست دقیقهٔ دیگر آماده است.",
+   "ready",
+   "The pizza will be ready in twenty minutes."
+  ],
+  [
+   "🫒",
+   "oliivid",
+   "زیتون",
+   "Pool pitsat oliividega, palun.",
+   "نصف پیتزا با زیتون، لطفاً.",
+   "olives",
+   "Half the pizza with olives, please."
+  ],
+  [
+   "🚫",
+   "ilma",
+   "بدون",
+   "Pitsa ilma sibulata, palun.",
+   "پیتزا بدون پیاز، لطفاً.",
+   "without",
+   "A pizza without onion, please."
+  ]
+ ]
 }

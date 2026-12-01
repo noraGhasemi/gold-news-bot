@@ -47,7 +47,7 @@ def _flat(sets):
 
 
 def et_strings(lesson):
-    for w in lesson["words"]:
+    for w in lesson["words"] + lesson.get("work", []):
         yield f"word {w[1]}", w[1]
         yield f"sentence of {w[1]}", w[3]
         if isinstance(w[-1], dict):
@@ -75,7 +75,7 @@ def et_strings(lesson):
 def check(path):
     lesson = json.load(open(path, encoding="utf-8"))
     problems = []
-    for i, w in enumerate(lesson["words"], 1):
+    for i, w in enumerate(lesson["words"] + lesson.get("work", []), 1):
         want = 7 if lesson.get("format", 0) >= 4 else 5
         opp = w[7] if len(w) == want + 1 and isinstance(w[-1], dict) else None
         base = w[:want] if opp else w
