@@ -8,6 +8,7 @@ Audio per page (the page repeats it, with 5 s of silence in between, while it is
   text / grammar page:  sentence (word by word)
 Uses exactly the clips (and checks) of tools/video.py.
 """
+import datetime
 import json
 import sys
 import wave
@@ -63,7 +64,8 @@ def main():
             page["audio"] = f"a/{i:03d}.mp3"
         pages.append(page)
     syl = {m["num"]: m for m in json.load(open(COURSE / "syllabus.json", encoding="utf-8"))["lessons"]}
-    meta = {"num": n, "title_et": syl[n]["title_et"], "title_fa": syl[n]["title_fa"]}
+    meta = {"num": n, "title_et": syl[n]["title_et"], "title_fa": syl[n]["title_fa"],
+            "version": datetime.date.today().isoformat()}
     tpl = (COURSE / "tools" / "deck_template.html").read_text(encoding="utf-8")
     data = json.dumps({"meta": meta, "pages": pages}, ensure_ascii=False).replace("</", "<\\/")
     html = tpl.replace("__TITLE__", f"Eesti keel – tund {n}").replace("__DATA__", data)

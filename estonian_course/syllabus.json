@@ -1,67 +1,378 @@
 {
- "start_date": "2026-11-30",
- "lesson_weekdays": [0, 1, 2, 3, 4],
- "exam": {"date": "2027-03-07", "registration_open": "2027-01-01", "registration_deadline": "2027-02-01", "consultation": "2027-02-14"},
- "lessons": [
-  {"num": 1, "title_et": "Hääldus ja esimesed sõnad", "title_fa": "صداها و اولین کلمه‌ها", "grammar_fa": "حروف صدادار، تأکید روی هجای اول، کوتاه و کشیده؛ See on …"},
-  {"num": 2, "title_et": "Tervitused", "title_fa": "سلام و خداحافظی", "grammar_fa": "عبارت‌های احوال‌پرسی؛ رسمی و خودمانی"},
-  {"num": 3, "title_et": "Mina ja sina", "title_fa": "من و تو؛ فعل «بودن»", "grammar_fa": "ضمیرها و صرف olema در زمان حال"},
-  {"num": 4, "title_et": "Kas? Mis? Kes?", "title_fa": "سؤال و جواب؛ جملهٔ منفی", "grammar_fa": "سؤال با kas و کلمه‌های پرسشی؛ منفی با ei / ei ole"},
-  {"num": 5, "title_et": "Numbrid 0–10", "title_fa": "اعداد ۰ تا ۱۰", "grammar_fa": "اعداد؛ شماره تلفن؛ Mitu?"},
-  {"num": 6, "title_et": "Perekond", "title_fa": "خانواده", "grammar_fa": "minu / sinu / tema؛ حالت ملکی (genitive) ساده"},
-  {"num": 7, "title_et": "Tegusõnad olevikus", "title_fa": "فعل‌ها در زمان حال", "grammar_fa": "صرف فعل‌ها: elan, elad, elab …"},
-  {"num": 8, "title_et": "Numbrid 11–100", "title_fa": "اعداد ۱۱ تا ۱۰۰؛ سن و قیمت", "grammar_fa": "-teist و -kümmend؛ Kui vana sa oled?"},
-  {"num": 9, "title_et": "Kell ja nädalapäevad", "title_fa": "ساعت و روزهای هفته", "grammar_fa": "Mis kell on? / Mis päev täna on?"},
-  {"num": 10, "title_et": "Kordamine 1", "title_fa": "مرور ۱", "grammar_fa": "مرور درس ۱ تا ۹"},
-  {"num": 11, "title_et": "Kodu ja toad", "title_fa": "خانه و اتاق‌ها", "grammar_fa": "حالت درون‌بودی -s: Kus? — köögis"},
-  {"num": 12, "title_et": "Kuhu? Kust?", "title_fa": "کجا می‌روی؟ از کجا می‌آیی؟", "grammar_fa": "-sse و -st: kooli / koolist"},
-  {"num": 13, "title_et": "Söök ja jook", "title_fa": "غذا و نوشیدنی", "grammar_fa": "حالت جزئی (partitive) اول: Ma tahan kohvi"},
-  {"num": 14, "title_et": "Kohvikus", "title_fa": "در کافه", "grammar_fa": "سفارش دادن: Ma sooviksin … / Palun üks …"},
-  {"num": 15, "title_et": "Mul on", "title_fa": "من دارم", "grammar_fa": "مالکیت با -l: mul on, sul on, tal on"},
-  {"num": 16, "title_et": "Poes", "title_fa": "در مغازه و پول", "grammar_fa": "Kui palju maksab? عدد + partitive: kaks eurot"},
-  {"num": 17, "title_et": "Värvid ja riided", "title_fa": "رنگ‌ها و لباس", "grammar_fa": "صفت قبل از اسم و هماهنگی ساده"},
-  {"num": 18, "title_et": "Laual ja laua all", "title_fa": "روی میز، زیر میز", "grammar_fa": "-l / -le / -lt و حرف اضافه‌های پسین: peal, all, kõrval"},
-  {"num": 19, "title_et": "Minu päev", "title_fa": "روز من", "grammar_fa": "فعل‌های روزمره؛ hommikul, õhtul"},
-  {"num": 20, "title_et": "Kordamine 2", "title_fa": "مرور ۲", "grammar_fa": "مرور درس ۱۱ تا ۱۹"},
-  {"num": 21, "title_et": "Kuud ja kuupäevad", "title_fa": "ماه‌ها و تاریخ", "grammar_fa": "اعداد ترتیبی؛ jaanuaris"},
-  {"num": 22, "title_et": "Ilm", "title_fa": "آب‌وهوا", "grammar_fa": "Ilm on …؛ sajab vihma"},
-  {"num": 23, "title_et": "Linnas", "title_fa": "در شهر؛ آدرس و جهت", "grammar_fa": "paremale, vasakule, otse"},
-  {"num": 24, "title_et": "Transport", "title_fa": "حمل‌ونقل", "grammar_fa": "-ga: bussiga, rongiga"},
-  {"num": 25, "title_et": "Ma tahan ja ma pean", "title_fa": "خواستن، باید، توانستن", "grammar_fa": "tahan, pean, võin, oskan + مصدر -ma / -da"},
-  {"num": 26, "title_et": "Töö ja ametid", "title_fa": "کار و شغل‌ها", "grammar_fa": "Ma töötan … / Ma olen … ametilt"},
-  {"num": 27, "title_et": "Eile", "title_fa": "دیروز؛ زمان گذشته", "grammar_fa": "گذشتهٔ ساده: elasin, elasid, elas …"},
-  {"num": 28, "title_et": "Keha ja tervis", "title_fa": "بدن و سلامتی", "grammar_fa": "Mul valutab pea"},
-  {"num": 29, "title_et": "Arsti juures", "title_fa": "پیش دکتر", "grammar_fa": "وقت گرفتن؛ دستور پزشک"},
-  {"num": 30, "title_et": "Kordamine 3", "title_fa": "مرور ۳", "grammar_fa": "مرور درس ۲۱ تا ۲۹"},
-  {"num": 31, "title_et": "Vaba aeg", "title_fa": "اوقات فراغت", "grammar_fa": "meeldima: Mulle meeldib …"},
-  {"num": 32, "title_et": "Mitmus", "title_fa": "جمع", "grammar_fa": "جمع فاعلی -d و جمع جزئی"},
-  {"num": 33, "title_et": "Reisimine", "title_fa": "سفر", "grammar_fa": "برنامهٔ سفر؛ کجا و کی"},
-  {"num": 34, "title_et": "Hotellis", "title_fa": "در هتل", "grammar_fa": "رزرو و شکایت مؤدبانه"},
-  {"num": 35, "title_et": "Homme ja tulevikus", "title_fa": "فردا و آینده", "grammar_fa": "آینده با زمان حال + قید زمان؛ hakkama"},
-  {"num": 36, "title_et": "Haridus", "title_fa": "تحصیل و زبان‌آموزی", "grammar_fa": "Ma õpin … / Ma käin kursusel"},
-  {"num": 37, "title_et": "Omastav ja kaassõnad", "title_fa": "حالت ملکی و حرف‌های اضافه", "grammar_fa": "genitive + järel, pärast, juures, ees, taga"},
-  {"num": 38, "title_et": "Isiklik kiri", "title_fa": "نامهٔ شخصی", "grammar_fa": "ساختار نامهٔ ۱۰۰ کلمه‌ای امتحان"},
-  {"num": 39, "title_et": "Kuulutused", "title_fa": "آگهی‌ها", "grammar_fa": "خواندن آگهی؛ واژه‌های تابلوها"},
-  {"num": 40, "title_et": "Proovieksam 1", "title_fa": "امتحان آزمایشی ۱ (تصمیم مارس یا مه)", "grammar_fa": "نمونه‌سؤال‌های رسمی Harno"},
-  {"num": 41, "title_et": "Teenused", "title_fa": "خدمات: بانک، پست، آرایشگاه", "grammar_fa": "درخواست مؤدبانه"},
-  {"num": 42, "title_et": "Käskiv kõneviis", "title_fa": "امری", "grammar_fa": "tule!, tulge!, ära tule!"},
-  {"num": 43, "title_et": "Telefonikõne", "title_fa": "تلفن زدن", "grammar_fa": "عبارت‌های تلفنی؛ پیغام گذاشتن"},
-  {"num": 44, "title_et": "Ankeet", "title_fa": "پرکردن فرم", "grammar_fa": "اطلاعات شخصی؛ بخش اول نوشتن امتحان"},
-  {"num": 45, "title_et": "Võrdlemine", "title_fa": "مقایسه", "grammar_fa": "suurem, kõige suurem; kui"},
-  {"num": 46, "title_et": "Inimesed ja tunded", "title_fa": "آدم‌ها و احساسات", "grammar_fa": "توصیف آدم‌ها؛ olen rõõmus"},
-  {"num": 47, "title_et": "Täisminevik", "title_fa": "ماضی نقلی", "grammar_fa": "olen käinud, ei ole käinud"},
-  {"num": 48, "title_et": "Tingiv kõneviis", "title_fa": "شرطی و مؤدبانه", "grammar_fa": "tahaksin, võiksin, oleks"},
-  {"num": 49, "title_et": "Loodus", "title_fa": "طبیعت و محیط زیست", "grammar_fa": "واژه‌های طبیعت؛ aastaajad"},
-  {"num": 50, "title_et": "Kordamine 4", "title_fa": "مرور ۴", "grammar_fa": "مرور درس ۴۱ تا ۴۹"},
-  {"num": 51, "title_et": "Uudised", "title_fa": "اخبار و رسانه", "grammar_fa": "فهمیدن خبر کوتاه"},
-  {"num": 52, "title_et": "Saav ja olev kääne", "title_fa": "شدن و به‌عنوانِ", "grammar_fa": "-ks و -na: arstiks, arstina"},
-  {"num": 53, "title_et": "Sest ja et", "title_fa": "چون و که", "grammar_fa": "جمله‌های مرکب با sest, et, kui"},
-  {"num": 54, "title_et": "Jutustamine", "title_fa": "تعریف کردن یک ماجرا", "grammar_fa": "گذشته + کلمه‌های ربط: siis, pärast seda"},
-  {"num": 55, "title_et": "Palve ja kaebus", "title_fa": "درخواست و شکایت", "grammar_fa": "Kas te saaksite …?"},
-  {"num": 56, "title_et": "Kuulamine eksamil", "title_fa": "بخش شنیداری امتحان", "grammar_fa": "راهبردهای شنیدن"},
-  {"num": 57, "title_et": "Lugemine eksamil", "title_fa": "بخش خواندن امتحان", "grammar_fa": "راهبردهای خواندن"},
-  {"num": 58, "title_et": "Kirjutamine eksamil", "title_fa": "بخش نوشتن امتحان", "grammar_fa": "الگوی نامه و داستان ۱۰۰ کلمه‌ای"},
-  {"num": 59, "title_et": "Rääkimine eksamil", "title_fa": "بخش صحبت امتحان", "grammar_fa": "سؤال‌های شخصی و ایفای نقش"},
-  {"num": 60, "title_et": "Lõppkordamine", "title_fa": "مرور نهایی", "grammar_fa": "جمع‌بندی همهٔ دستورها"}
- ]
+  "start_date": "2026-11-30",
+  "lesson_weekdays": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "exam": {
+    "date": "2027-03-07",
+    "registration_open": "2027-01-01",
+    "registration_deadline": "2027-02-01",
+    "consultation": "2027-02-14"
+  },
+  "lessons": [
+    {
+      "num": 1,
+      "title_et": "Mina, sina ja olema",
+      "title_fa": "من، تو و فعل بودن",
+      "grammar_fa": "ضمیرها، فعل olema، مالکیت (minu, sinu…)، سؤال با Kas، منفی با ei ole"
+    },
+    {
+      "num": 2,
+      "title_et": "Tervitused",
+      "title_fa": "سلام و خداحافظی",
+      "grammar_fa": "عبارت‌های احوال‌پرسی؛ رسمی و خودمانی"
+    },
+    {
+      "num": 3,
+      "title_et": "Mina ja sina",
+      "title_fa": "من و تو؛ فعل «بودن»",
+      "grammar_fa": "ضمیرها و صرف olema در زمان حال"
+    },
+    {
+      "num": 4,
+      "title_et": "Kas? Mis? Kes?",
+      "title_fa": "سؤال و جواب؛ جملهٔ منفی",
+      "grammar_fa": "سؤال با kas و کلمه‌های پرسشی؛ منفی با ei / ei ole"
+    },
+    {
+      "num": 5,
+      "title_et": "Numbrid 0–10",
+      "title_fa": "اعداد ۰ تا ۱۰",
+      "grammar_fa": "اعداد؛ شماره تلفن؛ Mitu?"
+    },
+    {
+      "num": 6,
+      "title_et": "Perekond",
+      "title_fa": "خانواده",
+      "grammar_fa": "minu / sinu / tema؛ حالت ملکی (genitive) ساده"
+    },
+    {
+      "num": 7,
+      "title_et": "Tegusõnad olevikus",
+      "title_fa": "فعل‌ها در زمان حال",
+      "grammar_fa": "صرف فعل‌ها: elan, elad, elab …"
+    },
+    {
+      "num": 8,
+      "title_et": "Numbrid 11–100",
+      "title_fa": "اعداد ۱۱ تا ۱۰۰؛ سن و قیمت",
+      "grammar_fa": "-teist و -kümmend؛ Kui vana sa oled?"
+    },
+    {
+      "num": 9,
+      "title_et": "Kell ja nädalapäevad",
+      "title_fa": "ساعت و روزهای هفته",
+      "grammar_fa": "Mis kell on? / Mis päev täna on?"
+    },
+    {
+      "num": 10,
+      "title_et": "Kordamine 1",
+      "title_fa": "مرور ۱",
+      "grammar_fa": "مرور درس ۱ تا ۹"
+    },
+    {
+      "num": 11,
+      "title_et": "Kodu ja toad",
+      "title_fa": "خانه و اتاق‌ها",
+      "grammar_fa": "حالت درون‌بودی -s: Kus? — köögis"
+    },
+    {
+      "num": 12,
+      "title_et": "Kuhu? Kust?",
+      "title_fa": "کجا می‌روی؟ از کجا می‌آیی؟",
+      "grammar_fa": "-sse و -st: kooli / koolist"
+    },
+    {
+      "num": 13,
+      "title_et": "Söök ja jook",
+      "title_fa": "غذا و نوشیدنی",
+      "grammar_fa": "حالت جزئی (partitive) اول: Ma tahan kohvi"
+    },
+    {
+      "num": 14,
+      "title_et": "Kohvikus",
+      "title_fa": "در کافه",
+      "grammar_fa": "سفارش دادن: Ma sooviksin … / Palun üks …"
+    },
+    {
+      "num": 15,
+      "title_et": "Mul on",
+      "title_fa": "من دارم",
+      "grammar_fa": "مالکیت با -l: mul on, sul on, tal on"
+    },
+    {
+      "num": 16,
+      "title_et": "Poes",
+      "title_fa": "در مغازه و پول",
+      "grammar_fa": "Kui palju maksab? عدد + partitive: kaks eurot"
+    },
+    {
+      "num": 17,
+      "title_et": "Värvid ja riided",
+      "title_fa": "رنگ‌ها و لباس",
+      "grammar_fa": "صفت قبل از اسم و هماهنگی ساده"
+    },
+    {
+      "num": 18,
+      "title_et": "Laual ja laua all",
+      "title_fa": "روی میز، زیر میز",
+      "grammar_fa": "-l / -le / -lt و حرف اضافه‌های پسین: peal, all, kõrval"
+    },
+    {
+      "num": 19,
+      "title_et": "Minu päev",
+      "title_fa": "روز من",
+      "grammar_fa": "فعل‌های روزمره؛ hommikul, õhtul"
+    },
+    {
+      "num": 20,
+      "title_et": "Kordamine 2",
+      "title_fa": "مرور ۲",
+      "grammar_fa": "مرور درس ۱۱ تا ۱۹"
+    },
+    {
+      "num": 21,
+      "title_et": "Kuud ja kuupäevad",
+      "title_fa": "ماه‌ها و تاریخ",
+      "grammar_fa": "اعداد ترتیبی؛ jaanuaris"
+    },
+    {
+      "num": 22,
+      "title_et": "Ilm",
+      "title_fa": "آب‌وهوا",
+      "grammar_fa": "Ilm on …؛ sajab vihma"
+    },
+    {
+      "num": 23,
+      "title_et": "Linnas",
+      "title_fa": "در شهر؛ آدرس و جهت",
+      "grammar_fa": "paremale, vasakule, otse"
+    },
+    {
+      "num": 24,
+      "title_et": "Transport",
+      "title_fa": "حمل‌ونقل",
+      "grammar_fa": "-ga: bussiga, rongiga"
+    },
+    {
+      "num": 25,
+      "title_et": "Ma tahan ja ma pean",
+      "title_fa": "خواستن، باید، توانستن",
+      "grammar_fa": "tahan, pean, võin, oskan + مصدر -ma / -da"
+    },
+    {
+      "num": 26,
+      "title_et": "Töö ja ametid",
+      "title_fa": "کار و شغل‌ها",
+      "grammar_fa": "Ma töötan … / Ma olen … ametilt"
+    },
+    {
+      "num": 27,
+      "title_et": "Eile",
+      "title_fa": "دیروز؛ زمان گذشته",
+      "grammar_fa": "گذشتهٔ ساده: elasin, elasid, elas …"
+    },
+    {
+      "num": 28,
+      "title_et": "Keha ja tervis",
+      "title_fa": "بدن و سلامتی",
+      "grammar_fa": "Mul valutab pea"
+    },
+    {
+      "num": 29,
+      "title_et": "Arsti juures",
+      "title_fa": "پیش دکتر",
+      "grammar_fa": "وقت گرفتن؛ دستور پزشک"
+    },
+    {
+      "num": 30,
+      "title_et": "Kordamine 3",
+      "title_fa": "مرور ۳",
+      "grammar_fa": "مرور درس ۲۱ تا ۲۹"
+    },
+    {
+      "num": 31,
+      "title_et": "Vaba aeg",
+      "title_fa": "اوقات فراغت",
+      "grammar_fa": "meeldima: Mulle meeldib …"
+    },
+    {
+      "num": 32,
+      "title_et": "Mitmus",
+      "title_fa": "جمع",
+      "grammar_fa": "جمع فاعلی -d و جمع جزئی"
+    },
+    {
+      "num": 33,
+      "title_et": "Reisimine",
+      "title_fa": "سفر",
+      "grammar_fa": "برنامهٔ سفر؛ کجا و کی"
+    },
+    {
+      "num": 34,
+      "title_et": "Hotellis",
+      "title_fa": "در هتل",
+      "grammar_fa": "رزرو و شکایت مؤدبانه"
+    },
+    {
+      "num": 35,
+      "title_et": "Homme ja tulevikus",
+      "title_fa": "فردا و آینده",
+      "grammar_fa": "آینده با زمان حال + قید زمان؛ hakkama"
+    },
+    {
+      "num": 36,
+      "title_et": "Haridus",
+      "title_fa": "تحصیل و زبان‌آموزی",
+      "grammar_fa": "Ma õpin … / Ma käin kursusel"
+    },
+    {
+      "num": 37,
+      "title_et": "Omastav ja kaassõnad",
+      "title_fa": "حالت ملکی و حرف‌های اضافه",
+      "grammar_fa": "genitive + järel, pärast, juures, ees, taga"
+    },
+    {
+      "num": 38,
+      "title_et": "Isiklik kiri",
+      "title_fa": "نامهٔ شخصی",
+      "grammar_fa": "ساختار نامهٔ ۱۰۰ کلمه‌ای امتحان"
+    },
+    {
+      "num": 39,
+      "title_et": "Kuulutused",
+      "title_fa": "آگهی‌ها",
+      "grammar_fa": "خواندن آگهی؛ واژه‌های تابلوها"
+    },
+    {
+      "num": 40,
+      "title_et": "Proovieksam 1",
+      "title_fa": "امتحان آزمایشی ۱ (تصمیم مارس یا مه)",
+      "grammar_fa": "نمونه‌سؤال‌های رسمی Harno"
+    },
+    {
+      "num": 41,
+      "title_et": "Teenused",
+      "title_fa": "خدمات: بانک، پست، آرایشگاه",
+      "grammar_fa": "درخواست مؤدبانه"
+    },
+    {
+      "num": 42,
+      "title_et": "Käskiv kõneviis",
+      "title_fa": "امری",
+      "grammar_fa": "tule!, tulge!, ära tule!"
+    },
+    {
+      "num": 43,
+      "title_et": "Telefonikõne",
+      "title_fa": "تلفن زدن",
+      "grammar_fa": "عبارت‌های تلفنی؛ پیغام گذاشتن"
+    },
+    {
+      "num": 44,
+      "title_et": "Ankeet",
+      "title_fa": "پرکردن فرم",
+      "grammar_fa": "اطلاعات شخصی؛ بخش اول نوشتن امتحان"
+    },
+    {
+      "num": 45,
+      "title_et": "Võrdlemine",
+      "title_fa": "مقایسه",
+      "grammar_fa": "suurem, kõige suurem; kui"
+    },
+    {
+      "num": 46,
+      "title_et": "Inimesed ja tunded",
+      "title_fa": "آدم‌ها و احساسات",
+      "grammar_fa": "توصیف آدم‌ها؛ olen rõõmus"
+    },
+    {
+      "num": 47,
+      "title_et": "Täisminevik",
+      "title_fa": "ماضی نقلی",
+      "grammar_fa": "olen käinud, ei ole käinud"
+    },
+    {
+      "num": 48,
+      "title_et": "Tingiv kõneviis",
+      "title_fa": "شرطی و مؤدبانه",
+      "grammar_fa": "tahaksin, võiksin, oleks"
+    },
+    {
+      "num": 49,
+      "title_et": "Loodus",
+      "title_fa": "طبیعت و محیط زیست",
+      "grammar_fa": "واژه‌های طبیعت؛ aastaajad"
+    },
+    {
+      "num": 50,
+      "title_et": "Kordamine 4",
+      "title_fa": "مرور ۴",
+      "grammar_fa": "مرور درس ۴۱ تا ۴۹"
+    },
+    {
+      "num": 51,
+      "title_et": "Uudised",
+      "title_fa": "اخبار و رسانه",
+      "grammar_fa": "فهمیدن خبر کوتاه"
+    },
+    {
+      "num": 52,
+      "title_et": "Saav ja olev kääne",
+      "title_fa": "شدن و به‌عنوانِ",
+      "grammar_fa": "-ks و -na: arstiks, arstina"
+    },
+    {
+      "num": 53,
+      "title_et": "Sest ja et",
+      "title_fa": "چون و که",
+      "grammar_fa": "جمله‌های مرکب با sest, et, kui"
+    },
+    {
+      "num": 54,
+      "title_et": "Jutustamine",
+      "title_fa": "تعریف کردن یک ماجرا",
+      "grammar_fa": "گذشته + کلمه‌های ربط: siis, pärast seda"
+    },
+    {
+      "num": 55,
+      "title_et": "Palve ja kaebus",
+      "title_fa": "درخواست و شکایت",
+      "grammar_fa": "Kas te saaksite …?"
+    },
+    {
+      "num": 56,
+      "title_et": "Kuulamine eksamil",
+      "title_fa": "بخش شنیداری امتحان",
+      "grammar_fa": "راهبردهای شنیدن"
+    },
+    {
+      "num": 57,
+      "title_et": "Lugemine eksamil",
+      "title_fa": "بخش خواندن امتحان",
+      "grammar_fa": "راهبردهای خواندن"
+    },
+    {
+      "num": 58,
+      "title_et": "Kirjutamine eksamil",
+      "title_fa": "بخش نوشتن امتحان",
+      "grammar_fa": "الگوی نامه و داستان ۱۰۰ کلمه‌ای"
+    },
+    {
+      "num": 59,
+      "title_et": "Rääkimine eksamil",
+      "title_fa": "بخش صحبت امتحان",
+      "grammar_fa": "سؤال‌های شخصی و ایفای نقش"
+    },
+    {
+      "num": 60,
+      "title_et": "Lõppkordamine",
+      "title_fa": "مرور نهایی",
+      "grammar_fa": "جمع‌بندی همهٔ دستورها"
+    }
+  ]
 }

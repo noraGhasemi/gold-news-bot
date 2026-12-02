@@ -87,7 +87,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 </nav>
 <div class="start" id="start">
   <div class="ttl fa" id="startTitle"></div>
-  <p class="fa">تا وقتی روی هر صفحه هستید، صدا تکرار می‌شود: کلمه، دوباره کلمه، بعد جمله؛ سپس ۵ ثانیه مکث و دوباره از اول. با دکمه‌ها یا کشیدن انگشت صفحه را عوض کنید.</p>
+  <div class="note" id="ver"></div>
+  <p class="fa">تا وقتی روی هر صفحه هستید، صدا تکرار می‌شود: کلمه دو بار، جمله دو بار (و اگر متضاد دارد، جملهٔ متضاد دو بار)؛ سپس ۵ ثانیه مکث و دوباره از اول. با دکمه‌ها یا کشیدن انگشت صفحه را عوض کنید.</p>
   <button id="go" class="fa">▶ شروع</button>
   <span class="note fa">صدا: صدای مصنوعی استونیایی دانشگاه تارتو (گوینده: mari)</span>
 </div>
@@ -101,11 +102,12 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const rich = s => esc(s).replace(/\[\[(.+?)\]\]/g, '<bdi class="et">$1</bdi>');
 const track = document.getElementById('track');
 const audio = new Audio();
-const KEY = 'eesti-deck-' + D.meta.num;
+const KEY = 'eesti-deck-' + D.meta.num + '-' + (D.meta.version || '');
 let cur = 0, playing = true, started = false, timer = null;
 
 document.getElementById('title').textContent = 'Tund ' + D.meta.num + ' · ' + D.meta.title_et;
 document.getElementById('startTitle').textContent = D.meta.title_fa;
+document.getElementById('ver').textContent = 'Tund ' + D.meta.num + ' · ' + D.meta.title_et + (D.meta.version ? ' · ' + D.meta.version : '');
 
 function card(p) {
   if (p.kind === 'title') return `<div class="card"><div class="ttl fa">${rich(p.title_fa)}</div><div class="big et">${esc(p.title_et)}</div><div class="sub fa">${rich(p.sub_fa)}</div></div>`;
