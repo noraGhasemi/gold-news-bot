@@ -157,7 +157,8 @@ def build_items(n: int):
                       "plan": [("sil", 2.5)], "kind": "title"})
 
     def twice(sentence):
-        return say_sentence(sentence) + [("sil", REPEAT_GAP)] + say_sentence(sentence)
+        # first reading word by word (short gaps), second reading as natural connected speech
+        return say_sentence(sentence) + [("sil", REPEAT_GAP)] + [("tts", sentence)]
 
     def word(w, counter, tag=""):
         emo, et, fa, s_et, s_fa = w[:5]

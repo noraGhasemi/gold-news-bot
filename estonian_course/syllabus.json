@@ -374,5 +374,60 @@
       "title_fa": "مرور نهایی",
       "grammar_fa": "جمع‌بندی همهٔ دستورها"
     }
-  ]
+  ],
+  "grammar_plan": {
+    "status": "proposed 2026-12-02, awaiting learner approval; one or two new structures per lesson, taught before use",
+    "lessons": [
+      {
+        "num": 1,
+        "grammar": "pronouns (long/short), olema present, possessives minu/sinu/..., Kas-question, ei ole",
+        "work": "greeting on the phone, sizes, ready, order, address, number, bill"
+      },
+      {
+        "num": 2,
+        "grammar": "question words Mis? Kes? Kus? + numbers 0-10",
+        "work": "Mis teie nimi on? Mis teie number on? phone numbers, order numbers"
+      },
+      {
+        "num": 3,
+        "grammar": "present tense of regular verbs (-n -d -b -me -te -vad) and their negative (ei + stem), without objects",
+        "work": "ootama, helistama, töötama: Ma ootan. Ta helistab. Me töötame täna."
+      },
+      {
+        "num": 4,
+        "grammar": "where: -s (inessive) and -l (adessive) singular",
+        "work": "Ma töötan Peetri Pizzas. Pitsa on laual. Kus te elate?"
+      },
+      {
+        "num": 5,
+        "grammar": "partitive singular as object (soovima, tahtma, võtma) + Mida?",
+        "work": "Mida te soovite? Ma soovin pitsat. Kas te soovite juua?"
+      },
+      {
+        "num": 6,
+        "grammar": "numbers 11-100, partitive after numbers, prices",
+        "work": "Kui palju see maksab? See maksab kümme eurot. Kaks pitsat."
+      },
+      {
+        "num": 7,
+        "grammar": "polite imperative (-ge/-ke) for requests",
+        "work": "Oodake, palun! Öelge palun oma aadress. Võtke istet."
+      },
+      {
+        "num": 8,
+        "grammar": "time: Mis kell on? days of the week, opening hours as fixed phrases",
+        "work": "Me oleme avatud ... ; pitsa on valmis ... minuti pärast"
+      },
+      {
+        "num": 9,
+        "grammar": "where to / where from: -sse/-de and -st (illative, elative)",
+        "work": "delivery: Kuhu? Kust te helistate? Me toome pitsa koju."
+      },
+      {
+        "num": 10,
+        "grammar": "nominative plural -d; review of lessons 1-9",
+        "work": "Pitsad on valmis. Joogid on külmad."
+      }
+    ]
+  }
 }

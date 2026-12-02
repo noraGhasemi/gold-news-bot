@@ -94,25 +94,25 @@
    "👋",
    "tere",
    "سلام",
-   "Tere! Kas sa oled Anna?",
-   "سلام! تو آنا هستی؟",
+   "Peetri Pizza, tere!",
+   "پیتزای پیتری، سلام!",
    "hello",
-   "Hello! Are you Anna?"
+   "Peetri Pizza, hello!"
   ],
   [
    "🙏",
    "aitäh",
    "ممنون",
-   "Aitäh, ema!",
-   "ممنون، مادر!",
+   "Aitäh, see on kõik!",
+   "ممنون، همین است!",
    "thank you",
-   "Thank you, Mom!"
+   "Thank you, that's all!"
   ],
   [
    "🤲",
    "palun",
    "لطفاً؛ بفرمایید",
-   "Palun, see on sinu tellimus.",
+   "Palun, see on teie tellimus.",
    "بفرمایید، این سفارش شماست.",
    "please; here you are",
    "Here you are, this is your order."
@@ -157,10 +157,10 @@
    "❓",
    "kas",
    "آیا (برای سؤال)",
-   "Kas sa oled kodus?",
-   "خانه‌ای؟",
+   "Kas te olete valmis?",
+   "آماده‌اید؟ (برای سفارش)",
    "question word (yes/no)",
-   "Are you at home?"
+   "Are you ready (to order)?"
   ],
   [
    "➕",
@@ -193,10 +193,10 @@
    "💯",
    "väga",
    "خیلی",
-   "Ma olen väga õnnelik.",
-   "من خیلی خوشحالم.",
+   "Pitsa on väga hea!",
+   "پیتزا خیلی خوب است!",
    "very",
-   "I am very happy."
+   "The pizza is very good!"
   ],
   [
    "🙋",
@@ -220,10 +220,10 @@
    "🧍",
    "ta",
    "او (شکل بلند: tema)",
-   "Ta on minu ema.",
-   "او مادر من است.",
+   "Ta on siin tööl.",
+   "او این‌جا کار می‌کند.",
    "he, she",
-   "She is my mother."
+   "He works here."
   ],
   [
    "👨‍👩‍👧",
@@ -301,10 +301,10 @@
    "📍",
    "siin",
    "این‌جا",
-   "Ma olen siin!",
-   "من این‌جام!",
+   "Teie pitsa on siin.",
+   "پیتزای شما این‌جاست.",
    "here",
-   "I am here!"
+   "Your pizza is here."
   ],
   [
    "↗️",
@@ -355,17 +355,17 @@
    "🐘",
    "suur",
    "بزرگ",
-   "Meie laps on suur.",
-   "بچهٔ ما بزرگ است.",
-   "big",
-   "Our child is big.",
+   "Üks suur pitsa, palun.",
+   "یک پیتزای بزرگ، لطفاً.",
+   "big, large",
+   "One large pizza, please.",
    {
     "opp": "väike",
     "opp_fa": "کوچک",
     "opp_en": "small",
-    "sent_et": "Meie laps on väike.",
-    "sent_fa": "بچهٔ ما کوچک است.",
-    "sent_en": "Our child is small."
+    "sent_et": "Üks väike pitsa, palun.",
+    "sent_fa": "یک پیتزای کوچک، لطفاً.",
+    "sent_en": "One small pizza, please."
    }
   ],
   [
@@ -468,10 +468,10 @@
    "🧀",
    "juust",
    "پنیر",
-   "Kas seal on juust?",
-   "رویش پنیر هست؟",
+   "Kas see on juust?",
+   "این پنیر است؟",
    "cheese",
-   "Is there cheese on it?"
+   "Is this cheese?"
   ],
   [
    "🥤",
@@ -591,14 +591,14 @@
     "The menu is here."
    ],
    [
-    "Kas seal on juust?",
-    "رویش پنیر هست؟",
-    "Is there cheese on it?"
+    "Kas see on juust?",
+    "این پنیر است؟",
+    "Is this cheese?"
    ],
    [
-    "Jah, seal on juust.",
-    "بله، پنیر هست.",
-    "Yes, there is cheese."
+    "Jah, see on juust.",
+    "بله، این پنیر است.",
+    "Yes, this is cheese."
    ],
    [
     "Ja üks jook, palun.",
@@ -656,9 +656,9 @@
     "Thank you, Anna!"
    ],
    [
-    "Tere! Siin on Peetri Pizza.",
-    "سلام! این‌جا پیتزای پیتری است.",
-    "Hello! This is Peetri Pizza."
+    "Peetri Pizza, tere!",
+    "پیتزای پیتری، سلام!",
+    "Peetri Pizza, hello!"
    ],
    [
     "Tere! Üks suur pitsa, palun.",
@@ -839,8 +839,8 @@
     "این پیتزای من نیست."
    ],
    [
-    "Üks suur pitsa, palun.",
-    "یک پیتزای بزرگ، لطفاً."
+    "Üks jook, palun.",
+    "یک نوشیدنی، لطفاً."
    ]
   ]
  }
