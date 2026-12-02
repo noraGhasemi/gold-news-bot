@@ -16,7 +16,7 @@ from estnltk.vabamorf.morf import Vabamorf
 
 VM = Vabamorf.instance()
 # Proper names used in example sentences that the analyser may not know.
-ALLOWED = {"Anna", "Mari", "Jüri", "Tamm", "Kask", "Nora", "Mart", "Peeter", "Kati", "Liisa", "Jaan", "Tiit"}
+ALLOWED = {"Anna", "Mari", "Jüri", "Tamm", "Kask", "Nora", "Mart", "Peeter", "Kati", "Liisa", "Jaan", "Tiit", "Peetri", "Pizza"}
 
 
 def et_tokens(s):

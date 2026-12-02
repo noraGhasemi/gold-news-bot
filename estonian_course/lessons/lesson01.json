@@ -1,12 +1,31 @@
 {
  "num": 1,
  "format": 5,
- "taught_forms": [],
+ "taught_forms": [
+  "mina",
+  "sina",
+  "tema",
+  "meie",
+  "teie",
+  "nemad",
+  "olen",
+  "oled",
+  "on",
+  "oleme",
+  "olete",
+  "ole",
+  "pole",
+  "minu",
+  "mu",
+  "sinu",
+  "su",
+  "nende"
+ ],
  "explain": [
   {
    "h": "راهنمای تلفظ فارسی",
    "p": [
-    "زیر هر کلمه و جملهٔ استونیایی، تلفظ تقریبی آن با حروف فارسی آمده است. حروف [[õ ö ü]] لاتین می‌مانند، صدای کشیده دوبار نوشته می‌شود ([[maa]] = ماا) و حرف بی‌صدای دوتایی تشدید می‌گیرد ([[kass]] = کاسّ). تلفظ درست را از صدا یاد بگیرید."
+    "زیر هر کلمه و جمله، تلفظ تقریبی با حروف فارسی آمده است. حروف [[õ ö ü]] لاتین می‌مانند، صدای کشیده دوبار نوشته می‌شود ([[maa]] = ماا) و حرف بی‌صدای دوتایی تشدید می‌گیرد ([[kass]] = کاسّ). تلفظ درست را از صدا یاد بگیرید."
    ]
   },
   {
@@ -39,27 +58,27 @@
      [
       "[[o]]",
       "مثل «اُ»",
-      "[[koer]]"
+      "[[noor]]"
      ],
      [
       "[[u]]",
       "مثل «او» کوتاه",
-      "[[uks]]"
+      "[[kurb]]"
      ],
      [
       "[[õ]]",
       "در فارسی نیست: «او» بگویید و لب‌ها را صاف کنید",
-      "[[õun]]"
+      "[[õnnelik]]"
      ],
      [
       "[[ä]]",
       "تقریباً «اَ» فارسی",
-      "[[väike]]"
+      "[[aitäh]]"
      ],
      [
       "[[ö]]",
       "«اِ» با لب گرد",
-      "[[sõber]]"
+      "[[tööl]]"
      ],
      [
       "[[ü]]",
@@ -68,12 +87,6 @@
      ]
     ]
    }
-  },
-  {
-   "h": "تکیه و صدای کشیده",
-   "p": [
-    "تکیه همیشه روی هجای اول است: [[TE-re]]، [[PA-lun]]. حرف دوتایی یعنی صدای کشیده‌تر و معنی را عوض می‌کند: [[kas]] = آیا، [[kass]] = گربه."
-   ]
   }
  ],
  "words": [
@@ -81,10 +94,10 @@
    "👋",
    "tere",
    "سلام",
-   "Tere, Anna!",
-   "سلام، آنا!",
+   "Tere! Kas sa oled Anna?",
+   "سلام! تو آنا هستی؟",
    "hello",
-   "Hello, Anna!"
+   "Hello! Are you Anna?"
   ],
   [
    "🙏",
@@ -98,362 +111,346 @@
   [
    "🤲",
    "palun",
-   "لطفاً؛ خواهش می‌کنم",
-   "Vesi, palun.",
-   "آب، لطفاً.",
-   "please; you're welcome",
-   "Water, please."
+   "لطفاً؛ بفرمایید",
+   "Palun, see on sinu tellimus.",
+   "بفرمایید، این سفارش شماست.",
+   "please; here you are",
+   "Here you are, this is your order."
   ],
   [
    "👍",
    "jah",
    "بله",
-   "Jah, see on kohv.",
-   "بله، این قهوه است.",
+   "Jah, ma olen kodus.",
+   "بله، من خانه‌ام.",
    "yes",
-   "Yes, this is coffee."
+   "Yes, I am at home."
   ],
   [
    "👎",
    "ei",
-   "نه",
-   "Ei, see ei ole piim.",
-   "نه، این شیر نیست.",
-   "no",
-   "No, this is not milk."
+   "نه؛ (منفی)",
+   "Ei, ma ei ole tööl.",
+   "نه، من سر کار نیستم.",
+   "no; not",
+   "No, I am not at work."
   ],
   [
    "👉",
    "see",
    "این، آن",
-   "See on kass.",
-   "این گربه است.",
+   "See on minu sõber.",
+   "این دوست من است.",
    "this, that",
-   "This is a cat."
-  ],
-  [
-   "🟰",
-   "on",
-   "است، هست",
-   "Ema on ilus.",
-   "مادر زیباست.",
-   "is",
-   "Mom is beautiful."
-  ],
-  [
-   "⛔",
-   "ei ole",
-   "نیست",
-   "See ei ole vesi.",
-   "این آب نیست.",
-   "is not",
-   "This is not water."
-  ],
-  [
-   "❓",
-   "kas",
-   "آیا (برای سؤال)",
-   "Kas see on piim?",
-   "آیا این شیر است؟",
-   "question word (yes/no)",
-   "Is this milk?"
-  ],
-  [
-   "➕",
-   "ja",
-   "و",
-   "See on ema ja see on isa.",
-   "این مادر است و این پدر است.",
-   "and",
-   "This is Mom and this is Dad."
-  ],
-  [
-   "🔀",
-   "aga",
-   "اما",
-   "Kass on väike, aga koer on suur.",
-   "گربه کوچک است، اما سگ بزرگ است.",
-   "but",
-   "The cat is small, but the dog is big."
+   "This is my friend."
   ],
   [
    "1️⃣",
    "üks",
    "یک",
-   "Üks kohv ja üks tee, palun.",
-   "یک قهوه و یک چای، لطفاً.",
+   "Üks jook ja üks pitsa, palun.",
+   "یک نوشیدنی و یک پیتزا، لطفاً.",
    "one",
-   "One coffee and one tea, please."
+   "One drink and one pizza, please."
   ],
   [
-   "👩",
-   "ema",
-   "مادر",
-   "See on ema.",
-   "این مادر است.",
-   "mother, mom",
-   "This is Mom."
+   "❓",
+   "kas",
+   "آیا (برای سؤال)",
+   "Kas sa oled kodus?",
+   "خانه‌ای؟",
+   "question word (yes/no)",
+   "Are you at home?"
   ],
   [
-   "👨",
-   "isa",
-   "پدر",
-   "Isa on pikk.",
-   "پدر قدبلند است.",
-   "father, dad",
-   "Dad is tall."
+   "➕",
+   "ja",
+   "و",
+   "Ema ja isa on kodus.",
+   "مادر و پدر خانه‌اند.",
+   "and",
+   "Mom and Dad are at home."
+  ],
+  [
+   "🔀",
+   "aga",
+   "اما",
+   "Ma olen tööl, aga sa oled kodus.",
+   "من سر کارم، اما تو خانه‌ای.",
+   "but",
+   "I am at work, but you are at home."
+  ],
+  [
+   "🔁",
+   "ka",
+   "هم",
+   "Ta on tööl. — Mina ka.",
+   "او سر کار است. — من هم.",
+   "also, too",
+   "He is at work. — Me too."
+  ],
+  [
+   "💯",
+   "väga",
+   "خیلی",
+   "Ma olen väga õnnelik.",
+   "من خیلی خوشحالم.",
+   "very",
+   "I am very happy."
+  ],
+  [
+   "🙋",
+   "ma",
+   "من (شکل بلند: mina)",
+   "Ma olen Anna.",
+   "من آنا هستم.",
+   "I",
+   "I am Anna."
+  ],
+  [
+   "🫵",
+   "sa",
+   "تو (شکل بلند: sina)",
+   "Kas sa oled tööl?",
+   "سر کاری؟",
+   "you",
+   "Are you at work?"
+  ],
+  [
+   "🧍",
+   "ta",
+   "او (شکل بلند: tema)",
+   "Ta on minu ema.",
+   "او مادر من است.",
+   "he, she",
+   "She is my mother."
+  ],
+  [
+   "👨‍👩‍👧",
+   "me",
+   "ما (شکل بلند: meie)",
+   "Me oleme kodus.",
+   "ما خانه‌ایم.",
+   "we",
+   "We are at home."
+  ],
+  [
+   "👥",
+   "te",
+   "شما (شکل بلند: teie)",
+   "Kas te olete Peeter?",
+   "شما پیتر هستید؟",
+   "you (plural; polite)",
+   "Are you Peeter?"
+  ],
+  [
+   "👪",
+   "nad",
+   "آن‌ها (شکل بلند: nemad)",
+   "Nad on seal.",
+   "آن‌ها آن‌جا هستند.",
+   "they",
+   "They are there."
+  ],
+  [
+   "🟰",
+   "olema",
+   "بودن",
+   "Ma olen, sa oled, ta on.",
+   "من هستم، تو هستی، او هست.",
+   "to be",
+   "I am, you are, he/she is."
+  ],
+  [
+   "🫴",
+   "minu",
+   "مالِ من (کوتاه: mu)",
+   "See on minu laps.",
+   "این بچهٔ من است.",
+   "my",
+   "This is my child."
+  ],
+  [
+   "🤝",
+   "sinu",
+   "مالِ تو (کوتاه: su)",
+   "Kas ta on sinu sõber?",
+   "آیا او دوست توست؟",
+   "your",
+   "Is he your friend?"
+  ],
+  [
+   "🏠",
+   "kodus",
+   "در خانه",
+   "Isa on kodus.",
+   "پدر خانه است.",
+   "at home",
+   "Dad is at home."
+  ],
+  [
+   "💼",
+   "tööl",
+   "سر کار",
+   "Ema on tööl.",
+   "مادر سر کار است.",
+   "at work",
+   "Mom is at work."
+  ],
+  [
+   "📍",
+   "siin",
+   "این‌جا",
+   "Ma olen siin!",
+   "من این‌جام!",
+   "here",
+   "I am here!"
+  ],
+  [
+   "↗️",
+   "seal",
+   "آن‌جا",
+   "Kas Peeter on seal?",
+   "پیتر آن‌جاست؟",
+   "there",
+   "Is Peeter there?"
   ],
   [
    "🧑‍🤝‍🧑",
    "sõber",
    "دوست",
-   "Sõber on hea.",
-   "دوست خوب است.",
+   "Ta on minu sõber.",
+   "او دوست من است.",
    "friend",
-   "The friend is good."
+   "He is my friend."
   ],
   [
-   "🐈",
-   "kass",
-   "گربه",
-   "Kass on väike.",
-   "گربه کوچک است.",
-   "cat",
-   "The cat is small."
+   "👩",
+   "ema",
+   "مادر",
+   "Minu ema on siin.",
+   "مادرم این‌جاست.",
+   "mother, mom",
+   "My mother is here."
   ],
   [
-   "🐕",
-   "koer",
-   "سگ",
-   "Kas koer on vana?",
-   "آیا سگ پیر است؟",
-   "dog",
-   "Is the dog old?"
+   "👨",
+   "isa",
+   "پدر",
+   "Kas sinu isa on kodus?",
+   "پدرت خانه است؟",
+   "father, dad",
+   "Is your father at home?"
   ],
   [
-   "🏡",
-   "maja",
-   "خانه، ساختمان",
-   "See on maja.",
-   "این خانه است.",
-   "house",
-   "This is a house."
-  ],
-  [
-   "🚗",
-   "auto",
-   "ماشین",
-   "Kas see on auto?",
-   "آیا این ماشین است؟",
-   "car",
-   "Is this a car?"
-  ],
-  [
-   "📖",
-   "raamat",
-   "کتاب",
-   "Raamat on uus.",
-   "کتاب نو است.",
-   "book",
-   "The book is new."
-  ],
-  [
-   "🍵",
-   "tee",
-   "چای؛ راه",
-   "See ei ole kohv, see on tee.",
-   "این قهوه نیست، این چای است.",
-   "tea; road",
-   "This is not coffee, this is tea."
-  ],
-  [
-   "☕",
-   "kohv",
-   "قهوه",
-   "Kas see on kohv?",
-   "آیا این قهوه است؟",
-   "coffee",
-   "Is this coffee?"
-  ],
-  [
-   "💧",
-   "vesi",
-   "آب",
-   "Vesi on külm.",
-   "آب سرد است.",
-   "water",
-   "The water is cold."
-  ],
-  [
-   "🥛",
-   "piim",
-   "شیر",
-   "Piim on odav.",
-   "شیر ارزان است.",
-   "milk",
-   "Milk is cheap."
-  ],
-  [
-   "🍎",
-   "õun",
-   "سیب",
-   "Õun on hea.",
-   "سیب خوب است.",
-   "apple",
-   "The apple is good."
-  ],
-  [
-   "🚪",
-   "uks",
-   "در",
-   "See on uks.",
-   "این در است.",
-   "door",
-   "This is a door."
-  ],
-  [
-   "🪟",
-   "aken",
-   "پنجره",
-   "Aken on kinni.",
-   "پنجره بسته است.",
-   "window",
-   "The window is closed."
+   "🧒",
+   "laps",
+   "بچه",
+   "Meie laps on kodus.",
+   "بچهٔ ما خانه است.",
+   "child",
+   "Our child is at home."
   ],
   [
    "🐘",
    "suur",
    "بزرگ",
-   "Maja on suur.",
-   "خانه بزرگ است.",
+   "Meie laps on suur.",
+   "بچهٔ ما بزرگ است.",
    "big",
-   "The house is big.",
+   "Our child is big.",
    {
     "opp": "väike",
     "opp_fa": "کوچک",
     "opp_en": "small",
-    "sent_et": "Maja on väike.",
-    "sent_fa": "خانه کوچک است.",
-    "sent_en": "The house is small."
+    "sent_et": "Meie laps on väike.",
+    "sent_fa": "بچهٔ ما کوچک است.",
+    "sent_en": "Our child is small."
    }
   ],
   [
    "🔥",
    "kuum",
    "داغ",
-   "Kohv on kuum.",
-   "قهوه داغ است.",
+   "Pitsa on kuum.",
+   "پیتزا داغ است.",
    "hot",
-   "The coffee is hot.",
+   "The pizza is hot.",
    {
     "opp": "külm",
     "opp_fa": "سرد",
     "opp_en": "cold",
-    "sent_et": "Kohv on külm.",
-    "sent_fa": "قهوه سرد است.",
-    "sent_en": "The coffee is cold."
+    "sent_et": "Pitsa on külm.",
+    "sent_fa": "پیتزا سرد است.",
+    "sent_en": "The pizza is cold."
    }
   ],
   [
-   "✨",
-   "uus",
-   "نو، جدید",
-   "Auto on uus.",
-   "ماشین نو است.",
-   "new",
-   "The car is new.",
+   "🧑",
+   "noor",
+   "جوان",
+   "Minu isa on noor.",
+   "پدرم جوان است.",
+   "young",
+   "My father is young.",
    {
     "opp": "vana",
-    "opp_fa": "کهنه، پیر",
+    "opp_fa": "پیر",
     "opp_en": "old",
-    "sent_et": "Auto on vana.",
-    "sent_fa": "ماشین کهنه است.",
-    "sent_en": "The car is old."
+    "sent_et": "Minu isa on vana.",
+    "sent_fa": "پدرم پیر است.",
+    "sent_en": "My father is old."
+   }
+  ],
+  [
+   "🤒",
+   "haige",
+   "مریض",
+   "Ema on haige.",
+   "مادر مریض است.",
+   "ill, sick",
+   "Mom is ill.",
+   {
+    "opp": "terve",
+    "opp_fa": "سالم",
+    "opp_en": "healthy",
+    "sent_et": "Ema on terve.",
+    "sent_fa": "مادر سالم است.",
+    "sent_en": "Mom is healthy."
+   }
+  ],
+  [
+   "😊",
+   "õnnelik",
+   "خوشحال",
+   "Kas sa oled õnnelik?",
+   "خوشحالی؟",
+   "happy",
+   "Are you happy?",
+   {
+    "opp": "kurb",
+    "opp_fa": "غمگین",
+    "opp_en": "sad",
+    "sent_et": "Kas sa oled kurb?",
+    "sent_fa": "غمگینی؟",
+    "sent_en": "Are you sad?"
    }
   ],
   [
    "😀",
    "hea",
    "خوب",
-   "Raamat on hea.",
-   "کتاب خوب است.",
+   "Sa oled hea sõber.",
+   "تو دوست خوبی هستی.",
    "good",
-   "The book is good.",
+   "You are a good friend.",
    {
     "opp": "halb",
     "opp_fa": "بد",
     "opp_en": "bad",
-    "sent_et": "Raamat on halb.",
-    "sent_fa": "کتاب بد است.",
-    "sent_en": "The book is bad."
-   }
-  ],
-  [
-   "🔓",
-   "lahti",
-   "باز",
-   "Uks on lahti.",
-   "در باز است.",
-   "open",
-   "The door is open.",
-   {
-    "opp": "kinni",
-    "opp_fa": "بسته",
-    "opp_en": "closed",
-    "sent_et": "Uks on kinni.",
-    "sent_fa": "در بسته است.",
-    "sent_en": "The door is closed."
-   }
-  ],
-  [
-   "🌸",
-   "ilus",
-   "زیبا، قشنگ",
-   "Kass on ilus.",
-   "گربه زیباست.",
-   "beautiful",
-   "The cat is beautiful.",
-   {
-    "opp": "inetu",
-    "opp_fa": "زشت",
-    "opp_en": "ugly",
-    "sent_et": "Kass on inetu.",
-    "sent_fa": "گربه زشت است.",
-    "sent_en": "The cat is ugly."
-   }
-  ],
-  [
-   "📏",
-   "pikk",
-   "بلند، طولانی",
-   "Raamat on pikk.",
-   "کتاب طولانی است.",
-   "long, tall",
-   "The book is long.",
-   {
-    "opp": "lühike",
-    "opp_fa": "کوتاه",
-    "opp_en": "short",
-    "sent_et": "Raamat on lühike.",
-    "sent_fa": "کتاب کوتاه است.",
-    "sent_en": "The book is short."
-   }
-  ],
-  [
-   "💎",
-   "kallis",
-   "گران",
-   "Auto on kallis.",
-   "ماشین گران است.",
-   "expensive",
-   "The car is expensive.",
-   {
-    "opp": "odav",
-    "opp_fa": "ارزان",
-    "opp_en": "cheap",
-    "sent_et": "Auto on odav.",
-    "sent_fa": "ماشین ارزان است.",
-    "sent_en": "The car is cheap."
+    "sent_et": "Sa oled halb sõber.",
+    "sent_fa": "تو دوست بدی هستی.",
+    "sent_en": "You are a bad friend."
    }
   ]
  ],
@@ -471,26 +468,17 @@
    "🧀",
    "juust",
    "پنیر",
-   "Juust on hea.",
-   "پنیر خوب است.",
+   "Kas seal on juust?",
+   "رویش پنیر هست؟",
    "cheese",
-   "The cheese is good."
-  ],
-  [
-   "🥓",
-   "sink",
-   "ژامبون",
-   "Sink on kallis, aga juust on odav.",
-   "ژامبون گران است، اما پنیر ارزان است.",
-   "ham",
-   "Ham is expensive, but cheese is cheap."
+   "Is there cheese on it?"
   ],
   [
    "🥤",
    "jook",
    "نوشیدنی",
    "Kas jook on külm?",
-   "آیا نوشیدنی سرد است؟",
+   "نوشیدنی سرد است؟",
    "drink",
    "Is the drink cold?"
   ],
@@ -498,26 +486,26 @@
    "📋",
    "menüü",
    "منو",
-   "Menüü, palun.",
-   "منو، لطفاً.",
+   "Menüü on seal.",
+   "منو آن‌جاست.",
    "menu",
-   "The menu, please."
+   "The menu is over there."
   ],
   [
    "📝",
    "tellimus",
    "سفارش",
-   "Tellimus on valmis.",
-   "سفارش آماده است.",
+   "Teie tellimus on valmis!",
+   "سفارش شما آماده است!",
    "order",
-   "The order is ready."
+   "Your order is ready!"
   ],
   [
    "✅",
    "valmis",
    "آماده",
    "Kas pitsa on valmis?",
-   "آیا پیتزا آماده است؟",
+   "پیتزا آماده است؟",
    "ready",
    "Is the pizza ready?"
   ],
@@ -525,10 +513,19 @@
    "📍",
    "aadress",
    "آدرس",
-   "Aadress, palun.",
-   "آدرس، لطفاً.",
+   "Teie aadress, palun.",
+   "آدرستان، لطفاً.",
    "address",
-   "The address, please."
+   "Your address, please."
+  ],
+  [
+   "☎️",
+   "number",
+   "شماره",
+   "Teie number, palun.",
+   "شماره‌تان، لطفاً.",
+   "number",
+   "Your number, please."
   ],
   [
    "🧾",
@@ -544,194 +541,79 @@
    "kõik",
    "همه، همه‌چیز",
    "Kas see on kõik?",
-   "همین است؟ (همه‌اش همین است؟)",
+   "همین است؟",
    "all, everything",
    "Is that all?"
   ]
  ],
  "text": {
-  "title_et": "Anna ja Peeter",
-  "title_fa": "آنا و پیتر",
+  "title_et": "Anna tööl",
+  "title_fa": "آنا سر کار",
   "sentences": [
    [
-    "Tere! See on maja.",
-    "سلام! این یک خانه است.",
-    "Hello! This is a house."
+    "Tere! Ma olen Anna.",
+    "سلام! من آنا هستم.",
+    "Hello! I am Anna."
    ],
    [
-    "Maja on suur ja ilus.",
-    "خانه بزرگ و زیباست.",
-    "The house is big and beautiful."
+    "Ma olen tööl.",
+    "من سر کارم.",
+    "I am at work."
    ],
    [
-    "Maja ei ole uus, aga maja on hea.",
-    "خانه نو نیست، اما خانه خوب است.",
-    "The house is not new, but the house is good."
+    "Peeter on ka siin.",
+    "پیتر هم این‌جاست.",
+    "Peeter is here too."
    ],
    [
-    "Uks on lahti.",
-    "در باز است.",
-    "The door is open."
+    "Ta on minu sõber.",
+    "او دوست من است.",
+    "He is my friend."
    ],
    [
-    "Kas aken on lahti?",
-    "آیا پنجره باز است؟",
-    "Is the window open?"
+    "Peeter, kas sa oled õnnelik?",
+    "پیتر، خوشحالی؟",
+    "Peeter, are you happy?"
    ],
    [
-    "Ei, aken ei ole lahti.",
-    "نه، پنجره باز نیست.",
-    "No, the window is not open."
+    "Jah, ma olen väga õnnelik!",
+    "بله، خیلی خوشحالم!",
+    "Yes, I am very happy!"
    ],
    [
-    "Anna on ema ja Peeter on isa.",
-    "آنا مادر است و پیتر پدر است.",
-    "Anna is a mother and Peeter is a father."
+    "Tere! Üks pitsa, palun.",
+    "سلام! یک پیتزا، لطفاً.",
+    "Hello! One pizza, please."
    ],
    [
-    "Anna on ilus ja Peeter on pikk.",
-    "آنا زیباست و پیتر قدبلند است.",
-    "Anna is beautiful and Peeter is tall."
+    "Menüü on siin.",
+    "منو این‌جاست.",
+    "The menu is here."
    ],
    [
-    "Kas see on sõber?",
-    "آیا این دوست است؟",
-    "Is this a friend?"
+    "Kas seal on juust?",
+    "رویش پنیر هست؟",
+    "Is there cheese on it?"
    ],
    [
-    "Jah, see on sõber.",
-    "بله، این دوست است.",
-    "Yes, this is a friend."
+    "Jah, seal on juust.",
+    "بله، پنیر هست.",
+    "Yes, there is cheese."
    ],
    [
-    "Kass on väike, aga ilus.",
-    "گربه کوچک است، اما زیباست.",
-    "The cat is small, but beautiful."
+    "Ja üks jook, palun.",
+    "و یک نوشیدنی، لطفاً.",
+    "And one drink, please."
    ],
    [
-    "Koer on suur, aga koer ei ole vana.",
-    "سگ بزرگ است، اما سگ پیر نیست.",
-    "The dog is big, but the dog is not old."
+    "Kas jook on külm?",
+    "نوشیدنی سرد است؟",
+    "Is the drink cold?"
    ],
    [
-    "See on auto.",
-    "این ماشین است.",
-    "This is a car."
-   ],
-   [
-    "Auto on uus ja kallis.",
-    "ماشین نو و گران است.",
-    "The car is new and expensive."
-   ],
-   [
-    "Auto ei ole odav.",
-    "ماشین ارزان نیست.",
-    "The car is not cheap."
-   ],
-   [
-    "See on raamat.",
-    "این کتاب است.",
-    "This is a book."
-   ],
-   [
-    "Raamat on pikk, aga hea.",
-    "کتاب طولانی است، اما خوب است.",
-    "The book is long, but good."
-   ],
-   [
-    "Kas raamat on halb?",
-    "آیا کتاب بد است؟",
-    "Is the book bad?"
-   ],
-   [
-    "Ei, raamat ei ole halb.",
-    "نه، کتاب بد نیست.",
-    "No, the book is not bad."
-   ],
-   [
-    "See on kohv ja see on tee.",
-    "این قهوه است و این چای است.",
-    "This is coffee and this is tea."
-   ],
-   [
-    "Kohv on kuum.",
-    "قهوه داغ است.",
-    "The coffee is hot."
-   ],
-   [
-    "Kas tee on külm?",
-    "آیا چای سرد است؟",
-    "Is the tea cold?"
-   ],
-   [
-    "Jah, tee on külm.",
-    "بله، چای سرد است.",
-    "Yes, the tea is cold."
-   ],
-   [
-    "See on vesi ja see on piim.",
-    "این آب است و این شیر است.",
-    "This is water and this is milk."
-   ],
-   [
-    "Vesi on külm, aga piim ei ole külm.",
-    "آب سرد است، اما شیر سرد نیست.",
-    "The water is cold, but the milk is not cold."
-   ],
-   [
-    "See on õun.",
-    "این سیب است.",
-    "This is an apple."
-   ],
-   [
-    "Õun ei ole kallis.",
-    "سیب گران نیست.",
-    "The apple is not expensive."
-   ],
-   [
-    "Aitäh, Anna!",
-    "ممنون، آنا!",
-    "Thank you, Anna!"
-   ],
-   [
-    "See on pitsa.",
-    "این پیتزا است.",
-    "This is a pizza."
-   ],
-   [
-    "Pitsa on kuum ja hea.",
-    "پیتزا داغ و خوب است.",
-    "The pizza is hot and good."
-   ],
-   [
-    "Kas see on juust?",
-    "آیا این پنیر است؟",
-    "Is this cheese?"
-   ],
-   [
-    "Jah, see on juust.",
-    "بله، این پنیر است.",
-    "Yes, this is cheese."
-   ],
-   [
-    "Kas see on sink?",
-    "آیا این ژامبون است؟",
-    "Is this ham?"
-   ],
-   [
-    "Ei, see ei ole sink.",
-    "نه، این ژامبون نیست.",
-    "No, this is not ham."
-   ],
-   [
-    "Menüü on lühike.",
-    "منو کوتاه است.",
-    "The menu is short."
-   ],
-   [
-    "Üks pitsa ja üks jook, palun.",
-    "یک پیتزا و یک نوشیدنی، لطفاً.",
-    "One pizza and one drink, please."
+    "Jah, jook on külm.",
+    "بله، نوشیدنی سرد است.",
+    "Yes, the drink is cold."
    ],
    [
     "Kas see on kõik?",
@@ -744,106 +626,221 @@
     "Yes, that's all. Thank you!"
    ],
    [
-    "Kas see on aadress?",
-    "آیا این آدرس است؟",
-    "Is this the address?"
+    "Palun, see on teie arve.",
+    "بفرمایید، این صورت‌حساب شماست.",
+    "Here you are, this is your bill."
    ],
    [
-    "Jah, see on aadress.",
-    "بله، این آدرس است.",
-    "Yes, this is the address."
+    "Kas pitsa on valmis?",
+    "پیتزا آماده است؟",
+    "Is the pizza ready?"
    ],
    [
-    "Kas tellimus on valmis?",
-    "آیا سفارش آماده است؟",
-    "Is the order ready?"
+    "Ei, pitsa ei ole valmis.",
+    "نه، پیتزا آماده نیست.",
+    "No, the pizza is not ready."
    ],
    [
-    "Jah, pitsa on valmis.",
-    "بله، پیتزا آماده است.",
-    "Yes, the pizza is ready."
+    "Palun, teie tellimus on valmis!",
+    "بفرمایید، سفارش شما آماده است!",
+    "Here you are, your order is ready!"
    ],
    [
-    "Kas arve on kallis?",
-    "آیا صورت‌حساب گران است؟",
-    "Is the bill expensive?"
+    "Pitsa on kuum ja väga hea.",
+    "پیتزا داغ و خیلی خوب است.",
+    "The pizza is hot and very good."
    ],
    [
-    "Ei, arve ei ole kallis.",
-    "نه، صورت‌حساب گران نیست.",
-    "No, the bill is not expensive."
+    "Aitäh, Anna!",
+    "ممنون، آنا!",
+    "Thank you, Anna!"
    ],
    [
-    "Pitsa on hea ja odav.",
-    "پیتزا خوب و ارزان است.",
-    "The pizza is good and cheap."
+    "Tere! Siin on Peetri Pizza.",
+    "سلام! این‌جا پیتزای پیتری است.",
+    "Hello! This is Peetri Pizza."
    ],
    [
-    "Aitäh ja tere, Peeter!",
-    "ممنون، و سلام پیتر!",
-    "Thank you, and hello, Peeter!"
+    "Tere! Üks suur pitsa, palun.",
+    "سلام! یک پیتزای بزرگ، لطفاً.",
+    "Hello! One large pizza, please."
+   ],
+   [
+    "Teie aadress ja number, palun.",
+    "آدرس و شماره‌تان، لطفاً.",
+    "Your address and number, please."
+   ],
+   [
+    "Kas te olete kodus?",
+    "شما خانه هستید؟",
+    "Are you at home?"
+   ],
+   [
+    "Jah, me oleme kodus.",
+    "بله، ما خانه‌ایم.",
+    "Yes, we are at home."
+   ],
+   [
+    "Minu laps on haige.",
+    "بچه‌ام مریض است.",
+    "My child is ill."
+   ],
+   [
+    "Ma olen kodus ja isa on ka kodus.",
+    "من خانه‌ام و پدر هم خانه است.",
+    "I am at home and Dad is at home too."
+   ],
+   [
+    "Aga ema on tööl.",
+    "اما مادر سر کار است.",
+    "But Mom is at work."
+   ],
+   [
+    "Kas pitsa on suur?",
+    "پیتزا بزرگ است؟",
+    "Is the pizza big?"
+   ],
+   [
+    "Jah, pitsa on suur. Aitäh!",
+    "بله، پیتزا بزرگ است. ممنون!",
+    "Yes, the pizza is big. Thank you!"
+   ],
+   [
+    "Kodus on ema ja isa.",
+    "در خانه مادر و پدر هستند.",
+    "Mom and Dad are at home."
+   ],
+   [
+    "Isa on vana, aga ema on noor.",
+    "پدر پیر است، اما مادر جوان است.",
+    "Dad is old, but Mom is young."
+   ],
+   [
+    "Laps ei ole kurb.",
+    "بچه غمگین نیست.",
+    "The child is not sad."
+   ],
+   [
+    "Laps on väike ja terve.",
+    "بچه کوچک و سالم است.",
+    "The child is small and healthy."
+   ],
+   [
+    "Kas sina oled minu sõber?",
+    "آیا تو دوست منی؟",
+    "Are you my friend?"
+   ],
+   [
+    "Jah, mina olen sinu sõber.",
+    "بله، من دوست تو هستم.",
+    "Yes, I am your friend."
+   ],
+   [
+    "Sa oled hea sõber!",
+    "تو دوست خوبی هستی!",
+    "You are a good friend!"
+   ],
+   [
+    "Ma olen siin ja sa oled seal.",
+    "من این‌جام و تو آن‌جایی.",
+    "I am here and you are there."
+   ],
+   [
+    "Meie oleme kodus ja nemad on tööl.",
+    "ما خانه‌ایم و آن‌ها سر کارند.",
+    "We are at home and they are at work."
+   ],
+   [
+    "Kas nad on seal?",
+    "آیا آن‌ها آن‌جا هستند؟",
+    "Are they there?"
+   ],
+   [
+    "Ma ei ole kurb, ma olen õnnelik.",
+    "من غمگین نیستم، خوشحالم.",
+    "I am not sad, I am happy."
+   ],
+   [
+    "Ta ei ole haige, ta on terve.",
+    "او مریض نیست، سالم است.",
+    "He is not ill, he is healthy."
+   ],
+   [
+    "Pitsa ei ole külm, pitsa on kuum.",
+    "پیتزا سرد نیست، داغ است.",
+    "The pizza is not cold, it is hot."
+   ],
+   [
+    "Mu isa on tööl ja su laps on siin.",
+    "پدرم سر کار است و بچه‌ات این‌جاست.",
+    "My dad is at work and your child is here."
+   ],
+   [
+    "Tere, ema! Ma olen kodus ja ma olen õnnelik.",
+    "سلام مادر! من خانه‌ام و خوشحالم.",
+    "Hello, Mom! I am at home and I am happy."
    ]
   ]
  },
  "grammar": {
-  "title_fa": "قانون‌های جمله‌سازی درس ۱",
+  "title_fa": "قانون‌های درس ۱",
   "explain_fa": [
-   "در این درس فقط یک فعل داریم: [[on]] یعنی «است / هست». این فعل در این درس عوض نمی‌شود.",
-   "قانون ۱: [[See on]] + اسم = «این … است». مثال: [[See on kass.]]",
-   "قانون ۲: اسم + [[on]] + صفت. فعل [[on]] وسط جمله است، نه آخر جمله مثل فارسی. مثال: [[Kass on väike.]]",
-   "قانون ۳ (سؤال): [[Kas]] را اول جمله بگذارید؛ بقیهٔ جمله عوض نمی‌شود: [[Kas kass on väike?]]",
-   "قانون ۴ (منفی): به جای [[on]] بگویید [[ei ole]]: [[Kass ei ole väike.]]",
-   "قانون ۵: [[ja]] = و، [[aga]] = اما. با این‌ها دو جمله را وصل کنید: [[Kass on väike, aga koer on suur.]]",
-   "قانون ۶ (سفارش): اسم + [[palun]]: [[Üks pitsa, palun.]] — [[Arve, palun.]]",
-   "در این درس هیچ کلمه‌ای شکلش عوض نمی‌شود. تغییر شکل کلمه‌ها و صرف فعل را در درس‌های بعد، اول قانونش و بعد مثالش، یاد می‌گیرید."
+   "تلفظ: تکیه همیشه روی هجای اول است. حرف دوتایی یعنی صدای کشیده‌تر. [[õ ä ö ü]] صداهای جدید شما هستند.",
+   "ضمیرها (شکل بلند / کوتاه): [[mina / ma]] من، [[sina / sa]] تو، [[tema / ta]] او، [[meie / me]] ما، [[teie / te]] شما، [[nemad / nad]] آن‌ها. شکل کوتاه رایج‌تر است؛ بلند برای تأکید.",
+   "فعل «بودن» = [[olema]]: [[ma olen]]، [[sa oled]]، [[ta on]]، [[me oleme]]، [[te olete]]، [[nad on]]. فعل جای دوم جمله است، نه آخر: [[Ma olen kodus.]] = من خانه هستم.",
+   "مالِ من / تو / …: [[minu (mu)]]، [[sinu (su)]]، [[tema]]، [[meie]]، [[teie]]، [[nende]] — قبل از اسم و بدون کسره: [[minu sõber]] = دوستِ من.",
+   "سؤال: [[Kas]] + جملهٔ عادی: [[Kas sa oled kodus?]] — منفی برای همه یکی است: [[ei ole]] (کوتاه: [[pole]]): [[ma ei ole]]، [[sa ei ole]]، [[nad ei ole]].",
+   "صفت بعد از فعل یا قبل از اسم، بدون تغییر: [[Pitsa on suur.]] — [[Üks suur pitsa, palun.]]",
+   "[[see]] = این: [[See on minu laps.]] — [[ja]] = و، [[aga]] = اما، [[ka]] = هم: [[Mina ka.]] = من هم.",
+   "در این درس کلمه‌ها شکلشان عوض نمی‌شود؛ [[kodus]] (در خانه) و [[tööl]] (سر کار) را فعلاً مثل یک کلمه حفظ کنید. قاعدهٔ این پسوندها در درس‌های بعد می‌آید."
   ],
   "formula_fa": [
-   "[[See on]] + اسم",
-   "اسم + [[on]] + صفت",
+   "[[ma olen]] · [[sa oled]] · [[ta on]] · [[me oleme]] · [[te olete]] · [[nad on]]",
+   "[[minu / sinu / meie / teie]] + اسم",
    "[[Kas]] + جمله + ؟",
-   "[[ei ole]] به جای [[on]]",
+   "منفی:  [[ei ole]]  برای همه",
    "اسم + [[palun]]"
   ],
   "examples": [
    [
-    "See on maja.",
-    "این خانه است."
+    "Ma olen kodus.",
+    "من خانه هستم."
    ],
    [
-    "Maja on suur.",
-    "خانه بزرگ است."
+    "Sa oled tööl.",
+    "تو سر کار هستی."
    ],
    [
-    "Kas maja on suur?",
-    "آیا خانه بزرگ است؟"
+    "Ta on minu ema.",
+    "او مادر من است."
    ],
    [
-    "Maja ei ole suur.",
-    "خانه بزرگ نیست."
+    "Me oleme siin.",
+    "ما این‌جا هستیم."
    ],
    [
-    "Maja on suur, aga auto on väike.",
-    "خانه بزرگ است، اما ماشین کوچک است."
+    "Kas te olete seal?",
+    "شما آن‌جا هستید؟"
    ],
    [
-    "See on ema ja see on isa.",
-    "این مادر است و این پدر است."
+    "Nad on kodus.",
+    "آن‌ها خانه هستند."
    ],
    [
-    "Üks pitsa, palun.",
-    "یک پیتزا، لطفاً."
+    "Ma ei ole tööl.",
+    "من سر کار نیستم."
    ],
    [
-    "Kas see on kõik?",
-    "همین است؟"
+    "Kas see on sinu laps?",
+    "این بچهٔ توست؟"
    ],
    [
-    "Jah, see on kõik.",
-    "بله، همین است."
+    "See ei ole minu pitsa.",
+    "این پیتزای من نیست."
    ],
    [
-    "Ei, see ei ole kohv.",
-    "نه، این قهوه نیست."
+    "Üks suur pitsa, palun.",
+    "یک پیتزای بزرگ، لطفاً."
    ]
   ]
  }

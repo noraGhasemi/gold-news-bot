@@ -13,9 +13,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Tere, Anna!",
-   "fa": "سلام، آنا! | EN: Hello, Anna!",
-   "en": "Hello, Anna!"
+   "et": "Tere! Kas sa oled Anna?",
+   "fa": "سلام! تو آنا هستی؟ | EN: Hello! Are you Anna?",
+   "en": "Hello! Are you Anna?"
   },
   {
    "kind": "word",
@@ -32,14 +32,14 @@
   {
    "kind": "word",
    "et": "palun",
-   "fa": "لطفاً؛ خواهش می‌کنم | EN: please; you're welcome",
+   "fa": "لطفاً؛ بفرمایید | EN: please; here you are",
    "en": "please"
   },
   {
    "kind": "sentence",
-   "et": "Vesi, palun.",
-   "fa": "آب، لطفاً. | EN: Water, please.",
-   "en": "Water, please."
+   "et": "Palun, see on sinu tellimus.",
+   "fa": "بفرمایید، این سفارش شماست. | EN: Here you are, this is your order.",
+   "en": "Please, this is your order."
   },
   {
    "kind": "word",
@@ -49,21 +49,21 @@
   },
   {
    "kind": "sentence",
-   "et": "Jah, see on kohv.",
-   "fa": "بله، این قهوه است. | EN: Yes, this is coffee.",
-   "en": "Yeah, that's coffee."
+   "et": "Jah, ma olen kodus.",
+   "fa": "بله، من خانه‌ام. | EN: Yes, I am at home.",
+   "en": "Yeah, I'm home."
   },
   {
    "kind": "word",
    "et": "ei",
-   "fa": "نه | EN: no",
+   "fa": "نه؛ (منفی) | EN: no; not",
    "en": "no"
   },
   {
    "kind": "sentence",
-   "et": "Ei, see on tee.",
-   "fa": "نه، این چای است. | EN: No, this is tea.",
-   "en": "No, that's the way."
+   "et": "Ei, ma ei ole tööl.",
+   "fa": "نه، من سر کار نیستم. | EN: No, I am not at work.",
+   "en": "No, I'm not at work."
   },
   {
    "kind": "word",
@@ -73,69 +73,9 @@
   },
   {
    "kind": "sentence",
-   "et": "See on kass.",
-   "fa": "این گربه است. | EN: This is a cat.",
-   "en": "It's a cat."
-  },
-  {
-   "kind": "word",
-   "et": "on",
-   "fa": "است، هست | EN: is",
-   "en": "is"
-  },
-  {
-   "kind": "sentence",
-   "et": "Ema on ilus.",
-   "fa": "مادر زیباست. | EN: Mom is beautiful.",
-   "en": "Mom's beautiful."
-  },
-  {
-   "kind": "word",
-   "et": "ei ole",
-   "fa": "نیست | EN: is not",
-   "en": "is not"
-  },
-  {
-   "kind": "sentence",
-   "et": "See ei ole vesi.",
-   "fa": "این آب نیست. | EN: This is not water.",
-   "en": "It's not water."
-  },
-  {
-   "kind": "word",
-   "et": "kas",
-   "fa": "آیا (برای سؤال) | EN: question word (yes/no)",
-   "en": "either"
-  },
-  {
-   "kind": "sentence",
-   "et": "Kas see on piim?",
-   "fa": "آیا این شیر است؟ | EN: Is this milk?",
-   "en": "Is that milk?"
-  },
-  {
-   "kind": "word",
-   "et": "ja",
-   "fa": "و | EN: and",
-   "en": "and"
-  },
-  {
-   "kind": "sentence",
-   "et": "See on ema ja see on isa.",
-   "fa": "این مادر است و این پدر است. | EN: This is Mom and this is Dad.",
-   "en": "It's the mother, and it's the father."
-  },
-  {
-   "kind": "word",
-   "et": "aga",
-   "fa": "اما | EN: but",
-   "en": "but"
-  },
-  {
-   "kind": "sentence",
-   "et": "Kass on väike, aga koer on suur.",
-   "fa": "گربه کوچک است، اما سگ بزرگ است. | EN: The cat is small, but the dog is big.",
-   "en": "The cat is small, but the dog is big."
+   "et": "See on minu sõber.",
+   "fa": "این دوست من است. | EN: This is my friend.",
+   "en": "That's my friend."
   },
   {
    "kind": "word",
@@ -145,33 +85,225 @@
   },
   {
    "kind": "sentence",
-   "et": "Üks tee, palun.",
-   "fa": "یک چای، لطفاً. | EN: One tea, please.",
-   "en": "One way, please."
+   "et": "Üks jook ja üks pitsa, palun.",
+   "fa": "یک نوشیدنی و یک پیتزا، لطفاً. | EN: One drink and one pizza, please.",
+   "en": "One drink and one pizza, please."
   },
   {
    "kind": "word",
-   "et": "ema",
-   "fa": "مادر | EN: mother, mom",
-   "en": "mother"
+   "et": "kas",
+   "fa": "آیا (برای سؤال) | EN: question word (yes/no)",
+   "en": "either"
   },
   {
    "kind": "sentence",
-   "et": "See on ema.",
-   "fa": "این مادر است. | EN: This is Mom.",
-   "en": "It's the mother."
+   "et": "Kas sa oled kodus?",
+   "fa": "خانه‌ای؟ | EN: Are you at home?",
+   "en": "Are you at home?"
   },
   {
    "kind": "word",
-   "et": "isa",
-   "fa": "پدر | EN: father, dad",
-   "en": "father"
+   "et": "ja",
+   "fa": "و | EN: and",
+   "en": "and"
   },
   {
    "kind": "sentence",
-   "et": "Isa on pikk.",
-   "fa": "پدر قدبلند است. | EN: Dad is tall.",
-   "en": "Dad's tall."
+   "et": "Ema ja isa on kodus.",
+   "fa": "مادر و پدر خانه‌اند. | EN: Mom and Dad are at home.",
+   "en": "Mom and Dad are home."
+  },
+  {
+   "kind": "word",
+   "et": "aga",
+   "fa": "اما | EN: but",
+   "en": "but"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen tööl, aga sa oled kodus.",
+   "fa": "من سر کارم، اما تو خانه‌ای. | EN: I am at work, but you are at home.",
+   "en": "I'm at work but you're at home."
+  },
+  {
+   "kind": "word",
+   "et": "ka",
+   "fa": "هم | EN: also, too",
+   "en": "also"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ta on tööl. — Mina ka.",
+   "fa": "او سر کار است. — من هم. | EN: He is at work. — Me too.",
+   "en": "He's at work. - Me too."
+  },
+  {
+   "kind": "word",
+   "et": "väga",
+   "fa": "خیلی | EN: very",
+   "en": "very"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen väga õnnelik.",
+   "fa": "من خیلی خوشحالم. | EN: I am very happy.",
+   "en": "I'm very happy."
+  },
+  {
+   "kind": "word",
+   "et": "ma",
+   "fa": "من (شکل بلند: mina) | EN: I",
+   "en": "I"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen Anna.",
+   "fa": "من آنا هستم. | EN: I am Anna.",
+   "en": "I'm Anna."
+  },
+  {
+   "kind": "word",
+   "et": "sa",
+   "fa": "تو (شکل بلند: sina) | EN: you",
+   "en": "you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa oled tööl?",
+   "fa": "سر کاری؟ | EN: Are you at work?",
+   "en": "Are you at work?"
+  },
+  {
+   "kind": "word",
+   "et": "ta",
+   "fa": "او (شکل بلند: tema) | EN: he, she",
+   "en": "he"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ta on minu ema.",
+   "fa": "او مادر من است. | EN: She is my mother.",
+   "en": "She's my mother."
+  },
+  {
+   "kind": "word",
+   "et": "me",
+   "fa": "ما (شکل بلند: meie) | EN: we",
+   "en": "we"
+  },
+  {
+   "kind": "sentence",
+   "et": "Me oleme kodus.",
+   "fa": "ما خانه‌ایم. | EN: We are at home.",
+   "en": "We're home."
+  },
+  {
+   "kind": "word",
+   "et": "te",
+   "fa": "شما (شکل بلند: teie) | EN: you (plural; polite)",
+   "en": "you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te olete Peeter?",
+   "fa": "شما پیتر هستید؟ | EN: Are you Peeter?",
+   "en": "Are you Peter?"
+  },
+  {
+   "kind": "word",
+   "et": "nad",
+   "fa": "آن‌ها (شکل بلند: nemad) | EN: they",
+   "en": "they"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nad on seal.",
+   "fa": "آن‌ها آن‌جا هستند. | EN: They are there.",
+   "en": "They're there."
+  },
+  {
+   "kind": "word",
+   "et": "olema",
+   "fa": "بودن | EN: to be",
+   "en": "be"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen, sa oled, ta on.",
+   "fa": "من هستم، تو هستی، او هست. | EN: I am, you are, he/she is.",
+   "en": "I am, you are, he is."
+  },
+  {
+   "kind": "word",
+   "et": "minu",
+   "fa": "مالِ من (کوتاه: mu) | EN: my",
+   "en": "my"
+  },
+  {
+   "kind": "sentence",
+   "et": "See on minu laps.",
+   "fa": "این بچهٔ من است. | EN: This is my child.",
+   "en": "It's my child."
+  },
+  {
+   "kind": "word",
+   "et": "sinu",
+   "fa": "مالِ تو (کوتاه: su) | EN: your",
+   "en": "your"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas ta on sinu sõber?",
+   "fa": "آیا او دوست توست؟ | EN: Is he your friend?",
+   "en": "Is he your friend?"
+  },
+  {
+   "kind": "word",
+   "et": "kodus",
+   "fa": "در خانه | EN: at home",
+   "en": "home"
+  },
+  {
+   "kind": "sentence",
+   "et": "Isa on kodus.",
+   "fa": "پدر خانه است. | EN: Dad is at home.",
+   "en": "Dad's home."
+  },
+  {
+   "kind": "word",
+   "et": "tööl",
+   "fa": "سر کار | EN: at work",
+   "en": "at work"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema on tööl.",
+   "fa": "مادر سر کار است. | EN: Mom is at work.",
+   "en": "Mom's at work."
+  },
+  {
+   "kind": "word",
+   "et": "siin",
+   "fa": "این‌جا | EN: here",
+   "en": "here"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen siin!",
+   "fa": "من این‌جام! | EN: I am here!",
+   "en": "I'm here!"
+  },
+  {
+   "kind": "word",
+   "et": "seal",
+   "fa": "آن‌جا | EN: there",
+   "en": "there"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas Peeter on seal?",
+   "fa": "پیتر آن‌جاست؟ | EN: Is Peeter there?",
+   "en": "Is Peter there?"
   },
   {
    "kind": "word",
@@ -181,153 +313,45 @@
   },
   {
    "kind": "sentence",
-   "et": "Sõber on hea.",
-   "fa": "دوست خوب است. | EN: The friend is good.",
-   "en": "A friend is good."
+   "et": "Ta on minu sõber.",
+   "fa": "او دوست من است. | EN: He is my friend.",
+   "en": "He's my friend."
   },
   {
    "kind": "word",
-   "et": "kass",
-   "fa": "گربه | EN: cat",
-   "en": "cat"
+   "et": "ema",
+   "fa": "مادر | EN: mother, mom",
+   "en": "mother"
   },
   {
    "kind": "sentence",
-   "et": "Kass on väike.",
-   "fa": "گربه کوچک است. | EN: The cat is small.",
-   "en": "The cat is small."
+   "et": "Minu ema on siin.",
+   "fa": "مادرم این‌جاست. | EN: My mother is here.",
+   "en": "My mom's here."
   },
   {
    "kind": "word",
-   "et": "koer",
-   "fa": "سگ | EN: dog",
-   "en": "dog"
+   "et": "isa",
+   "fa": "پدر | EN: father, dad",
+   "en": "father"
   },
   {
    "kind": "sentence",
-   "et": "Kas koer on vana?",
-   "fa": "آیا سگ پیر است؟ | EN: Is the dog old?",
-   "en": "Is the dog old?"
+   "et": "Kas sinu isa on kodus?",
+   "fa": "پدرت خانه است؟ | EN: Is your father at home?",
+   "en": "Is your father home?"
   },
   {
    "kind": "word",
-   "et": "maja",
-   "fa": "خانه، ساختمان | EN: house",
-   "en": "house"
+   "et": "laps",
+   "fa": "بچه | EN: child",
+   "en": "child"
   },
   {
    "kind": "sentence",
-   "et": "See on maja.",
-   "fa": "این خانه است. | EN: This is a house.",
-   "en": "It's a house."
-  },
-  {
-   "kind": "word",
-   "et": "auto",
-   "fa": "ماشین | EN: car",
-   "en": "car"
-  },
-  {
-   "kind": "sentence",
-   "et": "Kas see on auto?",
-   "fa": "آیا این ماشین است؟ | EN: Is this a car?",
-   "en": "Is this a car?"
-  },
-  {
-   "kind": "word",
-   "et": "raamat",
-   "fa": "کتاب | EN: book",
-   "en": "book"
-  },
-  {
-   "kind": "sentence",
-   "et": "Raamat on uus.",
-   "fa": "کتاب نو است. | EN: The book is new.",
-   "en": "The book is new."
-  },
-  {
-   "kind": "word",
-   "et": "tee",
-   "fa": "چای؛ راه | EN: tea; road",
-   "en": "tea"
-  },
-  {
-   "kind": "sentence",
-   "et": "See ei ole kohv, see on tee.",
-   "fa": "این قهوه نیست، این چای است. | EN: This is not coffee, this is tea.",
-   "en": "It's not coffee, it's tea."
-  },
-  {
-   "kind": "word",
-   "et": "kohv",
-   "fa": "قهوه | EN: coffee",
-   "en": "coffee"
-  },
-  {
-   "kind": "sentence",
-   "et": "Kas see on kohv?",
-   "fa": "آیا این قهوه است؟ | EN: Is this coffee?",
-   "en": "Is that coffee?"
-  },
-  {
-   "kind": "word",
-   "et": "vesi",
-   "fa": "آب | EN: water",
-   "en": "water"
-  },
-  {
-   "kind": "sentence",
-   "et": "Vesi on külm.",
-   "fa": "آب سرد است. | EN: The water is cold.",
-   "en": "The water is cold."
-  },
-  {
-   "kind": "word",
-   "et": "piim",
-   "fa": "شیر | EN: milk",
-   "en": "milk"
-  },
-  {
-   "kind": "sentence",
-   "et": "Piim on odav.",
-   "fa": "شیر ارزان است. | EN: Milk is cheap.",
-   "en": "Milk is cheap."
-  },
-  {
-   "kind": "word",
-   "et": "õun",
-   "fa": "سیب | EN: apple",
-   "en": "apple"
-  },
-  {
-   "kind": "sentence",
-   "et": "Õun on hea.",
-   "fa": "سیب خوب است. | EN: The apple is good.",
-   "en": "The apple is good."
-  },
-  {
-   "kind": "word",
-   "et": "uks",
-   "fa": "در | EN: door",
-   "en": "door"
-  },
-  {
-   "kind": "sentence",
-   "et": "See on uks.",
-   "fa": "این در است. | EN: This is a door.",
-   "en": "It's the door."
-  },
-  {
-   "kind": "word",
-   "et": "aken",
-   "fa": "پنجره | EN: window",
-   "en": "window"
-  },
-  {
-   "kind": "sentence",
-   "et": "Aken on kinni.",
-   "fa": "پنجره بسته است. | EN: The window is closed.",
-   "en": "The window is shut."
+   "et": "Meie laps on kodus.",
+   "fa": "بچهٔ ما خانه است. | EN: Our child is at home.",
+   "en": "Our baby is at home."
   },
   {
    "kind": "word",
@@ -337,9 +361,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Maja on suur.",
-   "fa": "خانه بزرگ است. | EN: The house is big.",
-   "en": "The house is big."
+   "et": "Meie laps on suur.",
+   "fa": "بچهٔ ما بزرگ است. | EN: Our child is big.",
+   "en": "Our baby is big."
   },
   {
    "kind": "word",
@@ -349,21 +373,45 @@
   },
   {
    "kind": "sentence",
-   "et": "Kohv on kuum.",
-   "fa": "قهوه داغ است. | EN: The coffee is hot.",
-   "en": "Coffee is hot."
+   "et": "Pitsa on kuum.",
+   "fa": "پیتزا داغ است. | EN: The pizza is hot.",
+   "en": "The pizza is hot."
   },
   {
    "kind": "word",
-   "et": "uus",
-   "fa": "نو، جدید | EN: new",
-   "en": "new"
+   "et": "noor",
+   "fa": "جوان | EN: young",
+   "en": "young"
   },
   {
    "kind": "sentence",
-   "et": "Auto on uus.",
-   "fa": "ماشین نو است. | EN: The car is new.",
-   "en": "The car is new."
+   "et": "Minu isa on noor.",
+   "fa": "پدرم جوان است. | EN: My father is young.",
+   "en": "My father is young."
+  },
+  {
+   "kind": "word",
+   "et": "haige",
+   "fa": "مریض | EN: ill, sick",
+   "en": "sick"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema on haige.",
+   "fa": "مادر مریض است. | EN: Mom is ill.",
+   "en": "Mom's sick."
+  },
+  {
+   "kind": "word",
+   "et": "õnnelik",
+   "fa": "خوشحال | EN: happy",
+   "en": "happy"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa oled õnnelik?",
+   "fa": "خوشحالی؟ | EN: Are you happy?",
+   "en": "Are you happy?"
   },
   {
    "kind": "word",
@@ -373,273 +421,87 @@
   },
   {
    "kind": "sentence",
-   "et": "Raamat on hea.",
-   "fa": "کتاب خوب است. | EN: The book is good.",
-   "en": "The book is good."
-  },
-  {
-   "kind": "word",
-   "et": "lahti",
-   "fa": "باز | EN: open",
-   "en": "loose"
-  },
-  {
-   "kind": "sentence",
-   "et": "Uks on lahti.",
-   "fa": "در باز است. | EN: The door is open.",
-   "en": "The door is open."
-  },
-  {
-   "kind": "word",
-   "et": "ilus",
-   "fa": "زیبا، قشنگ | EN: beautiful",
-   "en": "beautiful"
-  },
-  {
-   "kind": "sentence",
-   "et": "Kass on ilus.",
-   "fa": "گربه زیباست. | EN: The cat is beautiful.",
-   "en": "The cat is beautiful."
-  },
-  {
-   "kind": "word",
-   "et": "pikk",
-   "fa": "بلند، طولانی | EN: long, tall",
-   "en": "long"
-  },
-  {
-   "kind": "sentence",
-   "et": "Raamat on pikk.",
-   "fa": "کتاب طولانی است. | EN: The book is long.",
-   "en": "The book is long."
-  },
-  {
-   "kind": "word",
-   "et": "kallis",
-   "fa": "گران | EN: expensive",
-   "en": "expensive"
-  },
-  {
-   "kind": "sentence",
-   "et": "Auto on kallis.",
-   "fa": "ماشین گران است. | EN: The car is expensive.",
-   "en": "The car is expensive."
+   "et": "Sa oled hea sõber.",
+   "fa": "تو دوست خوبی هستی. | EN: You are a good friend.",
+   "en": "You're a good friend."
   },
   {
    "kind": "text",
-   "et": "Tere! See on maja.",
-   "fa": "سلام! این یک خانه است. | EN: Hello! This is a house.",
-   "en": "Hello! It's a house."
+   "et": "Tere! Ma olen Anna.",
+   "fa": "سلام! من آنا هستم. | EN: Hello! I am Anna.",
+   "en": "Hello! I'm Anna."
   },
   {
    "kind": "text",
-   "et": "Maja on suur ja ilus.",
-   "fa": "خانه بزرگ و زیباست. | EN: The house is big and beautiful.",
-   "en": "The house is large and beautiful."
+   "et": "Ma olen tööl.",
+   "fa": "من سر کارم. | EN: I am at work.",
+   "en": "I'm at work."
   },
   {
    "kind": "text",
-   "et": "Maja ei ole uus, aga maja on hea.",
-   "fa": "خانه نو نیست، اما خانه خوب است. | EN: The house is not new, but the house is good.",
-   "en": "The house is not new, but the house is good."
+   "et": "Peeter on ka siin.",
+   "fa": "پیتر هم این‌جاست. | EN: Peeter is here too.",
+   "en": "Peter is here, too."
   },
   {
    "kind": "text",
-   "et": "Uks on lahti.",
-   "fa": "در باز است. | EN: The door is open.",
-   "en": "The door is open."
+   "et": "Ta on minu sõber.",
+   "fa": "او دوست من است. | EN: He is my friend.",
+   "en": "He's my friend."
   },
   {
    "kind": "text",
-   "et": "Kas aken on lahti?",
-   "fa": "آیا پنجره باز است؟ | EN: Is the window open?",
-   "en": "Is the window open?"
+   "et": "Peeter, kas sa oled õnnelik?",
+   "fa": "پیتر، خوشحالی؟ | EN: Peeter, are you happy?",
+   "en": "Peter, are you happy?"
   },
   {
    "kind": "text",
-   "et": "Ei, aken ei ole lahti.",
-   "fa": "نه، پنجره باز نیست. | EN: No, the window is not open.",
-   "en": "No, the window is not open."
+   "et": "Jah, ma olen väga õnnelik!",
+   "fa": "بله، خیلی خوشحالم! | EN: Yes, I am very happy!",
+   "en": "Yes, I'm very happy!"
   },
   {
    "kind": "text",
-   "et": "Anna on ema ja Peeter on isa.",
-   "fa": "آنا مادر است و پیتر پدر است. | EN: Anna is a mother and Peeter is a father.",
-   "en": "Anna is a mother and Peter is a father."
+   "et": "Tere! Üks pitsa, palun.",
+   "fa": "سلام! یک پیتزا، لطفاً. | EN: Hello! One pizza, please.",
+   "en": "Hello! One pizza, please."
   },
   {
    "kind": "text",
-   "et": "Anna on ilus ja Peeter on pikk.",
-   "fa": "آنا زیباست و پیتر قدبلند است. | EN: Anna is beautiful and Peeter is tall.",
-   "en": "Anna is beautiful and Peter is tall."
+   "et": "Menüü on siin.",
+   "fa": "منو این‌جاست. | EN: The menu is here.",
+   "en": "The menu is here."
   },
   {
    "kind": "text",
-   "et": "Kas see on sõber?",
-   "fa": "آیا این دوست است؟ | EN: Is this a friend?",
-   "en": "Is that a friend?"
+   "et": "Kas seal on juust?",
+   "fa": "رویش پنیر هست؟ | EN: Is there cheese on it?",
+   "en": "Is there cheese?"
   },
   {
    "kind": "text",
-   "et": "Jah, see on sõber.",
-   "fa": "بله، این دوست است. | EN: Yes, this is a friend.",
-   "en": "Yeah, that's a friend."
+   "et": "Jah, seal on juust.",
+   "fa": "بله، پنیر هست. | EN: Yes, there is cheese.",
+   "en": "Yeah, there's cheese."
   },
   {
    "kind": "text",
-   "et": "Kass on väike, aga ilus.",
-   "fa": "گربه کوچک است، اما زیباست. | EN: The cat is small, but beautiful.",
-   "en": "The cat is small, but beautiful."
+   "et": "Ja üks jook, palun.",
+   "fa": "و یک نوشیدنی، لطفاً. | EN: And one drink, please.",
+   "en": "And one drink, please."
   },
   {
    "kind": "text",
-   "et": "Koer on suur, aga koer ei ole vana.",
-   "fa": "سگ بزرگ است، اما سگ پیر نیست. | EN: The dog is big, but the dog is not old.",
-   "en": "The dog is big, but the dog is not old."
+   "et": "Kas jook on külm?",
+   "fa": "نوشیدنی سرد است؟ | EN: Is the drink cold?",
+   "en": "Is the drink cold?"
   },
   {
    "kind": "text",
-   "et": "See on auto.",
-   "fa": "این ماشین است. | EN: This is a car.",
-   "en": "It's a car."
-  },
-  {
-   "kind": "text",
-   "et": "Auto on uus ja kallis.",
-   "fa": "ماشین نو و گران است. | EN: The car is new and expensive.",
-   "en": "The car is new and expensive."
-  },
-  {
-   "kind": "text",
-   "et": "Auto ei ole odav.",
-   "fa": "ماشین ارزان نیست. | EN: The car is not cheap.",
-   "en": "The car is not cheap."
-  },
-  {
-   "kind": "text",
-   "et": "See on raamat.",
-   "fa": "این کتاب است. | EN: This is a book.",
-   "en": "It's a book."
-  },
-  {
-   "kind": "text",
-   "et": "Raamat on pikk, aga hea.",
-   "fa": "کتاب طولانی است، اما خوب است. | EN: The book is long, but good.",
-   "en": "The book is long, but good."
-  },
-  {
-   "kind": "text",
-   "et": "Kas raamat on halb?",
-   "fa": "آیا کتاب بد است؟ | EN: Is the book bad?",
-   "en": "Is the book bad?"
-  },
-  {
-   "kind": "text",
-   "et": "Ei, raamat ei ole halb.",
-   "fa": "نه، کتاب بد نیست. | EN: No, the book is not bad.",
-   "en": "No, the book is not bad."
-  },
-  {
-   "kind": "text",
-   "et": "See on kohv ja see on tee.",
-   "fa": "این قهوه است و این چای است. | EN: This is coffee and this is tea.",
-   "en": "It's coffee and it's tea."
-  },
-  {
-   "kind": "text",
-   "et": "Kohv on kuum.",
-   "fa": "قهوه داغ است. | EN: The coffee is hot.",
-   "en": "Coffee is hot."
-  },
-  {
-   "kind": "text",
-   "et": "Kas tee on külm?",
-   "fa": "آیا چای سرد است؟ | EN: Is the tea cold?",
-   "en": "Is the tea cold?"
-  },
-  {
-   "kind": "text",
-   "et": "Jah, tee on külm.",
-   "fa": "بله، چای سرد است. | EN: Yes, the tea is cold.",
-   "en": "Yes, the road is cold."
-  },
-  {
-   "kind": "text",
-   "et": "See on vesi ja see on piim.",
-   "fa": "این آب است و این شیر است. | EN: This is water and this is milk.",
-   "en": "It's water and it's milk."
-  },
-  {
-   "kind": "text",
-   "et": "Vesi on külm, aga piim ei ole külm.",
-   "fa": "آب سرد است، اما شیر سرد نیست. | EN: The water is cold, but the milk is not cold.",
-   "en": "The water is cold, but the milk is not cold."
-  },
-  {
-   "kind": "text",
-   "et": "See on õun.",
-   "fa": "این سیب است. | EN: This is an apple.",
-   "en": "It's an apple."
-  },
-  {
-   "kind": "text",
-   "et": "Õun ei ole kallis.",
-   "fa": "سیب گران نیست. | EN: The apple is not expensive.",
-   "en": "The apple is not expensive."
-  },
-  {
-   "kind": "text",
-   "et": "Aitäh, Anna!",
-   "fa": "ممنون، آنا! | EN: Thank you, Anna!",
-   "en": "Thank you, Anna!"
-  },
-  {
-   "kind": "text",
-   "et": "See on pitsa.",
-   "fa": "این پیتزا است. | EN: This is a pizza.",
-   "en": "It's pizza."
-  },
-  {
-   "kind": "text",
-   "et": "Pitsa on kuum ja hea.",
-   "fa": "پیتزا داغ و خوب است. | EN: The pizza is hot and good.",
-   "en": "The pizza is hot and good."
-  },
-  {
-   "kind": "text",
-   "et": "Kas see on juust?",
-   "fa": "آیا این پنیر است؟ | EN: Is this cheese?",
-   "en": "Is that cheese?"
-  },
-  {
-   "kind": "text",
-   "et": "Jah, see on juust.",
-   "fa": "بله، این پنیر است. | EN: Yes, this is cheese.",
-   "en": "Yeah, it's cheese."
-  },
-  {
-   "kind": "text",
-   "et": "Kas see on sink?",
-   "fa": "آیا این ژامبون است؟ | EN: Is this ham?",
-   "en": "Is that a ham?"
-  },
-  {
-   "kind": "text",
-   "et": "Ei, see ei ole sink.",
-   "fa": "نه، این ژامبون نیست. | EN: No, this is not ham.",
-   "en": "No, it's not ham."
-  },
-  {
-   "kind": "text",
-   "et": "Menüü on lühike.",
-   "fa": "منو کوتاه است. | EN: The menu is short.",
-   "en": "The menu is short."
-  },
-  {
-   "kind": "text",
-   "et": "Üks pitsa ja üks jook, palun.",
-   "fa": "یک پیتزا و یک نوشیدنی، لطفاً. | EN: One pizza and one drink, please.",
-   "en": "One pizza and one drink, please."
+   "et": "Jah, jook on külm.",
+   "fa": "بله، نوشیدنی سرد است. | EN: Yes, the drink is cold.",
+   "en": "Yes, the drink is cold."
   },
   {
    "kind": "text",
@@ -655,111 +517,249 @@
   },
   {
    "kind": "text",
-   "et": "Kas see on aadress?",
-   "fa": "آیا این آدرس است؟ | EN: Is this the address?",
-   "en": "Is that the address?"
+   "et": "Palun, see on teie arve.",
+   "fa": "بفرمایید، این صورت‌حساب شماست. | EN: Here you are, this is your bill.",
+   "en": "Please, this is your bill."
   },
   {
    "kind": "text",
-   "et": "Jah, see on aadress.",
-   "fa": "بله، این آدرس است. | EN: Yes, this is the address.",
-   "en": "Yeah, that's the address."
+   "et": "Kas pitsa on valmis?",
+   "fa": "پیتزا آماده است؟ | EN: Is the pizza ready?",
+   "en": "Is the pizza ready?"
   },
   {
    "kind": "text",
-   "et": "Kas tellimus on valmis?",
-   "fa": "آیا سفارش آماده است؟ | EN: Is the order ready?",
-   "en": "Is the order ready?"
+   "et": "Ei, pitsa ei ole valmis.",
+   "fa": "نه، پیتزا آماده نیست. | EN: No, the pizza is not ready.",
+   "en": "No, the pizza is not ready."
   },
   {
    "kind": "text",
-   "et": "Jah, pitsa on valmis.",
-   "fa": "بله، پیتزا آماده است. | EN: Yes, the pizza is ready.",
-   "en": "Yeah, the pizza's ready."
+   "et": "Palun, teie tellimus on valmis!",
+   "fa": "بفرمایید، سفارش شما آماده است! | EN: Here you are, your order is ready!",
+   "en": "Please, your order is ready!"
   },
   {
    "kind": "text",
-   "et": "Kas arve on kallis?",
-   "fa": "آیا صورت‌حساب گران است؟ | EN: Is the bill expensive?",
-   "en": "Is the bill expensive?"
+   "et": "Pitsa on kuum ja väga hea.",
+   "fa": "پیتزا داغ و خیلی خوب است. | EN: The pizza is hot and very good.",
+   "en": "The pizza is hot and very good."
   },
   {
    "kind": "text",
-   "et": "Ei, arve ei ole kallis.",
-   "fa": "نه، صورت‌حساب گران نیست. | EN: No, the bill is not expensive.",
-   "en": "No, the bill is not expensive."
+   "et": "Aitäh, Anna!",
+   "fa": "ممنون، آنا! | EN: Thank you, Anna!",
+   "en": "Thank you, Anna!"
   },
   {
    "kind": "text",
-   "et": "Pitsa on hea ja odav.",
-   "fa": "پیتزا خوب و ارزان است. | EN: The pizza is good and cheap.",
-   "en": "The pizza is good and cheap."
+   "et": "Tere! Siin on Peetri Pizza.",
+   "fa": "سلام! این‌جا پیتزای پیتری است. | EN: Hello! This is Peetri Pizza.",
+   "en": "Hello! Here's Peter's Pizza."
   },
   {
    "kind": "text",
-   "et": "Aitäh ja tere, Peeter!",
-   "fa": "ممنون، و سلام پیتر! | EN: Thank you, and hello, Peeter!",
-   "en": "Thank you and hello, Peter!"
+   "et": "Tere! Üks suur pitsa, palun.",
+   "fa": "سلام! یک پیتزای بزرگ، لطفاً. | EN: Hello! One large pizza, please.",
+   "en": "Hello! One big pizza, please."
+  },
+  {
+   "kind": "text",
+   "et": "Teie aadress ja number, palun.",
+   "fa": "آدرس و شماره‌تان، لطفاً. | EN: Your address and number, please.",
+   "en": "Your address and number, please."
+  },
+  {
+   "kind": "text",
+   "et": "Kas te olete kodus?",
+   "fa": "شما خانه هستید؟ | EN: Are you at home?",
+   "en": "Are you at home?"
+  },
+  {
+   "kind": "text",
+   "et": "Jah, me oleme kodus.",
+   "fa": "بله، ما خانه‌ایم. | EN: Yes, we are at home.",
+   "en": "Yeah, we're home."
+  },
+  {
+   "kind": "text",
+   "et": "Minu laps on haige.",
+   "fa": "بچه‌ام مریض است. | EN: My child is ill.",
+   "en": "My child is sick."
+  },
+  {
+   "kind": "text",
+   "et": "Ma olen kodus ja isa on ka kodus.",
+   "fa": "من خانه‌ام و پدر هم خانه است. | EN: I am at home and Dad is at home too.",
+   "en": "I'm home, and Dad's home, too."
+  },
+  {
+   "kind": "text",
+   "et": "Aga ema on tööl.",
+   "fa": "اما مادر سر کار است. | EN: But Mom is at work.",
+   "en": "But Mom's at work."
+  },
+  {
+   "kind": "text",
+   "et": "Kas pitsa on suur?",
+   "fa": "پیتزا بزرگ است؟ | EN: Is the pizza big?",
+   "en": "Is the pizza big?"
+  },
+  {
+   "kind": "text",
+   "et": "Jah, pitsa on suur. Aitäh!",
+   "fa": "بله، پیتزا بزرگ است. ممنون! | EN: Yes, the pizza is big. Thank you!",
+   "en": "Yeah, the pizza's big. Thank you!"
+  },
+  {
+   "kind": "text",
+   "et": "Kodus on ema ja isa.",
+   "fa": "در خانه مادر و پدر هستند. | EN: Mom and Dad are at home.",
+   "en": "There's mom and dad at home."
+  },
+  {
+   "kind": "text",
+   "et": "Isa on vana, aga ema on noor.",
+   "fa": "پدر پیر است، اما مادر جوان است. | EN: Dad is old, but Mom is young.",
+   "en": "Dad is old, but Mom is young."
+  },
+  {
+   "kind": "text",
+   "et": "Laps ei ole kurb.",
+   "fa": "بچه غمگین نیست. | EN: The child is not sad.",
+   "en": "The child is not sad."
+  },
+  {
+   "kind": "text",
+   "et": "Laps on väike ja terve.",
+   "fa": "بچه کوچک و سالم است. | EN: The child is small and healthy.",
+   "en": "The baby is small and healthy."
+  },
+  {
+   "kind": "text",
+   "et": "Kas sina oled minu sõber?",
+   "fa": "آیا تو دوست منی؟ | EN: Are you my friend?",
+   "en": "Are you my friend?"
+  },
+  {
+   "kind": "text",
+   "et": "Jah, mina olen sinu sõber.",
+   "fa": "بله، من دوست تو هستم. | EN: Yes, I am your friend.",
+   "en": "Yeah, I'm your friend."
+  },
+  {
+   "kind": "text",
+   "et": "Sa oled hea sõber!",
+   "fa": "تو دوست خوبی هستی! | EN: You are a good friend!",
+   "en": "You're a good friend!"
+  },
+  {
+   "kind": "text",
+   "et": "Ma olen siin ja sa oled seal.",
+   "fa": "من این‌جام و تو آن‌جایی. | EN: I am here and you are there.",
+   "en": "I'm here and you're there."
+  },
+  {
+   "kind": "text",
+   "et": "Meie oleme kodus ja nemad on tööl.",
+   "fa": "ما خانه‌ایم و آن‌ها سر کارند. | EN: We are at home and they are at work.",
+   "en": "We're at home and they're at work."
+  },
+  {
+   "kind": "text",
+   "et": "Kas nad on seal?",
+   "fa": "آیا آن‌ها آن‌جا هستند؟ | EN: Are they there?",
+   "en": "Are they there?"
+  },
+  {
+   "kind": "text",
+   "et": "Ma ei ole kurb, ma olen õnnelik.",
+   "fa": "من غمگین نیستم، خوشحالم. | EN: I am not sad, I am happy.",
+   "en": "I am not sad, I am happy."
+  },
+  {
+   "kind": "text",
+   "et": "Ta ei ole haige, ta on terve.",
+   "fa": "او مریض نیست، سالم است. | EN: He is not ill, he is healthy.",
+   "en": "He's not sick, he's healthy."
+  },
+  {
+   "kind": "text",
+   "et": "Pitsa ei ole külm, pitsa on kuum.",
+   "fa": "پیتزا سرد نیست، داغ است. | EN: The pizza is not cold, it is hot.",
+   "en": "The pizza is not cold, the pizza is hot."
+  },
+  {
+   "kind": "text",
+   "et": "Mu isa on tööl ja su laps on siin.",
+   "fa": "پدرم سر کار است و بچه‌ات این‌جاست. | EN: My dad is at work and your child is here.",
+   "en": "My dad's at work, and your kid's here."
+  },
+  {
+   "kind": "text",
+   "et": "Tere, ema! Ma olen kodus ja ma olen õnnelik.",
+   "fa": "سلام مادر! من خانه‌ام و خوشحالم. | EN: Hello, Mom! I am at home and I am happy.",
+   "en": "Hello, Mom! I'm home and I'm happy."
   },
   {
    "kind": "grammar",
-   "et": "See on maja.",
-   "fa": "این خانه است.",
-   "en": "It's a house."
+   "et": "Ma olen kodus.",
+   "fa": "من خانه هستم.",
+   "en": "I'm home."
   },
   {
    "kind": "grammar",
-   "et": "Maja on suur.",
-   "fa": "خانه بزرگ است.",
-   "en": "The house is big."
+   "et": "Sa oled tööl.",
+   "fa": "تو سر کار هستی.",
+   "en": "You're at work."
   },
   {
    "kind": "grammar",
-   "et": "Kas maja on suur?",
-   "fa": "آیا خانه بزرگ است؟",
-   "en": "Is the house big?"
+   "et": "Ta on minu ema.",
+   "fa": "او مادر من است.",
+   "en": "She's my mother."
   },
   {
    "kind": "grammar",
-   "et": "Maja ei ole suur.",
-   "fa": "خانه بزرگ نیست.",
-   "en": "The house is not big."
+   "et": "Me oleme siin.",
+   "fa": "ما این‌جا هستیم.",
+   "en": "We're here."
   },
   {
    "kind": "grammar",
-   "et": "Maja on suur, aga auto on väike.",
-   "fa": "خانه بزرگ است، اما ماشین کوچک است.",
-   "en": "The house is big, but the car is small."
+   "et": "Kas te olete seal?",
+   "fa": "شما آن‌جا هستید؟",
+   "en": "Are you guys there?"
   },
   {
    "kind": "grammar",
-   "et": "See on ema ja see on isa.",
-   "fa": "این مادر است و این پدر است.",
-   "en": "It's the mother, and it's the father."
+   "et": "Nad on kodus.",
+   "fa": "آن‌ها خانه هستند.",
+   "en": "They're home."
   },
   {
    "kind": "grammar",
-   "et": "Üks pitsa, palun.",
-   "fa": "یک پیتزا، لطفاً.",
-   "en": "One pizza, please."
+   "et": "Ma ei ole tööl.",
+   "fa": "من سر کار نیستم.",
+   "en": "I'm not at work."
   },
   {
    "kind": "grammar",
-   "et": "Kas see on kõik?",
-   "fa": "همین است؟",
-   "en": "Is that all?"
+   "et": "Kas see on sinu laps?",
+   "fa": "این بچهٔ توست؟",
+   "en": "Is that your child?"
   },
   {
    "kind": "grammar",
-   "et": "Jah, see on kõik.",
-   "fa": "بله، همین است.",
-   "en": "Yeah, that's it."
+   "et": "See ei ole minu pitsa.",
+   "fa": "این پیتزای من نیست.",
+   "en": "It's not my pizza."
   },
   {
    "kind": "grammar",
-   "et": "Ei, see ei ole kohv.",
-   "fa": "نه، این قهوه نیست.",
-   "en": "No, it's not coffee."
+   "et": "Üks suur pitsa, palun.",
+   "fa": "یک پیتزای بزرگ، لطفاً.",
+   "en": "One big pizza, please."
   }
  ]
 }

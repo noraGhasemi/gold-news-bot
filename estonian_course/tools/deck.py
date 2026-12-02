@@ -28,6 +28,8 @@ def main():
     (work / "clips").mkdir(parents=True, exist_ok=True)
     out = COURSE / "deck" / f"lesson{n:02d}"
     (out / "a").mkdir(parents=True, exist_ok=True)
+    for old in (out / "a").glob("*.mp3"):
+        old.unlink()  # page numbers shift between builds; drop stale audio
     items = video.build_items(n)
     texts = list(dict.fromkeys(x for it in items for k, x in it["plan"] if k == "tts"))
     clips, bad = {}, []
