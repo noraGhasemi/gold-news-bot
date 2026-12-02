@@ -143,6 +143,58 @@ def say_sentence(s):
     return out
 
 
+def page_cells(pg):
+    """Estonian strings of a grammar page table, in reading order."""
+    t, out = pg.get("table"), []
+    if not t:
+        return out
+    for row in t["rows"]:
+        for kind, cell in zip(t["cols"], row):
+            if kind == "et" and TOKEN.search(cell):
+                out.append(cell)
+            elif kind == "ex":
+                out.append(cell[0])
+    return out
+
+
+def make_glossary(les):
+    """Meaning of every word form the lesson uses: headwords, opposites, plus the lesson's own gloss list."""
+    g = {}
+    for w in les["words"] + les.get("work", []):
+        g[w[1].lower()] = w[2]
+        if isinstance(w[-1], dict):
+            g[w[-1]["opp"].lower()] = w[-1]["opp_fa"]
+    g.update(les.get("gloss", {}))
+    return g
+
+
+def gloss_for(texts, known, glossary, on_page=()):
+    """Words in texts that have not been taught before this page: [[et, pron, meaning], ...]."""
+    from translit import pron
+    out = []
+    for s in texts:
+        covered = set()
+        for key in glossary:
+            if " " in key and key in s:
+                covered.update(t.lower() for t in TOKEN.findall(key))
+                if key.lower() not in known and key not in out:
+                    out.append(key)
+        for t in TOKEN.findall(s):
+            k = t.lower()
+            if k in covered or k in known or k in on_page:
+                continue
+            key = t if t in glossary else k
+            if key not in glossary:
+                raise SystemExit(f"no gloss for {t!r} in {s!r}")
+            if key not in out:
+                out.append(key)
+    for key in out:
+        if key[0].isupper():
+            known.add(key.lower())  # names: explain once
+    # parentheses inside a meaning would nest inside the page's own parentheses
+    return [[k, pron(k), re.sub(r"\s*\((.*?)\)", r"، \1", glossary[k])] for k in out]
+
+
 def build_items(n: int):
     from translit import pron
     les = json.load(open(COURSE / "lessons" / f"lesson{n:02d}.json", encoding="utf-8"))
@@ -151,6 +203,8 @@ def build_items(n: int):
     rev_path = COURSE / "review" / f"lesson{n:02d}.json"
     review = json.load(open(rev_path, encoding="utf-8")) if rev_path.exists() else []
     items = []
+    known = set()
+    glossary = make_glossary(les)
 
     def title(title_fa, title_et="", sub_fa=""):
         items.append({"slide": {"type": "title", "title_fa": title_fa, "title_et": title_et, "sub_fa": sub_fa},
@@ -167,9 +221,13 @@ def build_items(n: int):
         slide = {"type": "word", "emoji": emo, "et": et, "pron": pron(et), "fa": fa, "en": en, "sent_et": s_et,
                  "sent_pron": pron(s_et), "sent_fa": s_fa, "sent_en": s_en, "counter": counter, "tag": tag}
         plan = [("sil", 0.8)] + say_word(et) + [("sil", WORD_GAP)] + say_word(et) + [("sil", SENT_GAP)] + twice(s_et)
+        here = {t.lower() for t in TOKEN.findall(et)}
         if opp:
             slide["opp"] = dict(opp, opp_pron=pron(opp["opp"]), sent_pron=pron(opp["sent_et"]))
             plan += [("sil", SENT_GAP)] + twice(opp["sent_et"])
+            here |= {t.lower() for t in TOKEN.findall(opp["opp"])}
+        slide["gloss"] = gloss_for([s_et] + ([opp["sent_et"]] if opp else []), known, glossary, here)
+        known.update(here)
         plan += [("sil", 2.0)]
         items.append({"slide": slide, "kind": "word", "plan": plan})
 
@@ -177,7 +235,34 @@ def build_items(n: int):
     title(f"{ui['lesson']} {n}", meta["title_et"], meta["title_fa"])
     g = les["grammar"]
     title(ui["grammar_title"], "Grammatika", g["title_fa"])
-    expl = g.get("explain_fa", [])
+    for pg in g.get("pages", []):
+        cells = page_cells(pg)
+        teach = {t.lower() for t in pg.get("teaches", [])}
+        table = None
+        if pg.get("table"):
+            t = pg["table"]
+            rows = []
+            for row in t["rows"]:
+                out = []
+                for kind, cell in zip(t["cols"], row):
+                    if kind == "et":
+                        out.append({"et": cell, "pron": pron(cell) if cell else ""})
+                    elif kind == "ex":
+                        out.append({"et": cell[0], "pron": pron(cell[0]), "fa": cell[1]})
+                    else:
+                        out.append(cell)
+                rows.append(out)
+            table = {"head": t["head"], "cols": t["cols"], "rows": rows}
+        slide = {"type": "lesson", "h": pg["h"], "p": pg.get("p", []), "p2": pg.get("p2", []), "table": table,
+                 "tag": ui["grammar_tag"], "gloss": gloss_for(cells, known, glossary, teach)}
+        known.update(teach)
+        plan = [("sil", 0.8)]
+        for c in cells:
+            plan += [("tts", tts_form(c)), ("sil", WORD_GAP)]
+        if not cells:
+            plan = [("sil", round(5 + 0.07 * sum(len(x) for x in pg.get("p", []) + pg.get("p2", [])), 1))]
+        items.append({"slide": slide, "plan": plan, "kind": "lesson"})
+    expl = [] if g.get("pages") else g.get("explain_fa", [])
     for i in range(0, len(expl), 2):
         chunk = expl[i:i + 2]
         secs = round(5 + 0.07 * sum(len(x) for x in chunk), 1)
@@ -186,7 +271,7 @@ def build_items(n: int):
     for i, (et, fa) in enumerate(g["examples"], 1):
         items.append({"slide": {"type": "grammar", "title_fa": g["title_fa"], "formula_fa": g["formula_fa"],
                                 "et": et, "pron": pron(et), "fa": fa, "counter": f"{i} / {len(g['examples'])}",
-                                "tag": ui["grammar_tag"]},
+                                "tag": ui["grammar_tag"], "gloss": gloss_for([et], known, glossary)},
                       "plan": [("sil", 0.8)] + twice(et) + [("sil", 3.0)], "kind": "grammar"})
     if review:
         title(ui["review_title"], "Kordamine", ui["review_sub"])
@@ -206,7 +291,8 @@ def build_items(n: int):
         et, fa = row[0], row[1]
         en = row[2] if len(row) > 2 else ""
         items.append({"slide": {"type": "text", "et": et, "pron": pron(et), "fa": fa, "en": en,
-                                "counter": f"{i} / {len(txt['sentences'])}", "tag": ui["text_tag"]},
+                                "counter": f"{i} / {len(txt['sentences'])}", "tag": ui["text_tag"],
+                                "gloss": gloss_for([et], known, glossary)},
                       "plan": [("sil", 0.8)] + twice(et) + [("sil", 2.5)], "kind": "text"})
     return items
 

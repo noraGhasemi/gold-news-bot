@@ -57,6 +57,14 @@ def controlled_vocabulary(path, lesson):
             sentences.append(w[-1]["sent_et"])
     sentences += [t[0] for t in lesson["text"]["sentences"]]
     sentences += [e[0] for e in lesson["grammar"]["examples"]]
+    for pg in lesson["grammar"].get("pages", []):
+        t = pg.get("table")
+        for row in (t["rows"] if t else []):
+            for kind, cell in zip(t["cols"], row):
+                if kind == "et" and cell:
+                    sentences.append(cell)
+                elif kind == "ex":
+                    sentences.append(cell[0])
     bad = {}
     for s in sentences:
         for t in et_tokens(s):
@@ -90,6 +98,18 @@ def et_strings(lesson):
         yield "text", t[0]
     for et, _fa in lesson.get("grammar", {}).get("examples", []):
         yield "grammar", et
+    for pg in lesson.get("grammar", {}).get("pages", []):
+        t = pg.get("table")
+        if t:
+            for row in t["rows"]:
+                for kind, cell in zip(t["cols"], row):
+                    if kind == "et" and cell:
+                        yield f"page {pg['h']}", cell
+                    elif kind == "ex":
+                        yield f"page {pg['h']}", cell[0]
+        for p in pg.get("p", []) + pg.get("p2", []):
+            for m in re.findall(r"\[\[(.+?)\]\]", p):
+                yield f"page {pg['h']}", m
     for line in lesson.get("dialogue", {}).get("lines", []):
         yield "dialogue", line[1]
     for ex in lesson.get("exercises", []):
@@ -120,9 +140,10 @@ def check(path):
         problems.append("duplicate words: " + ", ".join(sorted({e for e in ets if ets.count(e) > 1})))
     for where, s in et_strings(lesson):
         # Syllable splits (TE-re) and suffixes (-vad) are teaching notation.
-        if re.search(r"[A-ZÕÄÖÜ]{2,}-", s) or s.strip().startswith("-"):
+        if re.search(r"[A-ZÕÄÖÜ]{2,}-|-[A-ZÕÄÖÜ]{2,}", s) or s.strip().startswith("-"):
             continue
-        toks = [t for t in et_tokens(s) if len(t) > 1]
+        # letter pairs such as «ee» illustrate sounds, not words
+        toks = [t for t in et_tokens(s) if len(t) > 1 and len(set(t.lower())) > 1]
         bad = unknown(toks)
         if bad:
             problems.append(f"{where}: unknown {bad} in {s!r}")
@@ -158,7 +179,7 @@ def check(path):
         if missing:
             problems.append(f"words not used in the text: {missing}")
         g = lesson["grammar"]
-        if len(g.get("examples", [])) < 8 or not g.get("explain_fa"):
+        if len(g.get("examples", [])) < 8 or not (g.get("explain_fa") or g.get("pages")):
             problems.append("grammar needs explain_fa and at least 8 examples")
     if fmt == 5:
         problems += controlled_vocabulary(path, lesson)

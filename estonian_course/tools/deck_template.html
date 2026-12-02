@@ -72,6 +72,19 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 .start p{margin:0;max-width:420px;color:var(--pr)}
 .start button{font:700 20px Vazirmatn,sans-serif;min-height:60px;padding:0 34px;border-radius:16px;border:0;background:var(--blue);color:#fff;cursor:pointer}
 .note{font-size:13px;color:var(--pr)}
+.lesson{text-align:right;gap:8px}
+.lp{margin:0;font-size:clamp(16px,2.4vh,19px);line-height:1.8}
+.lt{width:100%;border-collapse:collapse;font-size:clamp(15px,2.2vh,18px);margin:4px 0}
+.lt th{font:700 13px Vazirmatn,sans-serif;color:var(--pr);padding:4px 6px;border-bottom:1px solid var(--line);text-align:center}
+.lt td{padding:5px 6px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle;line-height:1.35}
+.lt td .et{font-weight:700}
+.lt td .pr,.lt td .tf{display:block;font-size:.85em}
+.lt td .tf{font-family:Vazirmatn,sans-serif;direction:rtl}
+.lt td.L{font-size:1.5em;font-weight:700}
+.gl{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:clamp(13px,1.9vh,15px);color:var(--pr);line-height:1.9;text-align:center}
+.gl .glh{font-weight:700}
+.gl .et{font-weight:700}
+.gl .gi{display:inline-block;unicode-bidi:isolate;margin:0 4px}
 </style>
 
 <header class="top">
@@ -109,7 +122,24 @@ document.getElementById('title').textContent = 'Tund ' + D.meta.num + ' · ' + D
 document.getElementById('startTitle').textContent = D.meta.title_fa;
 document.getElementById('ver').textContent = 'Tund ' + D.meta.num + ' · ' + D.meta.title_et + (D.meta.version ? ' · ' + D.meta.version : '');
 
+function glossHtml(g) {
+  if (!g || !g.length) return '';
+  return `<div class="gl fa"><span class="glh">کلمهٔ تازه:</span> ${g.map(x => `<span class="gi" dir="rtl">(<bdi class="et">${esc(x[0])}</bdi> <span class="pr">${esc(x[1])}</span> = ${esc(x[2])})</span>`).join(' ')}</div>`;
+}
+function cellHtml(kind, c) {
+  if (kind === 'L') return `<td class="L"><bdi class="et">${esc(c)}</bdi></td>`;
+  if (kind === 'fa') return `<td class="fa">${rich(c)}</td>`;
+  if (!c.et) return '<td></td>';
+  return `<td><bdi class="et">${esc(c.et)}</bdi><span class="pr">${esc(c.pron)}</span>${c.fa ? `<span class="tf">${esc(c.fa)}</span>` : ''}</td>`;
+}
+function tableHtml(t) {
+  if (!t) return '';
+  return `<table class="lt" dir="rtl"><thead><tr>${t.head.map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map((c, i) => cellHtml(t.cols[i], c)).join('')}</tr>`).join('')}</tbody></table>`;
+}
 function card(p) {
+  if (p.kind === 'lesson') return `<div class="card lesson"><div class="gt fa">${rich(p.h)}</div>
+    ${(p.p || []).map(l => `<p class="lp fa">${rich(l)}</p>`).join('')}${tableHtml(p.table)}
+    ${(p.p2 || []).map(l => `<p class="lp fa">${rich(l)}</p>`).join('')}${glossHtml(p.gloss)}</div>`;
   if (p.kind === 'title') return `<div class="card"><div class="ttl fa">${rich(p.title_fa)}</div><div class="big et">${esc(p.title_et)}</div><div class="sub fa">${rich(p.sub_fa)}</div></div>`;
   if (p.kind === 'word') return `<div class="card${p.opp ? ' has-opp' : ''}">
     <div class="emo">${esc(p.emoji)}</div><div class="w et">${esc(p.et)}</div>
@@ -118,13 +148,13 @@ function card(p) {
     <div class="sent"><div class="s et">${esc(p.sent_et)}</div><div class="spr pr">${esc(p.sent_pron)}</div>
     <div class="sfa fa">${esc(p.sent_fa)}</div>${p.sent_en ? `<div class="sen en">${esc(p.sent_en)}</div>` : ''}</div>
     ${p.opp ? `<div class="opp"><div class="oh"><span class="arrow">↔</span><span class="ow et">${esc(p.opp.opp)}</span><span class="pr">${esc(p.opp.opp_pron)}</span><span class="fa">${esc(p.opp.opp_fa)}</span><span class="en">${esc(p.opp.opp_en)}</span></div>
-    <div class="s et">${esc(p.opp.sent_et)}</div><div class="spr pr">${esc(p.opp.sent_pron)}</div><div class="sfa fa">${esc(p.opp.sent_fa)}</div><div class="sen en">${esc(p.opp.sent_en)}</div></div>` : ''}</div>`;
+    <div class="s et">${esc(p.opp.sent_et)}</div><div class="spr pr">${esc(p.opp.sent_pron)}</div><div class="sfa fa">${esc(p.opp.sent_fa)}</div><div class="sen en">${esc(p.opp.sent_en)}</div></div>` : ''}${glossHtml(p.gloss)}</div>`;
   if (p.kind === 'text') return `<div class="card"><div class="big et">${esc(p.et)}</div><div class="spr pr">${esc(p.pron)}</div>
-    <div class="sfa fa">${esc(p.fa)}</div>${p.en ? `<div class="sen en">${esc(p.en)}</div>` : ''}</div>`;
+    <div class="sfa fa">${esc(p.fa)}</div>${p.en ? `<div class="sen en">${esc(p.en)}</div>` : ''}${glossHtml(p.gloss)}</div>`;
   if (p.kind === 'explain') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div><div class="ex fa">${p.lines.map(l => `<p>${rich(l)}</p>`).join('')}</div></div>`;
   if (p.kind === 'grammar') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div>
     <div class="formula fa">${p.formula_fa.map(l => `<div>${rich(l)}</div>`).join('')}</div>
-    <div class="big et" style="margin-top:12px">${esc(p.et)}</div><div class="spr pr">${esc(p.pron)}</div><div class="sfa fa">${esc(p.fa)}</div></div>`;
+    <div class="big et" style="margin-top:12px">${esc(p.et)}</div><div class="spr pr">${esc(p.pron)}</div><div class="sfa fa">${esc(p.fa)}</div>${glossHtml(p.gloss)}</div>`;
   return '';
 }
 track.innerHTML = P.map((p, i) => `<section class="page" data-i="${i}">${card(p)}</section>`).join('');

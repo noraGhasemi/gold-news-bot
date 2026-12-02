@@ -3,10 +3,9 @@
 Usage: python3 deck.py <lesson_number> <work_dir>
 Writes: deck/lessonNN/index.html and deck/lessonNN/a/NNN.mp3
 
-Audio per page (the page repeats it, with 5 s of silence in between, while it is open):
-  word page:            word | 4.0 s | word | 1.5 s | sentence (word by word, 0.5 s gaps)
-  text / grammar page:  sentence (word by word)
-Uses exactly the clips (and checks) of tools/video.py.
+Audio per page (the page repeats it, with 5 s of silence in between, while it is open): see
+tools/video.py build_items. Checks every clip for collapsed long vowels and compares the voice's
+normalized text with the written text (catches words read differently from their spelling).
 """
 import datetime
 import json
@@ -21,6 +20,7 @@ import video  # noqa: E402
 from translit import pron  # noqa: E402
 
 COURSE = Path(__file__).resolve().parent.parent
+TRANSLIT_EXCEPTIONS = set(json.load(open(COURSE / "translit.json", encoding="utf-8")).get("exceptions", {}))
 
 
 def main():
@@ -33,14 +33,22 @@ def main():
         old.unlink()  # page numbers shift between builds; drop stale audio
     items = video.build_items(n)
     texts = list(dict.fromkeys(x for it in items for k, x in it["plan"] if k == "tts"))
-    clips, bad = {}, []
+    clips, bad, misread = {}, [], []
     for t in texts:
         path, info = video.tts(t, work / "tts_cache")
         clips[t] = path
         if video.collapsed(info["normalized_text"], info["duration_frames"]):
             bad.append(t)
+        said = video.TOKEN.findall(info["normalized_text"].lower())
+        written = [w.lower() for w in video.TOKEN.findall(t)]
+        if said != written:
+            diff = [(w, x) for w, x in zip(written, said) if w != x and w not in TRANSLIT_EXCEPTIONS]
+            if diff or len(said) != len(written):
+                misread.append((t, diff or said))
     if bad:
         raise SystemExit(f"pronunciation check failed: {bad}")
+    if misread:
+        raise SystemExit(f"the voice reads these differently from the spelling (fix text or translit exceptions): {misread}")
     pages = []
     for i, it in enumerate(items):
         plan = it["plan"]
@@ -65,7 +73,7 @@ def main():
         pages.append(page)
     syl = {m["num"]: m for m in json.load(open(COURSE / "syllabus.json", encoding="utf-8"))["lessons"]}
     meta = {"num": n, "title_et": syl[n]["title_et"], "title_fa": syl[n]["title_fa"],
-            "version": datetime.date.today().isoformat()}
+            "version": datetime.datetime.now().strftime("%Y-%m-%d %H:%M")}
     tpl = (COURSE / "tools" / "deck_template.html").read_text(encoding="utf-8")
     data = json.dumps({"meta": meta, "pages": pages}, ensure_ascii=False).replace("</", "<\\/")
     html = tpl.replace("__TITLE__", f"Eesti keel – tund {n}").replace("__DATA__", data)

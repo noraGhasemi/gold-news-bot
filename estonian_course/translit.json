@@ -1,5 +1,5 @@
 {
- "note": "Estonian -> Persian-script pronunciation guide. Conventions follow the learner's original course file: õ ö ü stay Latin, long vowels are doubled, double consonants get shadda.",
+ "note": "Estonian -> Persian-script pronunciation guide. Conventions follow the learner's original course file: õ ö ü stay Latin, long vowels are doubled, double consonants get shadda. exceptions: words the TTS voice reads differently from their spelling (checked with normalized_text).",
  "consonants": {
   "b": "ب",
   "d": "د",
@@ -108,5 +108,8 @@
  },
  "digraphs": {
   "tš": "چ"
+ },
+ "exceptions": {
+  "pizza": "پیتسا"
  }
 }

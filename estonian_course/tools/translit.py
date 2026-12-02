@@ -15,6 +15,8 @@ LETTER = re.compile(r"[a-zõäöüšž]+", re.I)
 
 def word(w: str) -> str:
     w = w.lower()
+    if w in R.get("exceptions", {}):
+        return R["exceptions"][w]
     out, i, n = [], 0, len(w)
     while i < n:
         c = w[i]

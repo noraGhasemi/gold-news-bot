@@ -90,8 +90,18 @@ PushNotification. If it is missing: build it now (02:00 steps); if that fails, e
 ## Writing a lesson (format 5 — teach before use)
 
 The learner is a true beginner. Nothing may appear in a sentence before it has been taught.
-- Order inside a lesson: grammar rules first (`grammar.explain_fa`, `formula_fa`, `examples`), then the words,
-  then the work words, then the text. The deck/video builder follows this order.
+- Order inside a lesson: grammar rules first, then the words, then the work words, then the text.
+- Grammar is taught like a textbook for a true beginner (learner's request, 2026-12-02): `grammar.pages`, one topic
+  per page, numbered, each with a short explanation in Persian, a table (`cols`: "L" letter, "et" Estonian with
+  generated pronunciation, "fa" Persian, "ex" [et, fa] example) whose Estonian cells are read aloud, and `teaches`
+  (the forms the page teaches with their meaning). Every form gets its meaning in a table; never just list forms.
+  Then `formula_fa` + `examples`. Lesson 1 is the model.
+- Every page shows a small "new word" note for each word in its sentences that has not been taught on an earlier page
+  (built automatically from headwords, opposites, page tables and the lesson's `gloss` map; the build stops if a
+  word has no meaning). Names are explained once.
+- Never guess: verify every form with Vabamorf (`synthesize`), every sentence with the TartuNLP translation, and every
+  recording with the build's checks (long vowels; the voice's normalized text must equal the written text — a
+  different reading, like «Pizza» → «pitsa», needs a `translit.json` exception so the pronunciation guide matches).
 - Every word form in every sentence (word, opposite, work, text, grammar examples) must be a taught form:
   a headword or opposite of this or an earlier format-5 lesson, or a form listed in `taught_forms` of this or an
   earlier lesson. `tools/check_lesson.py` enforces this ("untaught form" = error). Names (Anna, Peeter, …) are allowed.
