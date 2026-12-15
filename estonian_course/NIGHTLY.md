@@ -61,8 +61,8 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
 ## 02:00 — build
 
 1. N = `progress.json` → `next_lesson`. If N's date is later than today, stop.
-2. If `lessons/lessonNN.json` is missing or not `"format": 5`, write/upgrade it (rules below).
-3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems (Vabamorf spelling, 35 words, no repeated sentences).
+2. If `lessons/lessonNN.json` is missing or not `"format": 6`, write/upgrade it (rules below).
+3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems (Vabamorf spelling, 30 + 10 words, teach before use).
    Then `python3 tools/verify_lesson.py N` (TartuNLP grammar correction + Estonian→English translation):
    - any sentence the grammar service would change must be fixed or justified;
    - read every English translation against the Persian meaning; rewrite any sentence that is ambiguous
@@ -73,23 +73,29 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
    `python3 tools/deck.py N /tmp/estonian_build` → must finish without errors (it runs the per-clip
    long-sound pronunciation check). Each page loops (see the audio rule below), then 5 s of silence while the page stays open. Publish `deck/lessonNN/index.html` as a new Artifact
    (icon "book", `root` = deck/lessonNN, `files` = every a/*.mp3) and add its URL to `deck/links.json`.
-   Make a video with `tools/video.py` only if the learner asks for one.
+   Then `python3 tools/deck_video.py N /tmp/estonian_build` → `deck/offline/tundNN.mp4` (and a self-contained
+   `tundNN.html`). The learner cannot open the deck link in their app (2026-12-15): always send the MP4 with
+   SendUserFile (display "render") together with the link.
    Needs api.tartunlp.ai. If the TTS API fails, never use another voice; report at 07:45.
 5. Open the deck at 390x844 in Playwright (wrap it in a doctype/charset/viewport page): no page errors,
    no horizontal scroll; screenshot a word, a text and a grammar page and look at them.
 6. Rebuild the book PDF (`tools/build_book.py` + `tools/print_pdf.js` → `Eesti_keel_kursus.pdf`).
 7. `next_lesson` = N+1. Commit video, timeline, lessons, review, PDF, progress; push.
 8. No message or notification at night.
-9. Buffer: make sure lessons N+1 … N+3 exist in format 5; write/upgrade missing ones, check, commit, push.
+9. Buffer: make sure lessons N+1 … N+3 exist in format 6; write/upgrade missing ones, check, commit, push.
 
 ## 07:45 — delivery
 
 Find today's lesson; send its deck link from `deck/links.json` here (Persian, with number and title), then
 PushNotification. If it is missing: build it now (02:00 steps); if that fails, explain in Persian and notify.
 
-## Writing a lesson (format 5 — teach before use)
+## Writing a lesson (format 6 — teach before use, from A1 up to B1)
 
-The learner is a true beginner. Nothing may appear in a sentence before it has been taught.
+The learner starts at A1 (2026-12-15). Nothing may appear in a sentence before it has been taught.
+- Words go from easy to hard, slowly: the first lessons use only very frequent, concrete A1 words; each lesson
+  has one everyday theme (greetings, numbers, family, food, time, shop, home, body/health, travel, work …) and its
+  30 words belong to that theme so they support each other. Harder (A2, then B1) words come only after the
+  basic ones of the same theme. Lesson 1 (format 6) is the model.
 - Order inside a lesson: grammar rules first, then the words, then the work words, then the text.
 - Grammar is taught like a textbook for a true beginner (learner's request, 2026-12-02): `grammar.pages`, one topic
   per page, numbered, each with a short explanation in Persian, a table (`cols`: "L" letter, "et" Estonian with
@@ -103,19 +109,20 @@ The learner is a true beginner. Nothing may appear in a sentence before it has b
   recording with the build's checks (long vowels; the voice's normalized text must equal the written text — a
   different reading, like «Pizza» → «pitsa», needs a `translit.json` exception so the pronunciation guide matches).
 - Every word form in every sentence (word, opposite, work, text, grammar examples) must be a taught form:
-  a headword or opposite of this or an earlier format-5 lesson, or a form listed in `taught_forms` of this or an
+  a headword or opposite of this or an earlier format-5/6 lesson, or a form listed in `taught_forms` of this or an
   earlier lesson. `tools/check_lesson.py` enforces this ("untaught form" = error). Names (Anna, Peeter, …) are allowed.
 - New grammar comes as a rule before use: e.g. a verb first in its dictionary form, then a table of its forms
   (ma …-n, sa …-d, ta …-b, me …-me, te …-te, nad …-vad) generated with Vabamorf `synthesize`; a case ending
   first as a rule with a few examples (tüdruk → tüdrukule = «به دختر»). Then list those exact forms in
   `taught_forms` and only then use them in sentences. Introduce at most one or two new structures per lesson.
-- 35 general words `[emoji, et, fa, sentence_et, sentence_fa, en, sentence_en]` plus an optional 8th element
+- 30 general words, opposites included (lesson 1: 26 rows + 4 opposites), rows
+  `[emoji, et, fa, sentence_et, sentence_fa, en, sentence_en]` plus an optional 8th element
   `{"opp","opp_fa","opp_en","sent_et","sent_fa","sent_en"}` for adjectives (and other words) with a clear opposite:
   same sentence with the opposite. Avoid ambiguous opposites (e.g. «must» = black/dirty).
-- `work`: exactly 10 words for the learner's job at Peetri Pizza (taking orders in person and by phone, menu, sizes,
+- `work`: exactly 10 words (opposites included) for the learner's job at Peetri Pizza (taking orders in person and by phone, menu, sizes,
   toppings, drinks, waiting time, address/delivery, payment, opening hours …), same 7-field rows, practical sentences.
   Never repeat earlier work words.
-- `text`: at least as many sentences as words + work words (≥ 45) `[et, fa, en]`, every word used at least once,
+- `text`: at least as many sentences as word rows + work rows (≥ 40) `[et, fa, en]`, every word used at least once,
   only taught forms; a connected story or dialogue (ideally at the pizzeria or at home).
 - Sentences must be natural, everyday Estonian that people really say (work, home, family, shopping, phone),
   not textbook filler like «Kas raamat on halb?». Vary the subjects: do not reuse the same nouns (maja, auto …)
@@ -123,10 +130,11 @@ The learner is a true beginner. Nothing may appear in a sentence before it has b
 - English for every word and sentence (not in grammar); keep names as names. Avoid homonym ambiguity (e.g. «tee»
   alone can be tea / road / "do!"; give context such as «kohv ja tee»).
 - Pronunciation guide lines are generated by `tools/translit.py`. No Persian in code or code comments.
-- Audio (`tools/video.py` constants): word, 1 s, word, 1 s, sentence, 1 s, sentence [, 1 s, opposite sentence,
-  1 s, opposite sentence]; normal speed; words sent as one-word sentences («Jää.»). Every sentence (word, opposite,
-  grammar example, text) is read twice: first word by word with 0.25 s gaps, then once more as one natural
-  utterance with no gaps (learner's request, 2026-12-02).
+- Audio (format 6, learner's request 2026-12-15; `tools/video.py`): every word and every sentence is read twice,
+  first slowly (the voice's own slow mode, `SLOW_SPEED` 0.7), then at normal speed, with 2 s gaps:
+  word slow, 2 s, word, 2 s, sentence slow, 2 s, sentence [, 3 s, opposite slow, 2 s, opposite, 2 s, opposite
+  sentence slow, 2 s, opposite sentence]. Grammar-table cells: slow, 1 s, normal, 2 s. Words are sent as
+  one-word sentences («Jää.»).
 - Pizzeria language often: besides the 10 work words, use real Peetri Pizza phrases in general-word sentences and in
   the text wherever the taught grammar allows (greeting on the phone, sizes, ready/order/bill, address, number).
 - Grammar order (proposed 2026-12-02, awaiting the learner's approval) is in `syllabus.json` → `grammar_plan`.

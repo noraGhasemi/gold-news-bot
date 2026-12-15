@@ -4,7 +4,8 @@ Usage: python3 deck.py <lesson_number> <work_dir>
 Writes: deck/lessonNN/index.html and deck/lessonNN/a/NNN.mp3
 
 Audio per page (the page repeats it, with 5 s of silence in between, while it is open): see
-tools/video.py build_items. Checks every clip for collapsed long vowels and compares the voice's
+tools/video.py build_items. Format 6: every word and sentence is read slowly (the voice's own
+slow mode, speed 0.7), then at normal speed, with 2 s gaps. Checks every clip for collapsed long vowels and compares the voice's
 normalized text with the written text (catches words read differently from their spelling).
 """
 import datetime
@@ -32,11 +33,12 @@ def main():
     for old in (out / "a").glob("*.mp3"):
         old.unlink()  # page numbers shift between builds; drop stale audio
     items = video.build_items(n)
-    texts = list(dict.fromkeys(x for it in items for k, x in it["plan"] if k == "tts"))
+    speeds = {"tts": video.SPEED, "slow": video.SLOW_SPEED}
+    texts = list(dict.fromkeys((k, x) for it in items for k, x in it["plan"] if k in speeds))
     clips, bad, misread = {}, [], []
-    for t in texts:
-        path, info = video.tts(t, work / "tts_cache")
-        clips[t] = path
+    for k, t in texts:
+        path, info = video.tts(t, work / "tts_cache", speeds[k])
+        clips[(k, t)] = path
         if video.collapsed(info["normalized_text"], info["duration_frames"]):
             bad.append(t)
         said = video.TOKEN.findall(info["normalized_text"].lower())
@@ -62,7 +64,7 @@ def main():
         if it["kind"] in ("explain",):
             page["lines"] = it["slide"]["lines"]
         if plan:
-            audio = np.concatenate([video.sil(v) if k == "sil" else video.load_clip(clips[v], work) for k, v in plan])
+            audio = np.concatenate([video.sil(v) if k == "sil" else video.load_clip(clips[(k, v)], work) for k, v in plan])
             wav = work / f"deck_{n:02d}_{i:03d}.wav"
             with wave.open(str(wav), "wb") as w:
                 w.setnchannels(1); w.setsampwidth(2); w.setframerate(video.SR)

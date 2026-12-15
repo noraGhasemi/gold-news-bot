@@ -37,10 +37,12 @@ COURSE = Path(__file__).resolve().parent.parent
 API_URL = "https://api.tartunlp.ai/text-to-speech/v2/verbose"
 SPEAKER = "mari"
 SPEED = 1.0
+SLOW_SPEED = 0.7  # the voice's own slow mode: speech about 1.35x longer
 SR, FPS = 44100, 30
 SPF = SR // FPS
 WORD_GAP, SENT_GAP, INWORD_GAP = 1.0, 1.0, 0.25
 REPEAT_GAP = 1.0  # between the two readings of the same sentence
+STEP_GAP = 2.0  # format 6: between slow and normal readings, and between word and sentence
 TRIM_DB, TRIM_MARGIN = -50.0, 0.01
 MIN_LONG_RATIO = 0.35
 TOKEN = re.compile(r"[0-9A-Za-zÕÄÖÜõäöüŠšŽž]+(?:[-'][0-9A-Za-zÕÄÖÜõäöüŠšŽž]+)*")
@@ -76,13 +78,13 @@ def collapsed(norm, frames):
     return bad
 
 
-def tts(text, cache: Path):
+def tts(text, cache: Path, speed: float = SPEED):
     """Return (wav path, info dict) from the TartuNLP verbose endpoint (audio + durations)."""
-    key = "v" + hashlib.sha1(f"{SPEAKER}|{SPEED}|{text}".encode("utf-8")).hexdigest()[:16]
+    key = "v" + hashlib.sha1(f"{SPEAKER}|{speed}|{text}".encode("utf-8")).hexdigest()[:16]
     wav, meta = cache / f"{key}.wav", cache / f"{key}.json"
     if wav.exists() and meta.exists():
         return wav, json.loads(meta.read_text(encoding="utf-8"))
-    body = json.dumps({"text": text, "speaker": SPEAKER, "speed": SPEED}).encode("utf-8")
+    body = json.dumps({"text": text, "speaker": SPEAKER, "speed": speed}).encode("utf-8")
     for attempt in range(6):
         try:
             req = urllib.request.Request(API_URL, data=body, method="POST",
@@ -211,8 +213,11 @@ def build_items(n: int):
                       "plan": [("sil", 2.5)], "kind": "title"})
 
     def twice(sentence):
-        # first reading word by word (short gaps), second reading as natural connected speech
-        return say_sentence(sentence) + [("sil", REPEAT_GAP)] + [("tts", sentence)]
+        # format 6: first reading slow (the voice's slow mode), then natural speed
+        return [("slow", sentence), ("sil", STEP_GAP), ("tts", sentence)]
+
+    def word_twice(w):
+        return [("slow", tts_form(w)), ("sil", STEP_GAP), ("tts", tts_form(w))]
 
     def word(w, counter, tag=""):
         emo, et, fa, s_et, s_fa = w[:5]
@@ -220,11 +225,11 @@ def build_items(n: int):
         opp = w[-1] if isinstance(w[-1], dict) else None
         slide = {"type": "word", "emoji": emo, "et": et, "pron": pron(et), "fa": fa, "en": en, "sent_et": s_et,
                  "sent_pron": pron(s_et), "sent_fa": s_fa, "sent_en": s_en, "counter": counter, "tag": tag}
-        plan = [("sil", 0.8)] + say_word(et) + [("sil", WORD_GAP)] + say_word(et) + [("sil", SENT_GAP)] + twice(s_et)
+        plan = [("sil", 0.8)] + word_twice(et) + [("sil", STEP_GAP)] + twice(s_et)
         here = {t.lower() for t in TOKEN.findall(et)}
         if opp:
             slide["opp"] = dict(opp, opp_pron=pron(opp["opp"]), sent_pron=pron(opp["sent_et"]))
-            plan += [("sil", SENT_GAP)] + twice(opp["sent_et"])
+            plan += [("sil", 3.0)] + word_twice(opp["opp"]) + [("sil", STEP_GAP)] + twice(opp["sent_et"])
             here |= {t.lower() for t in TOKEN.findall(opp["opp"])}
         slide["gloss"] = gloss_for([s_et] + ([opp["sent_et"]] if opp else []), known, glossary, here)
         known.update(here)
@@ -253,12 +258,15 @@ def build_items(n: int):
                         out.append(cell)
                 rows.append(out)
             table = {"head": t["head"], "cols": t["cols"], "rows": rows}
+        # words in example cells carry their own meaning in the table, so they need no note
+        shown = {t.lower() for r in pg.get("table", {}).get("rows", [])
+                 for k, c in zip(pg["table"]["cols"], r) if k == "ex" for t in TOKEN.findall(c[0])} if pg.get("table") else set()
         slide = {"type": "lesson", "h": pg["h"], "p": pg.get("p", []), "p2": pg.get("p2", []), "table": table,
-                 "tag": ui["grammar_tag"], "gloss": gloss_for(cells, known, glossary, teach)}
+                 "tag": ui["grammar_tag"], "gloss": gloss_for(cells, known, glossary, teach | shown)}
         known.update(teach)
         plan = [("sil", 0.8)]
         for c in cells:
-            plan += [("tts", tts_form(c)), ("sil", WORD_GAP)]
+            plan += [("slow", tts_form(c)), ("sil", WORD_GAP), ("tts", tts_form(c)), ("sil", STEP_GAP)]
         if not cells:
             plan = [("sil", round(5 + 0.07 * sum(len(x) for x in pg.get("p", []) + pg.get("p2", [])), 1))]
         items.append({"slide": slide, "plan": plan, "kind": "lesson"})
@@ -277,7 +285,8 @@ def build_items(n: int):
         title(ui["review_title"], "Kordamine", ui["review_sub"])
         for i, w in enumerate(review, 1):
             word(w, f"{i} / {len(review)}", ui["review_tag"])
-    title(ui["words_title"], "Uued sõnad", f"{len(les['words'])} {ui['words_unit']}")
+    n_words = len(les["words"]) + sum(isinstance(w[-1], dict) for w in les["words"])
+    title(ui["words_title"], "Uued sõnad", f"{n_words} {ui['words_unit']}")
     for i, w in enumerate(les["words"], 1):
         word(w, f"{i} / {len(les['words'])}")
     work = les.get("work", [])

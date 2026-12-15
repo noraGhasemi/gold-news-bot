@@ -37,7 +37,7 @@ def taught_forms(path, lesson):
     forms = set()
     for other in sorted(Path(path).parent.glob("lesson*.json")):
         o = json.load(open(other, encoding="utf-8"))
-        if o.get("format") != 5 or o["num"] > lesson["num"]:
+        if o.get("format") not in (5, 6) or o["num"] > lesson["num"]:
             continue
         for w in o["words"] + o.get("work", []):
             forms.update(t.lower() for t in et_tokens(w[1]))
@@ -166,7 +166,7 @@ def check(path):
             problems.append(f"example sentences already used in earlier lessons: {again}")
         if not lesson.get("text", {}).get("sentences") or not lesson.get("grammar", {}).get("examples"):
             problems.append("format 2 needs text and grammar sections")
-    if fmt in (3, 4, 5):
+    if fmt in (3, 4, 5, 6):
         sents_t = lesson["text"]["sentences"]
         if fmt >= 4 and any(len(x) != 3 or not x[2].strip() for x in sents_t):
             problems.append("format 4: every text sentence needs [et, fa, en]")
@@ -181,6 +181,11 @@ def check(path):
         g = lesson["grammar"]
         if len(g.get("examples", [])) < 8 or not (g.get("explain_fa") or g.get("pages")):
             problems.append("grammar needs explain_fa and at least 8 examples")
+    if fmt == 6:
+        problems += controlled_vocabulary(path, lesson)
+        count = lambda ws: len(ws) + sum(isinstance(w[-1], dict) for w in ws)
+        if count(lesson["words"]) != 30 or count(lesson.get("work", [])) != 10:
+            problems.append("format 6 needs 30 general words and 10 work words (opposites count)")
     if fmt == 5:
         problems += controlled_vocabulary(path, lesson)
         if len(lesson["words"]) != 35 or len(lesson.get("work", [])) != 10:
