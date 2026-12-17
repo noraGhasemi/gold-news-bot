@@ -1,0 +1,419 @@
+{
+ "num": 1,
+ "format": 6,
+ "taught_forms": ["mina", "sina", "tema", "meie", "teie", "nemad", "olen", "oled", "on", "oleme", "olete", "ole", "pole", "minu", "mu", "sinu", "su", "nende"],
+ "grammar": {
+  "title_fa": "قانون‌های درس ۱",
+  "formula_fa": [
+   "[[ma olen]] · [[sa oled]] · [[ta on]]",
+   "[[me oleme]] · [[te olete]] · [[nad on]]",
+   "منفی:  [[ei ole]]  برای همه",
+   "[[Kas]] + جمله + ؟",
+   "[[Kes]] / [[Mis]] + … + ؟",
+   "[[minu / sinu]] + اسم"
+  ],
+  "examples": [
+   ["Ma olen kodus.", "من خانه هستم."],
+   ["Sa oled tööl.", "تو سر کار هستی."],
+   ["Ta on minu sõber.", "او دوست من است."],
+   ["Me oleme siin.", "ما این‌جا هستیم."],
+   ["Kas te olete seal?", "شما آن‌جا هستید؟"],
+   ["Nad on kodus.", "آن‌ها خانه هستند."],
+   ["Ma ei ole tööl.", "من سر کار نیستم."],
+   ["Kes see on?", "این کیست؟"],
+   ["Mis sinu nimi on?", "اسم تو چیست؟"],
+   ["See ei ole minu pitsa.", "این پیتزای من نیست."]
+  ],
+  "pages": [
+   {
+    "h": "۱. صداهای استونیایی (حرف‌های صدادار)",
+    "p": [
+     "الفبای استونیایی لاتین است و تقریباً همان‌طور که نوشته می‌شود خوانده می‌شود: هر حرف یک صدا دارد.",
+     "استونیایی ۹ حرف صدادار دارد. پنج‌تای اول را از فارسی می‌شناسید؛ چهارتای آخر ([[õ ä ö ü]]) صداهای تازه‌اند. هر مثال یک بار آرام و یک بار معمولی خوانده می‌شود؛ گوش کنید و تکرار کنید."
+    ],
+    "table": {
+     "head": ["حرف", "چطور بگوییم", "مثال"],
+     "cols": ["L", "fa", "ex"],
+     "rows": [
+      ["a", "«آ»، ولی کوتاه", ["aga", "اما"]],
+      ["e", "«اِ»", ["tere", "سلام"]],
+      ["i", "«ای»، ولی کوتاه", ["nimi", "اسم"]],
+      ["o", "«اُ»", ["kodus", "در خانه"]],
+      ["u", "«او»، ولی کوتاه", ["palun", "لطفاً"]],
+      ["õ", "در فارسی نیست: «اُ» بگویید ولی لب‌ها را گرد نکنید", ["sõber", "دوست"]],
+      ["ä", "مثل «اَ»ی فارسی", ["väike", "کوچک"]],
+      ["ö", "«اِ» بگویید و هم‌زمان لب‌ها را گرد کنید", ["tööl", "سر کار"]],
+      ["ü", "«ای» بگویید و هم‌زمان لب‌ها را گرد کنید", ["üks", "یک"]]
+     ]
+    },
+    "teaches": []
+   },
+   {
+    "h": "۲. صدای کوتاه و صدای کشیده",
+    "p": [
+     "در استونیایی کوتاه یا کشیده بودن صدا مهم است و می‌تواند معنی کلمه را عوض کند.",
+     "حرف صدادار دوتایی (مثل [[ee]]، [[ii]]، [[uu]]، [[üü]]) یعنی همان صدا، ولی کشیده‌تر. حرف بی‌صدای دوتایی (مثل [[ll]]) هم کشیده‌تر و محکم‌تر گفته می‌شود."
+    ],
+    "table": {
+     "head": ["کوتاه", "کشیده"],
+     "cols": ["ex", "ex"],
+     "rows": [
+      [["tere", "سلام"], ["see", "این"]],
+      [["nimi", "اسم"], ["siin", "این‌جا"]],
+      [["palun", "لطفاً"], ["juust", "پنیر"]],
+      [["üks", "یک"], ["menüü", "منو"]],
+      [["olema", "بودن"], ["kolleeg", "همکار"]]
+     ]
+    },
+    "p2": [
+     "راهنمای تلفظ فارسی زیر هر کلمه: صدای کشیده دو بار نوشته شده (مثلاً «یووست») و حرف بی‌صدای دوتایی تشدید دارد (مثلاً «تِلّیموس»). حرف‌های [[õ ö ü]] در راهنما لاتین مانده‌اند، چون در فارسی حرفی برایشان نیست. راهنما فقط کمک است؛ تلفظ درست را از صدا یاد بگیرید."
+    ],
+    "teaches": []
+   },
+   {
+    "h": "۳. تکیه و چند حرف بی‌صدا",
+    "p": [
+     "تکیهٔ کلمه تقریباً همیشه روی هجای اول است: [[TE-re]]، [[PA-lun]]، [[VA-ban-dust]]. در این درس یک استثنا دارید: [[aitäh]] (ممنون) که تکیه‌اش روی هجای دوم است: [[ai-TÄH]].",
+     "[[p]]، [[t]]، [[k]] را بدون «باد» بعد از حرف بگویید؛ نرم‌تر از پ، ت، ک فارسی. [[b]]، [[d]]، [[g]] از ب، د، گ فارسی بی‌صداترند و به پ، ت، ک نرم نزدیک‌اند.",
+     "[[h]] واقعاً گفته می‌شود، حتی آخر کلمه. [[j]] مثل «ی» است و [[v]] مثل «و» در «ورزش»."
+    ],
+    "table": {
+     "head": ["کلمه"],
+     "cols": ["ex"],
+     "rows": [
+      [["vabandust", "ببخشید"]],
+      [["aitäh", "ممنون"]],
+      [["jah", "بله"]],
+      [["ja", "و"]]
+     ]
+    },
+    "teaches": []
+   },
+   {
+    "h": "۴. ضمیرها: من، تو، او …",
+    "p": [
+     "ضمیر کلمه‌ای است که به‌جای اسم آدم می‌نشیند. هر ضمیر استونیایی دو شکل دارد: بلند و کوتاه. معنی هر دو یکی است."
+    ],
+    "table": {
+     "head": ["بلند", "کوتاه", "معنی"],
+     "cols": ["et", "et", "fa"],
+     "rows": [
+      ["mina", "ma", "من"],
+      ["sina", "sa", "تو"],
+      ["tema", "ta", "او (مرد یا زن)"],
+      ["meie", "me", "ما"],
+      ["teie", "te", "شما"],
+      ["nemad", "nad", "آن‌ها"]
+     ]
+    },
+    "p2": [
+     "در حرف زدن معمولی شکل کوتاه رایج‌تر است. شکل بلند را برای تأکید یا مقایسه به کار ببرید (مثلاً «من … ولی تو …»).",
+     "[[ta]] هم برای مرد است و هم برای زن؛ استونیایی هم مثل فارسی «او»ی مذکر و مؤنث ندارد.",
+     "[[teie]] / [[te]] دو کاربرد دارد: «شما» برای چند نفر، و «شما»ی مؤدبانه برای یک نفر. با مشتری همیشه [[teie]] / [[te]] بگویید."
+    ],
+    "teaches": ["mina", "ma", "sina", "sa", "tema", "ta", "meie", "me", "teie", "te", "nemad", "nad"]
+   },
+   {
+    "h": "۵. فعل «بودن»: olema",
+    "p": [
+     "شکل اصلی فعل‌های استونیایی (شکلی که در فرهنگ لغت می‌آید) با [[-ma]] تمام می‌شود: [[olema]] = بودن.",
+     "در جمله، آخرِ فعل بسته به شخص عوض می‌شود:"
+    ],
+    "table": {
+     "head": ["استونیایی", "معنی"],
+     "cols": ["et", "fa"],
+     "rows": [
+      ["ma olen", "من هستم"],
+      ["sa oled", "تو هستی"],
+      ["ta on", "او هست / است"],
+      ["me oleme", "ما هستیم"],
+      ["te olete", "شما هستید"],
+      ["nad on", "آن‌ها هستند"]
+     ]
+    },
+    "p2": [
+     "پسوندها را ببینید: [[-n]] برای «من»، [[-d]] برای «تو»، [[-me]] برای «ما»، [[-te]] برای «شما». این پسوندها در فعل‌های دیگر هم تکرار می‌شوند. [[olema]] برای «او» و «آن‌ها» یک شکل مخصوص دارد: [[on]].",
+     "با شکل بلند ضمیر هم فعل همین است: [[mina olen]]، [[sina oled]]، [[nemad on]]."
+    ],
+    "teaches": ["olema", "olen", "oled", "on", "oleme", "olete"]
+   },
+   {
+    "h": "۶. ترتیب کلمه‌ها در جمله",
+    "p": [
+     "در فارسی فعل آخر جمله می‌آید: «من خانه هستم». در استونیایی فعل معمولاً جای دوم است: اول فاعل، بعد فعل، بعد بقیهٔ جمله.",
+     "دو کلمهٔ این درس را فعلاً مثل یک کلمهٔ کامل حفظ کنید: [[kodus]] = در خانه، [[tööl]] = سر کار. (قاعدهٔ پسوندهای آخر این دو کلمه در درس‌های بعد می‌آید.)"
+    ],
+    "table": {
+     "head": ["استونیایی", "فارسی"],
+     "cols": ["et", "fa"],
+     "rows": [
+      ["Ma olen kodus.", "من خانه هستم."],
+      ["Anna on tööl.", "آنا سر کار است."],
+      ["Me oleme siin.", "ما این‌جا هستیم."]
+     ]
+    },
+    "teaches": ["kodus", "tööl"]
+   },
+   {
+    "h": "۷. جملهٔ منفی: ei ole",
+    "p": [
+     "برای منفی کردن، [[ei]] را قبل از فعل بگذارید و پسوندِ فعل را بردارید: [[olen]] ← [[ei ole]]. شکل منفی برای همهٔ شخص‌ها یکی است:"
+    ],
+    "table": {
+     "head": ["استونیایی", "معنی"],
+     "cols": ["et", "fa"],
+     "rows": [
+      ["ma ei ole", "من نیستم"],
+      ["sa ei ole", "تو نیستی"],
+      ["ta ei ole", "او نیست"],
+      ["me ei ole", "ما نیستیم"],
+      ["te ei ole", "شما نیستید"],
+      ["nad ei ole", "آن‌ها نیستند"]
+     ]
+    },
+    "p2": [
+     "[[pole]] شکل کوتاهِ [[ei ole]] است و خیلی رایج است: [[Ma pole kodus.]] = من خانه نیستم.",
+     "[[ei]] به‌تنهایی یعنی «نه»: [[Ei, ma ei ole tööl.]] = نه، من سر کار نیستم."
+    ],
+    "teaches": ["ei", "ole", "pole"]
+   },
+   {
+    "h": "۸. سؤال بله / نه: Kas",
+    "p": [
+     "برای سؤالی که جوابش «بله» یا «نه» است، [[Kas]] را اول جمله بگذارید. بقیهٔ جمله عوض نمی‌شود. [[kas]] مثل «آیا» در فارسی است."
+    ],
+    "table": {
+     "head": ["استونیایی", "فارسی"],
+     "cols": ["et", "fa"],
+     "rows": [
+      ["Sa oled kodus.", "تو خانه هستی."],
+      ["Kas sa oled kodus?", "(آیا) تو خانه هستی؟"],
+      ["Jah, ma olen kodus.", "بله، من خانه هستم."],
+      ["Ei, ma ei ole kodus.", "نه، من خانه نیستم."]
+     ]
+    },
+    "teaches": ["kas", "jah"]
+   },
+   {
+    "h": "۹. سؤال با «کی؟» و «چه؟»: kes و mis",
+    "p": [
+     "[[kes]] یعنی «چه کسی؟ / کی؟» و برای آدم است. [[mis]] یعنی «چه؟ / چی؟» و برای چیزها است.",
+     "این کلمه‌ها اول سؤال می‌آیند و دیگر [[kas]] لازم نیست. جوابشان «بله» یا «نه» نیست؛ باید کسی یا چیزی را نام ببرید."
+    ],
+    "table": {
+     "head": ["استونیایی", "فارسی"],
+     "cols": ["et", "fa"],
+     "rows": [
+      ["Kes see on?", "این کیست؟"],
+      ["See on Peeter.", "این پیتر است."],
+      ["Kes sa oled?", "تو کی هستی؟"],
+      ["Ma olen Anna.", "من آنا هستم."],
+      ["Mis see on?", "این چیست؟"],
+      ["See on menüü.", "این منو است."]
+     ]
+    },
+    "p2": [
+     "در سؤال‌های کوتاهی مثل [[Kes see on?]] و [[Mis see on?]] فعل [[on]] آخر می‌آید. این سؤال‌ها را همین‌طور یک‌جا حفظ کنید."
+    ],
+    "teaches": ["kes", "mis", "see"]
+   },
+   {
+    "h": "۱۰. مالکیت: مالِ من، مالِ تو",
+    "p": [
+     "برای گفتن «اسمِ من»، «دوستِ تو» و مانند آن، این کلمه‌ها را قبل از اسم بگذارید:"
+    ],
+    "table": {
+     "head": ["بلند", "کوتاه", "معنی"],
+     "cols": ["et", "et", "fa"],
+     "rows": [
+      ["minu", "mu", "مالِ من (ـَم)"],
+      ["sinu", "su", "مالِ تو (ـَت)"],
+      ["tema", "", "مالِ او"],
+      ["meie", "", "مالِ ما"],
+      ["teie", "", "مالِ شما"],
+      ["nende", "", "مالِ آن‌ها"]
+     ]
+    },
+    "p2": [
+     "ترتیب برعکس فارسی است و کسرهٔ اضافه ندارد: [[minu nimi]] = اسمِ من (اسمم)، [[sinu sõber]] = دوستِ تو (دوستت). اسم بعد از این کلمه‌ها عوض نمی‌شود.",
+     "[[tema]]، [[meie]] و [[teie]] همان شکل ضمیرها هستند؛ فقط [[minu]]، [[sinu]] و [[nende]] شکل تازه دارند. در گفتار شکل‌های کوتاه [[ta]]، [[me]] و [[te]] هم به این معنی می‌آیند، ولی فعلاً شکل بلند را به کار ببرید."
+    ],
+    "teaches": ["minu", "mu", "sinu", "su", "nende"]
+   },
+   {
+    "h": "۱۱. صفت: بزرگ، کوچک",
+    "p": [
+     "صفت دو جا می‌آید و شکلش عوض نمی‌شود:",
+     "۱) بعد از [[on]] (و شکل‌های دیگر [[olema]])، مثل فارسی.",
+     "۲) قبل از اسم، یعنی برعکس فارسی، و بدون کسره."
+    ],
+    "table": {
+     "head": ["استونیایی", "فارسی"],
+     "cols": ["et", "fa"],
+     "rows": [
+      ["pitsa", "پیتزا"],
+      ["Pitsa on suur.", "پیتزا بزرگ است."],
+      ["suur pitsa", "پیتزای بزرگ"]
+     ]
+    },
+    "teaches": ["pitsa"]
+   },
+   {
+    "h": "۱۲. کلمه‌های کوچک ولی مهم",
+    "table": {
+     "head": ["استونیایی", "معنی"],
+     "cols": ["et", "fa"],
+     "rows": [
+      ["ja", "و"],
+      ["Anna ja Peeter", "آنا و پیتر"],
+      ["aga", "اما"],
+      ["ka", "هم"],
+      ["Mina ka.", "من هم."]
+     ]
+    },
+    "p2": [
+     "[[ka]] بعد از کلمه‌ای می‌آید که «هم» به آن مربوط است: [[Mina ka.]] = من هم."
+    ],
+    "teaches": ["ja", "aga", "ka"]
+   },
+   {
+    "h": "۱۳. ادب: palun، aitäh، vabandust",
+    "p": [
+     "[[palun]] دو معنی دارد: «لطفاً» (وقتی چیزی می‌خواهید) و «بفرمایید» (وقتی چیزی به کسی می‌دهید).",
+     "برای خواستن چیزی، اسمش را بگویید و بعد [[palun]]. [[aitäh]] یعنی «ممنون». [[vabandust]] یعنی «ببخشید»: هم برای عذرخواهی، هم برای صدا زدن کسی.",
+     "با مشتری همیشه [[teie]] / [[te]] بگویید، نه [[sina]] / [[sa]]."
+    ],
+    "table": {
+     "head": ["استونیایی", "فارسی"],
+     "cols": ["et", "fa"],
+     "rows": [
+      ["Üks pitsa, palun.", "یک پیتزا، لطفاً."],
+      ["Palun, see on teie pitsa.", "بفرمایید، این پیتزای شماست."],
+      ["Aitäh!", "ممنون!"],
+      ["Vabandust!", "ببخشید!"],
+      ["Head aega!", "خداحافظ!"]
+     ]
+    },
+    "teaches": ["palun", "aitäh", "vabandust", "head", "aega"]
+   }
+  ]
+ },
+ "words": [
+  ["👋", "tere", "سلام", "Tere, Peeter!", "سلام، پیتر!", "hello", "Hello, Peeter!",
+   {"opp": "head aega", "opp_fa": "خداحافظ", "opp_en": "goodbye", "sent_et": "Aitäh ja head aega!", "sent_fa": "ممنون و خداحافظ!", "sent_en": "Thank you and goodbye!"}],
+  ["🙏", "aitäh", "ممنون", "Aitäh, Anna!", "ممنون، آنا!", "thank you", "Thank you, Anna!"],
+  ["🤲", "palun", "لطفاً؛ بفرمایید", "Palun, see on teie pitsa.", "بفرمایید، این پیتزای شماست.", "please; here you are", "Here you are, this is your pizza."],
+  ["🙇", "vabandust", "ببخشید", "Vabandust, kas te olete Peeter?", "ببخشید، شما پیتر هستید؟", "excuse me; sorry", "Excuse me, are you Peeter?"],
+  ["👍", "jah", "بله", "Jah, ma olen kodus.", "بله، من خانه‌ام.", "yes", "Yes, I am at home.",
+   {"opp": "ei", "opp_fa": "نه؛ (منفی)", "opp_en": "no; not", "sent_et": "Ei, ma ei ole kodus.", "sent_fa": "نه، من خانه نیستم.", "sent_en": "No, I am not at home."}],
+  ["🙋", "ma", "من (شکل بلند: mina)", "Ma olen Anna.", "من آنا هستم.", "I", "I am Anna."],
+  ["🫵", "sa", "تو (شکل بلند: sina)", "Kas sa oled tööl?", "سر کاری؟", "you", "Are you at work?"],
+  ["🧍", "ta", "او (شکل بلند: tema)", "Ta on minu kolleeg.", "او همکار من است.", "he, she", "He is my colleague."],
+  ["👫", "me", "ما (شکل بلند: meie)", "Me oleme siin.", "ما این‌جاییم.", "we", "We are here."],
+  ["👥", "te", "شما (شکل بلند: teie)", "Kas te olete valmis?", "آماده‌اید؟ (برای سفارش)", "you (plural; polite)", "Are you ready (to order)?"],
+  ["👪", "nad", "آن‌ها (شکل بلند: nemad)", "Nad on kodus.", "آن‌ها خانه‌اند.", "they", "They are at home."],
+  ["🟰", "olema", "بودن", "Sa oled minu sõber.", "تو دوست منی.", "to be", "You are my friend."],
+  ["🪪", "nimi", "اسم، نام", "Minu nimi on Anna.", "اسم من آنا است.", "name", "My name is Anna."],
+  ["🧑", "kes", "چه کسی؟ کی؟", "Kes see on?", "این کیست؟", "who", "Who is this?"],
+  ["❔", "mis", "چه؟ چی؟", "Mis sinu nimi on?", "اسمت چیست؟", "what", "What is your name?"],
+  ["❓", "kas", "آیا (برای سؤال بله/نه)", "Kas see on sinu sõber?", "این دوستت است؟", "question word (yes/no)", "Is this your friend?"],
+  ["🫴", "minu", "مالِ من (کوتاه: mu)", "See on minu pitsa.", "این پیتزای من است.", "my", "This is my pizza."],
+  ["🤝", "sinu", "مالِ تو (کوتاه: su)", "Kas Peeter on sinu sõber?", "پیتر دوستت است؟", "your", "Is Peeter your friend?"],
+  ["👉", "see", "این، آن", "See on Peeter.", "این پیتر است.", "this, that", "This is Peeter."],
+  ["📍", "siin", "این‌جا", "Peeter on siin.", "پیتر این‌جاست.", "here", "Peeter is here.",
+   {"opp": "seal", "opp_fa": "آن‌جا", "opp_en": "there", "sent_et": "Anna on seal.", "sent_fa": "آنا آن‌جاست.", "sent_en": "Anna is there."}],
+  ["🏠", "kodus", "در خانه", "Anna on kodus.", "آنا خانه است.", "at home", "Anna is at home.",
+   {"opp": "tööl", "opp_fa": "سر کار", "opp_en": "at work", "sent_et": "Anna on tööl.", "sent_fa": "آنا سر کار است.", "sent_en": "Anna is at work."}],
+  ["➕", "ja", "و", "Anna ja Peeter on siin.", "آنا و پیتر این‌جا هستند.", "and", "Anna and Peeter are here."],
+  ["🔀", "aga", "اما", "Ma olen tööl, aga sa oled kodus.", "من سر کارم، اما تو خانه‌ای.", "but", "I am at work, but you are at home."],
+  ["🔁", "ka", "هم", "Ma olen tööl. — Mina ka.", "من سر کارم. — من هم.", "also, too", "I am at work. — Me too."],
+  ["🧑‍🤝‍🧑", "sõber", "دوست", "Peeter on minu sõber.", "پیتر دوست من است.", "friend", "Peeter is my friend."],
+  ["👔", "kolleeg", "همکار", "Anna on minu kolleeg.", "آنا همکار من است.", "colleague", "Anna is my colleague."]
+ ],
+ "work": [
+  ["🍕", "pitsa", "پیتزا", "See on teie pitsa.", "این پیتزای شماست.", "pizza", "This is your pizza."],
+  ["1️⃣", "üks", "یک", "Üks pitsa, palun.", "یک پیتزا، لطفاً.", "one", "One pizza, please."],
+  ["📋", "menüü", "منو", "Palun, siin on menüü.", "بفرمایید، منو این‌جاست.", "menu", "Here you are, here is the menu."],
+  ["🥤", "jook", "نوشیدنی", "Teie jook on siin.", "نوشیدنی‌تان این‌جاست.", "drink", "Your drink is here."],
+  ["💧", "vesi", "آب", "Pitsa ja vesi, palun.", "پیتزا و آب، لطفاً.", "water", "Pizza and water, please."],
+  ["🧀", "juust", "پنیر", "Kas see on juust?", "این پنیر است؟", "cheese", "Is this cheese?"],
+  ["🐘", "suur", "بزرگ", "Üks suur pitsa, palun.", "یک پیتزای بزرگ، لطفاً.", "big, large", "One large pizza, please.",
+   {"opp": "väike", "opp_fa": "کوچک", "opp_en": "small", "sent_et": "Üks väike pitsa, palun.", "sent_fa": "یک پیتزای کوچک، لطفاً.", "sent_en": "One small pizza, please."}],
+  ["📝", "tellimus", "سفارش", "See on teie tellimus.", "این سفارش شماست.", "order", "This is your order."],
+  ["✅", "valmis", "آماده", "Teie pitsa on valmis!", "پیتزای شما آماده است!", "ready", "Your pizza is ready!"]
+ ],
+ "text": {
+  "title_et": "Anna tööl",
+  "title_fa": "آنا سر کار",
+  "sentences": [
+   ["Tere! Minu nimi on Anna.", "سلام! اسم من آنا است.", "Hello! My name is Anna."],
+   ["Ma olen tööl.", "من سر کارم.", "I am at work."],
+   ["See on Peetri Pizza.", "این‌جا پیتزافروشی «پیتزای پیتر» است.", "This is Peetri Pizza."],
+   ["Peeter on ka siin.", "پیتر هم این‌جاست.", "Peeter is here too."],
+   ["Ta on minu kolleeg ja sõber.", "او همکار و دوست من است.", "He is my colleague and friend."],
+   ["Tere, Peeter!", "سلام، پیتر!", "Hello, Peeter!"],
+   ["Tere, Anna! Kas sa oled valmis?", "سلام، آنا! آماده‌ای؟", "Hello, Anna! Are you ready?"],
+   ["Jah, ma olen valmis.", "بله، آماده‌ام.", "Yes, I am ready."],
+   ["Vabandust, kas te olete Anna?", "ببخشید، شما آنا هستید؟", "Excuse me, are you Anna?"],
+   ["Jah, ma olen Anna.", "بله، من آنا هستم.", "Yes, I am Anna."],
+   ["Mis teie nimi on?", "اسم شما چیست؟", "What is your name?"],
+   ["Minu nimi on Mari.", "اسم من ماری است.", "My name is Mari."],
+   ["Palun, siin on menüü.", "بفرمایید، منو این‌جاست.", "Here you are, here is the menu."],
+   ["Aitäh!", "ممنون!", "Thank you!"],
+   ["Üks suur pitsa, palun.", "یک پیتزای بزرگ، لطفاً.", "One large pizza, please."],
+   ["Ja jook?", "و نوشیدنی؟", "And a drink?"],
+   ["Vesi, palun.", "آب، لطفاً.", "Water, please."],
+   ["Kas see on juust?", "این پنیر است؟", "Is this cheese?"],
+   ["Jah, see on juust.", "بله، این پنیر است.", "Yes, this is cheese."],
+   ["Kas pitsa on valmis?", "پیتزا آماده است؟", "Is the pizza ready?"],
+   ["Ei, pitsa ei ole valmis.", "نه، پیتزا آماده نیست.", "No, the pizza is not ready."],
+   ["Vabandust!", "ببخشید!", "Sorry!"],
+   ["Palun, teie tellimus on valmis.", "بفرمایید، سفارش شما آماده است.", "Here you are, your order is ready."],
+   ["Aitäh! Kes see on?", "ممنون! این کیست؟", "Thank you! Who is this?"],
+   ["See on Peeter.", "این پیتر است.", "This is Peeter."],
+   ["Ta on minu kolleeg.", "او همکار من است.", "He is my colleague."],
+   ["Kas ta on ka teie sõber?", "آیا او دوست شما هم هست؟", "Is he also your friend?"],
+   ["Jah, ta on minu sõber.", "بله، او دوست من است.", "Yes, he is my friend."],
+   ["Aitäh ja head aega!", "ممنون و خداحافظ!", "Thank you and goodbye!"],
+   ["Head aega, Mari!", "خداحافظ، ماری!", "Goodbye, Mari!"],
+   ["Peetri Pizza, tere!", "پیتزای پیتر، سلام!", "Peetri Pizza, hello!"],
+   ["Tere! Üks väike pitsa, palun.", "سلام! یک پیتزای کوچک، لطفاً.", "Hello! One small pizza, please."],
+   ["Kas te olete kodus?", "شما خانه هستید؟", "Are you at home?"],
+   ["Jah, me oleme kodus.", "بله، ما خانه هستیم.", "Yes, we are at home."],
+   ["Teie nimi, palun.", "اسمتان، لطفاً.", "Your name, please."],
+   ["Minu nimi on Mart.", "اسم من مارت است.", "My name is Mart."],
+   ["Aitäh, Mart!", "ممنون، مارت!", "Thank you, Mart!"],
+   ["Anna, kas see on sinu pitsa?", "آنا، این پیتزای توست؟", "Anna, is this your pizza?"],
+   ["Ei, see ei ole minu pitsa.", "نه، این پیتزای من نیست.", "No, this is not my pizza."],
+   ["See on sinu pitsa, Peeter!", "این پیتزای توست، پیتر!", "This is your pizza, Peeter!"],
+   ["Mari ja Mart ei ole siin.", "ماری و مارت این‌جا نیستند.", "Mari and Mart are not here."],
+   ["Nad on kodus.", "آن‌ها خانه‌اند.", "They are at home."],
+   ["Aga me oleme tööl.", "اما ما سر کاریم.", "But we are at work."],
+   ["Peeter, kas menüü on seal?", "پیتر، منو آن‌جاست؟", "Peeter, is the menu there?"],
+   ["Jah, menüü on siin.", "بله، منو این‌جاست.", "Yes, the menu is here."]
+  ]
+ },
+ "gloss": {
+  "olen": "هستم",
+  "oled": "هستی",
+  "on": "است، هست (او / آن‌ها)",
+  "oleme": "هستیم",
+  "olete": "هستید",
+  "ole": "نیست؛ فقط همراه ei",
+  "pole": "نیست (= ei ole)",
+  "mina": "من",
+  "sina": "تو",
+  "tema": "او؛ مالِ او",
+  "meie": "ما؛ مالِ ما",
+  "teie": "شما؛ مالِ شما",
+  "nemad": "آن‌ها",
+  "mu": "مالِ من (= minu)",
+  "su": "مالِ تو (= sinu)",
+  "nende": "مالِ آن‌ها",
+  "Anna": "آنا؛ اسم زن",
+  "Mari": "ماری؛ اسم زن",
+  "Mart": "مارت؛ اسم مرد",
+  "Peeter": "پیتر؛ اسم مرد",
+  "Peetri Pizza": "پیتزای پیتر؛ اسم پیتزافروشی"
+ }
+}

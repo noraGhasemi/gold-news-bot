@@ -163,7 +163,8 @@ def make_glossary(les):
     """Meaning of every word form the lesson uses: headwords, opposites, plus the lesson's own gloss list."""
     g = {}
     for w in les["words"] + les.get("work", []):
-        g[w[1].lower()] = w[2]
+        # phrase cards («Tere hommikust!») are keyed by their words, without punctuation
+        g[" ".join(TOKEN.findall(w[1])).lower() or w[1].lower()] = w[2]
         if isinstance(w[-1], dict):
             g[w[-1]["opp"].lower()] = w[-1]["opp_fa"]
     g.update(les.get("gloss", {}))
@@ -176,10 +177,12 @@ def gloss_for(texts, known, glossary, on_page=()):
     out = []
     for s in texts:
         covered = set()
+        flat = " " + " ".join(TOKEN.findall(s)).lower() + " "
         for key in glossary:
-            if " " in key and key in s:
+            if " " in key and f" {key.lower()} " in flat:
                 covered.update(t.lower() for t in TOKEN.findall(key))
-                if key.lower() not in known and key not in out:
+                if key.lower() not in known and key.lower() not in on_page and \
+                        not {t.lower() for t in TOKEN.findall(key)} <= set(on_page) and key not in out:
                     out.append(key)
         for t in TOKEN.findall(s):
             k = t.lower()
@@ -202,7 +205,7 @@ def earlier_known(n: int):
     known = set()
     for f in sorted((COURSE / "lessons").glob("lesson*.json")):
         o = json.load(open(f, encoding="utf-8"))
-        if o.get("format") not in (5, 6) or o["num"] >= n:
+        if o.get("format") not in (5, 6, 7) or o["num"] >= n:
             continue
         for w in o["words"] + o.get("work", []):
             known.update(t.lower() for t in TOKEN.findall(w[1]))
@@ -245,7 +248,7 @@ def build_items(n: int):
         slide = {"type": "word", "emoji": emo, "et": et, "pron": pron(et), "fa": fa, "en": en, "sent_et": s_et,
                  "sent_pron": pron(s_et), "sent_fa": s_fa, "sent_en": s_en, "counter": counter, "tag": tag}
         plan = [("sil", 0.8)] + word_twice(et) + [("sil", STEP_GAP)] + twice(s_et)
-        here = {t.lower() for t in TOKEN.findall(et)}
+        here = {t.lower() for t in TOKEN.findall(et)} | {" ".join(TOKEN.findall(et)).lower()}
         if opp:
             slide["opp"] = dict(opp, opp_pron=pron(opp["opp"]), sent_pron=pron(opp["sent_et"]))
             plan += [("sil", 3.0)] + word_twice(opp["opp"]) + [("sil", STEP_GAP)] + twice(opp["sent_et"])
@@ -280,6 +283,10 @@ def build_items(n: int):
         # words in example cells carry their own meaning in the table, so they need no note
         shown = {t.lower() for r in pg.get("table", {}).get("rows", [])
                  for k, c in zip(pg["table"]["cols"], r) if k == "ex" for t in TOKEN.findall(c[0])} if pg.get("table") else set()
+        if pg.get("table") and "fa" in pg["table"]["cols"]:
+            # a table with a meaning column explains its own Estonian cells
+            shown |= {t.lower() for r in pg["table"]["rows"]
+                      for k, c in zip(pg["table"]["cols"], r) if k == "et" for t in TOKEN.findall(c)}
         slide = {"type": "lesson", "h": pg["h"], "p": pg.get("p", []), "p2": pg.get("p2", []), "table": table,
                  "tag": ui["grammar_tag"], "gloss": gloss_for(cells, known, glossary, teach | shown)}
         known.update(teach)

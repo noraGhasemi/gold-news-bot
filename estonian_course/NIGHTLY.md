@@ -61,7 +61,7 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
 ## 02:00 — build
 
 1. N = `progress.json` → `next_lesson`. If N's date is later than today, stop.
-2. If `lessons/lessonNN.json` is missing or not `"format": 6`, write/upgrade it (rules below).
+2. If `lessons/lessonNN.json` is missing or not `"format": 7`, write it (format 7 rules below).
 3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems (Vabamorf spelling, 50 + 10 words — lesson 1: 30 + 10 —, teach before use).
    Then `python3 tools/verify_lesson.py N` (TartuNLP grammar correction + Estonian→English translation):
    - any sentence the grammar service would change must be fixed or justified;
@@ -79,17 +79,38 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
    Needs api.tartunlp.ai. If the TTS API fails, never use another voice; report at 07:45.
 5. Open the deck at 390x844 in Playwright (wrap it in a doctype/charset/viewport page): no page errors,
    no horizontal scroll; screenshot a word, a text and a grammar page and look at them.
-6. Rebuild the book PDF (`tools/build_book.py` + `tools/print_pdf.js` → `Eesti_keel_kursus.pdf`).
+6. Build the lesson PDF: `python3 tools/lesson_pdf.py N pdf/tundNN.pdf`; render a few pages and look at them;
+   send it with SendUserFile next to the MP4.
 7. `next_lesson` = N+1. Commit video, timeline, lessons, review, PDF, progress; push.
 8. No message or notification at night.
-9. Buffer: make sure lessons N+1 … N+3 exist in format 6; write/upgrade missing ones, check, commit, push.
+9. Buffer: make sure lessons N+1 … N+3 exist in format 7; write/upgrade missing ones, check, commit, push.
 
 ## 07:45 — delivery
 
 Find today's lesson; send its deck link from `deck/links.json` here (Persian, with number and title), then
 PushNotification. If it is missing: build it now (02:00 steps); if that fails, explain in Persian and notify.
 
-## Writing a lesson (format 6 — teach before use, from A1 up to B1)
+## Writing a lesson (format 7 — Keeleklikk order, from 2026-12-17)
+
+The learner asked (2026-12-17) for all words of the free Keeleklikk course (A1–A2), then Keeletee (B1), in the
+course's own order, 50 per lesson, nothing repeated. Lessons in `lessons/archive_v6/` are the old series.
+- Source: `keeleklikk/order.json` (built by `tools/kk_order.py` from https://www.keeleklikk.ee/en/dictionary;
+  entries sorted by the course reference chapter.lesson.step). Lesson N covers entries `kk.from`…`kk.to`;
+  `kk.from` = previous lesson's `kk.to` + 1. Every non-name entry in that range is either one of the 50 cards
+  (card `et` = the entry's head) or, for a long phrase that only repeats card words («Tule siia!»), the card's
+  example sentence. Personal names get no card; they may be used in sentences and are explained in `gloss`.
+- Rows `[emoji, et, fa, sentence_et, sentence_fa, en, sentence_en]`, no opposites, no work words (the course has
+  its own café/restaurant chapters: Keeleklikk 4, Keeletee 3–4).
+- No repetition: a sentence appears once in the whole course (cards, grammar examples, text); a card never returns.
+- A word that is not taught yet may appear in a sentence only with a meaning in `gloss` (shown as a note on the page).
+  Grammar structures are still taught before use on `grammar.pages` (as in format 6).
+- `text`: at least 50 new sentences using every card. `tools/check_lesson.py` enforces all of this.
+- Checks as before: check_lesson (0 problems), verify_lesson (TartuNLP grammar + translation; flags on
+  Keeleklikk's own phrases are kept and reported), pron_check (long sounds), deck build checks; then the PDF.
+- Unreferenced dictionary entries (761, no lesson number) come after the referenced ones; before reaching them,
+  regroup them by topic instead of alphabetical order.
+
+## Writing a lesson (format 6 — archived series, teach before use, from A1 up to B1)
 
 The learner starts at A1 (2026-12-15). Nothing may appear in a sentence before it has been taught.
 - Words go from easy to hard, slowly: the first lessons use only very frequent, concrete A1 words; each lesson

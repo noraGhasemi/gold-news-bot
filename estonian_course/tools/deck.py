@@ -41,8 +41,9 @@ def main():
         clips[(k, t)] = path
         if video.collapsed(info["normalized_text"], info["duration_frames"]):
             bad.append(t)
-        said = video.TOKEN.findall(info["normalized_text"].lower())
-        written = [w.lower() for w in video.TOKEN.findall(t)]
+        # a hyphenated word («Tere-tere») is read as two words; compare word by word
+        said = video.TOKEN.findall(info["normalized_text"].lower().replace("-", " "))
+        written = [w.lower() for w in video.TOKEN.findall(t.replace("-", " "))]
         if said != written:
             diff = [(w, x) for w, x in zip(written, said) if w != x and w not in TRANSLIT_EXCEPTIONS]
             if diff or len(said) != len(written):

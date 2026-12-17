@@ -37,14 +37,94 @@ def taught_forms(path, lesson):
     forms = set()
     for other in sorted(Path(path).parent.glob("lesson*.json")):
         o = json.load(open(other, encoding="utf-8"))
-        if o.get("format") not in (5, 6) or o["num"] > lesson["num"]:
+        if o.get("format") not in (5, 6, 7) or o["num"] > lesson["num"]:
             continue
+        if o.get("format") == 7:
+            forms.update(kk_range_tokens(o))
+            for pg in o["grammar"].get("pages", []):
+                forms.update(t.lower() for t in pg.get("teaches", []))
         for w in o["words"] + o.get("work", []):
             forms.update(t.lower() for t in et_tokens(w[1]))
             if isinstance(w[-1], dict):
                 forms.update(t.lower() for t in et_tokens(w[-1]["opp"]))
         forms.update(f.lower() for f in o.get("taught_forms", []))
     return forms
+
+
+KK = Path(__file__).resolve().parent.parent / "keeleklikk" / "order.json"
+
+
+def kk_entries(lesson):
+    """Keeleklikk dictionary entries (course order) this lesson covers."""
+    entries = json.load(open(KK, encoding="utf-8"))["entries"]
+    return entries[lesson["kk"]["from"]:lesson["kk"]["to"] + 1]
+
+
+def norm(s):
+    return " ".join(et_tokens(s)).lower()
+
+
+def kk_range_tokens(lesson):
+    """Every word form in the Keeleklikk entries of this lesson (headwords and phrases)."""
+    return {t.lower() for e in kk_entries(lesson) if not e["name"] for t in et_tokens(e["head"])}
+
+
+def all_sentences(lesson):
+    out = [w[3] for w in lesson["words"]] + [e[0] for e in lesson["grammar"]["examples"]]
+    return out + [t[0] for t in lesson["text"]["sentences"]]
+
+
+def format7(path, lesson):
+    """Keeleklikk order, no repeats, every untaught word has a note."""
+    problems = []
+    lessons = {}
+    for other in sorted(Path(path).parent.glob("lesson*.json")):
+        o = json.load(open(other, encoding="utf-8"))
+        if o.get("format") == 7:
+            lessons[o["num"]] = o
+    prev = lessons.get(lesson["num"] - 1)
+    start = prev["kk"]["to"] + 1 if prev else 0
+    if lesson["kk"]["from"] != start:
+        problems.append(f"Keeleklikk range must start at entry {start}, starts at {lesson['kk']['from']}")
+    entries = kk_entries(lesson)
+    heads = {norm(e["head"]) for e in entries if not e["name"]}
+    names = {t for e in entries if e["name"] for t in et_tokens(e["head"])}
+    cards = [norm(w[1]) for w in lesson["words"]]
+    if len(cards) != 50:
+        problems.append(f"format 7 needs 50 word cards, has {len(cards)}")
+    for w in lesson["words"]:
+        if norm(w[1]) not in heads:
+            problems.append(f"card {w[1]!r} is not a Keeleklikk entry of this lesson's range")
+    sents = all_sentences(lesson)
+    sent_norm = [norm(s) for s in sents]
+    for e in entries:
+        h = norm(e["head"])
+        if e["name"] or h in cards:
+            continue
+        if not any(f" {h} " in f" {s} " for s in sent_norm):
+            problems.append(f"Keeleklikk entry {e['head']!r} is neither a card nor inside a sentence")
+    dup = sorted({s for s in sents if sents.count(s) > 1})
+    if dup:
+        problems.append(f"repeated sentences in this lesson: {dup}")
+    for num, o in lessons.items():
+        if num >= lesson["num"]:
+            continue
+        again = sorted(set(sents) & set(all_sentences(o)))
+        if again:
+            problems.append(f"sentences already used in lesson {num}: {again}")
+        same = sorted({w[1] for w in lesson["words"]} & {w[1] for w in o["words"]})
+        if same:
+            problems.append(f"cards already in lesson {num}: {same}")
+    forms = taught_forms(path, lesson) | {t.lower() for t in names}
+    gloss = {k.lower() for k in lesson.get("gloss", {})}
+    texts = sents + [o for w in lesson["words"] for o in [w[1]]]
+    missing = sorted({t for s in texts for t in et_tokens(s)
+                      if t.lower() not in forms and t.lower() not in gloss and t not in ALLOWED})
+    if missing:
+        problems.append(f"untaught words without a note (add to gloss or teach them): {missing}")
+    if len(lesson["text"]["sentences"]) < 50:
+        problems.append("format 7 text needs at least 50 sentences")
+    return problems
 
 
 def controlled_vocabulary(path, lesson):
@@ -166,7 +246,7 @@ def check(path):
             problems.append(f"example sentences already used in earlier lessons: {again}")
         if not lesson.get("text", {}).get("sentences") or not lesson.get("grammar", {}).get("examples"):
             problems.append("format 2 needs text and grammar sections")
-    if fmt in (3, 4, 5, 6):
+    if fmt in (3, 4, 5, 6, 7):
         sents_t = lesson["text"]["sentences"]
         if fmt >= 4 and any(len(x) != 3 or not x[2].strip() for x in sents_t):
             problems.append("format 4: every text sentence needs [et, fa, en]")
@@ -181,6 +261,8 @@ def check(path):
         g = lesson["grammar"]
         if len(g.get("examples", [])) < 8 or not (g.get("explain_fa") or g.get("pages")):
             problems.append("grammar needs explain_fa and at least 8 examples")
+    if fmt == 7:
+        problems += format7(path, lesson)
     if fmt == 6:
         problems += controlled_vocabulary(path, lesson)
         count = lambda ws: len(ws) + sum(isinstance(w[-1], dict) for w in ws)

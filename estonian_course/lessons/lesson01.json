@@ -1,28 +1,71 @@
 {
  "num": 1,
- "format": 6,
- "taught_forms": ["mina", "sina", "tema", "meie", "teie", "nemad", "olen", "oled", "on", "oleme", "olete", "ole", "pole", "minu", "mu", "sinu", "su", "nende"],
+ "format": 7,
+ "kk": {
+  "from": 0,
+  "to": 61
+ },
+ "taught_forms": [
+  "päev",
+  "hommikut",
+  "ära",
+  "tee",
+  "joon",
+  "teen",
+  "öö",
+  "üks"
+ ],
  "grammar": {
-  "title_fa": "قانون‌های درس ۱",
+  "title_fa": "سلام، خداحافظی، «بیا!» و «می‌آیم»",
   "formula_fa": [
-   "[[ma olen]] · [[sa oled]] · [[ta on]]",
-   "[[me oleme]] · [[te olete]] · [[nad on]]",
-   "منفی:  [[ei ole]]  برای همه",
-   "[[Kas]] + جمله + ؟",
-   "[[Kes]] / [[Mis]] + … + ؟",
-   "[[minu / sinu]] + اسم"
+   "[[Tere]] + [[hommikust / päevast / õhtust]]",
+   "[[Head]] + [[hommikut / õhtut / aega]]",
+   "تا …: [[nägemiseni · homseni · kuulmiseni]]",
+   "دستور به تو: [[Tule! · Istu! · Helista! · Joo!]]",
+   "نهی: [[Ära]] + [[tule / istu / helista / joo]]",
+   "من: [[ma tulen]]  ·  منفی: [[ma ei tule]]"
   ],
   "examples": [
-   ["Ma olen kodus.", "من خانه هستم."],
-   ["Sa oled tööl.", "تو سر کار هستی."],
-   ["Ta on minu sõber.", "او دوست من است."],
-   ["Me oleme siin.", "ما این‌جا هستیم."],
-   ["Kas te olete seal?", "شما آن‌جا هستید؟"],
-   ["Nad on kodus.", "آن‌ها خانه هستند."],
-   ["Ma ei ole tööl.", "من سر کار نیستم."],
-   ["Kes see on?", "این کیست؟"],
-   ["Mis sinu nimi on?", "اسم تو چیست؟"],
-   ["See ei ole minu pitsa.", "این پیتزای من نیست."]
+   [
+    "Tere päevast, Jaan!",
+    "روز بخیر، یان!"
+   ],
+   [
+    "Tere õhtust, isa!",
+    "عصر بخیر، پدر!"
+   ],
+   [
+    "Head hommikut, ema!",
+    "صبح بخیر، مادر!"
+   ],
+   [
+    "Nägemiseni, neiu!",
+    "به امید دیدار، خانم!"
+   ],
+   [
+    "Homseni, kullake!",
+    "تا فردا، عزیزم!"
+   ],
+   [
+    "Tule siia, laps!",
+    "بیا این‌جا، بچه!"
+   ],
+   [
+    "Ära helista, ma tulen!",
+    "زنگ نزن، دارم می‌آیم!"
+   ],
+   [
+    "Ma tulen ja istun.",
+    "می‌آیم و می‌نشینم."
+   ],
+   [
+    "Ma ei joo kohvi.",
+    "من قهوه نمی‌نوشم."
+   ],
+   [
+    "Ma helistan homme.",
+    "فردا زنگ می‌زنم."
+   ]
   ],
   "pages": [
    {
@@ -32,388 +75,1178 @@
      "استونیایی ۹ حرف صدادار دارد. پنج‌تای اول را از فارسی می‌شناسید؛ چهارتای آخر ([[õ ä ö ü]]) صداهای تازه‌اند. هر مثال یک بار آرام و یک بار معمولی خوانده می‌شود؛ گوش کنید و تکرار کنید."
     ],
     "table": {
-     "head": ["حرف", "چطور بگوییم", "مثال"],
-     "cols": ["L", "fa", "ex"],
+     "head": [
+      "حرف",
+      "چطور بگوییم",
+      "مثال"
+     ],
+     "cols": [
+      "L",
+      "fa",
+      "ex"
+     ],
      "rows": [
-      ["a", "«آ»، ولی کوتاه", ["aga", "اما"]],
-      ["e", "«اِ»", ["tere", "سلام"]],
-      ["i", "«ای»، ولی کوتاه", ["nimi", "اسم"]],
-      ["o", "«اُ»", ["kodus", "در خانه"]],
-      ["u", "«او»، ولی کوتاه", ["palun", "لطفاً"]],
-      ["õ", "در فارسی نیست: «اُ» بگویید ولی لب‌ها را گرد نکنید", ["sõber", "دوست"]],
-      ["ä", "مثل «اَ»ی فارسی", ["väike", "کوچک"]],
-      ["ö", "«اِ» بگویید و هم‌زمان لب‌ها را گرد کنید", ["tööl", "سر کار"]],
-      ["ü", "«ای» بگویید و هم‌زمان لب‌ها را گرد کنید", ["üks", "یک"]]
+      [
+       "a",
+       "«آ»، ولی کوتاه",
+       [
+        "ma",
+        "من"
+       ]
+      ],
+      [
+       "e",
+       "«اِ»",
+       [
+        "tere",
+        "سلام"
+       ]
+      ],
+      [
+       "i",
+       "«ای»، ولی کوتاه",
+       [
+        "isa",
+        "پدر"
+       ]
+      ],
+      [
+       "o",
+       "«اُ»",
+       [
+        "kohv",
+        "قهوه"
+       ]
+      ],
+      [
+       "u",
+       "«او»، ولی کوتاه",
+       [
+        "palun",
+        "لطفاً"
+       ]
+      ],
+      [
+       "õ",
+       "در فارسی نیست: «اُ» بگویید ولی لب‌ها را گرد نکنید",
+       [
+        "õhtu",
+        "عصر"
+       ]
+      ],
+      [
+       "ä",
+       "مثل «اَ»ی فارسی",
+       [
+        "väärt",
+        "ارزش دارد"
+       ]
+      ],
+      [
+       "ö",
+       "«اِ» بگویید و هم‌زمان لب‌ها را گرد کنید",
+       [
+        "öö",
+        "شب"
+       ]
+      ],
+      [
+       "ü",
+       "«ای» بگویید و هم‌زمان لب‌ها را گرد کنید",
+       [
+        "üks",
+        "یک"
+       ]
+      ]
      ]
     },
-    "teaches": []
+    "p2": [
+     "[[öö]] (شب) و [[üks]] (یک) فقط مثالِ صدا هستند؛ در درس‌های بعدی به ترتیب کتاب Keeleklikk می‌آیند."
+    ],
+    "teaches": [
+     "öö",
+     "üks"
+    ]
    },
    {
-    "h": "۲. صدای کوتاه و صدای کشیده",
+    "h": "۲. صدای کوتاه، صدای کشیده و تکیه",
     "p": [
      "در استونیایی کوتاه یا کشیده بودن صدا مهم است و می‌تواند معنی کلمه را عوض کند.",
-     "حرف صدادار دوتایی (مثل [[ee]]، [[ii]]، [[uu]]، [[üü]]) یعنی همان صدا، ولی کشیده‌تر. حرف بی‌صدای دوتایی (مثل [[ll]]) هم کشیده‌تر و محکم‌تر گفته می‌شود."
+     "حرف صدادار دوتایی (مثل [[ii]]، [[ee]]، [[oo]]، [[ää]]) یعنی همان صدا، ولی کشیده‌تر. تکیهٔ کلمه همیشه روی هجای اول است: [[TE-re]]، [[PA-lun]]، [[HO-mik]]."
     ],
     "table": {
-     "head": ["کوتاه", "کشیده"],
-     "cols": ["ex", "ex"],
+     "head": [
+      "کوتاه",
+      "کشیده"
+     ],
+     "cols": [
+      "ex",
+      "ex"
+     ],
      "rows": [
-      [["tere", "سلام"], ["see", "این"]],
-      [["nimi", "اسم"], ["siin", "این‌جا"]],
-      [["palun", "لطفاً"], ["juust", "پنیر"]],
-      [["üks", "یک"], ["menüü", "منو"]],
-      [["olema", "بودن"], ["kolleeg", "همکار"]]
+      [
+       [
+        "isa",
+        "پدر"
+       ],
+       [
+        "siia",
+        "به این‌جا"
+       ]
+      ],
+      [
+       [
+        "ema",
+        "مادر"
+       ],
+       [
+        "mees",
+        "مرد"
+       ]
+      ],
+      [
+       [
+        "noh",
+        "خب"
+       ],
+       [
+        "joo",
+        "بنوش"
+       ]
+      ],
+      [
+       [
+        "tule",
+        "بیا"
+       ],
+       [
+        "noormees",
+        "مرد جوان"
+       ]
+      ],
+      [
+       [
+        "palun",
+        "لطفاً"
+       ],
+       [
+        "väärt",
+        "ارزش دارد"
+       ]
+      ]
      ]
     },
     "p2": [
-     "راهنمای تلفظ فارسی زیر هر کلمه: صدای کشیده دو بار نوشته شده (مثلاً «یووست») و حرف بی‌صدای دوتایی تشدید دارد (مثلاً «تِلّیموس»). حرف‌های [[õ ö ü]] در راهنما لاتین مانده‌اند، چون در فارسی حرفی برایشان نیست. راهنما فقط کمک است؛ تلفظ درست را از صدا یاد بگیرید."
+     "راهنمای تلفظ فارسی زیر هر کلمه: صدای کشیده دو بار نوشته شده (مثلاً «سییئا» برای [[siia]]) و حرف‌های [[õ ö ü]] در راهنما لاتین مانده‌اند، چون در فارسی حرفی برایشان نیست. راهنما فقط کمک است؛ تلفظ درست را از صدا یاد بگیرید."
     ],
     "teaches": []
    },
    {
-    "h": "۳. تکیه و چند حرف بی‌صدا",
+    "h": "۳. سلام در ساعت‌های مختلف روز",
     "p": [
-     "تکیهٔ کلمه تقریباً همیشه روی هجای اول است: [[TE-re]]، [[PA-lun]]، [[VA-ban-dust]]. در این درس یک استثنا دارید: [[aitäh]] (ممنون) که تکیه‌اش روی هجای دوم است: [[ai-TÄH]].",
-     "[[p]]، [[t]]، [[k]] را بدون «باد» بعد از حرف بگویید؛ نرم‌تر از پ، ت، ک فارسی. [[b]]، [[d]]، [[g]] از ب، د، گ فارسی بی‌صداترند و به پ، ت، ک نرم نزدیک‌اند.",
-     "[[h]] واقعاً گفته می‌شود، حتی آخر کلمه. [[j]] مثل «ی» است و [[v]] مثل «و» در «ورزش»."
+     "سلامِ ساده [[Tere!]] است. سلامِ وقت‌دار این‌طور ساخته می‌شود: [[Tere]] + اسمِ زمان + [[-st]].",
+     "خودمانی‌تر: فقط [[Hommikust!]] (صبح بخیر)، یا [[Tere-tere!]] (سلام سلام!، گرم و دوستانه)، یا [[Tšau!]] (سلام / خداحافظ بین دوستان)."
     ],
     "table": {
-     "head": ["کلمه"],
-     "cols": ["ex"],
+     "head": [
+      "زمان",
+      "سلام",
+      "معنی"
+     ],
+     "cols": [
+      "et",
+      "et",
+      "fa"
+     ],
      "rows": [
-      [["vabandust", "ببخشید"]],
-      [["aitäh", "ممنون"]],
-      [["jah", "بله"]],
-      [["ja", "و"]]
+      [
+       "hommik",
+       "Tere hommikust!",
+       "صبح بخیر"
+      ],
+      [
+       "päev",
+       "Tere päevast!",
+       "روز بخیر"
+      ],
+      [
+       "õhtu",
+       "Tere õhtust!",
+       "عصر بخیر"
+      ]
+     ]
+    },
+    "p2": [
+     "[[päev]] یعنی «روز». در فهرست Keeleklikk خودِ این کلمه بعداً می‌آید؛ این‌جا فقط داخل سلام است."
+    ],
+    "teaches": [
+     "päev"
+    ]
+   },
+   {
+    "h": "۴. آرزوی خوب: Head …",
+    "p": [
+     "برای آرزوی خوب [[Head]] (خوب) + اسم می‌آید و اسم یک پسوند می‌گیرد: [[õhtu]] ← [[Head õhtut!]]، [[hommik]] ← [[Head hommikut!]]. این پسوندها را حدس نزنید؛ هر کدام را با مثال یاد می‌گیرید.",
+     "[[Head aega!]] (خداحافظ) و [[Kõike head!]] (همه‌چیز به خیر، موفق باشی) را یک‌جا و مثل یک کلمه حفظ کنید."
+    ],
+    "table": {
+     "head": [
+      "جمله",
+      "معنی"
+     ],
+     "cols": [
+      "et",
+      "fa"
+     ],
+     "rows": [
+      [
+       "Head hommikut!",
+       "صبح خوبی داشته باشی!"
+      ],
+      [
+       "Head õhtut!",
+       "عصر خوبی داشته باشی!"
+      ],
+      [
+       "Head aega!",
+       "خداحافظ!"
+      ],
+      [
+       "Kõike head!",
+       "همه‌چیز به خیر!"
+      ]
+     ]
+    },
+    "teaches": [
+     "hommikut"
+    ]
+   },
+   {
+    "h": "۵. خداحافظی با «تا …»: -ni",
+    "p": [
+     "پسوند [[-ni]] یعنی «تا». [[homme]] یعنی فردا، پس [[Homseni!]] یعنی «تا فردا!».",
+     "[[Nägemiseni!]] = تا دیدار (به امید دیدار). [[Kuulmiseni!]] = تا شنیدن؛ آخر تماس تلفنی می‌گویند. [[Nägemist!]] هم یعنی به امید دیدار."
+    ],
+    "table": {
+     "head": [
+      "خداحافظی",
+      "کِی می‌گوییم"
+     ],
+     "cols": [
+      "et",
+      "fa"
+     ],
+     "rows": [
+      [
+       "Head aega!",
+       "همیشه؛ رسمی و غیررسمی"
+      ],
+      [
+       "Nägemist!",
+       "به امید دیدار"
+      ],
+      [
+       "Nägemiseni!",
+       "تا دیدار بعدی"
+      ],
+      [
+       "Homseni!",
+       "وقتی فردا دوباره هم را می‌بینید"
+      ],
+      [
+       "Kuulmiseni!",
+       "آخر تلفن"
+      ],
+      [
+       "Tšau!",
+       "بین دوستان"
+      ]
      ]
     },
     "teaches": []
    },
    {
-    "h": "۴. ضمیرها: من، تو، او …",
+    "h": "۶. دستور به «تو»: Tule! و نهی: Ära tule!",
     "p": [
-     "ضمیر کلمه‌ای است که به‌جای اسم آدم می‌نشیند. هر ضمیر استونیایی دو شکل دارد: بلند و کوتاه. معنی هر دو یکی است."
+     "وقتی به یک نفر که با او خودمانی هستید (تو) چیزی می‌گویید، کوتاه‌ترین شکلِ فعل را به کار می‌برید: [[Tule!]] (بیا!)، [[Istu!]] (بنشین!).",
+     "برای «نکن!» فقط [[Ära]] را جلوی همان شکل بگذارید. [[palun]] جمله را مؤدب می‌کند: [[Istu palun!]] (لطفاً بنشین!)."
     ],
     "table": {
-     "head": ["بلند", "کوتاه", "معنی"],
-     "cols": ["et", "et", "fa"],
+     "head": [
+      "دستور",
+      "نهی",
+      "معنی"
+     ],
+     "cols": [
+      "et",
+      "et",
+      "fa"
+     ],
      "rows": [
-      ["mina", "ma", "من"],
-      ["sina", "sa", "تو"],
-      ["tema", "ta", "او (مرد یا زن)"],
-      ["meie", "me", "ما"],
-      ["teie", "te", "شما"],
-      ["nemad", "nad", "آن‌ها"]
+      [
+       "Tule!",
+       "Ära tule!",
+       "بیا! / نیا!"
+      ],
+      [
+       "Istu!",
+       "Ära istu!",
+       "بنشین! / ننشین!"
+      ],
+      [
+       "Helista!",
+       "Ära helista!",
+       "زنگ بزن! / زنگ نزن!"
+      ],
+      [
+       "Joo!",
+       "Ära joo!",
+       "بنوش! / ننوش!"
+      ],
+      [
+       "Tee!",
+       "Ära tee!",
+       "بکن! / نکن!"
+      ]
+     ]
+    },
+    "teaches": [
+     "ära",
+     "tee"
+    ]
+   },
+   {
+    "h": "۷. «من می‌آیم»: ma + فعل + n",
+    "p": [
+     "برای «من»: همان شکلِ دستوری + [[-n]]: [[Tule!]] ← [[ma tulen]] (می‌آیم). [[ma]] و [[mina]] هر دو یعنی «من».",
+     "منفی: [[ei]] + همان شکلِ دستوری، بدون [[-n]]: [[ma ei tule]] (نمی‌آیم)."
+    ],
+    "table": {
+     "head": [
+      "دستور",
+      "من …",
+      "من … نه"
+     ],
+     "cols": [
+      "et",
+      "et",
+      "et"
+     ],
+     "rows": [
+      [
+       "Tule!",
+       "ma tulen",
+       "ma ei tule"
+      ],
+      [
+       "Istu!",
+       "ma istun",
+       "ma ei istu"
+      ],
+      [
+       "Helista!",
+       "ma helistan",
+       "ma ei helista"
+      ],
+      [
+       "Joo!",
+       "ma joon",
+       "ma ei joo"
+      ],
+      [
+       "Tee!",
+       "ma teen",
+       "ma ei tee"
+      ]
      ]
     },
     "p2": [
-     "در حرف زدن معمولی شکل کوتاه رایج‌تر است. شکل بلند را برای تأکید یا مقایسه به کار ببرید (مثلاً «من … ولی تو …»).",
-     "[[ta]] هم برای مرد است و هم برای زن؛ استونیایی هم مثل فارسی «او»ی مذکر و مؤنث ندارد.",
-     "[[teie]] / [[te]] دو کاربرد دارد: «شما» برای چند نفر، و «شما»ی مؤدبانه برای یک نفر. با مشتری همیشه [[teie]] / [[te]] بگویید."
+     "[[Ma enam ei tee.]] = دیگر این کار را نمی‌کنم. [[Ma rohkem ei taha.]] = دیگر (بیشتر) نمی‌خواهم. فعلِ «خواستن» بی‌قاعده است و بعداً کامل می‌آید."
     ],
-    "teaches": ["mina", "ma", "sina", "sa", "tema", "ta", "meie", "me", "teie", "te", "nemad", "nad"]
-   },
-   {
-    "h": "۵. فعل «بودن»: olema",
-    "p": [
-     "شکل اصلی فعل‌های استونیایی (شکلی که در فرهنگ لغت می‌آید) با [[-ma]] تمام می‌شود: [[olema]] = بودن.",
-     "در جمله، آخرِ فعل بسته به شخص عوض می‌شود:"
-    ],
-    "table": {
-     "head": ["استونیایی", "معنی"],
-     "cols": ["et", "fa"],
-     "rows": [
-      ["ma olen", "من هستم"],
-      ["sa oled", "تو هستی"],
-      ["ta on", "او هست / است"],
-      ["me oleme", "ما هستیم"],
-      ["te olete", "شما هستید"],
-      ["nad on", "آن‌ها هستند"]
-     ]
-    },
-    "p2": [
-     "پسوندها را ببینید: [[-n]] برای «من»، [[-d]] برای «تو»، [[-me]] برای «ما»، [[-te]] برای «شما». این پسوندها در فعل‌های دیگر هم تکرار می‌شوند. [[olema]] برای «او» و «آن‌ها» یک شکل مخصوص دارد: [[on]].",
-     "با شکل بلند ضمیر هم فعل همین است: [[mina olen]]، [[sina oled]]، [[nemad on]]."
-    ],
-    "teaches": ["olema", "olen", "oled", "on", "oleme", "olete"]
-   },
-   {
-    "h": "۶. ترتیب کلمه‌ها در جمله",
-    "p": [
-     "در فارسی فعل آخر جمله می‌آید: «من خانه هستم». در استونیایی فعل معمولاً جای دوم است: اول فاعل، بعد فعل، بعد بقیهٔ جمله.",
-     "دو کلمهٔ این درس را فعلاً مثل یک کلمهٔ کامل حفظ کنید: [[kodus]] = در خانه، [[tööl]] = سر کار. (قاعدهٔ پسوندهای آخر این دو کلمه در درس‌های بعد می‌آید.)"
-    ],
-    "table": {
-     "head": ["استونیایی", "فارسی"],
-     "cols": ["et", "fa"],
-     "rows": [
-      ["Ma olen kodus.", "من خانه هستم."],
-      ["Anna on tööl.", "آنا سر کار است."],
-      ["Me oleme siin.", "ما این‌جا هستیم."]
-     ]
-    },
-    "teaches": ["kodus", "tööl"]
-   },
-   {
-    "h": "۷. جملهٔ منفی: ei ole",
-    "p": [
-     "برای منفی کردن، [[ei]] را قبل از فعل بگذارید و پسوندِ فعل را بردارید: [[olen]] ← [[ei ole]]. شکل منفی برای همهٔ شخص‌ها یکی است:"
-    ],
-    "table": {
-     "head": ["استونیایی", "معنی"],
-     "cols": ["et", "fa"],
-     "rows": [
-      ["ma ei ole", "من نیستم"],
-      ["sa ei ole", "تو نیستی"],
-      ["ta ei ole", "او نیست"],
-      ["me ei ole", "ما نیستیم"],
-      ["te ei ole", "شما نیستید"],
-      ["nad ei ole", "آن‌ها نیستند"]
-     ]
-    },
-    "p2": [
-     "[[pole]] شکل کوتاهِ [[ei ole]] است و خیلی رایج است: [[Ma pole kodus.]] = من خانه نیستم.",
-     "[[ei]] به‌تنهایی یعنی «نه»: [[Ei, ma ei ole tööl.]] = نه، من سر کار نیستم."
-    ],
-    "teaches": ["ei", "ole", "pole"]
-   },
-   {
-    "h": "۸. سؤال بله / نه: Kas",
-    "p": [
-     "برای سؤالی که جوابش «بله» یا «نه» است، [[Kas]] را اول جمله بگذارید. بقیهٔ جمله عوض نمی‌شود. [[kas]] مثل «آیا» در فارسی است."
-    ],
-    "table": {
-     "head": ["استونیایی", "فارسی"],
-     "cols": ["et", "fa"],
-     "rows": [
-      ["Sa oled kodus.", "تو خانه هستی."],
-      ["Kas sa oled kodus?", "(آیا) تو خانه هستی؟"],
-      ["Jah, ma olen kodus.", "بله، من خانه هستم."],
-      ["Ei, ma ei ole kodus.", "نه، من خانه نیستم."]
-     ]
-    },
-    "teaches": ["kas", "jah"]
-   },
-   {
-    "h": "۹. سؤال با «کی؟» و «چه؟»: kes و mis",
-    "p": [
-     "[[kes]] یعنی «چه کسی؟ / کی؟» و برای آدم است. [[mis]] یعنی «چه؟ / چی؟» و برای چیزها است.",
-     "این کلمه‌ها اول سؤال می‌آیند و دیگر [[kas]] لازم نیست. جوابشان «بله» یا «نه» نیست؛ باید کسی یا چیزی را نام ببرید."
-    ],
-    "table": {
-     "head": ["استونیایی", "فارسی"],
-     "cols": ["et", "fa"],
-     "rows": [
-      ["Kes see on?", "این کیست؟"],
-      ["See on Peeter.", "این پیتر است."],
-      ["Kes sa oled?", "تو کی هستی؟"],
-      ["Ma olen Anna.", "من آنا هستم."],
-      ["Mis see on?", "این چیست؟"],
-      ["See on menüü.", "این منو است."]
-     ]
-    },
-    "p2": [
-     "در سؤال‌های کوتاهی مثل [[Kes see on?]] و [[Mis see on?]] فعل [[on]] آخر می‌آید. این سؤال‌ها را همین‌طور یک‌جا حفظ کنید."
-    ],
-    "teaches": ["kes", "mis", "see"]
-   },
-   {
-    "h": "۱۰. مالکیت: مالِ من، مالِ تو",
-    "p": [
-     "برای گفتن «اسمِ من»، «دوستِ تو» و مانند آن، این کلمه‌ها را قبل از اسم بگذارید:"
-    ],
-    "table": {
-     "head": ["بلند", "کوتاه", "معنی"],
-     "cols": ["et", "et", "fa"],
-     "rows": [
-      ["minu", "mu", "مالِ من (ـَم)"],
-      ["sinu", "su", "مالِ تو (ـَت)"],
-      ["tema", "", "مالِ او"],
-      ["meie", "", "مالِ ما"],
-      ["teie", "", "مالِ شما"],
-      ["nende", "", "مالِ آن‌ها"]
-     ]
-    },
-    "p2": [
-     "ترتیب برعکس فارسی است و کسرهٔ اضافه ندارد: [[minu nimi]] = اسمِ من (اسمم)، [[sinu sõber]] = دوستِ تو (دوستت). اسم بعد از این کلمه‌ها عوض نمی‌شود.",
-     "[[tema]]، [[meie]] و [[teie]] همان شکل ضمیرها هستند؛ فقط [[minu]]، [[sinu]] و [[nende]] شکل تازه دارند. در گفتار شکل‌های کوتاه [[ta]]، [[me]] و [[te]] هم به این معنی می‌آیند، ولی فعلاً شکل بلند را به کار ببرید."
-    ],
-    "teaches": ["minu", "mu", "sinu", "su", "nende"]
-   },
-   {
-    "h": "۱۱. صفت: بزرگ، کوچک",
-    "p": [
-     "صفت دو جا می‌آید و شکلش عوض نمی‌شود:",
-     "۱) بعد از [[on]] (و شکل‌های دیگر [[olema]])، مثل فارسی.",
-     "۲) قبل از اسم، یعنی برعکس فارسی، و بدون کسره."
-    ],
-    "table": {
-     "head": ["استونیایی", "فارسی"],
-     "cols": ["et", "fa"],
-     "rows": [
-      ["pitsa", "پیتزا"],
-      ["Pitsa on suur.", "پیتزا بزرگ است."],
-      ["suur pitsa", "پیتزای بزرگ"]
-     ]
-    },
-    "teaches": ["pitsa"]
-   },
-   {
-    "h": "۱۲. کلمه‌های کوچک ولی مهم",
-    "table": {
-     "head": ["استونیایی", "معنی"],
-     "cols": ["et", "fa"],
-     "rows": [
-      ["ja", "و"],
-      ["Anna ja Peeter", "آنا و پیتر"],
-      ["aga", "اما"],
-      ["ka", "هم"],
-      ["Mina ka.", "من هم."]
-     ]
-    },
-    "p2": [
-     "[[ka]] بعد از کلمه‌ای می‌آید که «هم» به آن مربوط است: [[Mina ka.]] = من هم."
-    ],
-    "teaches": ["ja", "aga", "ka"]
-   },
-   {
-    "h": "۱۳. ادب: palun، aitäh، vabandust",
-    "p": [
-     "[[palun]] دو معنی دارد: «لطفاً» (وقتی چیزی می‌خواهید) و «بفرمایید» (وقتی چیزی به کسی می‌دهید).",
-     "برای خواستن چیزی، اسمش را بگویید و بعد [[palun]]. [[aitäh]] یعنی «ممنون». [[vabandust]] یعنی «ببخشید»: هم برای عذرخواهی، هم برای صدا زدن کسی.",
-     "با مشتری همیشه [[teie]] / [[te]] بگویید، نه [[sina]] / [[sa]]."
-    ],
-    "table": {
-     "head": ["استونیایی", "فارسی"],
-     "cols": ["et", "fa"],
-     "rows": [
-      ["Üks pitsa, palun.", "یک پیتزا، لطفاً."],
-      ["Palun, see on teie pitsa.", "بفرمایید، این پیتزای شماست."],
-      ["Aitäh!", "ممنون!"],
-      ["Vabandust!", "ببخشید!"],
-      ["Head aega!", "خداحافظ!"]
-     ]
-    },
-    "teaches": ["palun", "aitäh", "vabandust", "head", "aega"]
+    "teaches": [
+     "joon",
+     "teen"
+    ]
    }
   ]
  },
  "words": [
-  ["👋", "tere", "سلام", "Tere, Peeter!", "سلام، پیتر!", "hello", "Hello, Peeter!",
-   {"opp": "head aega", "opp_fa": "خداحافظ", "opp_en": "goodbye", "sent_et": "Aitäh ja head aega!", "sent_fa": "ممنون و خداحافظ!", "sent_en": "Thank you and goodbye!"}],
-  ["🙏", "aitäh", "ممنون", "Aitäh, Anna!", "ممنون، آنا!", "thank you", "Thank you, Anna!"],
-  ["🤲", "palun", "لطفاً؛ بفرمایید", "Palun, see on teie pitsa.", "بفرمایید، این پیتزای شماست.", "please; here you are", "Here you are, this is your pizza."],
-  ["🙇", "vabandust", "ببخشید", "Vabandust, kas te olete Peeter?", "ببخشید، شما پیتر هستید؟", "excuse me; sorry", "Excuse me, are you Peeter?"],
-  ["👍", "jah", "بله", "Jah, ma olen kodus.", "بله، من خانه‌ام.", "yes", "Yes, I am at home.",
-   {"opp": "ei", "opp_fa": "نه؛ (منفی)", "opp_en": "no; not", "sent_et": "Ei, ma ei ole kodus.", "sent_fa": "نه، من خانه نیستم.", "sent_en": "No, I am not at home."}],
-  ["🙋", "ma", "من (شکل بلند: mina)", "Ma olen Anna.", "من آنا هستم.", "I", "I am Anna."],
-  ["🫵", "sa", "تو (شکل بلند: sina)", "Kas sa oled tööl?", "سر کاری؟", "you", "Are you at work?"],
-  ["🧍", "ta", "او (شکل بلند: tema)", "Ta on minu kolleeg.", "او همکار من است.", "he, she", "He is my colleague."],
-  ["👫", "me", "ما (شکل بلند: meie)", "Me oleme siin.", "ما این‌جاییم.", "we", "We are here."],
-  ["👥", "te", "شما (شکل بلند: teie)", "Kas te olete valmis?", "آماده‌اید؟ (برای سفارش)", "you (plural; polite)", "Are you ready (to order)?"],
-  ["👪", "nad", "آن‌ها (شکل بلند: nemad)", "Nad on kodus.", "آن‌ها خانه‌اند.", "they", "They are at home."],
-  ["🟰", "olema", "بودن", "Sa oled minu sõber.", "تو دوست منی.", "to be", "You are my friend."],
-  ["🪪", "nimi", "اسم، نام", "Minu nimi on Anna.", "اسم من آنا است.", "name", "My name is Anna."],
-  ["🧑", "kes", "چه کسی؟ کی؟", "Kes see on?", "این کیست؟", "who", "Who is this?"],
-  ["❔", "mis", "چه؟ چی؟", "Mis sinu nimi on?", "اسمت چیست؟", "what", "What is your name?"],
-  ["❓", "kas", "آیا (برای سؤال بله/نه)", "Kas see on sinu sõber?", "این دوستت است؟", "question word (yes/no)", "Is this your friend?"],
-  ["🫴", "minu", "مالِ من (کوتاه: mu)", "See on minu pitsa.", "این پیتزای من است.", "my", "This is my pizza."],
-  ["🤝", "sinu", "مالِ تو (کوتاه: su)", "Kas Peeter on sinu sõber?", "پیتر دوستت است؟", "your", "Is Peeter your friend?"],
-  ["👉", "see", "این، آن", "See on Peeter.", "این پیتر است.", "this, that", "This is Peeter."],
-  ["📍", "siin", "این‌جا", "Peeter on siin.", "پیتر این‌جاست.", "here", "Peeter is here.",
-   {"opp": "seal", "opp_fa": "آن‌جا", "opp_en": "there", "sent_et": "Anna on seal.", "sent_fa": "آنا آن‌جاست.", "sent_en": "Anna is there."}],
-  ["🏠", "kodus", "در خانه", "Anna on kodus.", "آنا خانه است.", "at home", "Anna is at home.",
-   {"opp": "tööl", "opp_fa": "سر کار", "opp_en": "at work", "sent_et": "Anna on tööl.", "sent_fa": "آنا سر کار است.", "sent_en": "Anna is at work."}],
-  ["➕", "ja", "و", "Anna ja Peeter on siin.", "آنا و پیتر این‌جا هستند.", "and", "Anna and Peeter are here."],
-  ["🔀", "aga", "اما", "Ma olen tööl, aga sa oled kodus.", "من سر کارم، اما تو خانه‌ای.", "but", "I am at work, but you are at home."],
-  ["🔁", "ka", "هم", "Ma olen tööl. — Mina ka.", "من سر کارم. — من هم.", "also, too", "I am at work. — Me too."],
-  ["🧑‍🤝‍🧑", "sõber", "دوست", "Peeter on minu sõber.", "پیتر دوست من است.", "friend", "Peeter is my friend."],
-  ["👔", "kolleeg", "همکار", "Anna on minu kolleeg.", "آنا همکار من است.", "colleague", "Anna is my colleague."]
+  [
+   "👩",
+   "ema",
+   "مادر",
+   "Ema, kus on kohv?",
+   "مامان، قهوه کجاست؟",
+   "mother",
+   "Mom, where is the coffee?"
+  ],
+  [
+   "🌅",
+   "hommik",
+   "صبح",
+   "Head hommikut, isa!",
+   "صبح بخیر، بابا!",
+   "morning",
+   "Good morning, Dad!"
+  ],
+  [
+   "🌄",
+   "Hommikust!",
+   "صبح بخیر! (خودمانی)",
+   "Hommikust, kullake!",
+   "صبح بخیر، عزیزم!",
+   "Morning!",
+   "Morning, sweetheart!"
+  ],
+  [
+   "💛",
+   "kullake",
+   "عزیزم",
+   "Aitäh, kullake!",
+   "ممنون، عزیزم!",
+   "sweetheart, dear",
+   "Thanks, dear!"
+  ],
+  [
+   "🧒",
+   "laps",
+   "بچه",
+   "Ära tee niimoodi, laps!",
+   "این‌طور نکن، بچه!",
+   "child",
+   "Don't do that, child!"
+  ],
+  [
+   "🌞",
+   "Tere hommikust!",
+   "صبح بخیر!",
+   "Tere hommikust, Anna!",
+   "صبح بخیر، آنا!",
+   "Good morning!",
+   "Good morning, Anna!"
+  ],
+  [
+   "👨",
+   "mees",
+   "مرد؛ شوهر",
+   "Minu mees on kodus.",
+   "شوهرم خانه است.",
+   "man; husband",
+   "My husband is at home."
+  ],
+  [
+   "🤔",
+   "noh",
+   "خب",
+   "Noh, nägemiseni siis!",
+   "خب، پس به امید دیدار!",
+   "well, so",
+   "Well, see you then!"
+  ],
+  [
+   "🤝",
+   "Nägemiseni!",
+   "به امید دیدار!",
+   "Aitäh ja nägemiseni!",
+   "ممنون و به امید دیدار!",
+   "Goodbye! See you!",
+   "Thank you and goodbye!"
+  ],
+  [
+   "😮",
+   "Oi!",
+   "اوه!",
+   "Oi, ema on siin!",
+   "اوه، مامان این‌جاست!",
+   "Oh!",
+   "Oh, Mom is here!"
+  ],
+  [
+   "🙋",
+   "Tere!",
+   "سلام!",
+   "Tere, isa!",
+   "سلام، بابا!",
+   "Hello!",
+   "Hello, Dad!"
+  ],
+  [
+   "👨‍🦳",
+   "isa",
+   "پدر",
+   "Isa on tööl.",
+   "بابا سر کار است.",
+   "father",
+   "Dad is at work."
+  ],
+  [
+   "🍀",
+   "Kõike head!",
+   "همه‌چیز به خیر! موفق باشی!",
+   "Kõike head, Ants!",
+   "موفق باشی، آنتس!",
+   "All the best!",
+   "All the best, Ants!"
+  ],
+  [
+   "👋",
+   "Nägemist!",
+   "به امید دیدار! خداحافظ!",
+   "Nägemist, ema!",
+   "خداحافظ، مامان!",
+   "Bye! See you!",
+   "Bye, Mom!"
+  ],
+  [
+   "☀️",
+   "Tere päevast!",
+   "روز بخیر!",
+   "Tere päevast, noormees!",
+   "روز بخیر، آقای جوان!",
+   "Good afternoon!",
+   "Good afternoon, young man!"
+  ],
+  [
+   "🤗",
+   "Tere-tere!",
+   "سلام سلام! (گرم و خودمانی)",
+   "Tere-tere, Jaan!",
+   "سلام سلام، یان!",
+   "Hello there!",
+   "Hello there, Jaan!"
+  ],
+  [
+   "📞",
+   "Kuulmiseni!",
+   "تا بعد! (آخر تلفن)",
+   "Aitäh, kuulmiseni!",
+   "ممنون، تا بعد!",
+   "Talk to you later! (on the phone)",
+   "Thanks, talk to you later!"
+  ],
+  [
+   "🌆",
+   "Tere õhtust!",
+   "عصر بخیر!",
+   "Tere õhtust, neiu!",
+   "عصر بخیر، خانم!",
+   "Good evening!",
+   "Good evening, miss!"
+  ],
+  [
+   "🌇",
+   "Head õhtut!",
+   "عصر خوبی داشته باشی!",
+   "Head õhtut, kullake!",
+   "عصر خوبی داشته باشی، عزیزم!",
+   "Have a nice evening!",
+   "Have a nice evening, dear!"
+  ],
+  [
+   "🚪",
+   "Head aega!",
+   "خداحافظ!",
+   "Head aega, isa!",
+   "خداحافظ، بابا!",
+   "Goodbye!",
+   "Goodbye, Dad!"
+  ],
+  [
+   "🏃",
+   "Kohe tulen!",
+   "الان می‌آیم!",
+   "Jah, jah, kohe tulen!",
+   "باشه، باشه، الان می‌آیم!",
+   "I'm coming right away!",
+   "Yes, yes, I'm coming right away!"
+  ],
+  [
+   "👩‍🦰",
+   "neiu",
+   "دختر جوان؛ خانم (برای صدا زدن)",
+   "Neiu, kohvi palun!",
+   "خانم، قهوه لطفاً!",
+   "young woman; miss",
+   "Miss, coffee, please!"
+  ],
+  [
+   "🧑",
+   "noormees",
+   "مرد جوان؛ آقا (برای صدا زدن)",
+   "Noormees, kuhu sa lähed?",
+   "آقا، کجا می‌روی؟",
+   "young man",
+   "Young man, where are you going?"
+  ],
+  [
+   "➡️",
+   "siis",
+   "بعد؛ پس",
+   "Ma helistan ja siis tulen.",
+   "زنگ می‌زنم و بعد می‌آیم.",
+   "then; so",
+   "I'll call and then come."
+  ],
+  [
+   "✌️",
+   "Tšau!",
+   "سلام! خداحافظ! (بین دوستان)",
+   "Tšau, Jaan!",
+   "خداحافظ، یان!",
+   "Hi! Bye! (informal)",
+   "Bye, Jaan!"
+  ],
+  [
+   "📱",
+   "Helista!",
+   "زنگ بزن!",
+   "Helista siis mulle, palun!",
+   "پس لطفاً به من زنگ بزن!",
+   "Call!",
+   "Please call me then!"
+  ],
+  [
+   "☎️",
+   "helistan",
+   "زنگ می‌زنم",
+   "Olgu, helistan!",
+   "باشه، زنگ می‌زنم!",
+   "I call",
+   "OK, I'll call!"
+  ],
+  [
+   "🏦",
+   "teller",
+   "تحویلدار بانک",
+   "Ma olen teller.",
+   "من تحویلدار بانکم.",
+   "bank teller",
+   "I am a bank teller."
+  ],
+  [
+   "📅",
+   "Homseni!",
+   "تا فردا!",
+   "Jah, homseni!",
+   "آره، تا فردا!",
+   "Till tomorrow!",
+   "Right, till tomorrow!"
+  ],
+  [
+   "✅",
+   "jah",
+   "بله؛ آره",
+   "Jah, ma tulen.",
+   "آره، می‌آیم.",
+   "yes",
+   "Yes, I'm coming."
+  ],
+  [
+   "⛔",
+   "enam",
+   "دیگر (در جملهٔ منفی)",
+   "Ma enam ei tee.",
+   "دیگر این کار را نمی‌کنم.",
+   "anymore",
+   "I won't do that anymore."
+  ],
+  [
+   "👩‍💼",
+   "naine",
+   "زن؛ همسر",
+   "Naine joob kohvi.",
+   "زن قهوه می‌نوشد.",
+   "woman; wife",
+   "The woman is drinking coffee."
+  ],
+  [
+   "🙅",
+   "Palun ära tee niimoodi!",
+   "لطفاً این‌طور نکن!",
+   "Kullake, palun ära tee niimoodi!",
+   "عزیزم، لطفاً این‌طور نکن!",
+   "Please don't do that!",
+   "Dear, please don't do that!"
+  ],
+  [
+   "🌙",
+   "õhtu",
+   "عصر؛ اول شب",
+   "Õhtu on ilus.",
+   "عصر قشنگی است.",
+   "evening",
+   "The evening is beautiful."
+  ],
+  [
+   "⏱️",
+   "kohe",
+   "فوراً؛ همین الان",
+   "Isa tuleb kohe.",
+   "بابا الان می‌آید.",
+   "right away, in a moment",
+   "Dad is coming right away."
+  ],
+  [
+   "👇",
+   "siia",
+   "به این‌جا",
+   "Tule siia!",
+   "بیا این‌جا!",
+   "here (to this place)",
+   "Come here!"
+  ],
+  [
+   "🫴",
+   "Tule!",
+   "بیا!",
+   "Tule homme!",
+   "فردا بیا!",
+   "Come!",
+   "Come tomorrow!"
+  ],
+  [
+   "🚶",
+   "tulen",
+   "می‌آیم",
+   "Ma tulen ka.",
+   "من هم می‌آیم.",
+   "I come; I'm coming",
+   "I'm coming too."
+  ],
+  [
+   "🪑",
+   "Istu!",
+   "بنشین!",
+   "Istu palun!",
+   "لطفاً بنشین!",
+   "Sit!",
+   "Please sit down!"
+  ],
+  [
+   "🧘",
+   "istun",
+   "می‌نشینم",
+   "Ma istun siin.",
+   "من این‌جا می‌نشینم.",
+   "I sit",
+   "I'll sit here."
+  ],
+  [
+   "❓",
+   "Kuhu?",
+   "کجا؟ (به کجا)",
+   "Kuhu ma istun?",
+   "کجا بنشینم؟",
+   "Where (to)?",
+   "Where should I sit?"
+  ],
+  [
+   "🙋‍♀️",
+   "ma",
+   "من",
+   "Ma joon kohvi.",
+   "من قهوه می‌نوشم.",
+   "I",
+   "I'm drinking coffee."
+  ],
+  [
+   "🙏",
+   "palun",
+   "لطفاً؛ بفرمایید",
+   "Kohvi, palun.",
+   "قهوه، لطفاً.",
+   "please; here you are",
+   "Coffee, please."
+  ],
+  [
+   "😊",
+   "Pole tänu väärt!",
+   "قابلی ندارد! خواهش می‌کنم!",
+   "Aitäh! — Pole tänu väärt!",
+   "ممنون! — قابلی ندارد!",
+   "Don't mention it!",
+   "Thanks! — Don't mention it!"
+  ],
+  [
+   "👌",
+   "Olgu!",
+   "باشه!",
+   "Olgu, ma tulen!",
+   "باشه، می‌آیم!",
+   "OK!",
+   "OK, I'm coming!"
+  ],
+  [
+   "💐",
+   "aitäh",
+   "ممنون",
+   "Aitäh, ema!",
+   "ممنون، مامان!",
+   "thanks, thank you",
+   "Thanks, Mom!"
+  ],
+  [
+   "❌",
+   "ei",
+   "نه",
+   "Ei, aitäh.",
+   "نه، ممنون.",
+   "no",
+   "No, thanks."
+  ],
+  [
+   "🥤",
+   "Joo!",
+   "بنوش!",
+   "Joo veel kohvi!",
+   "باز هم قهوه بنوش!",
+   "Drink!",
+   "Drink some more coffee!"
+  ],
+  [
+   "☕",
+   "kohv",
+   "قهوه",
+   "Kohv on valmis.",
+   "قهوه آماده است.",
+   "coffee",
+   "The coffee is ready."
+  ],
+  [
+   "🙅‍♂️",
+   "Ma rohkem ei taha.",
+   "دیگر نمی‌خواهم.",
+   "Kohvi? Ma rohkem ei taha.",
+   "قهوه؟ دیگر نمی‌خواهم.",
+   "I don't want any more.",
+   "Coffee? I don't want any more."
+  ]
  ],
- "work": [
-  ["🍕", "pitsa", "پیتزا", "See on teie pitsa.", "این پیتزای شماست.", "pizza", "This is your pizza."],
-  ["1️⃣", "üks", "یک", "Üks pitsa, palun.", "یک پیتزا، لطفاً.", "one", "One pizza, please."],
-  ["📋", "menüü", "منو", "Palun, siin on menüü.", "بفرمایید، منو این‌جاست.", "menu", "Here you are, here is the menu."],
-  ["🥤", "jook", "نوشیدنی", "Teie jook on siin.", "نوشیدنی‌تان این‌جاست.", "drink", "Your drink is here."],
-  ["💧", "vesi", "آب", "Pitsa ja vesi, palun.", "پیتزا و آب، لطفاً.", "water", "Pizza and water, please."],
-  ["🧀", "juust", "پنیر", "Kas see on juust?", "این پنیر است؟", "cheese", "Is this cheese?"],
-  ["🐘", "suur", "بزرگ", "Üks suur pitsa, palun.", "یک پیتزای بزرگ، لطفاً.", "big, large", "One large pizza, please.",
-   {"opp": "väike", "opp_fa": "کوچک", "opp_en": "small", "sent_et": "Üks väike pitsa, palun.", "sent_fa": "یک پیتزای کوچک، لطفاً.", "sent_en": "One small pizza, please."}],
-  ["📝", "tellimus", "سفارش", "See on teie tellimus.", "این سفارش شماست.", "order", "This is your order."],
-  ["✅", "valmis", "آماده", "Teie pitsa on valmis!", "پیتزای شما آماده است!", "ready", "Your pizza is ready!"]
- ],
+ "work": [],
  "text": {
-  "title_et": "Anna tööl",
-  "title_fa": "آنا سر کار",
+  "title_et": "Hommik ja õhtu",
+  "title_fa": "صبح و عصر",
   "sentences": [
-   ["Tere! Minu nimi on Anna.", "سلام! اسم من آنا است.", "Hello! My name is Anna."],
-   ["Ma olen tööl.", "من سر کارم.", "I am at work."],
-   ["See on Peetri Pizza.", "این‌جا پیتزافروشی «پیتزای پیتر» است.", "This is Peetri Pizza."],
-   ["Peeter on ka siin.", "پیتر هم این‌جاست.", "Peeter is here too."],
-   ["Ta on minu kolleeg ja sõber.", "او همکار و دوست من است.", "He is my colleague and friend."],
-   ["Tere, Peeter!", "سلام، پیتر!", "Hello, Peeter!"],
-   ["Tere, Anna! Kas sa oled valmis?", "سلام، آنا! آماده‌ای؟", "Hello, Anna! Are you ready?"],
-   ["Jah, ma olen valmis.", "بله، آماده‌ام.", "Yes, I am ready."],
-   ["Vabandust, kas te olete Anna?", "ببخشید، شما آنا هستید؟", "Excuse me, are you Anna?"],
-   ["Jah, ma olen Anna.", "بله، من آنا هستم.", "Yes, I am Anna."],
-   ["Mis teie nimi on?", "اسم شما چیست؟", "What is your name?"],
-   ["Minu nimi on Mari.", "اسم من ماری است.", "My name is Mari."],
-   ["Palun, siin on menüü.", "بفرمایید، منو این‌جاست.", "Here you are, here is the menu."],
-   ["Aitäh!", "ممنون!", "Thank you!"],
-   ["Üks suur pitsa, palun.", "یک پیتزای بزرگ، لطفاً.", "One large pizza, please."],
-   ["Ja jook?", "و نوشیدنی؟", "And a drink?"],
-   ["Vesi, palun.", "آب، لطفاً.", "Water, please."],
-   ["Kas see on juust?", "این پنیر است؟", "Is this cheese?"],
-   ["Jah, see on juust.", "بله، این پنیر است.", "Yes, this is cheese."],
-   ["Kas pitsa on valmis?", "پیتزا آماده است؟", "Is the pizza ready?"],
-   ["Ei, pitsa ei ole valmis.", "نه، پیتزا آماده نیست.", "No, the pizza is not ready."],
-   ["Vabandust!", "ببخشید!", "Sorry!"],
-   ["Palun, teie tellimus on valmis.", "بفرمایید، سفارش شما آماده است.", "Here you are, your order is ready."],
-   ["Aitäh! Kes see on?", "ممنون! این کیست؟", "Thank you! Who is this?"],
-   ["See on Peeter.", "این پیتر است.", "This is Peeter."],
-   ["Ta on minu kolleeg.", "او همکار من است.", "He is my colleague."],
-   ["Kas ta on ka teie sõber?", "آیا او دوست شما هم هست؟", "Is he also your friend?"],
-   ["Jah, ta on minu sõber.", "بله، او دوست من است.", "Yes, he is my friend."],
-   ["Aitäh ja head aega!", "ممنون و خداحافظ!", "Thank you and goodbye!"],
-   ["Head aega, Mari!", "خداحافظ، ماری!", "Goodbye, Mari!"],
-   ["Peetri Pizza, tere!", "پیتزای پیتر، سلام!", "Peetri Pizza, hello!"],
-   ["Tere! Üks väike pitsa, palun.", "سلام! یک پیتزای کوچک، لطفاً.", "Hello! One small pizza, please."],
-   ["Kas te olete kodus?", "شما خانه هستید؟", "Are you at home?"],
-   ["Jah, me oleme kodus.", "بله، ما خانه هستیم.", "Yes, we are at home."],
-   ["Teie nimi, palun.", "اسمتان، لطفاً.", "Your name, please."],
-   ["Minu nimi on Mart.", "اسم من مارت است.", "My name is Mart."],
-   ["Aitäh, Mart!", "ممنون، مارت!", "Thank you, Mart!"],
-   ["Anna, kas see on sinu pitsa?", "آنا، این پیتزای توست؟", "Anna, is this your pizza?"],
-   ["Ei, see ei ole minu pitsa.", "نه، این پیتزای من نیست.", "No, this is not my pizza."],
-   ["See on sinu pitsa, Peeter!", "این پیتزای توست، پیتر!", "This is your pizza, Peeter!"],
-   ["Mari ja Mart ei ole siin.", "ماری و مارت این‌جا نیستند.", "Mari and Mart are not here."],
-   ["Nad on kodus.", "آن‌ها خانه‌اند.", "They are at home."],
-   ["Aga me oleme tööl.", "اما ما سر کاریم.", "But we are at work."],
-   ["Peeter, kas menüü on seal?", "پیتر، منو آن‌جاست؟", "Peeter, is the menu there?"],
-   ["Jah, menüü on siin.", "بله، منو این‌جاست.", "Yes, the menu is here."]
+   [
+    "On hommik.",
+    "صبح است.",
+    "It is morning."
+   ],
+   [
+    "Ema ütleb: Tere hommikust, laps!",
+    "مامان می‌گوید: صبح بخیر، بچه!",
+    "Mom says: good morning, child!"
+   ],
+   [
+    "Laps ütleb: Hommikust, ema!",
+    "بچه می‌گوید: صبح بخیر، مامان!",
+    "The child says: morning, Mom!"
+   ],
+   [
+    "Isa joob kohvi.",
+    "بابا قهوه می‌نوشد.",
+    "Dad is drinking coffee."
+   ],
+   [
+    "Kullake, tule siia ja istu!",
+    "عزیزم، بیا این‌جا و بنشین!",
+    "Dear, come here and sit down!"
+   ],
+   [
+    "Kuhu ma siis istun?",
+    "پس کجا بنشینم؟",
+    "So where do I sit?"
+   ],
+   [
+    "Istu siia, kullake.",
+    "این‌جا بنشین، عزیزم.",
+    "Sit here, dear."
+   ],
+   [
+    "Isa ütleb: Ma rohkem ei taha.",
+    "بابا می‌گوید: دیگر نمی‌خواهم.",
+    "Dad says: I don't want any more."
+   ],
+   [
+    "Ema ütleb: Oi, kohv on külm!",
+    "مامان می‌گوید: اوه، قهوه سرد است!",
+    "Mom says: oh, the coffee is cold!"
+   ],
+   [
+    "Noh, ma lähen tööle.",
+    "خب، من می‌روم سر کار.",
+    "Well, I'm going to work."
+   ],
+   [
+    "Head aega, ema! Head aega, laps!",
+    "خداحافظ، مامان! خداحافظ، بچه!",
+    "Goodbye, Mom! Goodbye, child!"
+   ],
+   [
+    "Nägemist, isa!",
+    "خداحافظ، بابا!",
+    "Bye, Dad!"
+   ],
+   [
+    "Isa ütleb: Kõike head!",
+    "بابا می‌گوید: موفق باشی!",
+    "Dad says: all the best!"
+   ],
+   [
+    "Anna on teller.",
+    "آنا تحویلدار بانک است.",
+    "Anna is a bank teller."
+   ],
+   [
+    "Anna mees on Jaan.",
+    "شوهر آنا یان است.",
+    "Anna's husband is Jaan."
+   ],
+   [
+    "Anna on Jaani naine.",
+    "آنا همسر یان است.",
+    "Anna is Jaan's wife."
+   ],
+   [
+    "Noormees ütleb: Tere päevast!",
+    "مرد جوان می‌گوید: روز بخیر!",
+    "A young man says: good afternoon!"
+   ],
+   [
+    "Anna ütleb: Tere-tere! Istu palun!",
+    "آنا می‌گوید: سلام سلام! لطفاً بنشین!",
+    "Anna says: hello there! Please sit down!"
+   ],
+   [
+    "Noormees istub.",
+    "مرد جوان می‌نشیند.",
+    "The young man sits down."
+   ],
+   [
+    "Siis tuleb neiu.",
+    "بعد یک دختر جوان می‌آید.",
+    "Then a young woman comes."
+   ],
+   [
+    "Neiu ütleb: Tšau, Anna!",
+    "دختر جوان می‌گوید: سلام، آنا!",
+    "The young woman says: hi, Anna!"
+   ],
+   [
+    "Neiu on Anna sõber.",
+    "دختر جوان دوست آناست.",
+    "The young woman is Anna's friend."
+   ],
+   [
+    "Oi, tere, kullake!",
+    "اوه، سلام، عزیزم!",
+    "Oh, hello, dear!"
+   ],
+   [
+    "Neiu ütleb: Helista õhtul!",
+    "دختر جوان می‌گوید: عصر زنگ بزن!",
+    "The young woman says: call in the evening!"
+   ],
+   [
+    "Anna ütleb: Jah, olgu, ma helistan.",
+    "آنا می‌گوید: آره، باشه، زنگ می‌زنم.",
+    "Anna says: yes, OK, I'll call."
+   ],
+   [
+    "Siis ütleb neiu: Nägemiseni!",
+    "بعد دختر جوان می‌گوید: به امید دیدار!",
+    "Then the young woman says: see you!"
+   ],
+   [
+    "Siis helistab Anna mees.",
+    "بعد شوهر آنا زنگ می‌زند.",
+    "Then Anna's husband calls."
+   ],
+   [
+    "Mees ütleb: Tere, kullake! Tule koju!",
+    "شوهرش می‌گوید: سلام، عزیزم! بیا خانه!",
+    "Her husband says: hello, dear! Come home!"
+   ],
+   [
+    "Anna ütleb: Ma ei tule kohe.",
+    "آنا می‌گوید: الان نمی‌آیم.",
+    "Anna says: I'm not coming right away."
+   ],
+   [
+    "Ma olen tööl.",
+    "من سر کارم.",
+    "I'm at work."
+   ],
+   [
+    "Mees ütleb: Olgu, kuulmiseni!",
+    "شوهرش می‌گوید: باشه، تا بعد!",
+    "Her husband says: OK, talk to you later!"
+   ],
+   [
+    "On õhtu.",
+    "عصر است.",
+    "It is evening."
+   ],
+   [
+    "Anna tuleb koju.",
+    "آنا به خانه می‌آید.",
+    "Anna comes home."
+   ],
+   [
+    "Laps ütleb: Ema, tule siia!",
+    "بچه می‌گوید: مامان، بیا این‌جا!",
+    "The child says: Mom, come here!"
+   ],
+   [
+    "Anna ütleb: Kohe tulen, kullake!",
+    "آنا می‌گوید: الان می‌آیم، عزیزم!",
+    "Anna says: I'm coming right away, dear!"
+   ],
+   [
+    "Laps tahab kohvi.",
+    "بچه قهوه می‌خواهد.",
+    "The child wants coffee."
+   ],
+   [
+    "Ema ütleb: Ei, laps, ära joo kohvi!",
+    "مامان می‌گوید: نه، بچه، قهوه نخور!",
+    "Mom says: no, child, don't drink coffee!"
+   ],
+   [
+    "Laps ütleb: Palun, ema!",
+    "بچه می‌گوید: خواهش می‌کنم، مامان!",
+    "The child says: please, Mom!"
+   ],
+   [
+    "Ema ütleb: Ei, palun ära tee niimoodi.",
+    "مامان می‌گوید: نه، لطفاً این‌طور نکن.",
+    "Mom says: no, please don't do that."
+   ],
+   [
+    "Laps ütleb: Olgu, ma enam ei joo.",
+    "بچه می‌گوید: باشه، دیگر نمی‌خورم.",
+    "The child says: OK, I won't drink anymore."
+   ],
+   [
+    "Isa tuleb ka koju.",
+    "بابا هم به خانه می‌آید.",
+    "Dad comes home too."
+   ],
+   [
+    "Isa ütleb: Tere õhtust!",
+    "بابا می‌گوید: عصر بخیر!",
+    "Dad says: good evening!"
+   ],
+   [
+    "Isa istub ja joob kohvi.",
+    "بابا می‌نشیند و قهوه می‌نوشد.",
+    "Dad sits down and drinks coffee."
+   ],
+   [
+    "Ema ütleb isale: Aitäh!",
+    "مامان به بابا می‌گوید: ممنون!",
+    "Mom says to Dad: thank you!"
+   ],
+   [
+    "Isa ütleb: Pole tänu väärt!",
+    "بابا می‌گوید: قابلی ندارد!",
+    "Dad says: don't mention it!"
+   ],
+   [
+    "Õhtul helistab Anna ema.",
+    "عصر مادرِ آنا زنگ می‌زند.",
+    "In the evening Anna's mother calls."
+   ],
+   [
+    "Ema ütleb: Tere õhtust, kullake!",
+    "مادرش می‌گوید: عصر بخیر، عزیزم!",
+    "Her mother says: good evening, dear!"
+   ],
+   [
+    "Anna ütleb: Tere, ema! Mul läheb hästi.",
+    "آنا می‌گوید: سلام، مامان! حالم خوب است.",
+    "Anna says: hello, Mom! I'm fine."
+   ],
+   [
+    "Ema ütleb: Tule homme siia!",
+    "مادرش می‌گوید: فردا بیا این‌جا!",
+    "Her mother says: come here tomorrow!"
+   ],
+   [
+    "Anna ütleb: Jah, ema, homseni!",
+    "آنا می‌گوید: باشه، مامان، تا فردا!",
+    "Anna says: yes, Mom, till tomorrow!"
+   ],
+   [
+    "Siis ütleb Anna: Head õhtut, ema!",
+    "بعد آنا می‌گوید: عصر خوبی داشته باشی، مامان!",
+    "Then Anna says: have a nice evening, Mom!"
+   ],
+   [
+    "Ema ütleb: Kõike head, kullake! Nägemist!",
+    "مادرش می‌گوید: موفق باشی، عزیزم! خداحافظ!",
+    "Her mother says: all the best, dear! Bye!"
+   ],
+   [
+    "Laps ütleb: Head ööd!",
+    "بچه می‌گوید: شب بخیر!",
+    "The child says: good night!"
+   ]
   ]
  },
  "gloss": {
-  "olen": "هستم",
-  "oled": "هستی",
-  "on": "است، هست (او / آن‌ها)",
-  "oleme": "هستیم",
-  "olete": "هستید",
-  "ole": "نیست؛ فقط همراه ei",
-  "pole": "نیست (= ei ole)",
-  "mina": "من",
-  "sina": "تو",
-  "tema": "او؛ مالِ او",
-  "meie": "ما؛ مالِ ما",
-  "teie": "شما؛ مالِ شما",
-  "nemad": "آن‌ها",
-  "mu": "مالِ من (= minu)",
-  "su": "مالِ تو (= sinu)",
-  "nende": "مالِ آن‌ها",
   "Anna": "آنا؛ اسم زن",
-  "Mari": "ماری؛ اسم زن",
-  "Mart": "مارت؛ اسم مرد",
-  "Peeter": "پیتر؛ اسم مرد",
-  "Peetri Pizza": "پیتزای پیتر؛ اسم پیتزافروشی"
+  "Jaan": "یان؛ اسم مرد",
+  "Jaani": "مالِ یان",
+  "Ants": "آنتس؛ اسم مرد",
+  "on": "است؛ هست",
+  "olen": "هستم",
+  "kus": "کجا",
+  "minu": "مالِ من",
+  "kodus": "در خانه",
+  "koju": "به خانه",
+  "siin": "این‌جا",
+  "tööl": "سر کار",
+  "tööle": "به سر کار",
+  "ja": "و",
+  "ka": "هم",
+  "sa": "تو",
+  "tuleb": "می‌آید",
+  "istub": "می‌نشیند",
+  "helistab": "زنگ می‌زند",
+  "joob": "می‌نوشد",
+  "tahab": "می‌خواهد",
+  "taha": "بخواه؛ فقط با ei: نمی‌خواهم",
+  "rohkem": "بیشتر",
+  "lähen": "می‌روم",
+  "ütleb": "می‌گوید",
+  "mulle": "به من",
+  "veel": "باز هم؛ بیشتر",
+  "kohvi": "قهوه (شکلِ مفعولی)",
+  "niimoodi": "این‌طوری",
+  "pole": "نیست",
+  "tänu": "تشکر",
+  "väärt": "ارزش دارد",
+  "valmis": "آماده",
+  "ilus": "قشنگ",
+  "homme": "فردا",
+  "õhtul": "عصر (در عصر)",
+  "külm": "سرد",
+  "sõber": "دوست",
+  "isale": "به پدر",
+  "mul": "برای من",
+  "läheb": "می‌رود؛ mul läheb hästi = حالم خوب است",
+  "hästi": "خوب",
+  "ööd": "شب؛ head ööd = شب بخیر",
+  "head": "خوب (در آرزو)",
+  "kõike": "همه‌چیز را",
+  "aega": "وقت؛ head aega = خداحافظ",
+  "hommikust": "صبح؛ tere hommikust = صبح بخیر",
+  "päevast": "روز؛ tere päevast = روز بخیر",
+  "õhtust": "عصر؛ tere õhtust = عصر بخیر",
+  "õhtut": "عصر؛ head õhtut = عصر خوبی داشته باشی",
+  "hommikut": "صبح؛ head hommikut = صبح بخیر",
+  "kohe": "فوراً",
+  "lähed": "می‌روی"
  }
 }
