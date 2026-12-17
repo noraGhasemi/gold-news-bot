@@ -28,43 +28,53 @@
   "examples": [
    [
     "Tere päevast, Jaan!",
-    "روز بخیر، یان!"
+    "روز بخیر، یان!",
+    "Good afternoon, Jaan!"
    ],
    [
     "Tere õhtust, isa!",
-    "عصر بخیر، پدر!"
+    "عصر بخیر، پدر!",
+    "Good evening, Dad!"
    ],
    [
     "Head hommikut, ema!",
-    "صبح بخیر، مادر!"
+    "صبح بخیر، مادر!",
+    "Good morning, Mom!"
    ],
    [
     "Nägemiseni, neiu!",
-    "به امید دیدار، خانم!"
+    "به امید دیدار، خانم!",
+    "Goodbye, miss!"
    ],
    [
     "Homseni, kullake!",
-    "تا فردا، عزیزم!"
+    "تا فردا، عزیزم!",
+    "See you tomorrow, sweetheart!"
    ],
    [
     "Tule siia, laps!",
-    "بیا این‌جا، بچه!"
+    "بیا این‌جا، بچه!",
+    "Come here, child!"
    ],
    [
     "Ära helista, ma tulen!",
-    "زنگ نزن، دارم می‌آیم!"
+    "زنگ نزن، دارم می‌آیم!",
+    "Don't call, I'm coming!"
    ],
    [
     "Ma tulen ja istun.",
-    "می‌آیم و می‌نشینم."
+    "می‌آیم و می‌نشینم.",
+    "I come and sit down."
    ],
    [
     "Ma ei joo kohvi.",
-    "من قهوه نمی‌نوشم."
+    "من قهوه نمی‌نوشم.",
+    "I don't drink coffee."
    ],
    [
     "Ma helistan homme.",
-    "فردا زنگ می‌زنم."
+    "فردا زنگ می‌زنم.",
+    "I'll call tomorrow."
    ]
   ],
   "pages": [
@@ -91,7 +101,8 @@
        "«آ»، ولی کوتاه",
        [
         "ma",
-        "من"
+        "من",
+        "I"
        ]
       ],
       [
@@ -99,7 +110,8 @@
        "«اِ»",
        [
         "tere",
-        "سلام"
+        "سلام",
+        "hello"
        ]
       ],
       [
@@ -107,7 +119,8 @@
        "«ای»، ولی کوتاه",
        [
         "isa",
-        "پدر"
+        "پدر",
+        "father"
        ]
       ],
       [
@@ -115,7 +128,8 @@
        "«اُ»",
        [
         "kohv",
-        "قهوه"
+        "قهوه",
+        "coffee"
        ]
       ],
       [
@@ -123,7 +137,8 @@
        "«او»، ولی کوتاه",
        [
         "palun",
-        "لطفاً"
+        "لطفاً",
+        "please"
        ]
       ],
       [
@@ -131,7 +146,8 @@
        "در فارسی نیست: «اُ» بگویید ولی لب‌ها را گرد نکنید",
        [
         "õhtu",
-        "عصر"
+        "عصر",
+        "evening"
        ]
       ],
       [
@@ -139,7 +155,8 @@
        "مثل «اَ»ی فارسی",
        [
         "väärt",
-        "ارزش دارد"
+        "ارزش دارد",
+        "worth"
        ]
       ],
       [
@@ -147,7 +164,8 @@
        "«اِ» بگویید و هم‌زمان لب‌ها را گرد کنید",
        [
         "öö",
-        "شب"
+        "شب",
+        "night"
        ]
       ],
       [
@@ -155,7 +173,8 @@
        "«ای» بگویید و هم‌زمان لب‌ها را گرد کنید",
        [
         "üks",
-        "یک"
+        "یک",
+        "one"
        ]
       ]
      ]
@@ -187,51 +206,61 @@
       [
        [
         "isa",
-        "پدر"
+        "پدر",
+        "father"
        ],
        [
         "siia",
-        "به این‌جا"
+        "به این‌جا",
+        "(to) here"
        ]
       ],
       [
        [
         "ema",
-        "مادر"
+        "مادر",
+        "mother"
        ],
        [
         "mees",
-        "مرد"
+        "مرد",
+        "man"
        ]
       ],
       [
        [
         "noh",
-        "خب"
+        "خب",
+        "well"
        ],
        [
         "joo",
-        "بنوش"
+        "بنوش",
+        "drink!"
        ]
       ],
       [
        [
         "tule",
-        "بیا"
+        "بیا",
+        "come!"
        ],
        [
         "noormees",
-        "مرد جوان"
+        "مرد جوان",
+        "young man"
        ]
       ],
       [
        [
         "palun",
-        "لطفاً"
+        "لطفاً",
+        "please"
        ],
        [
         "väärt",
-        "ارزش دارد"
+        "ارزش دارد",
+        "worth"
        ]
       ]
      ]
@@ -251,28 +280,45 @@
      "head": [
       "زمان",
       "سلام",
-      "معنی"
+      "معنی",
+      "English"
      ],
      "cols": [
+      "ex",
       "et",
-      "et",
-      "fa"
+      "fa",
+      "en"
      ],
      "rows": [
       [
-       "hommik",
+       [
+        "hommik",
+        "صبح",
+        "morning"
+       ],
        "Tere hommikust!",
-       "صبح بخیر"
+       "صبح بخیر",
+       "Good morning!"
       ],
       [
-       "päev",
+       [
+        "päev",
+        "روز",
+        "day"
+       ],
        "Tere päevast!",
-       "روز بخیر"
+       "روز بخیر",
+       "Good afternoon!"
       ],
       [
-       "õhtu",
+       [
+        "õhtu",
+        "عصر",
+        "evening"
+       ],
        "Tere õhtust!",
-       "عصر بخیر"
+       "عصر بخیر",
+       "Good evening!"
       ]
      ]
     },
@@ -292,28 +338,34 @@
     "table": {
      "head": [
       "جمله",
-      "معنی"
+      "معنی",
+      "English"
      ],
      "cols": [
       "et",
-      "fa"
+      "fa",
+      "en"
      ],
      "rows": [
       [
        "Head hommikut!",
-       "صبح خوبی داشته باشی!"
+       "صبح خوبی داشته باشی!",
+       "Have a good morning!"
       ],
       [
        "Head õhtut!",
-       "عصر خوبی داشته باشی!"
+       "عصر خوبی داشته باشی!",
+       "Have a nice evening!"
       ],
       [
        "Head aega!",
-       "خداحافظ!"
+       "خداحافظ!",
+       "Goodbye!"
       ],
       [
        "Kõike head!",
-       "همه‌چیز به خیر!"
+       "همه‌چیز به خیر!",
+       "All the best!"
       ]
      ]
     },
@@ -330,36 +382,44 @@
     "table": {
      "head": [
       "خداحافظی",
-      "کِی می‌گوییم"
+      "کِی می‌گوییم",
+      "English"
      ],
      "cols": [
       "et",
-      "fa"
+      "fa",
+      "en"
      ],
      "rows": [
       [
        "Head aega!",
-       "همیشه؛ رسمی و غیررسمی"
+       "همیشه؛ رسمی و غیررسمی",
+       "Goodbye!"
       ],
       [
        "Nägemist!",
-       "به امید دیدار"
+       "به امید دیدار",
+       "Bye! See you!"
       ],
       [
        "Nägemiseni!",
-       "تا دیدار بعدی"
+       "تا دیدار بعدی",
+       "See you (next time)!"
       ],
       [
        "Homseni!",
-       "وقتی فردا دوباره هم را می‌بینید"
+       "وقتی فردا دوباره هم را می‌بینید",
+       "See you tomorrow!"
       ],
       [
        "Kuulmiseni!",
-       "آخر تلفن"
+       "آخر تلفن",
+       "Talk to you later!"
       ],
       [
        "Tšau!",
-       "بین دوستان"
+       "بین دوستان",
+       "Hi! / Bye!"
       ]
      ]
     },
@@ -375,38 +435,45 @@
      "head": [
       "دستور",
       "نهی",
-      "معنی"
+      "معنی",
+      "English"
      ],
      "cols": [
       "et",
       "et",
-      "fa"
+      "fa",
+      "en"
      ],
      "rows": [
       [
        "Tule!",
        "Ära tule!",
-       "بیا! / نیا!"
+       "بیا! / نیا!",
+       "Come! / Don't come!"
       ],
       [
        "Istu!",
        "Ära istu!",
-       "بنشین! / ننشین!"
+       "بنشین! / ننشین!",
+       "Sit! / Don't sit!"
       ],
       [
        "Helista!",
        "Ära helista!",
-       "زنگ بزن! / زنگ نزن!"
+       "زنگ بزن! / زنگ نزن!",
+       "Call! / Don't call!"
       ],
       [
        "Joo!",
        "Ära joo!",
-       "بنوش! / ننوش!"
+       "بنوش! / ننوش!",
+       "Drink! / Don't drink!"
       ],
       [
        "Tee!",
        "Ära tee!",
-       "بکن! / نکن!"
+       "بکن! / نکن!",
+       "Do! / Don't do!"
       ]
      ]
     },
@@ -428,35 +495,95 @@
       "من … نه"
      ],
      "cols": [
-      "et",
-      "et",
-      "et"
+      "ex",
+      "ex",
+      "ex"
      ],
      "rows": [
       [
-       "Tule!",
-       "ma tulen",
-       "ma ei tule"
+       [
+        "Tule!",
+        "بیا!",
+        "Come!"
+       ],
+       [
+        "ma tulen",
+        "می‌آیم",
+        "I come"
+       ],
+       [
+        "ma ei tule",
+        "نمی‌آیم",
+        "I don't come"
+       ]
       ],
       [
-       "Istu!",
-       "ma istun",
-       "ma ei istu"
+       [
+        "Istu!",
+        "بنشین!",
+        "Sit!"
+       ],
+       [
+        "ma istun",
+        "می‌نشینم",
+        "I sit"
+       ],
+       [
+        "ma ei istu",
+        "نمی‌نشینم",
+        "I don't sit"
+       ]
       ],
       [
-       "Helista!",
-       "ma helistan",
-       "ma ei helista"
+       [
+        "Helista!",
+        "زنگ بزن!",
+        "Call!"
+       ],
+       [
+        "ma helistan",
+        "زنگ می‌زنم",
+        "I call"
+       ],
+       [
+        "ma ei helista",
+        "زنگ نمی‌زنم",
+        "I don't call"
+       ]
       ],
       [
-       "Joo!",
-       "ma joon",
-       "ma ei joo"
+       [
+        "Joo!",
+        "بنوش!",
+        "Drink!"
+       ],
+       [
+        "ma joon",
+        "می‌نوشم",
+        "I drink"
+       ],
+       [
+        "ma ei joo",
+        "نمی‌نوشم",
+        "I don't drink"
+       ]
       ],
       [
-       "Tee!",
-       "ma teen",
-       "ma ei tee"
+       [
+        "Tee!",
+        "بکن!",
+        "Do!"
+       ],
+       [
+        "ma teen",
+        "می‌کنم",
+        "I do"
+       ],
+       [
+        "ma ei tee",
+        "نمی‌کنم",
+        "I don't do"
+       ]
       ]
      ]
     },
@@ -1249,15 +1376,59 @@
   "kohe": "فوراً",
   "lähed": "می‌روی"
  },
- "say": {
-  "fa": {
-   "neiu": "دخترِ جوان، خانم",
-   "noormees": "مردِ جوان، آقا",
-   "teller": "تحویلدارِ بانک",
-   "õhtu": "عصر، اولِ شب"
-  },
-  "en": {
-   "Kuhu?": "Where to?"
-  }
+ "gloss_en": {
+  "Anna": "Anna (woman's name)",
+  "Jaan": "Jaan (man's name)",
+  "Jaani": "Jaan's",
+  "Ants": "Ants (man's name)",
+  "on": "is",
+  "olen": "(I) am",
+  "kus": "where",
+  "minu": "my",
+  "kodus": "at home",
+  "koju": "(to) home",
+  "siin": "here",
+  "tööl": "at work",
+  "tööle": "to work",
+  "ja": "and",
+  "ka": "also, too",
+  "sa": "you",
+  "tuleb": "comes",
+  "istub": "sits",
+  "helistab": "calls",
+  "joob": "drinks",
+  "tahab": "wants",
+  "taha": "want; with ei: (I) don't want",
+  "rohkem": "more",
+  "lähen": "I go",
+  "ütleb": "says",
+  "mulle": "to me",
+  "veel": "still, more",
+  "kohvi": "coffee (object form)",
+  "niimoodi": "like this",
+  "pole": "is not",
+  "tänu": "thanks",
+  "väärt": "worth",
+  "valmis": "ready",
+  "ilus": "beautiful",
+  "homme": "tomorrow",
+  "õhtul": "in the evening",
+  "külm": "cold",
+  "sõber": "friend",
+  "isale": "to father",
+  "mul": "for me",
+  "läheb": "goes; mul läheb hästi = I'm doing well",
+  "hästi": "well",
+  "ööd": "night; head ööd = good night",
+  "head": "good (in wishes)",
+  "kõike": "everything",
+  "aega": "time; head aega = goodbye",
+  "hommikust": "morning; tere hommikust = good morning",
+  "päevast": "day; tere päevast = good afternoon",
+  "õhtust": "evening; tere õhtust = good evening",
+  "õhtut": "evening; head õhtut = have a nice evening",
+  "hommikut": "morning; head hommikut = good morning",
+  "kohe": "right away",
+  "lähed": "you go"
  }
 }

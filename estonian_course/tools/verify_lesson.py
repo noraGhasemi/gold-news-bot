@@ -39,8 +39,8 @@ def sentences(les):
         yield "sentence", w[3], w[4] + (f" | EN: {w[6]}" if len(w) >= 7 else "")
     for t in les.get("text", {}).get("sentences", []):
         yield "text", t[0], t[1] + (f" | EN: {t[2]}" if len(t) > 2 else "")
-    for et, fa in les.get("grammar", {}).get("examples", []):
-        yield "grammar", et, fa
+    for ex in les.get("grammar", {}).get("examples", []):
+        yield "grammar", ex[0], ex[1] + (f" | EN: {ex[2]}" if len(ex) > 2 else "")
 
 
 def main():

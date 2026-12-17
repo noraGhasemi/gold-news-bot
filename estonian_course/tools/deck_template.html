@@ -28,8 +28,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 .bar i{display:block;height:100%;width:0;background:var(--blue);transition:width .2s}
 .track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .track::-webkit-scrollbar{display:none}
-.page{flex:0 0 100%;scroll-snap-align:center;overflow-y:auto;display:flex;align-items:center;justify-content:center;padding:12px max(5vw,16px,env(safe-area-inset-left,0px))}
-.card{width:100%;max-width:760px;text-align:center;display:flex;flex-direction:column;gap:6px}
+.page{flex:0 0 100%;scroll-snap-align:center;overflow-y:auto;display:flex;justify-content:center;padding:12px max(5vw,16px,env(safe-area-inset-left,0px))}
+.card{margin:auto 0;width:100%;max-width:760px;text-align:center;display:flex;flex-direction:column;gap:6px}
 .emo{font-size:clamp(84px,15vh,150px);line-height:1.1}
 .w{font-size:min(clamp(42px,8vh,78px),var(--fit,999px));font-weight:700;line-height:1.1;overflow-wrap:anywhere}
 .wpr{font-size:clamp(20px,3vh,28px)}
@@ -85,6 +85,29 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 .gl .glh{font-weight:700}
 .gl .et{font-weight:700}
 .gl .gi{display:inline-block;unicode-bidi:isolate;margin:0 4px}
+.gl .en,.lt td .te{font-family:"Noto Sans",sans-serif;direction:ltr;unicode-bidi:isolate}
+.lt td .te{display:block;font-size:.8em}
+.lt td.en{font-size:.9em}
+.quiz{gap:10px;max-width:560px}
+.qn{color:var(--pr);font-size:14px}
+.qfa{font-size:clamp(24px,3.6vh,32px);font-weight:700}
+.qen{font-size:clamp(18px,2.6vh,22px)}
+.qin{width:100%;font:700 clamp(22px,3.4vh,30px) "Noto Sans",sans-serif;color:var(--et);background:var(--soft);border:2px solid var(--line);border-radius:14px;padding:10px 14px;text-align:center;direction:ltr}
+.qin:focus{outline:none;border-color:var(--blue)}
+.qin.ok{border-color:var(--et)}
+.qin.bad{border-color:#c0392b}
+.keys{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;direction:ltr}
+.keys button,.qb button{font:700 20px "Noto Sans",sans-serif;min-width:48px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
+.qb{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.qb button{font:700 17px Vazirmatn,sans-serif;padding:0 18px}
+.qb .main{background:var(--blue);border-color:var(--blue);color:#fff;min-width:140px}
+.fb{min-height:1.6em;font-size:clamp(17px,2.5vh,21px);line-height:1.7}
+.fb .good{color:var(--et);font-weight:700}
+.fb .bad{color:#c0392b;font-weight:700}
+.fb .ans{font:700 clamp(22px,3.4vh,30px) "Noto Sans",sans-serif;color:var(--et);direction:ltr;unicode-bidi:isolate;display:block}
+.fb .ans mark{background:#ffd54f;color:#111;border-radius:4px;padding:0 2px}
+.fb .yours{font-family:"Noto Sans",sans-serif;direction:ltr;unicode-bidi:isolate;text-decoration:line-through;color:var(--pr)}
+.qlist{font-size:16px;line-height:2}
 </style>
 
 <header class="top">
@@ -124,13 +147,14 @@ document.getElementById('ver').textContent = 'Tund ' + D.meta.num + ' · ' + D.m
 
 function glossHtml(g) {
   if (!g || !g.length) return '';
-  return `<div class="gl fa"><span class="glh">کلمهٔ تازه:</span> ${g.map(x => `<span class="gi" dir="rtl">(<bdi class="et">${esc(x[0])}</bdi> <span class="pr">${esc(x[1])}</span> = ${esc(x[2])})</span>`).join(' ')}</div>`;
+  return `<div class="gl fa"><span class="glh">کلمهٔ تازه:</span> ${g.map(x => `<span class="gi" dir="rtl">(<bdi class="et">${esc(x[0])}</bdi> <span class="pr">${esc(x[1])}</span> = ${esc(x[2])}${x[3] ? ` / <bdi class="en">${esc(x[3])}</bdi>` : ''})</span>`).join(' ')}</div>`;
 }
 function cellHtml(kind, c) {
   if (kind === 'L') return `<td class="L"><bdi class="et">${esc(c)}</bdi></td>`;
   if (kind === 'fa') return `<td class="fa">${rich(c)}</td>`;
+  if (kind === 'en') return `<td class="en" dir="ltr">${esc(c)}</td>`;
   if (!c.et) return '<td></td>';
-  return `<td><bdi class="et">${esc(c.et)}</bdi><span class="pr">${esc(c.pron)}</span>${c.fa ? `<span class="tf">${esc(c.fa)}</span>` : ''}</td>`;
+  return `<td><bdi class="et">${esc(c.et)}</bdi><span class="pr">${esc(c.pron)}</span>${c.fa ? `<span class="tf">${esc(c.fa)}</span>` : ''}${c.en ? `<span class="te en">${esc(c.en)}</span>` : ''}</td>`;
 }
 function tableHtml(t) {
   if (!t) return '';
@@ -151,10 +175,11 @@ function card(p) {
     <div class="s et">${esc(p.opp.sent_et)}</div><div class="spr pr">${esc(p.opp.sent_pron)}</div><div class="sfa fa">${esc(p.opp.sent_fa)}</div><div class="sen en">${esc(p.opp.sent_en)}</div></div>` : ''}${glossHtml(p.gloss)}</div>`;
   if (p.kind === 'text') return `<div class="card"><div class="big et">${esc(p.et)}</div><div class="spr pr">${esc(p.pron)}</div>
     <div class="sfa fa">${esc(p.fa)}</div>${p.en ? `<div class="sen en">${esc(p.en)}</div>` : ''}${glossHtml(p.gloss)}</div>`;
+  if (p.kind === 'quiz') return `<div class="card quiz" id="quiz"></div>`;
   if (p.kind === 'explain') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div><div class="ex fa">${p.lines.map(l => `<p>${rich(l)}</p>`).join('')}</div></div>`;
   if (p.kind === 'grammar') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div>
     <div class="formula fa">${p.formula_fa.map(l => /[\u0600-\u06FF]/.test(l) ? `<div>${rich(l)}</div>` : `<div dir="ltr">${rich(l)}</div>`).join('')}</div>
-    <div class="big et" style="margin-top:12px">${esc(p.et)}</div><div class="spr pr">${esc(p.pron)}</div><div class="sfa fa">${esc(p.fa)}</div>${glossHtml(p.gloss)}</div>`;
+    <div class="big et" style="margin-top:12px">${esc(p.et)}</div><div class="spr pr">${esc(p.pron)}</div><div class="sfa fa">${esc(p.fa)}</div>${p.en ? `<div class="sen en">${esc(p.en)}</div>` : ''}${glossHtml(p.gloss)}</div>`;
   return '';
 }
 track.innerHTML = P.map((p, i) => `<section class="page" data-i="${i}">${card(p)}</section>`).join('');
@@ -162,7 +187,7 @@ const pages = [...track.children];
 function fitAll() {
   pages.forEach(pg => {
     const c = pg.firstElementChild;
-    if (!c) return;
+    if (!c || c.id === 'quiz') return;
     c.style.zoom = '';
     let z = 1;
     while (pg.scrollHeight > pg.clientHeight && z > 0.55) { z -= 0.03; c.style.zoom = z; }
@@ -220,10 +245,107 @@ document.getElementById('go').onclick = () => {
   ui(); loop(cur);
 };
 document.addEventListener('keydown', e => {
+  if (e.target.closest && e.target.closest('input')) return;
   if (e.key === 'ArrowRight') go(cur + 1);
   if (e.key === 'ArrowLeft') go(cur - 1);
   if (e.key === ' ') { e.preventDefault(); document.getElementById('play').click(); }
 });
+// ---------- writing test ----------
+const QP = P.find(p => p.kind === 'quiz');
+const qbox = document.getElementById('quiz');
+if (QP && qbox) {
+  const U = D.meta.ui || {};
+  const qa = new Audio();
+  const norm = s => s.normalize('NFC').toLowerCase().replace(/[.,!?;:…"«»()]/g, ' ').replace(/[\u2010-\u2015-]/g, '-').replace(/\s+/g, ' ').trim();
+  const plain = s => s.replace(/õ/g, 'o').replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/š/g, 's').replace(/ž/g, 'z');
+  const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  // letters of the right answer that the learner's answer does not match (longest common subsequence)
+  function marked(right, got) {
+    const a = [...right], b = [...got], n = a.length, m = b.length;
+    const L = Array.from({length: n + 1}, () => new Array(m + 1).fill(0));
+    for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--)
+      L[i][j] = a[i].toLowerCase() === b[j].toLowerCase() ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+    const keep = new Array(n).fill(false);
+    for (let i = 0, j = 0; i < n && j < m;) {
+      if (a[i].toLowerCase() === b[j].toLowerCase()) { keep[i] = true; i++; j++; }
+      else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++;
+    }
+    return a.map((c, i) => keep[i] || !/\p{L}/u.test(c) ? esc(c) : `<mark>${esc(c)}</mark>`).join('');
+  }
+  let order = [], at = 0, right = 0, wrong = [], answered = false;
+  function intro() {
+    qbox.innerHTML = `<div class="gt fa">${esc(U.quiz_title)}</div><p class="lp fa">${esc(U.quiz_intro)}</p>
+      <p class="note fa">${esc(U.quiz_note)}</p><div class="qb"><button class="main" id="qgo">${esc(U.quiz_start)} (${QP.items.length})</button></div>`;
+    document.getElementById('qgo').onclick = () => begin(QP.items);
+  }
+  const top = () => { qbox.parentElement.scrollTop = 0; };
+  function begin(list) { order = shuffle(list); at = 0; right = 0; wrong = []; ask(); }
+  function ask() {
+    if (at >= order.length) return done();
+    const q = order[at]; answered = false; top();
+    qbox.innerHTML = `<div class="qn">${at + 1} / ${order.length}</div><div class="emo">${esc(q.emoji)}</div>
+      <div class="qfa fa">${esc(q.fa)}</div>${q.en ? `<div class="qen en">${esc(q.en)}</div>` : ''}
+      <input class="qin" id="qin" type="text" dir="ltr" lang="et" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="${esc(U.quiz_placeholder)}">
+      <div class="keys">${['õ', 'ä', 'ö', 'ü', 'š', 'ž'].map(k => `<button type="button" data-k="${k}">${k}</button>`).join('')}</div>
+      <div class="fb fa" id="qfb" aria-live="polite"></div>
+      <div class="qb"><button class="main" id="qok">${esc(U.quiz_check)}</button>${q.audio ? `<button id="qlisten">${esc(U.quiz_listen)}</button>` : ''}<button id="qskip">${esc(U.quiz_skip)}</button></div>`;
+    const inp = document.getElementById('qin');
+    qbox.querySelectorAll('.keys button').forEach(b => {
+      b.onmousedown = e => e.preventDefault();
+      b.onclick = () => {
+        const s = inp.selectionStart ?? inp.value.length, e2 = inp.selectionEnd ?? inp.value.length;
+        inp.value = inp.value.slice(0, s) + b.dataset.k + inp.value.slice(e2);
+        inp.focus(); inp.setSelectionRange(s + 1, s + 1);
+      };
+    });
+    document.getElementById('qok').onclick = () => answered ? next() : check(false);
+    document.getElementById('qskip').onclick = () => answered ? next() : check(true);
+    const l = document.getElementById('qlisten');
+    if (l) l.onclick = () => { stop(); qa.src = q.audio; qa.currentTime = 0; qa.play().catch(() => {}); };
+    inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); answered ? next() : check(false); } });
+    if (at > 0) inp.focus();
+  }
+  function check(skip) {
+    const q = order[at], inp = document.getElementById('qin'), fb = document.getElementById('qfb');
+    const got = norm(inp.value), want = norm(q.et);
+    if (!skip && !got) { inp.focus(); return; }
+    const words = x => new Set((x.fa + ' ' + x.en).toLowerCase().split(/[\s.,!?;:()\/\u060c\u061b\u061f]+/).filter(w => w.length >= 3));
+    const close = x => { const a = words(x), b = words(q); return [...a].some(w => b.has(w)); };
+    // only a word whose meaning overlaps this one is "another right word"; any other answer is wrong
+    const other = !skip && got !== want && QP.items.find(x => norm(x.et) === got && close(x));
+    if (other) {
+      // another word of this lesson with a close meaning: not counted, the learner tries again
+      fb.innerHTML = `<span class="bad">${esc(U.quiz_other)}</span> <bdi class="et"><b>${esc(other.et)}</b></bdi> = ${esc(other.fa)} / <bdi class="en">${esc(other.en)}</bdi><br>${esc(U.quiz_other2)}`;
+      inp.select();
+      return;
+    }
+    answered = true; inp.readOnly = true;
+    if (!skip && got === want) {
+      right++; inp.classList.add('ok');
+      fb.innerHTML = `<span class="good">✓ ${esc(U.quiz_right)}</span><span class="ans">${esc(q.et)}</span>`;
+    } else {
+      wrong.push(q); inp.classList.add('bad');
+      const almost = !skip && plain(got) === plain(want);
+      fb.innerHTML = `<span class="bad">✗ ${esc(almost ? U.quiz_almost : U.quiz_wrong)}</span><span class="ans">${skip ? esc(q.et) : marked(q.et, inp.value)}</span>` +
+        (skip ? '' : `<span>${esc(U.quiz_yours)} <bdi class="yours">${esc(inp.value)}</bdi></span>`);
+    }
+    document.getElementById('qok').textContent = U.quiz_next;
+    document.getElementById('qskip').hidden = true;
+    if (q.audio) { stop(); qa.src = q.audio; qa.currentTime = 0; qa.play().catch(() => {}); }
+  }
+  function next() { at++; ask(); }
+  function done() {
+    top();
+    qbox.innerHTML = `<div class="gt fa">${esc(U.quiz_done)}</div>
+      <div class="big"><bdi>${right} / ${order.length}</bdi> <span class="fa">${esc(U.quiz_score)}</span></div>
+      ${wrong.length ? `<p class="lp fa">${esc(U.quiz_review)}</p><div class="qlist">${wrong.map(q => `<div><bdi class="et"><b>${esc(q.et)}</b></bdi> = <span class="fa">${esc(q.fa)}</span> / <span class="en">${esc(q.en)}</span></div>`).join('')}</div>` : ''}
+      <div class="qb">${wrong.length ? `<button class="main" id="qre">${esc(U.quiz_retry)} (${wrong.length})</button>` : ''}<button id="qall">${esc(U.quiz_restart)}</button></div>`;
+    const w = wrong.slice();
+    if (w.length) document.getElementById('qre').onclick = () => begin(w);
+    document.getElementById('qall').onclick = () => begin(QP.items);
+  }
+  intro();
+}
 let saved = 0;
 try { saved = Number(localStorage.getItem(KEY)) || 0; } catch (e) {}
 cur = Math.min(saved, P.length - 1);

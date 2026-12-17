@@ -94,7 +94,7 @@ def lesson_html(les, meta, date):
         parts.append(f"<h3>{rich(g['title_fa'])}</h3>")
         parts += [f"<p>{rich(x)}</p>" for x in g.get("explain_fa", [])]
         parts.append("<div class='formula'>" + "".join(f"<div>{rich(l)}</div>" for l in g["formula_fa"]) + "</div>")
-        parts.append("<table class='dlg'>" + "".join(f"<tr><td>{etp(a)}</td><td class='sfa'>{html.escape(b)}</td></tr>" for a, b in g["examples"]) + "</table>")
+        parts.append("<table class='dlg'>" + "".join(f"<tr><td>{etp(a)}</td><td class='sfa'>{html.escape(b)}</td></tr>" for a, b, *_ in g["examples"]) + "</table>")
     dlg = les.get("dialogue")
     if dlg:
         parts.append(f"<h3>{html.escape(dlg['title_fa'])}</h3><table class='dlg'>")

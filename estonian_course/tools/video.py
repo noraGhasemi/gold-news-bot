@@ -44,7 +44,6 @@ WORD_GAP, SENT_GAP, INWORD_GAP = 1.0, 1.0, 0.25
 REPEAT_GAP = 1.0  # between the two readings of the same sentence
 STEP_GAP = 2.0  # format 6: between slow and normal readings, and between word and sentence
 SLOW_WORD_GAP = 0.5  # slow reading of a phrase or sentence: one word at a time, 0.5 s apart
-MEANING_GAP = 1.0  # before and between the spoken Persian and English meanings
 TRIM_DB, TRIM_MARGIN = -50.0, 0.01
 MIN_LONG_RATIO = 0.35
 TOKEN = re.compile(r"[0-9A-Za-zÕÄÖÜõäöüŠšŽž]+(?:[-'][0-9A-Za-zÕÄÖÜõäöüŠšŽž]+)*")
@@ -161,15 +160,26 @@ def page_cells(pg):
     return out
 
 
+class Glossary(dict):
+    """key -> Persian meaning; .en holds the English meaning of the same keys (may be missing)."""
+    en: dict
+
+
 def make_glossary(les):
     """Meaning of every word form the lesson uses: headwords, opposites, plus the lesson's own gloss list."""
-    g = {}
+    g, en = Glossary(), {}
     for w in les["words"] + les.get("work", []):
-        # phrase cards («Tere hommikust!») are keyed by their words, without punctuation
-        g[" ".join(TOKEN.findall(w[1])).lower() or w[1].lower()] = w[2]
+        # phrase cards are keyed by their words, without punctuation
+        key = " ".join(TOKEN.findall(w[1])).lower() or w[1].lower()
+        g[key] = w[2]
+        if len(w) >= 7 and isinstance(w[5], str):
+            en[key] = w[5]
         if isinstance(w[-1], dict):
             g[w[-1]["opp"].lower()] = w[-1]["opp_fa"]
+            en[w[-1]["opp"].lower()] = w[-1].get("opp_en", "")
     g.update(les.get("gloss", {}))
+    en.update(les.get("gloss_en", {}))
+    g.en = en
     return g
 
 
@@ -199,7 +209,9 @@ def gloss_for(texts, known, glossary, on_page=()):
         if key[0].isupper():
             known.add(key.lower())  # names: explain once
     # parentheses inside a meaning would nest inside the page's own parentheses
-    return [[k, pron(k), re.sub(r"\s*\((.*?)\)", r"، \1", glossary[k])] for k in out]
+    en = getattr(glossary, "en", {})
+    return [[k, pron(k), re.sub(r"\s*\((.*?)\)", r"، \1", glossary[k]), re.sub(r"\s*\((.*?)\)", r", \1", en.get(k, ""))]
+            for k in out]
 
 
 def earlier_known(n: int):
@@ -253,17 +265,6 @@ def build_items(n: int):
     def word_twice(w):
         return slow_words(w) + [("sil", STEP_GAP), ("tts", tts_form(w))]
 
-    from meaning_tts import spoken
-    say = les.get("say", {})
-
-    def meanings(et, fa, en):
-        # spoken once after the two Estonian readings: Persian, then English
-        out = []
-        if fa:
-            out += [("sil", MEANING_GAP), ("fa", spoken(fa, "fa", et, say))]
-        if en:
-            out += [("sil", MEANING_GAP), ("en", spoken(en, "en", et, say))]
-        return out
 
     def word(w, counter, tag=""):
         emo, et, fa, s_et, s_fa = w[:5]
@@ -271,7 +272,7 @@ def build_items(n: int):
         opp = w[-1] if isinstance(w[-1], dict) else None
         slide = {"type": "word", "emoji": emo, "et": et, "pron": pron(et), "fa": fa, "en": en, "sent_et": s_et,
                  "sent_pron": pron(s_et), "sent_fa": s_fa, "sent_en": s_en, "counter": counter, "tag": tag}
-        plan = [("sil", 0.8)] + word_twice(et) + meanings(et, fa, en) + [("sil", STEP_GAP)] + twice(s_et)
+        plan = [("sil", 0.8)] + word_twice(et) + [("sil", STEP_GAP)] + twice(s_et)
         here = {t.lower() for t in TOKEN.findall(et)} | {" ".join(TOKEN.findall(et)).lower()}
         if opp:
             slide["opp"] = dict(opp, opp_pron=pron(opp["opp"]), sent_pron=pron(opp["sent_et"]))
@@ -299,7 +300,8 @@ def build_items(n: int):
                     if kind == "et":
                         out.append({"et": cell, "pron": pron(cell) if cell else ""})
                     elif kind == "ex":
-                        out.append({"et": cell[0], "pron": pron(cell[0]), "fa": cell[1]})
+                        out.append({"et": cell[0], "pron": pron(cell[0]), "fa": cell[1],
+                                    "en": cell[2] if len(cell) > 2 else ""})
                     else:
                         out.append(cell)
                 rows.append(out)
@@ -326,9 +328,10 @@ def build_items(n: int):
         secs = round(5 + 0.07 * sum(len(x) for x in chunk), 1)
         items.append({"slide": {"type": "explain", "title_fa": g["title_fa"], "lines": chunk, "tag": ui["grammar_tag"]},
                       "plan": [("sil", secs)], "kind": "explain"})
-    for i, (et, fa) in enumerate(g["examples"], 1):
+    for i, ex in enumerate(g["examples"], 1):
+        et, fa, en = ex[0], ex[1], (ex[2] if len(ex) > 2 else "")
         items.append({"slide": {"type": "grammar", "title_fa": g["title_fa"], "formula_fa": g["formula_fa"],
-                                "et": et, "pron": pron(et), "fa": fa, "counter": f"{i} / {len(g['examples'])}",
+                                "et": et, "pron": pron(et), "fa": fa, "en": en, "counter": f"{i} / {len(g['examples'])}",
                                 "tag": ui["grammar_tag"], "gloss": gloss_for([et], known, glossary)},
                       "plan": [("sil", 0.8)] + twice(et) + [("sil", 3.0)], "kind": "grammar"})
     if review:
@@ -353,6 +356,11 @@ def build_items(n: int):
                                 "counter": f"{i} / {len(txt['sentences'])}", "tag": ui["text_tag"],
                                 "gloss": gloss_for([et], known, glossary)},
                       "plan": [("sil", 0.8)] + twice(et) + [("sil", 2.5)], "kind": "text"})
+    # writing test: the meaning is shown, the learner types the Estonian word (format 7 and later)
+    if les.get("format", 0) >= 7:
+        quiz = [{"emoji": w[0], "et": w[1], "fa": w[2], "en": w[5] if len(w) >= 7 else ""} for w in les["words"]]
+        title(ui["quiz_title"], "Kirjuta!", ui["quiz_sub"])
+        items.append({"slide": {"type": "quiz", "items": quiz, "tag": ui["quiz_tag"]}, "plan": [], "kind": "quiz"})
     return items
 
 

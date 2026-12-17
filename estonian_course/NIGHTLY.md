@@ -78,12 +78,12 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
    SendUserFile (display "render") together with the link.
    Needs api.tartunlp.ai. If the TTS API fails, never use another voice for Estonian; report at 07:45.
    Audio pattern (learner's request 2026-12-17): Estonian slow (a phrase or sentence one word at a time,
-   0.5 s apart), then normal speed; on word cards the meaning follows once in Persian, then in English.
-   The meanings use offline Piper voices (tools/meaning_tts.py): `pip install "sherpa-onnx==1.13.8"`
-   first (2.x cannot run Piper voices). Models (Persian ganji, English lessac, Whisper small for the
-   check, about 800 MB) download from github.com releases into /tmp/estonian_build/voices on first use.
-   Lines printed as "listen:" are meanings Whisper did not hear as written; mention them in the report.
-   A lesson may fix a spoken meaning with "say": {"fa": {et: text}} (e.g. the ezafe mark U+0650).
+   0.5 s apart), then normal speed. Meanings are NOT spoken; they are written in Persian AND English
+   everywhere: word cards (fields 2 and 5), "gloss_en" beside "gloss", grammar examples [et, fa, en],
+   table "ex" cells [et, fa, en] and an "en" column next to every meaning column.
+   The deck ends with a writing test (built automatically from the 50 words): the learner sees the
+   meaning, types the Estonian word (buttons for õ ä ö ü š ž), presses check; wrong letters are marked.
+   Audio files carry a content hash in their name, so publish new names and remove the old ones.
 5. Open the deck at 390x844 in Playwright (wrap it in a doctype/charset/viewport page): no page errors,
    no horizontal scroll; screenshot a word, a text and a grammar page and look at them.
 6. No PDF (learner, 2026-12-17: "I do not want a PDF"). Deliver the interactive slides instead: send

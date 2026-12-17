@@ -6,8 +6,8 @@ Writes: deck/lessonNN/index.html and deck/lessonNN/a/NNN.mp3
 Audio per page (the page repeats it, with 5 s of silence in between, while it is open): see
 tools/video.py build_items. Every word and sentence is read slowly (the voice's own slow mode,
 speed 0.7; a phrase or sentence one word at a time, 0.5 s apart), then at normal speed, with 2 s gaps.
-On word cards the meaning follows once in Persian and once in English (tools/meaning_tts.py, offline
-Piper voices); all Estonian audio is TartuNLP. Checks every clip for collapsed long vowels and compares the voice's
+Meanings are written (Persian and English), never spoken. The last page is a writing test: each word
+has its own short clip (normal speed) that the learner can play. Checks every clip for collapsed long vowels and compares the voice's
 normalized text with the written text (catches words read differently from their spelling).
 """
 import datetime
@@ -21,7 +21,6 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import video  # noqa: E402
-import meaning_tts  # noqa: E402
 from translit import pron  # noqa: E402
 
 COURSE = Path(__file__).resolve().parent.parent
@@ -52,11 +51,6 @@ def main():
             diff = [(w, x) for w, x in zip(written, said) if w != x and w not in TRANSLIT_EXCEPTIONS]
             if diff or len(said) != len(written):
                 misread.append((t, diff or said))
-    meanings = list(dict.fromkeys((k, x) for it in items for k, x in it["plan"] if k in ("fa", "en")))
-    for k, t in meanings:
-        clips[(k, t)] = meaning_tts.synth(t, k, work)
-    for lang, t, heard, score in meaning_tts.report(work, meanings):
-        print(f"  listen: {lang} {t!r} was heard by Whisper as {heard!r} (score {score})")
     if bad:
         raise SystemExit(f"pronunciation check failed: {bad}")
     if misread:
@@ -85,10 +79,26 @@ def main():
             name = f"{i:03d}-{hashlib.sha1(tmp.read_bytes()).hexdigest()[:8]}.mp3"
             tmp.rename(out / "a" / name)
             page["audio"] = f"a/{name}"
+        if it["kind"] == "quiz":
+            for j, q in enumerate(page["items"]):
+                key = ("tts", video.tts_form(q["et"]))
+                if key not in clips:
+                    raise SystemExit(f"no clip for quiz word {q['et']!r}")
+                wav = work / f"deck_{n:02d}_q{j:02d}.wav"
+                with wave.open(str(wav), "wb") as w:
+                    w.setnchannels(1); w.setsampwidth(2); w.setframerate(video.SR)
+                    w.writeframes(video.load_clip(clips[key], work).tobytes())
+                tmp = out / "a" / f"q{j:02d}.tmp.mp3"
+                video.run(["ffmpeg", "-y", "-i", str(wav), "-ac", "1", "-c:a", "libmp3lame", "-b:a", "56k", str(tmp)])
+                name = f"q{j:02d}-{hashlib.sha1(tmp.read_bytes()).hexdigest()[:8]}.mp3"
+                tmp.rename(out / "a" / name)
+                q["audio"] = f"a/{name}"
         pages.append(page)
     syl = {m["num"]: m for m in json.load(open(COURSE / "syllabus.json", encoding="utf-8"))["lessons"]}
+    ui = json.load(open(COURSE / "ui.json", encoding="utf-8"))
     meta = {"num": n, "title_et": syl[n]["title_et"], "title_fa": syl[n]["title_fa"],
-            "version": datetime.datetime.now().strftime("%Y-%m-%d %H:%M")}
+            "version": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
+            "ui": {k: v for k, v in ui.items() if k.startswith("quiz_") or k == "gloss_head"}}
     tpl = (COURSE / "tools" / "deck_template.html").read_text(encoding="utf-8")
     data = json.dumps({"meta": meta, "pages": pages}, ensure_ascii=False).replace("</", "<\\/")
     html = tpl.replace("__TITLE__", f"Eesti keel – tund {n}").replace("__DATA__", data)

@@ -176,8 +176,8 @@ def et_strings(lesson):
             yield f"opposite sentence of {w[1]}", w[-1]["sent_et"]
     for t in lesson.get("text", {}).get("sentences", []):
         yield "text", t[0]
-    for et, _fa in lesson.get("grammar", {}).get("examples", []):
-        yield "grammar", et
+    for ex in lesson.get("grammar", {}).get("examples", []):
+        yield "grammar", ex[0]
     for pg in lesson.get("grammar", {}).get("pages", []):
         t = pg.get("table")
         if t:
