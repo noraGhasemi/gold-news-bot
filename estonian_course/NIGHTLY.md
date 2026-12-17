@@ -79,8 +79,8 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
    Needs api.tartunlp.ai. If the TTS API fails, never use another voice; report at 07:45.
 5. Open the deck at 390x844 in Playwright (wrap it in a doctype/charset/viewport page): no page errors,
    no horizontal scroll; screenshot a word, a text and a grammar page and look at them.
-6. Build the lesson PDF: `python3 tools/lesson_pdf.py N pdf/tundNN.pdf`; render a few pages and look at them;
-   send it with SendUserFile next to the MP4.
+6. No PDF (learner, 2026-12-17: "PDF نمی‌خواهم"). Deliver the interactive slides instead: send
+   `deck/offline/tundNN.html` with SendUserFile (display "render") together with the MP4 and the deck link.
 7. `next_lesson` = N+1. Commit video, timeline, lessons, review, PDF, progress; push.
 8. No message or notification at night.
 9. Buffer: make sure lessons N+1 … N+3 exist in format 7; write/upgrade missing ones, check, commit, push.
@@ -106,7 +106,7 @@ course's own order, 50 per lesson, nothing repeated. Lessons in `lessons/archive
   Grammar structures are still taught before use on `grammar.pages` (as in format 6).
 - `text`: at least 50 new sentences using every card. `tools/check_lesson.py` enforces all of this.
 - Checks as before: check_lesson (0 problems), verify_lesson (TartuNLP grammar + translation; flags on
-  Keeleklikk's own phrases are kept and reported), pron_check (long sounds), deck build checks; then the PDF.
+  Keeleklikk's own phrases are kept and reported), pron_check (long sounds), deck build checks; then the slides (deck) and the MP4. No PDF.
 - Unreferenced dictionary entries (761, no lesson number) come after the referenced ones; before reaching them,
   regroup them by topic instead of alphabetical order.
 
