@@ -197,6 +197,25 @@ def gloss_for(texts, known, glossary, on_page=()):
     return [[k, pron(k), re.sub(r"\s*\((.*?)\)", r"، \1", glossary[k])] for k in out]
 
 
+def earlier_known(n: int):
+    """Word forms taught in earlier format-5/6 lessons (headwords, opposites, taught forms, page forms, names)."""
+    known = set()
+    for f in sorted((COURSE / "lessons").glob("lesson*.json")):
+        o = json.load(open(f, encoding="utf-8"))
+        if o.get("format") not in (5, 6) or o["num"] >= n:
+            continue
+        for w in o["words"] + o.get("work", []):
+            known.update(t.lower() for t in TOKEN.findall(w[1]))
+            if isinstance(w[-1], dict):
+                known.update(t.lower() for t in TOKEN.findall(w[-1]["opp"]))
+        known.update(x.lower() for x in o.get("taught_forms", []))
+        for pg in o.get("grammar", {}).get("pages", []):
+            known.update(x.lower() for x in pg.get("teaches", []))
+        for k in o.get("gloss", {}):
+            known.update(t.lower() for t in TOKEN.findall(k))
+    return known
+
+
 def build_items(n: int):
     from translit import pron
     les = json.load(open(COURSE / "lessons" / f"lesson{n:02d}.json", encoding="utf-8"))
@@ -205,7 +224,7 @@ def build_items(n: int):
     rev_path = COURSE / "review" / f"lesson{n:02d}.json"
     review = json.load(open(rev_path, encoding="utf-8")) if rev_path.exists() else []
     items = []
-    known = set()
+    known = earlier_known(n)
     glossary = make_glossary(les)
 
     def title(title_fa, title_et="", sub_fa=""):

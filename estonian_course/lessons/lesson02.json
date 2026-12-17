@@ -1,828 +1,289 @@
 {
  "num": 2,
- "explain": [
-  {
-   "h": "سلام بر اساس ساعت روز",
-   "p": [
-    "[[Tere]] همیشه و همه‌جا درست است. ولی برای ساعت‌های مختلف روز این‌ها را هم می‌گویند:"
-   ],
-   "table": {
-    "head": [
-     "استونیایی",
-     "فارسی",
-     "کی؟"
-    ],
-    "rows": [
-     [
-      "[[Tere hommikust!]]",
-      "صبح بخیر",
-      "صبح"
-     ],
-     [
-      "[[Tere päevast!]]",
-      "روز بخیر",
-      "ظهر و بعدازظهر"
-     ],
-     [
-      "[[Tere õhtust!]]",
-      "عصر بخیر",
-      "عصر و شب"
-     ],
-     [
-      "[[Head ööd!]]",
-      "شب بخیر",
-      "موقع خواب"
-     ]
-    ]
-   }
-  },
-  {
-   "h": "خداحافظی",
-   "p": [
-    "[[Head aega!]] = خداحافظ (همه‌جا). [[Nägemist!]] = به امید دیدار. [[Homseni!]] = تا فردا. [[Tšau!]] فقط با دوست‌ها.",
-    "[[head]] یعنی «خوب». [[Head päeva!]] = روز خوبی داشته باشی، [[Head õhtut!]] = عصر خوبی داشته باشی."
-   ]
-  },
-  {
-   "h": "تو یا شما؟",
-   "p": [
-    "مثل فارسی، استونیایی هم «تو» ([[sina]]) و «شما» ([[teie]]) دارد. با غریبه‌ها و آدم‌های بزرگ‌تر «شما» بگویید.",
-    "بعد از «حالت چطور است؟» می‌پرسیم: [[Ja sul?]] = و تو؟ یا [[Ja teil?]] = و شما؟",
-    "[[Mul läheb hästi.]] کلمه‌به‌کلمه یعنی «برای من خوب می‌گذرد» = حالم خوب است."
-   ]
-  }
- ],
- "words": [
-  [
-   "🌅",
-   "tere hommikust",
-   "صبح بخیر",
-   "Tere hommikust, ema!",
-   "صبح بخیر، مادر!",
-   "good morning",
-   "Good morning, Mom!"
-  ],
-  [
-   "🌞",
-   "tere päevast",
-   "روز بخیر",
-   "Tere päevast, härra Tamm!",
-   "روز بخیر، آقای تام!",
-   "good afternoon",
-   "Good afternoon, Mr. Tamm!"
-  ],
-  [
-   "🌆",
-   "tere õhtust",
-   "عصر بخیر",
-   "Tere õhtust, Anna!",
-   "عصر بخیر، آنا!",
-   "good evening",
-   "Good evening, Anna!"
-  ],
-  [
-   "😴",
-   "head ööd",
-   "شب بخیر",
-   "Head ööd, isa!",
-   "شب بخیر، پدر!",
-   "good night",
-   "Good night, Dad!"
-  ],
-  [
-   "👋",
-   "head aega",
-   "خداحافظ",
-   "Head aega, Mari!",
-   "خداحافظ، ماری!",
-   "goodbye",
-   "Goodbye, Mari!"
-  ],
-  [
-   "🙂",
-   "nägemist",
-   "به امید دیدار",
-   "Nägemist, homseni!",
-   "به امید دیدار، تا فردا!",
-   "see you",
-   "See you, until tomorrow!"
-  ],
-  [
-   "📆",
-   "homseni",
-   "تا فردا",
-   "Head aega, homseni!",
-   "خداحافظ، تا فردا!",
-   "until tomorrow",
-   "Goodbye, see you tomorrow!"
-  ],
-  [
-   "✌️",
-   "tšau",
-   "سلام؛ خداحافظ (خودمانی)",
-   "Tšau, Kati!",
-   "سلام، کاتی!",
-   "hi; bye (informal)",
-   "Hi, Kati!"
-  ],
-  [
-   "🤔",
-   "Kuidas läheb?",
-   "حالت چطور است؟",
-   "Tere, Anna! Kuidas läheb?",
-   "سلام آنا! حالت چطور است؟",
-   "How are you?",
-   "Hi, Anna! How are you?"
-  ],
-  [
-   "👍",
-   "hästi",
-   "خوب",
-   "Mul läheb hästi.",
-   "حالم خوب است.",
-   "well, fine",
-   "I'm fine.",
-   {
-    "opp": "halvasti",
-    "opp_fa": "بد",
-    "opp_en": "badly",
-    "sent_et": "Mul läheb halvasti.",
-    "sent_fa": "حالم بد است.",
-    "sent_en": "I'm not well."
-   }
-  ],
-  [
-   "😄",
-   "väga hästi",
-   "خیلی خوب",
-   "Väga hästi, aitäh!",
-   "خیلی خوب، ممنون!",
-   "very well",
-   "Very well, thank you!"
-  ],
-  [
-   "😐",
-   "nii ja naa",
-   "بد نیست، ای",
-   "Kuidas läheb? — Nii ja naa.",
-   "حالت چطور است؟ — بد نیست.",
-   "so-so",
-   "How are you? — So-so."
-  ],
-  [
-   "😞",
-   "halvasti",
-   "بد",
-   "Kahjuks läheb mul täna halvasti.",
-   "متأسفانه امروز حالم بد است.",
-   "badly",
-   "Unfortunately I'm not well today."
-  ],
-  [
-   "🫵",
-   "Ja sul?",
-   "و تو؟",
-   "Hästi, aitäh. Ja sul?",
-   "خوب، ممنون. و تو؟",
-   "And you?",
-   "Fine, thanks. And you?"
-  ],
-  [
-   "🧑‍💼",
-   "Ja teil?",
-   "و شما؟",
-   "Hästi, aitäh. Ja teil?",
-   "خوب، ممنون. و شما؟",
-   "And you? (polite)",
-   "Fine, thanks. And you?"
-  ],
-  [
-   "🙇",
-   "vabandust",
-   "ببخشید",
-   "Vabandust, kus on kool?",
-   "ببخشید، مدرسه کجاست؟",
-   "excuse me, sorry",
-   "Excuse me, where is the school?"
-  ],
-  [
-   "🆗",
-   "pole viga",
-   "اشکالی ندارد",
-   "Vabandust! — Pole viga.",
-   "ببخشید! — اشکالی ندارد.",
-   "no problem, never mind",
-   "Sorry! — Never mind."
-  ],
-  [
-   "💐",
-   "suur aitäh",
-   "خیلی ممنون",
-   "Suur aitäh! — Palun!",
-   "خیلی ممنون! — خواهش می‌کنم!",
-   "thank you very much",
-   "Thank you very much! — You're welcome!"
-  ],
-  [
-   "🚪",
-   "Tere tulemast!",
-   "خوش آمدی!",
-   "Tere tulemast Eestisse!",
-   "به استونی خوش آمدی!",
-   "Welcome!",
-   "Welcome to Estonia!"
-  ],
-  [
-   "🍽️",
-   "Head isu!",
-   "نوش جان!",
-   "Supp on laual. Head isu!",
-   "سوپ روی میز است. نوش جان!",
-   "Enjoy your meal!",
-   "The soup is on the table. Enjoy your meal!"
-  ],
-  [
-   "🎩",
-   "härra",
-   "آقا",
-   "Tere, härra Tamm!",
-   "سلام، آقای تام!",
-   "Mr., sir",
-   "Hello, Mr. Tamm!"
-  ],
-  [
-   "👒",
-   "proua",
-   "خانم",
-   "Tere, proua Kask!",
-   "سلام، خانم کاسک!",
-   "Mrs., madam",
-   "Hello, Mrs. Kask!"
-  ],
-  [
-   "🤝",
-   "Meeldiv tutvuda!",
-   "از آشنایی خوشبختم!",
-   "Mina olen Anna. Meeldiv tutvuda!",
-   "من آنا هستم. از آشنایی خوشبختم!",
-   "Nice to meet you!",
-   "I'm Anna. Nice to meet you!"
-  ],
-  [
-   "🔁",
-   "tere jälle",
-   "دوباره سلام",
-   "Tere jälle, Mart!",
-   "دوباره سلام، مارت!",
-   "hello again",
-   "Hello again, Mart!"
-  ],
-  [
-   "😃",
-   "Väga meeldiv!",
-   "خیلی خوشوقتم!",
-   "Mina olen Kati. — Väga meeldiv!",
-   "من کاتی هستم. — خیلی خوشوقتم!",
-   "Very nice (to meet you)!",
-   "I'm Kati. — Very nice to meet you!"
-  ],
-  [
-   "😔",
-   "kahjuks",
-   "متأسفانه",
-   "Kahjuks ma ei tea.",
-   "متأسفانه نمی‌دانم.",
-   "unfortunately",
-   "Unfortunately, I don't know."
-  ],
-  [
-   "🎂",
-   "Palju õnne!",
-   "تبریک! تولدت مبارک!",
-   "Palju õnne sünnipäevaks!",
-   "تولدت مبارک!",
-   "Congratulations!",
-   "Happy birthday!"
-  ],
-  [
-   "🍀",
-   "Kõike head!",
-   "همه‌چیز به خیر!",
-   "Kõike head ja nägemist!",
-   "همه‌چیز به خیر و به امید دیدار!",
-   "All the best!",
-   "All the best and see you!"
-  ],
-  [
-   "🏖️",
-   "Head nädalavahetust!",
-   "آخر هفتهٔ خوبی داشته باشی!",
-   "Aitäh! Head nädalavahetust!",
-   "ممنون! آخر هفتهٔ خوبی داشته باشی!",
-   "Have a nice weekend!",
-   "Thanks! Have a nice weekend!"
-  ],
-  [
-   "🌤️",
-   "head päeva",
-   "روز خوبی داشته باشی",
-   "Aitäh ja head päeva!",
-   "ممنون و روز خوبی داشته باشی!",
-   "have a nice day",
-   "Thank you and have a nice day!"
-  ],
-  [
-   "🌇",
-   "head õhtut",
-   "عصر خوبی داشته باشی",
-   "Head õhtut, proua Kask!",
-   "عصر خوبی داشته باشید، خانم کاسک!",
-   "have a nice evening",
-   "Have a nice evening, Mrs. Kask!"
-  ],
-  [
-   "💪",
-   "Jõudu!",
-   "خسته نباشی!",
-   "Jõudu tööle!",
-   "خسته نباشی! (سر کار)",
-   "Keep it up! (good luck with the work)",
-   "Good luck with your work!"
-  ],
-  [
-   "🙆",
-   "Pole probleemi.",
-   "مشکلی نیست.",
-   "Vabandust, et hilinesin. — Pole probleemi.",
-   "ببخشید که دیر کردم. — مشکلی نیست.",
-   "No problem.",
-   "Sorry I'm late. — No problem."
-  ],
-  [
-   "😊",
-   "tänan",
-   "متشکرم",
-   "Tänan abi eest!",
-   "برای کمکت متشکرم!",
-   "thank you",
-   "Thank you for your help!"
-  ],
-  [
-   "🤲",
-   "Palun väga!",
-   "خواهش می‌کنم! (جواب تشکر)",
-   "Tänan! — Palun väga!",
-   "متشکرم! — خواهش می‌کنم!",
-   "You're welcome!",
-   "Thank you! — You're welcome!"
-  ],
-  [
-   "🧳",
-   "Head reisi!",
-   "سفر به خیر!",
-   "Head reisi, Mari!",
-   "سفر به خیر، ماری!",
-   "Have a good trip!",
-   "Have a good trip, Mari!"
-  ],
-  [
-   "🤝",
-   "tervist",
-   "سلام (مؤدبانه)",
-   "Tervist, härra Tamm!",
-   "سلام، آقای تام!",
-   "hello (polite)",
-   "Hello, Mr. Tamm!"
-  ],
-  [
-   "👀",
-   "Näeme!",
-   "می‌بینیمت!",
-   "Näeme homme!",
-   "فردا می‌بینیمت!",
-   "See you!",
-   "See you tomorrow!"
-  ],
-  [
-   "🙃",
-   "Pole hullu.",
-   "اشکالی ندارد (خودمانی)",
-   "Ma unustasin. — Pole hullu.",
-   "یادم رفت. — اشکالی ندارد.",
-   "No big deal.",
-   "I forgot. — No big deal."
-  ],
-  [
-   "📰",
-   "Mis uudist?",
-   "چه خبر؟",
-   "Tere, Kati! Mis uudist?",
-   "سلام کاتی! چه خبر؟",
-   "What's new?",
-   "Hi, Kati! What's new?"
-  ]
- ],
- "dialogue": {
-  "title_fa": "گفتگو: صبح با همسایه",
-  "lines": [
-   [
-    "A",
-    "Tere hommikust!",
-    "صبح بخیر!"
-   ],
-   [
-    "B",
-    "Tere hommikust! Kuidas läheb?",
-    "صبح بخیر! حالتان چطور است؟"
-   ],
-   [
-    "A",
-    "Hästi, aitäh. Ja teil?",
-    "خوب، ممنون. و شما؟"
-   ],
-   [
-    "B",
-    "Väga hästi.",
-    "خیلی خوب."
-   ],
-   [
-    "A",
-    "Head päeva!",
-    "روز خوبی داشته باشید!"
-   ],
-   [
-    "B",
-    "Aitäh! Head aega!",
-    "ممنون! خداحافظ!"
-   ]
-  ]
- },
- "exercises": [
-  {
-   "q_fa": "چه می‌گویید؟ (۱) ساعت ۸ صبح به همکار  (۲) ساعت ۱۰ شب قبل از خواب  (۳) موقع رفتن از مغازه",
-   "items": [],
-   "answers": [
-    "Tere hommikust!",
-    "Head ööd!",
-    "Head aega!"
-   ]
-  },
-  {
-   "q_fa": "جواب بدهید: Kuidas läheb?",
-   "items": [
-    "Kuidas läheb?"
-   ],
-   "answers": [
-    "Hästi, aitäh. Ja sul?"
-   ]
-  }
- ],
- "format": 4,
- "text": {
-  "title_et": "Anna esmaspäev",
-  "title_fa": "دوشنبهٔ آنا",
-  "sentences": [
-   [
-    "On esmaspäeva hommik.",
-    "صبح دوشنبه است.",
-    "It's Monday morning."
-   ],
-   [
-    "Anna läheb tööle.",
-    "آنا سر کار می‌رود.",
-    "Anna goes to work."
-   ],
-   [
-    "Trepil on naaber, härra Tamm.",
-    "روی پله‌ها همسایه، آقای تام، است.",
-    "On the stairs is a neighbour, Mr. Tamm."
-   ],
-   [
-    "Tere hommikust, härra Tamm!",
-    "صبح بخیر، آقای تام!",
-    "Good morning, Mr. Tamm!"
-   ],
-   [
-    "Tere hommikust, Anna! Kuidas läheb?",
-    "صبح بخیر، آنا! حالت چطور است؟",
-    "Good morning, Anna! How are you?"
-   ],
-   [
-    "Hästi, aitäh. Ja teil?",
-    "خوب، ممنون. و شما؟",
-    "Fine, thanks. And you?"
-   ],
-   [
-    "Nii ja naa. Mu jalg valutab.",
-    "بد نیست. پایم درد می‌کند.",
-    "So-so. My leg hurts."
-   ],
-   [
-    "Kahjuks on õues jää.",
-    "متأسفانه بیرون یخ است.",
-    "Unfortunately, there is ice outside."
-   ],
-   [
-    "Head päeva, härra Tamm!",
-    "روز خوبی داشته باشید، آقای تام!",
-    "Have a nice day, Mr. Tamm!"
-   ],
-   [
-    "Aitäh, Anna! Jõudu tööle!",
-    "ممنون، آنا! خسته نباشی!",
-    "Thank you, Anna! Have a good day at work!"
-   ],
-   [
-    "Bussis on Anna sõbranna Kati.",
-    "در اتوبوس دوستِ آنا، کاتی، است.",
-    "On the bus is Anna's friend Kati."
-   ],
-   [
-    "Tšau, Kati! Mis uudist?",
-    "سلام کاتی! چه خبر؟",
-    "Hi, Kati! What's new?"
-   ],
-   [
-    "Tšau! Mul läheb väga hästi.",
-    "سلام! حالم خیلی خوب است.",
-    "Hi! I'm very well."
-   ],
-   [
-    "Täna on minu sünnipäev.",
-    "امروز تولد من است.",
-    "Today is my birthday."
-   ],
-   [
-    "Palju õnne, Kati!",
-    "تولدت مبارک، کاتی!",
-    "Happy birthday, Kati!"
-   ],
-   [
-    "Suur aitäh!",
-    "خیلی ممنون!",
-    "Thank you very much!"
-   ],
-   [
-    "Tööl on uus kolleeg.",
-    "سر کار یک همکار جدید هست.",
-    "There is a new colleague at work."
-   ],
-   [
-    "Tere! Mina olen Anna.",
-    "سلام! من آنا هستم.",
-    "Hello! I'm Anna."
-   ],
-   [
-    "Tere! Mina olen Peeter. Meeldiv tutvuda!",
-    "سلام! من پیتر هستم. از آشنایی خوشبختم!",
-    "Hello! I'm Peeter. Nice to meet you!"
-   ],
-   [
-    "Väga meeldiv! Tere tulemast meie kontorisse!",
-    "خیلی خوشوقتم! به دفتر ما خوش آمدی!",
-    "Very nice to meet you! Welcome to our office!"
-   ],
-   [
-    "Tänan!",
-    "متشکرم!",
-    "Thank you!"
-   ],
-   [
-    "Palun väga!",
-    "خواهش می‌کنم!",
-    "You're welcome!"
-   ],
-   [
-    "Kell kümme tuleb proua Kask.",
-    "ساعت ده خانم کاسک می‌آید.",
-    "At ten o'clock Mrs. Kask comes."
-   ],
-   [
-    "Tere päevast, proua Kask!",
-    "روز بخیر، خانم کاسک!",
-    "Good afternoon, Mrs. Kask!"
-   ],
-   [
-    "Vabandust, et hilinesin.",
-    "ببخشید که دیر کردم.",
-    "Sorry I'm late."
-   ],
-   [
-    "Pole probleemi.",
-    "مشکلی نیست.",
-    "No problem."
-   ],
-   [
-    "Lõunal sööb Anna suppi.",
-    "ظهر آنا سوپ می‌خورد.",
-    "At lunch Anna eats soup."
-   ],
-   [
-    "Peeter ütleb: head isu!",
-    "پیتر می‌گوید: نوش جان!",
-    "Peeter says: enjoy your meal!"
-   ],
-   [
-    "Vabandust, ma ei leia tassi.",
-    "ببخشید، فنجان را پیدا نمی‌کنم.",
-    "Excuse me, I can't find a cup."
-   ],
-   [
-    "Pole viga, siin on klaas.",
-    "اشکالی ندارد، این‌جا لیوان هست.",
-    "Never mind, here is a glass."
-   ],
-   [
-    "Õhtul ütleb Anna: head aega!",
-    "عصر آنا می‌گوید: خداحافظ!",
-    "In the evening Anna says: goodbye!"
-   ],
-   [
-    "Homseni, Peeter!",
-    "تا فردا، پیتر!",
-    "See you tomorrow, Peeter!"
-   ],
-   [
-    "Nägemist, Anna! Head õhtut!",
-    "به امید دیدار، آنا! عصر خوبی داشته باشی!",
-    "See you, Anna! Have a nice evening!"
-   ],
-   [
-    "Härra Tamm tunneb end halvasti.",
-    "حالِ آقای تام خوب نیست.",
-    "Mr. Tamm doesn't feel well."
-   ],
-   [
-    "Pole hullu, homme on parem.",
-    "اشکالی ندارد، فردا بهتر می‌شود.",
-    "No big deal, tomorrow will be better."
-   ],
-   [
-    "Õhtul helistab Anna härra Tammele.",
-    "عصر آنا به آقای تام زنگ می‌زند.",
-    "In the evening Anna calls Mr. Tamm."
-   ],
-   [
-    "Tere õhtust! Kuidas teil läheb?",
-    "عصر بخیر! حالتان چطور است؟",
-    "Good evening! How are you?"
-   ],
-   [
-    "Aitäh, nüüd juba paremini. Ja sul?",
-    "ممنون، حالا بهترم. و تو؟",
-    "Thank you, already better now. And you?"
-   ],
-   [
-    "Mul läheb ka hästi.",
-    "حال من هم خوب است.",
-    "I'm fine too."
-   ],
-   [
-    "Nädalavahetusel sõidab Kati Tartusse.",
-    "آخر هفته کاتی به تارتو می‌رود.",
-    "At the weekend Kati goes to Tartu."
-   ],
-   [
-    "Head reisi ja head nädalavahetust!",
-    "سفر به خیر و آخر هفتهٔ خوبی داشته باشی!",
-    "Have a good trip and a nice weekend!"
-   ],
-   [
-    "Kõike head, Kati! Näeme esmaspäeval!",
-    "همه‌چیز به خیر، کاتی! دوشنبه می‌بینیمت!",
-    "All the best, Kati! See you on Monday!"
-   ],
-   [
-    "Poes näeb Anna jälle Peetrit.",
-    "در مغازه آنا دوباره پیتر را می‌بیند.",
-    "In the shop Anna sees Peeter again."
-   ],
-   [
-    "Tere jälle, Peeter!",
-    "دوباره سلام، پیتر!",
-    "Hello again, Peeter!"
-   ],
-   [
-    "Müüja ütleb: tervist!",
-    "فروشنده می‌گوید: سلام!",
-    "The shop assistant says: hello!"
-   ],
-   [
-    "Kodus on Anna väsinud, aga rõõmus.",
-    "در خانه آنا خسته است، اما شاد.",
-    "At home Anna is tired, but happy."
-   ],
-   [
-    "Lõpuks ütleb ta: head ööd!",
-    "در آخر می‌گوید: شب بخیر!",
-    "Finally she says: good night!"
-   ]
-  ]
- },
+ "format": 6,
+ "taught_forms": ["pitsat", "jooki", "aastat", "karpi"],
  "grammar": {
-  "title_fa": "فرمول سلام، آرزوی خوب و احوال‌پرسی",
-  "explain_fa": [
-   "سلام‌های زمان‌دار این‌طور ساخته می‌شوند: [[Tere]] + اسمِ زمان + [[-st]]. مثلاً [[hommik]] (صبح) → [[Tere hommikust!]]",
-   "آرزوی خوب با [[Head]] + اسم در حالت «جزئی» است: [[päev]] → [[Head päeva!]]، [[õhtu]] → [[Head õhtut!]]، [[öö]] → [[Head ööd!]]",
-   "[[head]] شکلِ «جزئیِ» [[hea]] (خوب) است. یعنی کلمه‌به‌کلمه: «(روزِ) خوب (برایت آرزو می‌کنم)».",
-   "برای احوال‌پرسی: [[Kuidas sul läheb?]] (به تو) یا [[Kuidas teil läheb?]] (به شما، مؤدبانه).",
-   "جواب: [[Mul läheb hästi.]] = حالم خوب است. [[mul]] = برای من، [[sul]] = برای تو، [[teil]] = برای شما.",
-   "شکل‌های حالت جزئی را حدس نزنید؛ در هر درس با مثال یاد می‌گیرید: [[reis]] → [[reisi]]، [[nädalavahetus]] → [[nädalavahetust]]."
-  ],
+  "title_fa": "قانون‌های درس ۲",
   "formula_fa": [
-   "سلام:  [[Tere]] + زمان + [[-st]]   ←  [[Tere õhtust!]]",
-   "آرزو:  [[Head]] + زمان (جزئی)   ←  [[Head päeva!]]",
-   "احوال‌پرسی:  [[Kuidas]] + [[sul / teil]] + [[läheb?]]",
-   "جواب:  [[Mul läheb]] + [[hästi / halvasti]]"
+   "[[Kus on …?]] = … کجاست؟",
+   "۱۱ تا ۱۹: عدد + [[teist]]",
+   "[[üks pitsa]] · [[kaks pitsat]]",
+   "[[Kui vana sa oled?]] — [[Ma olen … aastat vana.]]",
+   "[[Mis kell on?]] — [[Kell on …]]",
+   "… [[või]] … ؟ = … یا … ؟"
   ],
   "examples": [
-   [
-    "Tere hommikust, Peeter!",
-    "صبح بخیر، پیتر!"
-   ],
-   [
-    "Tere õhtust, Mart!",
-    "عصر بخیر، مارت!"
-   ],
-   [
-    "Head päeva, Kati!",
-    "روز خوبی داشته باشی، کاتی!"
-   ],
-   [
-    "Head õhtut, Peeter!",
-    "عصر خوبی داشته باشی، پیتر!"
-   ],
-   [
-    "Head ööd, lapsed!",
-    "شب بخیر، بچه‌ها!"
-   ],
-   [
-    "Head reisi, isa!",
-    "سفر به خیر، پدر!"
-   ],
-   [
-    "Kuidas sul läheb, Mart?",
-    "حالت چطور است، مارت؟"
-   ],
-   [
-    "Kuidas teil läheb, proua Kask?",
-    "حالتان چطور است، خانم کاسک؟"
-   ],
-   [
-    "Mul läheb hästi, aitäh.",
-    "حالم خوب است، ممنون."
-   ],
-   [
-    "Mul läheb halvasti, ma olen haige.",
-    "حالم بد است، مریضم."
-   ]
+   ["Kus on menüü?", "منو کجاست؟"],
+   ["Kus te olete?", "شما کجا هستید؟"],
+   ["Kolm pitsat, palun.", "سه پیتزا، لطفاً."],
+   ["Neli jooki, palun.", "چهار نوشیدنی، لطفاً."],
+   ["Kui vana te olete?", "شما چند سال دارید؟"],
+   ["Ma olen kaheksateist aastat vana.", "من هجده سال دارم."],
+   ["Kell on kaksteist.", "ساعت دوازده است."],
+   ["Pitsa on valmis kell kuus.", "پیتزا ساعت شش آماده است."],
+   ["Sink või kana?", "ژامبون یا مرغ؟"],
+   ["Üks aasta või kaks aastat?", "یک سال یا دو سال؟"]
+  ],
+  "pages": [
+   {
+    "h": "۱. سؤال «کجا؟»: kus",
+    "p": [
+     "[[kus]] یعنی «کجا؟». مثل [[kes]] و [[mis]] اول سؤال می‌آید و [[kas]] لازم ندارد.",
+     "جواب را با کلمه‌هایی که برای جا بلدید می‌دهید: [[siin]]، [[seal]]، [[kodus]]، [[tööl]]."
+    ],
+    "table": {
+     "head": ["استونیایی", "فارسی"],
+     "cols": ["et", "fa"],
+     "rows": [
+      ["Kus sa oled?", "کجایی؟"],
+      ["Ma olen tööl.", "سر کارم."],
+      ["Kus on menüü?", "منو کجاست؟"],
+      ["Menüü on seal.", "منو آن‌جاست."]
+     ]
+    },
+    "p2": [
+     "در سؤال «کجاست؟» معمولاً فعل [[on]] بلافاصله بعد از [[kus]] می‌آید: [[Kus on menüü?]]"
+    ],
+    "teaches": ["kus"]
+   },
+   {
+    "h": "۲. عددهای ۱۱ تا ۲۰",
+    "p": [
+     "عددهای ۰ تا ۱۰ را در صفحه‌های لغت یکی‌یکی یاد می‌گیرید. عددهای ۱۱ تا ۱۹ از روی همان‌ها ساخته می‌شوند: عدد + [[teist]].",
+     "۲۰ یعنی «دو تا ده»: [[kaks]] + «kümmend» = [[kakskümmend]]."
+    ],
+    "table": {
+     "head": ["عدد", "استونیایی", "معنی"],
+     "cols": ["L", "et", "fa"],
+     "rows": [
+      ["11", "üksteist", "یازده"],
+      ["12", "kaksteist", "دوازده"],
+      ["13", "kolmteist", "سیزده"],
+      ["20", "kakskümmend", "بیست"]
+     ]
+    },
+    "p2": [
+     "عدد اول کامل می‌ماند و فقط [[teist]] به آخرش اضافه می‌شود: [[seitse]] ← [[seitseteist]]، [[kaheksa]] ← [[kaheksateist]]."
+    ],
+    "teaches": ["üksteist", "kaksteist", "kolmteist", "kakskümmend"]
+   },
+   {
+    "h": "۳. عدد و اسم: kaks pitsat",
+    "p": [
+     "بعد از [[üks]] اسم عوض نمی‌شود: [[üks pitsa]] = یک پیتزا.",
+     "بعد از عددهای ۲ به بالا، اسم شکل دیگری می‌گیرد. به این شکل «پارتیتیو» می‌گویند. قاعدهٔ کامل ساختنش در درس‌های بعد می‌آید؛ فعلاً این چهار شکل را حفظ کنید:"
+    ],
+    "table": {
+     "head": ["با یک", "با دو و بیشتر", "معنی"],
+     "cols": ["et", "et", "fa"],
+     "rows": [
+      ["üks pitsa", "kaks pitsat", "پیتزا"],
+      ["üks jook", "kaks jooki", "نوشیدنی"],
+      ["üks aasta", "kaks aastat", "سال"],
+      ["üks karp", "kaks karpi", "جعبه"]
+     ]
+    },
+    "p2": [
+     "عدد و اسم با هم یک چیز حساب می‌شوند و فعل مفرد می‌ماند: [[Kümme pitsat on valmis.]] = ده پیتزا آماده است."
+    ],
+    "teaches": ["pitsat", "jooki", "aasta", "aastat", "karp", "karpi"]
+   },
+   {
+    "h": "۴. سن: Kui vana sa oled?",
+    "p": [
+     "برای پرسیدن سن می‌گویید [[Kui vana sa oled?]] (کلمه‌به‌کلمه: «چقدر پیر هستی؟»). [[kui]] = چقدر، [[vana]] = پیر.",
+     "جواب: عدد + [[aastat vana]]. بعد از [[üks]] می‌گویید [[aasta vana]]."
+    ],
+    "table": {
+     "head": ["استونیایی", "فارسی"],
+     "cols": ["et", "fa"],
+     "rows": [
+      ["Kui vana sa oled?", "چند سالت است؟"],
+      ["Ma olen kakskümmend aastat vana.", "من بیست سال دارم."],
+      ["Laps on üks aasta vana.", "بچه یک سال دارد."],
+      ["Kui vana te olete?", "شما چند سال دارید؟"]
+     ]
+    },
+    "p2": [
+     "در گفتار شکل کوتاه هم رایج است: [[Ma olen kakskümmend.]] = بیست سالم است."
+    ],
+    "teaches": ["kui", "vana"]
+   },
+   {
+    "h": "۵. ساعت: Mis kell on?",
+    "p": [
+     "[[kell]] یعنی «ساعت». برای پرسیدن ساعت می‌گویید [[Mis kell on?]] و جوابش [[Kell on]] + عدد است.",
+     "برای «ساعتِ …» (در چه ساعتی) فقط [[kell]] + عدد بگویید، بدون [[on]]: [[kell seitse]] = ساعت هفت."
+    ],
+    "table": {
+     "head": ["استونیایی", "فارسی"],
+     "cols": ["et", "fa"],
+     "rows": [
+      ["Mis kell on?", "ساعت چند است؟"],
+      ["Kell on kolm.", "ساعت سه است."],
+      ["Pitsa on valmis kell seitse.", "پیتزا ساعت هفت آماده است."]
+     ]
+    },
+    "teaches": ["kell"]
+   },
+   {
+    "h": "۶. «یا»: või",
+    "p": [
+     "[[või]] یعنی «یا». در این سؤال‌ها می‌توانید [[Kas]] را اول جمله بگذارید یا نگذارید:"
+    ],
+    "table": {
+     "head": ["استونیایی", "فارسی"],
+     "cols": ["et", "fa"],
+     "rows": [
+      ["Kas suur või väike?", "بزرگ یا کوچک؟"],
+      ["Sink või kana?", "ژامبون یا مرغ؟"],
+      ["Suur, palun.", "بزرگ، لطفاً."]
+     ]
+    },
+    "p2": [
+     "جواب این سؤال «بله» یا «نه» نیست؛ یکی را انتخاب کنید و بگویید."
+    ],
+    "teaches": ["või"]
+   }
   ]
  },
+ "words": [
+  ["0️⃣", "null", "صفر", "Kas see on null või üks?", "این صفر است یا یک؟", "zero", "Is this a zero or a one?"],
+  ["2️⃣", "kaks", "دو", "Kaks pitsat, palun.", "دو پیتزا، لطفاً.", "two", "Two pizzas, please."],
+  ["3️⃣", "kolm", "سه", "Laps on kolm aastat vana.", "بچه سه سال دارد.", "three", "The child is three years old."],
+  ["4️⃣", "neli", "چهار", "Kell on neli.", "ساعت چهار است.", "four", "It is four o'clock."],
+  ["5️⃣", "viis", "پنج", "Viis jooki, palun.", "پنج نوشیدنی، لطفاً.", "five", "Five drinks, please."],
+  ["6️⃣", "kuus", "شش", "Maja number on kuus.", "شمارهٔ خانه شش است.", "six", "The house number is six."],
+  ["7️⃣", "seitse", "هفت", "Seitse pitsat? — Jah, seitse.", "هفت پیتزا؟ — بله، هفت تا.", "seven", "Seven pizzas? — Yes, seven."],
+  ["8️⃣", "kaheksa", "هشت", "Kas kell on kaheksa?", "ساعت هشت است؟", "eight", "Is it eight o'clock?"],
+  ["9️⃣", "üheksa", "نُه (عدد ۹)", "Maja kaheksa, korter üheksa.", "خانهٔ هشت، آپارتمان نُه.", "nine", "House eight, apartment nine."],
+  ["🔟", "kümme", "ده", "Kümme pitsat on valmis.", "ده پیتزا آماده است.", "ten", "Ten pizzas are ready."],
+  ["🕚", "üksteist", "یازده", "Kell on üksteist.", "ساعت یازده است.", "eleven", "It is eleven o'clock."],
+  ["🧒", "kaksteist", "دوازده", "Tema poeg on kaksteist aastat vana.", "پسرش دوازده سال دارد.", "twelve", "His son is twelve years old."],
+  ["🏢", "kolmteist", "سیزده", "Maja kolmteist, korter kaks.", "خانهٔ سیزده، آپارتمان دو.", "thirteen", "House thirteen, apartment two."],
+  ["🎒", "neliteist", "چهارده", "Poiss on neliteist aastat vana.", "پسر چهارده سال دارد.", "fourteen", "The boy is fourteen years old."],
+  ["🍕", "viisteist", "پانزده", "Viisteist pitsat? See on suur tellimus!", "پانزده پیتزا؟ این سفارش بزرگی است!", "fifteen", "Fifteen pizzas? That is a big order!"],
+  ["🚪", "kuusteist", "شانزده", "Kas teie korter on kuusteist?", "آپارتمان شما شانزده است؟", "sixteen", "Is your apartment number sixteen?"],
+  ["🔔", "seitseteist", "هفده", "Number seitseteist on valmis!", "شمارهٔ هفده آماده است!", "seventeen", "Number seventeen is ready!"],
+  ["🎂", "kaheksateist", "هجده", "Ta on kaheksateist aastat vana.", "او هجده سال دارد.", "eighteen", "She is eighteen years old."],
+  ["🧾", "üheksateist", "نوزده", "Tellimus üheksateist on siin.", "سفارش نوزده این‌جاست.", "nineteen", "Order nineteen is here."],
+  ["🙋", "kakskümmend", "بیست", "Ma olen kakskümmend aastat vana.", "من بیست سال دارم.", "twenty", "I am twenty years old."],
+  ["👨‍👩‍👧‍👦", "pere", "خانواده", "See on minu pere.", "این خانوادهٔ من است.", "family", "This is my family."],
+  ["👩", "ema", "مادر", "Minu ema on kodus.", "مادرم خانه است.", "mother", "My mother is at home.",
+   {"opp": "isa", "opp_fa": "پدر", "opp_en": "father", "sent_et": "Minu isa on tööl.", "sent_fa": "پدرم سر کار است.", "sent_en": "My father is at work."}],
+  ["👦", "vend", "برادر", "Ta on minu vend.", "او برادر من است.", "brother", "He is my brother.",
+   {"opp": "õde", "opp_fa": "خواهر", "opp_en": "sister", "sent_et": "Ta on minu õde.", "sent_fa": "او خواهر من است.", "sent_en": "She is my sister."}],
+  ["👶", "poeg", "پسر (فرزند)", "Minu poeg on kümme aastat vana.", "پسرم ده سال دارد.", "son", "My son is ten years old.",
+   {"opp": "tütar", "opp_fa": "دختر (فرزند)", "opp_en": "daughter", "sent_et": "Minu tütar on kaheksa aastat vana.", "sent_fa": "دخترم هشت سال دارد.", "sent_en": "My daughter is eight years old."}],
+  ["👨", "mees", "مرد؛ شوهر", "See mees on minu kolleeg.", "این مرد همکار من است.", "man; husband", "This man is my colleague.",
+   {"opp": "naine", "opp_fa": "زن؛ همسر (زن)", "opp_en": "woman; wife", "sent_et": "See naine on minu kolleeg.", "sent_fa": "این زن همکار من است.", "sent_en": "This woman is my colleague."}],
+  ["🧒", "laps", "بچه", "Kas see on teie laps?", "این بچهٔ شماست؟", "child", "Is this your child?"],
+  ["🍼", "poiss", "پسر (بچه)", "Laps on poiss.", "بچه پسر است.", "boy", "The baby is a boy.",
+   {"opp": "tüdruk", "opp_fa": "دختر (بچه)", "opp_en": "girl", "sent_et": "Laps on tüdruk.", "sent_fa": "بچه دختر است.", "sent_en": "The baby is a girl."}],
+  ["👵", "vanaema", "مادربزرگ", "Vanaema on siin.", "مادربزرگ این‌جاست.", "grandmother", "Grandma is here.",
+   {"opp": "vanaisa", "opp_fa": "پدربزرگ", "opp_en": "grandfather", "sent_et": "Vanaisa on seal.", "sent_fa": "پدربزرگ آن‌جاست.", "sent_en": "Grandpa is there."}],
+  ["📍", "kus", "کجا؟", "Kus sa oled?", "کجایی؟", "where", "Where are you?"],
+  ["🔀", "või", "یا", "Kas suur või väike pitsa?", "پیتزای بزرگ یا کوچک؟", "or", "A large or a small pizza?"],
+  ["👴", "vana", "پیر؛ کهنه", "Minu vanaisa on vana.", "پدربزرگم پیر است.", "old", "My grandfather is old.",
+   {"opp": "noor", "opp_fa": "جوان", "opp_en": "young", "sent_et": "Minu vend on noor.", "sent_fa": "برادرم جوان است.", "sent_en": "My brother is young."}],
+  ["❓", "kui", "چقدر (در «Kui vana…؟»)", "Kui vana sa oled?", "چند سالت است؟", "how", "How old are you?"],
+  ["📅", "aasta", "سال", "Laps on üks aasta vana.", "بچه یک سال دارد.", "year", "The child is one year old."],
+  ["🕐", "kell", "ساعت", "Mis kell on?", "ساعت چند است؟", "clock; o'clock", "What time is it?"],
+  ["📱", "telefon", "تلفن", "Kus on minu telefon?", "تلفنم کجاست؟", "phone", "Where is my phone?"],
+  ["🔢", "number", "شماره", "Mis teie number on?", "شماره‌تان چیست؟", "number", "What is your number?"],
+  ["🪪", "eesnimi", "اسم کوچک", "Minu eesnimi on Anna.", "اسم کوچک من آنا است.", "first name", "My first name is Anna.",
+   {"opp": "perekonnanimi", "opp_fa": "نام خانوادگی", "opp_en": "surname", "sent_et": "Minu perekonnanimi on Tamm.", "sent_fa": "نام خانوادگی من تام است.", "sent_en": "My surname is Tamm."}],
+  ["📬", "aadress", "آدرس", "Mis teie aadress on?", "آدرس شما چیست؟", "address", "What is your address?"],
+  ["🛣️", "tänav", "خیابان", "Mis tänav see on?", "این چه خیابانی است؟", "street", "What street is this?"],
+  ["🏠", "maja", "خانه (ساختمان)", "See maja on suur.", "این خانه بزرگ است.", "house", "This house is big."],
+  ["🏬", "korter", "آپارتمان", "Minu korter on väike.", "آپارتمان من کوچک است.", "apartment", "My apartment is small."],
+  ["🏙️", "linn", "شهر", "Tallinn on suur linn.", "تالین شهر بزرگی است.", "city", "Tallinn is a big city."]
+ ],
  "work": [
-  [
-   "🍕",
-   "pitsabaar",
-   "پیتزافروشی",
-   "Tere tulemast meie pitsabaari!",
-   "به پیتزافروشی ما خوش آمدید!",
-   "pizzeria",
-   "Welcome to our pizzeria!"
-  ],
-  [
-   "📋",
-   "menüü",
-   "منو",
-   "Kas ma saan menüüd näha?",
-   "می‌توانم منو را ببینم؟",
-   "menu",
-   "Can I see the menu?"
-  ],
-  [
-   "🕙",
-   "avatud",
-   "باز (روی تابلو)",
-   "Pitsabaar on avatud kella kümneni.",
-   "پیتزافروشی تا ساعت ده باز است.",
-   "open",
-   "The pizzeria is open until ten o'clock."
-  ],
-  [
-   "🧀",
-   "juust",
-   "پنیر",
-   "Palun rohkem juustu.",
-   "لطفاً پنیر بیشتر.",
-   "cheese",
-   "More cheese, please."
-  ],
-  [
-   "🥡",
-   "kaasa",
-   "با خود؛ بیرون‌بر",
-   "Kas sööte siin või võtate kaasa?",
-   "این‌جا میل می‌کنید یا با خودتان می‌برید؟",
-   "along; to go (takeaway)",
-   "Will you eat here or take it away?"
+  ["🥓", "sink", "ژامبون", "Üks pitsa: sink ja juust.", "یک پیتزا: ژامبون و پنیر.", "ham", "One pizza: ham and cheese."],
+  ["🍕", "salaami", "سالامی", "Salaami või sink?", "سالامی یا ژامبون؟", "salami", "Salami or ham?"],
+  ["🍗", "kana", "مرغ", "Kana on valmis.", "مرغ آماده است.", "chicken", "The chicken is ready."],
+  ["🍅", "tomat", "گوجه‌فرنگی", "Tomat ja juust, palun.", "گوجه‌فرنگی و پنیر، لطفاً.", "tomato", "Tomato and cheese, please."],
+  ["🧅", "sibul", "پیاز", "Sibul? — Ei, aitäh.", "پیاز؟ — نه، ممنون.", "onion", "Onion? — No, thank you."],
+  ["🍍", "ananass", "آناناس", "Ananass? Jah, palun!", "آناناس؟ بله، لطفاً!", "pineapple", "Pineapple? Yes, please!"],
+  ["🫑", "paprika", "فلفل دلمه‌ای", "Kana ja paprika, palun.", "مرغ و فلفل دلمه‌ای، لطفاً.", "bell pepper", "Chicken and pepper, please."],
+  ["🛍️", "kaasa", "برای بیرون بردن", "Üks pitsa kaasa, palun.", "یک پیتزا برای بیرون بردن، لطفاً.", "to take away", "One pizza to take away, please.",
+   {"opp": "kohapeal", "opp_fa": "برای خوردن همین‌جا", "opp_en": "to eat in", "sent_et": "Üks pitsa kohapeal, palun.", "sent_fa": "یک پیتزا برای خوردن همین‌جا، لطفاً.", "sent_en": "One pizza to eat in, please."}],
+  ["📦", "karp", "جعبه", "Kaks karpi, palun.", "دو جعبه، لطفاً.", "box", "Two boxes, please."]
+ ],
+ "text": {
+  "title_et": "Anna pere ja üks suur tellimus",
+  "title_fa": "خانوادهٔ آنا و یک سفارش بزرگ",
+  "sentences": [
+   ["Tere! Mina olen Anna.", "سلام! من آنا هستم.", "Hello! I am Anna."],
+   ["See on minu pere.", "این خانوادهٔ من است.", "This is my family."],
+   ["Minu mees on Mart.", "شوهرم مارت است.", "My husband is Mart."],
+   ["Mart on minu mees ja ma olen tema naine.", "مارت شوهر من است و من همسر او هستم.", "Mart is my husband and I am his wife."],
+   ["Mart on kakskümmend aastat vana.", "مارت بیست سال دارد.", "Mart is twenty years old."],
+   ["Meie poeg on kolm aastat vana.", "پسرمان سه سال دارد.", "Our son is three years old."],
+   ["Meie tütar on üks aasta vana.", "دخترمان یک سال دارد.", "Our daughter is one year old."],
+   ["Minu vend on kaksteist aastat vana.", "برادرم دوازده سال دارد.", "My brother is twelve years old."],
+   ["Minu õde on kuusteist.", "خواهرم شانزده سالش است.", "My sister is sixteen."],
+   ["Minu ema on noor.", "مادرم جوان است.", "My mother is young."],
+   ["Vanaema ja vanaisa on kodus.", "مادربزرگ و پدربزرگ خانه‌اند.", "Grandma and grandpa are at home."],
+   ["Kus on minu isa?", "پدرم کجاست؟", "Where is my father?"],
+   ["Isa on tööl.", "پدر سر کار است.", "Father is at work."],
+   ["Meie korter on väike, aga maja on suur.", "آپارتمان ما کوچک است، اما ساختمان بزرگ است.", "Our apartment is small, but the building is big."],
+   ["Tallinn on suur linn.", "تالین شهر بزرگی است.", "Tallinn is a big city."],
+   ["Mis kell on?", "ساعت چند است؟", "What time is it?"],
+   ["Kell on kuus.", "ساعت شش است.", "It is six o'clock."],
+   ["Ma olen tööl.", "من سر کارم.", "I am at work."],
+   ["Peetri Pizza, tere!", "پیتزای پیتر، سلام!", "Peetri Pizza, hello!"],
+   ["Tere! Kaks pitsat, palun.", "سلام! دو پیتزا، لطفاً.", "Hello! Two pizzas, please."],
+   ["Suur või väike?", "بزرگ یا کوچک؟", "Large or small?"],
+   ["Üks suur ja üks väike.", "یکی بزرگ و یکی کوچک.", "One large and one small."],
+   ["Sink või salaami?", "ژامبون یا سالامی؟", "Ham or salami?"],
+   ["Suur pitsa: sink ja ananass.", "پیتزای بزرگ: ژامبون و آناناس.", "The large pizza: ham and pineapple."],
+   ["Väike pitsa: kana, tomat ja paprika.", "پیتزای کوچک: مرغ، گوجه‌فرنگی و فلفل دلمه‌ای.", "The small pizza: chicken, tomato and pepper."],
+   ["Ja sibul?", "و پیاز؟", "And onion?"],
+   ["Ei, aitäh.", "نه، ممنون.", "No, thank you."],
+   ["Kas kaasa või kohapeal?", "برای بیرون یا همین‌جا؟", "To take away or to eat in?"],
+   ["Kaasa, palun.", "برای بیرون، لطفاً.", "To take away, please."],
+   ["Teie eesnimi, palun.", "اسم کوچکتان، لطفاً.", "Your first name, please."],
+   ["Minu eesnimi on Kati.", "اسم کوچک من کاتی است.", "My first name is Kati."],
+   ["Ja perekonnanimi?", "و نام خانوادگی؟", "And your surname?"],
+   ["Tamm.", "تام.", "Tamm."],
+   ["Mis teie aadress on?", "آدرس شما چیست؟", "What is your address?"],
+   ["Mere tänav kolmteist, korter üheksa.", "خیابان مِره، سیزده، آپارتمان نُه.", "Mere Street thirteen, apartment nine."],
+   ["Mis teie number on?", "شماره‌تان چیست؟", "What is your number?"],
+   ["Viis, viis, null, kaks, seitse, neli, üks.", "پنج، پنج، صفر، دو، هفت، چهار، یک.", "Five, five, zero, two, seven, four, one."],
+   ["Ja kaks jooki, palun.", "و دو نوشیدنی، لطفاً.", "And two drinks, please."],
+   ["Tellimus on valmis kell seitse.", "سفارش ساعت هفت آماده است.", "The order is ready at seven."],
+   ["Aitäh, Kati! Head aega!", "ممنون، کاتی! خداحافظ!", "Thank you, Kati! Goodbye!"],
+   ["Number seitseteist on valmis!", "شمارهٔ هفده آماده است!", "Number seventeen is ready!"],
+   ["Kas see on teie tellimus?", "این سفارش شماست؟", "Is this your order?"],
+   ["Ei, minu tellimus on üheksateist.", "نه، سفارش من نوزده است.", "No, my order is nineteen."],
+   ["Vabandust! Teie tellimus on siin.", "ببخشید! سفارش شما این‌جاست.", "Sorry! Your order is here."],
+   ["Viisteist pitsat? See on suur tellimus!", "پانزده پیتزا؟ این سفارش بزرگی است!", "Fifteen pizzas? That is a big order!"],
+   ["Jah, see on suur pere!", "بله، این یک خانوادهٔ بزرگ است!", "Yes, this is a big family!"],
+   ["Kümme pitsat kaasa ja viis kohapeal.", "ده پیتزا برای بیرون و پنج تا برای همین‌جا.", "Ten pizzas to take away and five to eat in."],
+   ["Kümme karpi, palun.", "ده جعبه، لطفاً.", "Ten boxes, please."],
+   ["Kui vana see laps on?", "این بچه چند سال دارد؟", "How old is this child?"],
+   ["Ta on neli aastat vana.", "او چهار سال دارد.", "She is four years old."],
+   ["Poiss või tüdruk?", "پسر یا دختر؟", "A boy or a girl?"],
+   ["Tüdruk. Ta on minu tütar.", "دختر. او دختر من است.", "A girl. She is my daughter."],
+   ["Peeter on kaheksateist ja tema vend on neliteist.", "پیتر هجده سال دارد و برادرش چهارده.", "Peeter is eighteen and his brother is fourteen."],
+   ["Kus on minu telefon?", "تلفنم کجاست؟", "Where is my phone?"],
+   ["Telefon on seal, Anna!", "تلفن آن‌جاست، آنا!", "The phone is there, Anna!"],
+   ["Kell on üksteist.", "ساعت یازده است.", "It is eleven o'clock."],
+   ["Ma olen kodus kell kaheksa.", "من ساعت هشت خانه هستم.", "I am at home at eight."],
+   ["Head aega, Peeter!", "خداحافظ، پیتر!", "Goodbye, Peeter!"]
   ]
- ]
+ },
+ "gloss": {
+  "Kati": "کاتی؛ اسم زن",
+  "Tamm": "تام؛ نام خانوادگی",
+  "Tallinn": "تالین؛ پایتخت استونی",
+  "Mere tänav": "خیابان مِره؛ اسم خیابان",
+  "pitsat": "پیتزا (بعد از عدد ۲ به بالا)",
+  "jooki": "نوشیدنی (بعد از عدد ۲ به بالا)",
+  "aastat": "سال (بعد از عدد ۲ به بالا)",
+  "karpi": "جعبه (بعد از عدد ۲ به بالا)",
+  "teist": "پسوند عددهای ۱۱ تا ۱۹"
+ }
 }

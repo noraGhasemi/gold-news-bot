@@ -62,7 +62,7 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
 
 1. N = `progress.json` → `next_lesson`. If N's date is later than today, stop.
 2. If `lessons/lessonNN.json` is missing or not `"format": 6`, write/upgrade it (rules below).
-3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems (Vabamorf spelling, 30 + 10 words, teach before use).
+3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems (Vabamorf spelling, 50 + 10 words — lesson 1: 30 + 10 —, teach before use).
    Then `python3 tools/verify_lesson.py N` (TartuNLP grammar correction + Estonian→English translation):
    - any sentence the grammar service would change must be fixed or justified;
    - read every English translation against the Persian meaning; rewrite any sentence that is ambiguous
@@ -115,14 +115,16 @@ The learner starts at A1 (2026-12-15). Nothing may appear in a sentence before i
   (ma …-n, sa …-d, ta …-b, me …-me, te …-te, nad …-vad) generated with Vabamorf `synthesize`; a case ending
   first as a rule with a few examples (tüdruk → tüdrukule = «به دختر»). Then list those exact forms in
   `taught_forms` and only then use them in sentences. Introduce at most one or two new structures per lesson.
-- 30 general words, opposites included (lesson 1: 26 rows + 4 opposites), rows
+- General words, opposites included: lesson 1 has 30 (26 rows + 4 opposites); from lesson 2 on, 50 per lesson
+  (learner's choice, 2026-12-17). Saturdays and Sundays have no new lesson: they are for practice, review,
+  questions to the learner and the hard words. Rows
   `[emoji, et, fa, sentence_et, sentence_fa, en, sentence_en]` plus an optional 8th element
   `{"opp","opp_fa","opp_en","sent_et","sent_fa","sent_en"}` for adjectives (and other words) with a clear opposite:
   same sentence with the opposite. Avoid ambiguous opposites (e.g. «must» = black/dirty).
 - `work`: exactly 10 words (opposites included) for the learner's job at Peetri Pizza (taking orders in person and by phone, menu, sizes,
   toppings, drinks, waiting time, address/delivery, payment, opening hours …), same 7-field rows, practical sentences.
   Never repeat earlier work words.
-- `text`: at least as many sentences as word rows + work rows (≥ 40) `[et, fa, en]`, every word used at least once,
+- `text`: at least as many sentences as word rows + work rows `[et, fa, en]`, every word used at least once,
   only taught forms; a connected story or dialogue (ideally at the pizzeria or at home).
 - Sentences must be natural, everyday Estonian that people really say (work, home, family, shopping, phone),
   not textbook filler like «Kas raamat on halb?». Vary the subjects: do not reuse the same nouns (maja, auto …)

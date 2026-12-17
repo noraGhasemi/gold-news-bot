@@ -16,7 +16,7 @@ from estnltk.vabamorf.morf import Vabamorf
 
 VM = Vabamorf.instance()
 # Proper names used in example sentences that the analyser may not know.
-ALLOWED = {"Anna", "Mari", "Jüri", "Tamm", "Kask", "Nora", "Mart", "Peeter", "Kati", "Liisa", "Jaan", "Tiit", "Peetri", "Pizza"}
+ALLOWED = {"Anna", "Mari", "Jüri", "Tamm", "Kask", "Nora", "Mart", "Peeter", "Kati", "Liisa", "Jaan", "Tiit", "Peetri", "Pizza", "Tallinn", "Mere"}
 
 
 def et_tokens(s):
@@ -184,8 +184,9 @@ def check(path):
     if fmt == 6:
         problems += controlled_vocabulary(path, lesson)
         count = lambda ws: len(ws) + sum(isinstance(w[-1], dict) for w in ws)
-        if count(lesson["words"]) != 30 or count(lesson.get("work", [])) != 10:
-            problems.append("format 6 needs 30 general words and 10 work words (opposites count)")
+        need = 30 if lesson["num"] == 1 else 50  # learner's choice 2026-12-17: 50 general words from lesson 2
+        if count(lesson["words"]) != need or count(lesson.get("work", [])) != 10:
+            problems.append(f"format 6 needs {need} general words and 10 work words (opposites count)")
     if fmt == 5:
         problems += controlled_vocabulary(path, lesson)
         if len(lesson["words"]) != 35 or len(lesson.get("work", [])) != 10:
