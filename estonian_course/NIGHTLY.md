@@ -79,7 +79,7 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
    Needs api.tartunlp.ai. If the TTS API fails, never use another voice; report at 07:45.
 5. Open the deck at 390x844 in Playwright (wrap it in a doctype/charset/viewport page): no page errors,
    no horizontal scroll; screenshot a word, a text and a grammar page and look at them.
-6. No PDF (learner, 2026-12-17: "PDF نمی‌خواهم"). Deliver the interactive slides instead: send
+6. No PDF (learner, 2026-12-17: "I do not want a PDF"). Deliver the interactive slides instead: send
    `deck/offline/tundNN.html` with SendUserFile (display "render") together with the MP4 and the deck link.
 7. `next_lesson` = N+1. Commit video, timeline, lessons, review, PDF, progress; push.
 8. No message or notification at night.
