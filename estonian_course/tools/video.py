@@ -43,6 +43,8 @@ SPF = SR // FPS
 WORD_GAP, SENT_GAP, INWORD_GAP = 1.0, 1.0, 0.25
 REPEAT_GAP = 1.0  # between the two readings of the same sentence
 STEP_GAP = 2.0  # format 6: between slow and normal readings, and between word and sentence
+SLOW_WORD_GAP = 0.5  # slow reading of a phrase or sentence: one word at a time, 0.5 s apart
+MEANING_GAP = 1.0  # before and between the spoken Persian and English meanings
 TRIM_DB, TRIM_MARGIN = -50.0, 0.01
 MIN_LONG_RATIO = 0.35
 TOKEN = re.compile(r"[0-9A-Za-zÕÄÖÜõäöüŠšŽž]+(?:[-'][0-9A-Za-zÕÄÖÜõäöüŠšŽž]+)*")
@@ -234,12 +236,34 @@ def build_items(n: int):
         items.append({"slide": {"type": "title", "title_fa": title_fa, "title_et": title_et, "sub_fa": sub_fa},
                       "plan": [("sil", 2.5)], "kind": "title"})
 
+    def slow_words(text):
+        # slow mode; a phrase or sentence is read one word at a time with SLOW_WORD_GAP between words
+        toks = sentence_tokens(text)
+        if len(toks) <= 1:
+            return [("slow", tts_form(text))]
+        out = []
+        for i, t in enumerate(toks):
+            out += ([("sil", SLOW_WORD_GAP)] if i else []) + [("slow", t)]
+        return out
+
     def twice(sentence):
-        # format 6: first reading slow (the voice's slow mode), then natural speed
-        return [("slow", sentence), ("sil", STEP_GAP), ("tts", sentence)]
+        # first reading slow and word by word, then natural speed
+        return slow_words(sentence) + [("sil", STEP_GAP), ("tts", sentence)]
 
     def word_twice(w):
-        return [("slow", tts_form(w)), ("sil", STEP_GAP), ("tts", tts_form(w))]
+        return slow_words(w) + [("sil", STEP_GAP), ("tts", tts_form(w))]
+
+    from meaning_tts import spoken
+    say = les.get("say", {})
+
+    def meanings(et, fa, en):
+        # spoken once after the two Estonian readings: Persian, then English
+        out = []
+        if fa:
+            out += [("sil", MEANING_GAP), ("fa", spoken(fa, "fa", et, say))]
+        if en:
+            out += [("sil", MEANING_GAP), ("en", spoken(en, "en", et, say))]
+        return out
 
     def word(w, counter, tag=""):
         emo, et, fa, s_et, s_fa = w[:5]
@@ -247,7 +271,7 @@ def build_items(n: int):
         opp = w[-1] if isinstance(w[-1], dict) else None
         slide = {"type": "word", "emoji": emo, "et": et, "pron": pron(et), "fa": fa, "en": en, "sent_et": s_et,
                  "sent_pron": pron(s_et), "sent_fa": s_fa, "sent_en": s_en, "counter": counter, "tag": tag}
-        plan = [("sil", 0.8)] + word_twice(et) + [("sil", STEP_GAP)] + twice(s_et)
+        plan = [("sil", 0.8)] + word_twice(et) + meanings(et, fa, en) + [("sil", STEP_GAP)] + twice(s_et)
         here = {t.lower() for t in TOKEN.findall(et)} | {" ".join(TOKEN.findall(et)).lower()}
         if opp:
             slide["opp"] = dict(opp, opp_pron=pron(opp["opp"]), sent_pron=pron(opp["sent_et"]))
@@ -292,7 +316,7 @@ def build_items(n: int):
         known.update(teach)
         plan = [("sil", 0.8)]
         for c in cells:
-            plan += [("slow", tts_form(c)), ("sil", WORD_GAP), ("tts", tts_form(c)), ("sil", STEP_GAP)]
+            plan += slow_words(c) + [("sil", WORD_GAP), ("tts", tts_form(c)), ("sil", STEP_GAP)]
         if not cells:
             plan = [("sil", round(5 + 0.07 * sum(len(x) for x in pg.get("p", []) + pg.get("p2", [])), 1))]
         items.append({"slide": slide, "plan": plan, "kind": "lesson"})

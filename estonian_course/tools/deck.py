@@ -4,8 +4,10 @@ Usage: python3 deck.py <lesson_number> <work_dir>
 Writes: deck/lessonNN/index.html and deck/lessonNN/a/NNN.mp3
 
 Audio per page (the page repeats it, with 5 s of silence in between, while it is open): see
-tools/video.py build_items. Format 6: every word and sentence is read slowly (the voice's own
-slow mode, speed 0.7), then at normal speed, with 2 s gaps. Checks every clip for collapsed long vowels and compares the voice's
+tools/video.py build_items. Every word and sentence is read slowly (the voice's own slow mode,
+speed 0.7; a phrase or sentence one word at a time, 0.5 s apart), then at normal speed, with 2 s gaps.
+On word cards the meaning follows once in Persian and once in English (tools/meaning_tts.py, offline
+Piper voices); all Estonian audio is TartuNLP. Checks every clip for collapsed long vowels and compares the voice's
 normalized text with the written text (catches words read differently from their spelling).
 """
 import datetime
@@ -18,6 +20,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import video  # noqa: E402
+import meaning_tts  # noqa: E402
 from translit import pron  # noqa: E402
 
 COURSE = Path(__file__).resolve().parent.parent
@@ -48,6 +51,11 @@ def main():
             diff = [(w, x) for w, x in zip(written, said) if w != x and w not in TRANSLIT_EXCEPTIONS]
             if diff or len(said) != len(written):
                 misread.append((t, diff or said))
+    meanings = list(dict.fromkeys((k, x) for it in items for k, x in it["plan"] if k in ("fa", "en")))
+    for k, t in meanings:
+        clips[(k, t)] = meaning_tts.synth(t, k, work)
+    for lang, t, heard, score in meaning_tts.report(work, meanings):
+        print(f"  listen: {lang} {t!r} was heard by Whisper as {heard!r} (score {score})")
     if bad:
         raise SystemExit(f"pronunciation check failed: {bad}")
     if misread:
