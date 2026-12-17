@@ -11,6 +11,7 @@ Piper voices); all Estonian audio is TartuNLP. Checks every clip for collapsed l
 normalized text with the written text (catches words read differently from their spelling).
 """
 import datetime
+import hashlib
 import json
 import sys
 import wave
@@ -78,9 +79,12 @@ def main():
             with wave.open(str(wav), "wb") as w:
                 w.setnchannels(1); w.setsampwidth(2); w.setframerate(video.SR)
                 w.writeframes(audio.tobytes())
-            mp3 = out / "a" / f"{i:03d}.mp3"
-            video.run(["ffmpeg", "-y", "-i", str(wav), "-ac", "1", "-c:a", "libmp3lame", "-b:a", "56k", str(mp3)])
-            page["audio"] = f"a/{i:03d}.mp3"
+            tmp = out / "a" / f"{i:03d}.tmp.mp3"
+            video.run(["ffmpeg", "-y", "-i", str(wav), "-ac", "1", "-c:a", "libmp3lame", "-b:a", "56k", str(tmp)])
+            # the name carries a content hash: a phone that cached an older build must fetch the new audio
+            name = f"{i:03d}-{hashlib.sha1(tmp.read_bytes()).hexdigest()[:8]}.mp3"
+            tmp.rename(out / "a" / name)
+            page["audio"] = f"a/{name}"
         pages.append(page)
     syl = {m["num"]: m for m in json.load(open(COURSE / "syllabus.json", encoding="utf-8"))["lessons"]}
     meta = {"num": n, "title_et": syl[n]["title_et"], "title_fa": syl[n]["title_fa"],

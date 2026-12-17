@@ -26,7 +26,7 @@ def run(cmd):
 
 def offline_html(deck: Path, out: Path):
     html = (deck / "index.html").read_text(encoding="utf-8")
-    html = re.sub(r'"audio": "(a/\d{3}\.mp3)"',
+    html = re.sub(r'"audio": "(a/\d{3}(?:-[0-9a-f]{8})?\.mp3)"',
                   lambda m: '"audio": "data:audio/mpeg;base64,' + base64.b64encode((deck / m.group(1)).read_bytes()).decode() + '"',
                   html)
     head = '<!doctype html>\n<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
