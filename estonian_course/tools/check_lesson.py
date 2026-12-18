@@ -153,12 +153,25 @@ def format8(path, lesson):
         if num < lesson["num"]:
             known.update(w[1].lower() for w in o["words"])
     gloss = {k.lower() for k in lesson.get("gloss", {})}
+    # the order the learner meets the words: Keeleklikk order, or page by page when grouped
+    seen_before = {}
+    if lesson.get("groups"):
+        grouped = [x for g in lesson["groups"] for x in g["words"]]
+        if sorted(grouped) != sorted(w[1] for w in lesson["words"]) or len(set(grouped)) != len(grouped):
+            problems.append("groups must hold every word of the lesson exactly once")
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import video
+        shown = set(known)
+        for _, _, _, ws in video.group_pages(lesson):
+            shown |= {w[1].lower() for w in ws}
+            for w in ws:
+                seen_before[w[1]] = set(shown)
     sents = []
     for i, w in enumerate(lesson["words"]):
         if len(w) != 8 or not all(isinstance(x, str) for x in w) or not all(x.strip() for x in w[:3] + [w[5]]):
             problems.append(f"word row {i + 1}: expected [emoji, et, fa, s_et, s_fa, en, s_en, src]: {w}")
             continue
-        here = known | set(cards[:i + 1])
+        here = seen_before.get(w[1], known | set(cards[:i + 1]))
         if w[3]:
             sents.append(w[3])
             if not (w[4].strip() and w[6].strip() and w[7] in ("kk", "own")):

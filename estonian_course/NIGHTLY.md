@@ -117,6 +117,12 @@ lesson; a sentence for each word where possible, on the same slide, read twice; 
   interjections), leave `s_et`, `s_fa`, `s_en`, `src` empty. Words of a Keeleklikk sentence that come later get a
   note (`gloss` + `gloss_en`; card meanings are used automatically).
 - No sentence appears twice in the course. Speaker lines («Mees: Tere!») count as Keeleklikk sentences.
+- Groups (learner, 2026-12-18): put the lesson's words into topic groups in `groups`
+  (`[{"et","en","fa","words":[...]}]`: greetings, people/family, goodbyes, times of day, weekdays, months,
+  commands, "I …" verb forms, thanks/sorry, food and drink, small words, exclamations …). Every word in exactly one
+  group; inside a group keep Keeleklikk order; groups ordered by their first word in Keeleklikk order. One page per
+  group (split into pages of at most 8 words); each row is read word ×2 + sentence ×2 and highlighted while read.
+  A made sentence may only use words on this page or earlier pages (check_lesson follows the page order).
 - No grammar pages and no story in format 8 (the learner wants the word list itself); the deck is title, 100 cards,
   typing test. Checks: check_lesson, verify_lesson (flags on Keeleklikk's own lines are kept and reported; made
   sentences must pass or be rewritten), deck build (misread/long-sound checks), Playwright.

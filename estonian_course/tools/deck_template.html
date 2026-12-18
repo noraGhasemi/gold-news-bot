@@ -82,6 +82,27 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 .lt td .pr,.lt td .tf{display:block;font-size:.85em}
 .lt td .tf{font-family:Vazirmatn,sans-serif;direction:rtl}
 .lt td.L{font-size:1.5em;font-weight:700}
+.grp{gap:0;text-align:start}
+.gh{text-align:center;padding-bottom:8px;border-bottom:2px solid var(--line);margin-bottom:4px}
+.gh .gt{font-size:clamp(22px,3.2vh,30px);font-weight:700}
+.gh .get{font-size:clamp(18px,2.6vh,24px);color:var(--et);font-weight:700}
+.gh .gen{font-size:clamp(14px,2vh,18px);color:var(--en)}
+.gh .gpart{font-size:13px;color:var(--pr)}
+.gr{padding:10px 10px;border-bottom:1px solid var(--line);border-radius:12px;transition:background .2s}
+.gr.on{background:var(--soft);outline:2px solid var(--blue)}
+.grw{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;direction:ltr}
+.gemo{font-size:30px;line-height:1}
+.gw{font-size:clamp(26px,3.8vh,34px);font-weight:700;color:var(--et)}
+.grw .pr{font-size:clamp(16px,2.2vh,20px);color:var(--pr)}
+.gm{margin-top:2px;font-size:clamp(17px,2.4vh,21px)}
+.gm .fa{font-weight:700}
+.gm .en{color:var(--en);font-style:italic}
+.gs{margin-top:6px;padding-inline-start:12px;border-inline-start:3px solid var(--line)}
+.gs .et{font-size:clamp(18px,2.6vh,22px);color:var(--et);direction:ltr;text-align:left}
+.gs .pr{font-size:clamp(14px,2vh,17px);color:var(--pr)}
+.gs .fa{font-size:clamp(15px,2.2vh,18px)}
+.gs .en{font-size:clamp(14px,2vh,17px);color:var(--en);font-style:italic;direction:ltr;text-align:left}
+.gs .src{text-align:start}
 .gl{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:clamp(13px,1.9vh,15px);color:var(--pr);line-height:1.9;text-align:center}
 .gl .glh{font-weight:700}
 .gl .et{font-weight:700}
@@ -177,6 +198,10 @@ function card(p) {
     <div class="s et">${esc(p.opp.sent_et)}</div><div class="spr pr">${esc(p.opp.sent_pron)}</div><div class="sfa fa">${esc(p.opp.sent_fa)}</div><div class="sen en">${esc(p.opp.sent_en)}</div></div>` : ''}${glossHtml(p.gloss)}</div>`;
   if (p.kind === 'text') return `<div class="card"><div class="big et">${esc(p.et)}</div><div class="spr pr">${esc(p.pron)}</div>
     <div class="sfa fa">${esc(p.fa)}</div>${p.en ? `<div class="sen en">${esc(p.en)}</div>` : ''}${glossHtml(p.gloss)}</div>`;
+  if (p.kind === 'group') return `<div class="card grp"><div class="gh"><div class="gt fa">${esc(p.title_fa)}</div><div class="get et">${esc(p.title_et)}</div><div class="gen en">${esc(p.title_en)}</div>${p.part ? `<div class="gpart">${esc(p.part)}</div>` : ''}</div>
+    ${p.rows.map((w, r) => `<div class="gr" data-r="${r}"><div class="grw"><span class="gemo">${esc(w.emoji)}</span><span class="gw et">${esc(w.et)}</span><span class="pr" dir="rtl">${esc(w.pron)}</span></div>
+    <div class="gm"><span class="fa">${esc(w.fa)}</span> · <bdi class="en">${esc(w.en)}</bdi></div>
+    ${w.sent_et ? `<div class="gs"><div class="et">${esc(w.sent_et)}</div><div class="pr">${esc(w.sent_pron)}</div><div class="fa">${esc(w.sent_fa)}</div><div class="en">${esc(w.sent_en)}</div><div class="src fa">${esc(w.sent_src === 'kk' ? (UI.sent_kk || '') : (UI.sent_own || ''))}</div></div>` : ''}</div>`).join('')}${glossHtml(p.gloss)}</div>`;
   if (p.kind === 'quiz') return `<div class="card quiz" id="quiz"></div>`;
   if (p.kind === 'explain') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div><div class="ex fa">${p.lines.map(l => `<p>${rich(l)}</p>`).join('')}</div></div>`;
   if (p.kind === 'grammar') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div>
@@ -189,7 +214,7 @@ const pages = [...track.children];
 function fitAll() {
   pages.forEach(pg => {
     const c = pg.firstElementChild;
-    if (!c || c.id === 'quiz') return;
+    if (!c || c.id === 'quiz' || c.classList.contains('grp')) return;
     c.style.zoom = '';
     let z = 1;
     while (pg.scrollHeight > pg.clientHeight && z > 0.55) { z -= 0.03; c.style.zoom = z; }
@@ -208,6 +233,23 @@ function loop(i) {
   audio.currentTime = 0;
   audio.play().catch(e => { if (e && e.name === 'NotAllowedError') { playing = false; ui(); } });
 }
+// group pages: highlight the word row that is being read and keep it in view
+let onRow = -1;
+function markRow(r) {
+  if (r === onRow) return;
+  onRow = r;
+  const pg = pages[cur];
+  pg.querySelectorAll('.gr.on').forEach(e => e.classList.remove('on'));
+  const el = r >= 0 ? pg.querySelector(`.gr[data-r="${r}"]`) : null;
+  if (el) { el.classList.add('on'); el.scrollIntoView({block: 'nearest', behavior: 'smooth'}); }
+}
+audio.addEventListener('timeupdate', () => {
+  const m = P[cur].marks;
+  if (!m) return;
+  let r = -1;
+  for (const [t, i] of m) if (audio.currentTime >= t) r = i;
+  markRow(r);
+});
 audio.addEventListener('ended', () => {
   const i = cur;
   timer = setTimeout(() => { if (i === cur && playing) loop(i); }, 5000);
@@ -223,6 +265,8 @@ function ui() {
 }
 function setCur(i) {
   if (i === cur && audio.src) return;
+  if (pages[cur]) pages[cur].querySelectorAll('.gr.on').forEach(e => e.classList.remove('on'));
+  onRow = -1;
   cur = i;
   try { localStorage.setItem(KEY, String(i)); } catch (e) {}
   ui();

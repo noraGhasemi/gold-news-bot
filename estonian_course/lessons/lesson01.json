@@ -101,21 +101,21 @@
    "👨‍🦳",
    "isa",
    "پدر، بابا",
-   "Isa: Tere-tere!",
-   "بابا: سلام سلام!",
+   "Tere-tere, isa!",
+   "سلام سلام، بابا!",
    "father, dad",
-   "Dad: Hello there!",
-   "kk"
+   "Hello there, Dad!",
+   "own"
   ],
   [
    "🙌",
    "tere-tere",
    "سلام سلام! (گرم و خودمانی)",
-   "Tere-tere, isa!",
-   "سلام سلام، بابا!",
+   "Isa: Tere-tere!",
+   "بابا: سلام سلام!",
    "hello there!",
-   "Hello there, Dad!",
-   "own"
+   "Dad: Hello there!",
+   "kk"
   ],
   [
    "🌆",
@@ -791,31 +791,31 @@
    "✋",
    "ära",
    "نـ… (برای دستورِ منفی)",
-   "Palun ära tee niimoodi!",
-   "لطفاً این‌طوری نکن!",
+   "Ära tule siia!",
+   "این‌جا نیا!",
    "don't (in commands)",
-   "Please don't do that!",
-   "kk"
+   "Don't come here!",
+   "own"
   ],
   [
    "🛠️",
    "tee",
    "بکن!؛ (بعد از ei) کردن",
-   "Vabandust! Ma enam ei tee.",
-   "ببخشید! دیگر نمی‌کنم.",
+   "Ära tee niimoodi, laps!",
+   "این‌طوری نکن، بچه!",
    "do!; do (after ei)",
-   "Sorry! I won't do that anymore.",
-   "kk"
+   "Don't do that, child!",
+   "own"
   ],
   [
    "🔁",
    "niimoodi",
    "این‌طوری",
-   "Ma ei tee niimoodi.",
-   "من این‌طوری نمی‌کنم.",
+   "Palun ära tee niimoodi!",
+   "لطفاً این‌طوری نکن!",
    "like that, this way",
-   "I don't do it like that.",
-   "own"
+   "Please don't do that!",
+   "kk"
   ],
   [
    "🙇",
@@ -831,11 +831,11 @@
    "⏹️",
    "enam",
    "دیگر (در جملهٔ منفی)",
-   "Ma enam ei joo kohvi.",
-   "من دیگر قهوه نمی‌نوشم.",
+   "Vabandust! Ma enam ei tee.",
+   "ببخشید! دیگر نمی‌کنم.",
    "(not) anymore",
-   "I don't drink coffee anymore.",
-   "own"
+   "Sorry! I won't do that anymore.",
+   "kk"
   ],
   [
    "🍽️",
@@ -851,21 +851,21 @@
    "🍫",
    "šokolaadi",
    "شکلات (شکلِ مفعولی)",
-   "Ära söö šokolaadi, söö parem banaani!",
-   "شکلات نخور، به‌جایش موز بخور!",
+   "Ära söö šokolaadi, joo parem kohvi!",
+   "شکلات نخور، به‌جایش قهوه بنوش!",
    "chocolate (object form)",
-   "Don't eat chocolate, eat a banana instead!",
-   "kk"
+   "Don't eat chocolate, drink coffee instead!",
+   "own"
   ],
   [
    "👍",
    "parem",
    "بهتر؛ به‌جایش",
-   "Ära söö šokolaadi, joo parem kohvi!",
-   "شکلات نخور، به‌جایش قهوه بنوش!",
+   "Ära söö šokolaadi, söö parem banaani!",
+   "شکلات نخور، به‌جایش موز بخور!",
    "better; rather, instead",
-   "Don't eat chocolate, drink coffee instead!",
-   "own"
+   "Don't eat chocolate, eat a banana instead!",
+   "kk"
   ],
   [
    "🍌",
@@ -911,10 +911,10 @@
    "↔️",
    "aga",
    "اما، ولی",
-   "Aga ma ei taha!",
-   "ولی من نمی‌خواهم!",
+   "Olgu, aga homme!",
+   "باشه، ولی فردا!",
    "but",
-   "But I don't want to!",
+   "OK, but tomorrow!",
    "own"
   ],
   [
@@ -1015,5 +1015,191 @@
  "gloss_en": {
   "mis": "what?",
   "on": "is"
- }
+ },
+ "groups": [
+  {
+   "et": "Tervitused",
+   "en": "Greetings",
+   "fa": "سلام‌ها",
+   "words": [
+    "tere",
+    "hommikust",
+    "päevast",
+    "tere-tere",
+    "õhtust"
+   ]
+  },
+  {
+   "et": "Inimesed",
+   "en": "People and family",
+   "fa": "خانواده و آدم‌ها",
+   "words": [
+    "ema",
+    "laps",
+    "kullake",
+    "mees",
+    "naine",
+    "isa",
+    "poiss",
+    "tüdruk",
+    "proua",
+    "teller",
+    "Jaan",
+    "Ants",
+    "noor",
+    "vana"
+   ]
+  },
+  {
+   "et": "Hüüatused",
+   "en": "Exclamations",
+   "fa": "صداهای تعجب",
+   "words": [
+    "oi",
+    "böö"
+   ]
+  },
+  {
+   "et": "Aeg",
+   "en": "Times of day",
+   "fa": "صبح، روز، عصر، شب",
+   "words": [
+    "hommik",
+    "päev",
+    "õhtu",
+    "öö",
+    "homme"
+   ]
+  },
+  {
+   "et": "Hüvastijätud",
+   "en": "Goodbyes and wishes",
+   "fa": "خداحافظی‌ها",
+   "words": [
+    "head",
+    "ööd",
+    "aega",
+    "tšau",
+    "nägemiseni",
+    "nägemist",
+    "kõike",
+    "homseni",
+    "kuulmiseni",
+    "õhtut",
+    "ülehomseni",
+    "esmaspäevani"
+   ]
+  },
+  {
+   "et": "Väikesed sõnad",
+   "en": "Small words",
+   "fa": "کلمه‌های کوچک و پرکاربرد",
+   "words": [
+    "noh",
+    "siis",
+    "jah",
+    "siia",
+    "kohe",
+    "kuhu",
+    "mulle",
+    "olgu",
+    "veel",
+    "ei",
+    "rohkem",
+    "niimoodi",
+    "enam",
+    "parem",
+    "sulle",
+    "aga"
+   ]
+  },
+  {
+   "et": "Nädalapäevad",
+   "en": "Days of the week",
+   "fa": "روزهای هفته",
+   "words": [
+    "esmaspäev",
+    "teisipäev",
+    "kolmapäev",
+    "neljapäev",
+    "reede",
+    "laupäev",
+    "pühapäev"
+   ]
+  },
+  {
+   "et": "Kuud",
+   "en": "Months",
+   "fa": "ماه‌ها",
+   "words": [
+    "jaanuar",
+    "veebruar",
+    "märts",
+    "aprill",
+    "mai",
+    "juuni",
+    "juuli",
+    "august",
+    "september",
+    "oktoober",
+    "november",
+    "detsember"
+   ]
+  },
+  {
+   "et": "Käsud",
+   "en": "Commands",
+   "fa": "دستورها (امری)",
+   "words": [
+    "tule",
+    "istu",
+    "helista",
+    "joo",
+    "ära",
+    "tee",
+    "söö"
+   ]
+  },
+  {
+   "et": "Mina",
+   "en": "I (ma …)",
+   "fa": "من: «… می‌کنم»",
+   "words": [
+    "tulen",
+    "ma",
+    "istun",
+    "helistan",
+    "taha",
+    "joon",
+    "tahan"
+   ]
+  },
+  {
+   "et": "Tänamine ja vabandamine",
+   "en": "Please, thanks and sorry",
+   "fa": "لطفاً، تشکر و عذرخواهی",
+   "words": [
+    "palun",
+    "aitäh",
+    "vabandust",
+    "suur",
+    "tänu",
+    "pole",
+    "väärt",
+    "palun-palun",
+    "midagi"
+   ]
+  },
+  {
+   "et": "Söök ja jook",
+   "en": "Food and drink",
+   "fa": "خوردنی و نوشیدنی",
+   "words": [
+    "kohvi",
+    "šokolaadi",
+    "banaani",
+    "limonaadi"
+   ]
+  }
+ ]
 }

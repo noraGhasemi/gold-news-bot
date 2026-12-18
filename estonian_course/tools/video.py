@@ -236,31 +236,63 @@ def earlier_known(n: int):
 NORMAL_GAP = 1.0  # between the two normal-speed readings of the same word or sentence
 
 
-def format8(les, ui, items, known, glossary, title, pron):
-    """Format 8: every Keeleklikk word form in course order, one card each.
+GROUP_PAGE = 8  # at most this many words on one group page
 
-    A card holds the word and, where there is one, a sentence (Keeleklikk's own, or a made one
-    that only uses words taught before it, marked "own"). Audio: the word twice, then the
-    sentence twice, all at normal speed. The lesson ends with the typing test.
+
+def group_pages(les):
+    """Format 8 pages: lists of word rows. With "groups", each group (split into pages of at most
+    GROUP_PAGE words) is one page; without, one word per page. Returns [(group or None, part, parts, rows)]."""
+    rows = {w[1]: w for w in les["words"]}
+    if not les.get("groups"):
+        return [(None, 1, 1, [w]) for w in les["words"]]
+    out = []
+    for g in les["groups"]:
+        ws = [rows[x] for x in g["words"]]
+        k = -(-len(ws) // GROUP_PAGE)
+        size = -(-len(ws) // k)
+        parts = [ws[i:i + size] for i in range(0, len(ws), size)]
+        out += [(g, j + 1, len(parts), part) for j, part in enumerate(parts)]
+    return out
+
+
+def format8(les, ui, items, known, glossary, title, pron):
+    """Format 8: every Keeleklikk word form, one card each or grouped by topic.
+
+    A word row holds the word and, where there is one, a sentence (Keeleklikk's own, or a made one
+    that only uses words shown before it, marked "own"). Audio per word: the word twice, then the
+    sentence twice, all at normal speed; on a group page the rows are read in order and a "mark"
+    in the plan tells the deck which row is being read. The lesson ends with the typing test.
     """
     words = les["words"]
     title(ui["words_title"], "Uued sõnad", f"{len(words)} {ui['words_unit']}")
-    for i, w in enumerate(words, 1):
-        emo, et, fa, s_et, s_fa, en, s_en, src = w[:8]
-        word_tts = tts_form(et)
-        slide = {"type": "word", "emoji": emo, "et": et, "pron": pron(et), "fa": fa, "en": en,
-                 "sent_et": s_et, "sent_pron": pron(s_et) if s_et else "", "sent_fa": s_fa, "sent_en": s_en,
-                 "sent_src": src, "counter": f"{i} / {len(words)}", "tag": ""}
-        plan = [("sil", 0.8), ("tts", word_tts), ("sil", NORMAL_GAP), ("tts", word_tts), ("sil", STEP_GAP)]
-        here = {t.lower() for t in TOKEN.findall(et)}
-        if s_et:
-            plan += [("tts", s_et), ("sil", NORMAL_GAP + 0.3), ("tts", s_et), ("sil", STEP_GAP)]
-            slide["gloss"] = gloss_for([s_et], known, glossary, here)
-        else:
-            slide["gloss"] = []
+    pages = group_pages(les)
+    order = []
+    for pi, (g, part, parts, ws) in enumerate(pages, 1):
+        here = {t.lower() for w in ws for t in TOKEN.findall(w[1])}
+        rows, plan, sents = [], [("sil", 0.8)], []
+        for r, w in enumerate(ws):
+            emo, et, fa, s_et, s_fa, en, s_en, src = w[:8]
+            order.append(w)
+            word_tts = tts_form(et)
+            rows.append({"emoji": emo, "et": et, "pron": pron(et), "fa": fa, "en": en,
+                         "sent_et": s_et, "sent_pron": pron(s_et) if s_et else "", "sent_fa": s_fa,
+                         "sent_en": s_en, "sent_src": src})
+            plan += [("mark", r), ("tts", word_tts), ("sil", NORMAL_GAP), ("tts", word_tts), ("sil", STEP_GAP)]
+            if s_et:
+                plan += [("tts", s_et), ("sil", NORMAL_GAP + 0.3), ("tts", s_et), ("sil", STEP_GAP)]
+                sents.append(s_et)
+        gloss = gloss_for(sents, known, glossary, here)
         known.update(here)
-        items.append({"slide": slide, "kind": "word", "plan": plan})
-    quiz = [{"emoji": w[0], "et": w[1], "fa": w[2], "en": w[5]} for w in words]
+        counter = f"{pi} / {len(pages)}"
+        if g is None:
+            slide = dict(rows[0], type="word", counter=counter, tag="", gloss=gloss)
+            items.append({"slide": slide, "kind": "word", "plan": [x for x in plan if x[0] != "mark"]})
+        else:
+            slide = {"type": "group", "title_fa": g["fa"], "title_et": g["et"], "title_en": g["en"],
+                     "part": f"{part} / {parts}" if parts > 1 else "", "rows": rows, "gloss": gloss,
+                     "counter": counter, "tag": g["fa"]}
+            items.append({"slide": slide, "kind": "group", "plan": plan})
+    quiz = [{"emoji": w[0], "et": w[1], "fa": w[2], "en": w[5]} for w in order]
     title(ui["quiz_title"], "Kirjuta!", ui["quiz_sub"])
     items.append({"slide": {"type": "quiz", "items": quiz, "tag": ui["quiz_tag"]}, "plan": [], "kind": "quiz"})
     return items
@@ -427,6 +459,8 @@ def main():
     for i, it in enumerate(items):
         pieces, regions, gaps, pos = [], [], [], 0
         for kind, val in it["plan"]:
+            if kind == "mark":
+                continue
             a = sil(val) if kind == "sil" else load_clip(clips[val], work)
             if kind == "tts":
                 regions.append({"text": val, "start": round(pos / SR, 4), "len": round(len(a) / SR, 4)})

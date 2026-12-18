@@ -60,6 +60,8 @@ def main():
         plan = it["plan"]
         while plan and plan[0][0] == "sil":
             plan = plan[1:]
+        if plan and plan[0][0] == "mark" and len(plan) > 1 and plan[1][0] == "sil":
+            plan = [plan[0]] + plan[2:]
         while plan and plan[-1][0] == "sil":
             plan = plan[:-1]
         page = dict(it["slide"])
@@ -68,7 +70,17 @@ def main():
         if it["kind"] in ("explain",):
             page["lines"] = it["slide"]["lines"]
         if plan:
-            audio = np.concatenate([video.sil(v) if k == "sil" else video.load_clip(clips[(k, v)], work) for k, v in plan])
+            parts, marks, pos = [], [], 0
+            for k, v in plan:
+                if k == "mark":  # a group page: row v starts here
+                    marks.append([round(pos / video.SR, 2), v])
+                    continue
+                a = video.sil(v) if k == "sil" else video.load_clip(clips[(k, v)], work)
+                parts.append(a)
+                pos += len(a)
+            audio = np.concatenate(parts)
+            if marks:
+                page["marks"] = marks
             wav = work / f"deck_{n:02d}_{i:03d}.wav"
             with wave.open(str(wav), "wb") as w:
                 w.setnchannels(1); w.setsampwidth(2); w.setframerate(video.SR)
