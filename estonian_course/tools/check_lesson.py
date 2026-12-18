@@ -127,6 +127,59 @@ def format7(path, lesson):
     return problems
 
 
+def format8(path, lesson):
+    """Every Keeleklikk word form in course order; sentences never repeat; made sentences use only taught words."""
+    problems = []
+    src = json.load(open(Path(path).parent.parent / lesson["kk_words"]["source"], encoding="utf-8"))["words"]
+    order = [w["form"] for w in src]
+    lessons = {}
+    for other in sorted(Path(path).parent.glob("lesson*.json")):
+        o = json.load(open(other, encoding="utf-8"))
+        if o.get("format") == 8:
+            lessons[o["num"]] = o
+    prev = lessons.get(lesson["num"] - 1)
+    start = prev["kk_words"]["to"] + 1 if prev else 0
+    if lesson["kk_words"]["from"] != start:
+        problems.append(f"word range must start at {start}, starts at {lesson['kk_words']['from']}")
+    want = order[lesson["kk_words"]["from"]:lesson["kk_words"]["to"] + 1]
+    cards = [w[1].lower() for w in lesson["words"]]
+    if cards != want:
+        problems.append(f"cards are not the Keeleklikk word forms in order: first difference at "
+                        f"{next((i for i, (a, b) in enumerate(zip(cards, want)) if a != b), min(len(cards), len(want)))}")
+    if len(cards) != 100 and lesson["kk_words"]["to"] != len(order) - 1:
+        problems.append(f"format 8 needs 100 words, has {len(cards)}")
+    known = set()
+    for num, o in lessons.items():
+        if num < lesson["num"]:
+            known.update(w[1].lower() for w in o["words"])
+    gloss = {k.lower() for k in lesson.get("gloss", {})}
+    sents = []
+    for i, w in enumerate(lesson["words"]):
+        if len(w) != 8 or not all(isinstance(x, str) for x in w) or not all(x.strip() for x in w[:3] + [w[5]]):
+            problems.append(f"word row {i + 1}: expected [emoji, et, fa, s_et, s_fa, en, s_en, src]: {w}")
+            continue
+        here = known | set(cards[:i + 1])
+        if w[3]:
+            sents.append(w[3])
+            if not (w[4].strip() and w[6].strip() and w[7] in ("kk", "own")):
+                problems.append(f"word row {i + 1}: sentence needs fa, en and source kk/own")
+            new = [t for t in et_tokens(w[3]) if t.lower() not in here]
+            if w[7] == "own" and new:
+                problems.append(f"made sentence for {w[1]!r} uses words not taught yet: {new}")
+            missing = [t for t in new if t.lower() not in set(cards) and t.lower() not in gloss]
+            if missing:
+                problems.append(f"sentence for {w[1]!r}: no note for {missing}")
+    dup = sorted({s for s in sents if sents.count(s) > 1})
+    if dup:
+        problems.append(f"repeated sentences in this lesson: {dup}")
+    for num, o in lessons.items():
+        if num < lesson["num"]:
+            again = sorted(set(sents) & {w[3] for w in o["words"] if w[3]})
+            if again:
+                problems.append(f"sentences already used in lesson {num}: {again}")
+    return problems
+
+
 def controlled_vocabulary(path, lesson):
     """Teach before use: sentences may only contain taught word forms (or names)."""
     forms = taught_forms(path, lesson)
@@ -209,6 +262,8 @@ def check(path):
     lesson = json.load(open(path, encoding="utf-8"))
     problems = []
     for i, w in enumerate(lesson["words"] + lesson.get("work", []), 1):
+        if lesson.get("format") == 8:
+            break  # format 8 rows are checked in format8()
         want = 7 if lesson.get("format", 0) >= 4 else 5
         opp = w[7] if len(w) == want + 1 and isinstance(w[-1], dict) else None
         base = w[:want] if opp else w
@@ -263,6 +318,8 @@ def check(path):
             problems.append("grammar needs explain_fa and at least 8 examples")
     if fmt == 7:
         problems += format7(path, lesson)
+    if fmt == 8:
+        problems += format8(path, lesson)
     if fmt == 6:
         problems += controlled_vocabulary(path, lesson)
         count = lambda ws: len(ws) + sum(isinstance(w[-1], dict) for w in ws)

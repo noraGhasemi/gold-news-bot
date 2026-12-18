@@ -1,0 +1,721 @@
+{
+ "source": "https://www.keeleklikk.ee/en/A/lesson/1/... (unit 1 pages, downloaded 2026-12-18)",
+ "note": "distinct word forms in order of first appearance; English leftovers removed; months in calendar order as taught in the 1.2.20 video",
+ "words": [
+  {
+   "form": "tere",
+   "step": "1.1.3",
+   "first_seen_in": "Tere hommikust!"
+  },
+  {
+   "form": "hommikust",
+   "step": "1.1.3",
+   "first_seen_in": "Tere hommikust!"
+  },
+  {
+   "form": "ema",
+   "step": "1.1.3",
+   "first_seen_in": "Ema:"
+  },
+  {
+   "form": "laps",
+   "step": "1.1.3",
+   "first_seen_in": "Laps:"
+  },
+  {
+   "form": "kullake",
+   "step": "1.1.3",
+   "first_seen_in": "Hommikust, kullake!"
+  },
+  {
+   "form": "mees",
+   "step": "1.1.5",
+   "first_seen_in": "Mees:"
+  },
+  {
+   "form": "naine",
+   "step": "1.1.5",
+   "first_seen_in": "Naine:"
+  },
+  {
+   "form": "oi",
+   "step": "1.1.5",
+   "first_seen_in": "Oi, tere!"
+  },
+  {
+   "form": "päevast",
+   "step": "1.1.7",
+   "first_seen_in": "Tere päevast!"
+  },
+  {
+   "form": "isa",
+   "step": "1.1.7",
+   "first_seen_in": "Isa:"
+  },
+  {
+   "form": "tere-tere",
+   "step": "1.1.7",
+   "first_seen_in": "Tere-tere!"
+  },
+  {
+   "form": "õhtust",
+   "step": "1.1.9",
+   "first_seen_in": "Tere õhtust!"
+  },
+  {
+   "form": "hommik",
+   "step": "1.1.10",
+   "first_seen_in": "hommik"
+  },
+  {
+   "form": "päev",
+   "step": "1.1.10",
+   "first_seen_in": "päev"
+  },
+  {
+   "form": "õhtu",
+   "step": "1.1.10",
+   "first_seen_in": "õhtu"
+  },
+  {
+   "form": "öö",
+   "step": "1.1.10",
+   "first_seen_in": "öö"
+  },
+  {
+   "form": "head",
+   "step": "1.1.20",
+   "first_seen_in": "Head ööd, kullake!"
+  },
+  {
+   "form": "ööd",
+   "step": "1.1.20",
+   "first_seen_in": "Head ööd, kullake!"
+  },
+  {
+   "form": "aega",
+   "step": "1.2.2",
+   "first_seen_in": "Head aega!"
+  },
+  {
+   "form": "tšau",
+   "step": "1.2.4",
+   "first_seen_in": "Tšau!"
+  },
+  {
+   "form": "poiss",
+   "step": "1.2.4",
+   "first_seen_in": "Poiss:"
+  },
+  {
+   "form": "noh",
+   "step": "1.2.4",
+   "first_seen_in": "Noh, nägemiseni siis!"
+  },
+  {
+   "form": "nägemiseni",
+   "step": "1.2.4",
+   "first_seen_in": "Noh, nägemiseni siis!"
+  },
+  {
+   "form": "siis",
+   "step": "1.2.4",
+   "first_seen_in": "Noh, nägemiseni siis!"
+  },
+  {
+   "form": "tüdruk",
+   "step": "1.2.4",
+   "first_seen_in": "Tüdruk:"
+  },
+  {
+   "form": "nägemist",
+   "step": "1.2.6",
+   "first_seen_in": "Nägemist!"
+  },
+  {
+   "form": "proua",
+   "step": "1.2.6",
+   "first_seen_in": "Proua:"
+  },
+  {
+   "form": "teller",
+   "step": "1.2.6",
+   "first_seen_in": "Teller:"
+  },
+  {
+   "form": "kõike",
+   "step": "1.2.6",
+   "first_seen_in": "Kõike head!"
+  },
+  {
+   "form": "homseni",
+   "step": "1.2.8",
+   "first_seen_in": "Homseni!"
+  },
+  {
+   "form": "jaan",
+   "step": "1.2.8",
+   "first_seen_in": "Jaan:"
+  },
+  {
+   "form": "kuulmiseni",
+   "step": "1.2.8",
+   "first_seen_in": "Kuulmiseni!"
+  },
+  {
+   "form": "ants",
+   "step": "1.2.8",
+   "first_seen_in": "Ants:"
+  },
+  {
+   "form": "jah",
+   "step": "1.2.8",
+   "first_seen_in": "Jah, homseni!"
+  },
+  {
+   "form": "õhtut",
+   "step": "1.2.10",
+   "first_seen_in": "Head õhtut!"
+  },
+  {
+   "form": "esmaspäev",
+   "step": "1.2.11",
+   "first_seen_in": "esmaspäev"
+  },
+  {
+   "form": "teisipäev",
+   "step": "1.2.11",
+   "first_seen_in": "teisipäev"
+  },
+  {
+   "form": "kolmapäev",
+   "step": "1.2.11",
+   "first_seen_in": "kolmapäev"
+  },
+  {
+   "form": "neljapäev",
+   "step": "1.2.11",
+   "first_seen_in": "neljapäev"
+  },
+  {
+   "form": "reede",
+   "step": "1.2.11",
+   "first_seen_in": "reede"
+  },
+  {
+   "form": "laupäev",
+   "step": "1.2.11",
+   "first_seen_in": "laupäev"
+  },
+  {
+   "form": "pühapäev",
+   "step": "1.2.11",
+   "first_seen_in": "pühapäev"
+  },
+  {
+   "form": "jaanuar",
+   "step": "1.2.21",
+   "first_seen_in": "jaanuar"
+  },
+  {
+   "form": "veebruar",
+   "step": "1.2.21",
+   "first_seen_in": "veebruar"
+  },
+  {
+   "form": "märts",
+   "step": "1.2.21",
+   "first_seen_in": "märts"
+  },
+  {
+   "form": "aprill",
+   "step": "1.2.21",
+   "first_seen_in": "aprill"
+  },
+  {
+   "form": "mai",
+   "step": "1.2.21",
+   "first_seen_in": "mai"
+  },
+  {
+   "form": "juuni",
+   "step": "1.2.21",
+   "first_seen_in": "juuni"
+  },
+  {
+   "form": "juuli",
+   "step": "1.2.21",
+   "first_seen_in": "juuli"
+  },
+  {
+   "form": "august",
+   "step": "1.2.21",
+   "first_seen_in": "august"
+  },
+  {
+   "form": "september",
+   "step": "1.2.21",
+   "first_seen_in": "september"
+  },
+  {
+   "form": "oktoober",
+   "step": "1.2.21",
+   "first_seen_in": "oktoober"
+  },
+  {
+   "form": "november",
+   "step": "1.2.21",
+   "first_seen_in": "november"
+  },
+  {
+   "form": "detsember",
+   "step": "1.2.21",
+   "first_seen_in": "detsember"
+  },
+  {
+   "form": "ülehomseni",
+   "step": "1.2.25",
+   "first_seen_in": "Ülehomseni!"
+  },
+  {
+   "form": "esmaspäevani",
+   "step": "1.2.25",
+   "first_seen_in": "Esmaspäevani!"
+  },
+  {
+   "form": "tule",
+   "step": "1.3.2",
+   "first_seen_in": "Tule siia!"
+  },
+  {
+   "form": "siia",
+   "step": "1.3.2",
+   "first_seen_in": "Tule siia!"
+  },
+  {
+   "form": "kohe",
+   "step": "1.3.2",
+   "first_seen_in": "Kohe tulen!"
+  },
+  {
+   "form": "tulen",
+   "step": "1.3.2",
+   "first_seen_in": "Kohe tulen!"
+  },
+  {
+   "form": "istu",
+   "step": "1.3.4",
+   "first_seen_in": "Istu, palun!"
+  },
+  {
+   "form": "palun",
+   "step": "1.3.4",
+   "first_seen_in": "Istu, palun!"
+  },
+  {
+   "form": "kuhu",
+   "step": "1.3.4",
+   "first_seen_in": "Kuhu ma istun?"
+  },
+  {
+   "form": "ma",
+   "step": "1.3.4",
+   "first_seen_in": "Kuhu ma istun?"
+  },
+  {
+   "form": "istun",
+   "step": "1.3.4",
+   "first_seen_in": "Kuhu ma istun?"
+  },
+  {
+   "form": "helista",
+   "step": "1.3.6",
+   "first_seen_in": "Helista mulle, palun!"
+  },
+  {
+   "form": "mulle",
+   "step": "1.3.6",
+   "first_seen_in": "Helista mulle, palun!"
+  },
+  {
+   "form": "olgu",
+   "step": "1.3.6",
+   "first_seen_in": "Olgu, helistan!"
+  },
+  {
+   "form": "helistan",
+   "step": "1.3.6",
+   "first_seen_in": "Olgu, helistan!"
+  },
+  {
+   "form": "joo",
+   "step": "1.3.8",
+   "first_seen_in": "Joo veel kohvi!"
+  },
+  {
+   "form": "veel",
+   "step": "1.3.8",
+   "first_seen_in": "Joo veel kohvi!"
+  },
+  {
+   "form": "kohvi",
+   "step": "1.3.8",
+   "first_seen_in": "Joo veel kohvi!"
+  },
+  {
+   "form": "noor",
+   "step": "1.3.8",
+   "first_seen_in": "Noor naine:"
+  },
+  {
+   "form": "vana",
+   "step": "1.3.8",
+   "first_seen_in": "Vana naine:"
+  },
+  {
+   "form": "ei",
+   "step": "1.3.8",
+   "first_seen_in": "Ei, aitäh. Ma rohkem ei taha."
+  },
+  {
+   "form": "aitäh",
+   "step": "1.3.8",
+   "first_seen_in": "Ei, aitäh. Ma rohkem ei taha."
+  },
+  {
+   "form": "rohkem",
+   "step": "1.3.8",
+   "first_seen_in": "Ei, aitäh. Ma rohkem ei taha."
+  },
+  {
+   "form": "taha",
+   "step": "1.3.8",
+   "first_seen_in": "Ei, aitäh. Ma rohkem ei taha."
+  },
+  {
+   "form": "ära",
+   "step": "1.3.10",
+   "first_seen_in": "Palun ära tee niimoodi!"
+  },
+  {
+   "form": "tee",
+   "step": "1.3.10",
+   "first_seen_in": "Palun ära tee niimoodi!"
+  },
+  {
+   "form": "niimoodi",
+   "step": "1.3.10",
+   "first_seen_in": "Palun ära tee niimoodi!"
+  },
+  {
+   "form": "vabandust",
+   "step": "1.3.10",
+   "first_seen_in": "Vabandust! Ma enam ei tee."
+  },
+  {
+   "form": "enam",
+   "step": "1.3.10",
+   "first_seen_in": "Vabandust! Ma enam ei tee."
+  },
+  {
+   "form": "söö",
+   "step": "1.3.12",
+   "first_seen_in": "Ära söö šokolaadi!"
+  },
+  {
+   "form": "šokolaadi",
+   "step": "1.3.12",
+   "first_seen_in": "Ära söö šokolaadi!"
+  },
+  {
+   "form": "parem",
+   "step": "1.3.12",
+   "first_seen_in": "Ära söö šokolaadi, söö parem banaani!"
+  },
+  {
+   "form": "banaani",
+   "step": "1.3.12",
+   "first_seen_in": "Ära söö šokolaadi, söö parem banaani!"
+  },
+  {
+   "form": "joon",
+   "step": "1.3.17",
+   "first_seen_in": "Ma joon kohvi."
+  },
+  {
+   "form": "sulle",
+   "step": "1.3.18",
+   "first_seen_in": "sulle."
+  },
+  {
+   "form": "homme",
+   "step": "1.3.21",
+   "first_seen_in": "mulle homme!"
+  },
+  {
+   "form": "aga",
+   "step": "1.3.21",
+   "first_seen_in": "Aga ma"
+  },
+  {
+   "form": "tahan",
+   "step": "1.3.22",
+   "first_seen_in": "Ma tahan veel."
+  },
+  {
+   "form": "limonaadi",
+   "step": "1.3.23",
+   "first_seen_in": "Ära joo kohvi, joo limonaadi!"
+  },
+  {
+   "form": "böö",
+   "step": "1.3.25",
+   "first_seen_in": "Böö!"
+  },
+  {
+   "form": "suur",
+   "step": "1.4.4",
+   "first_seen_in": "Oi, suur tänu!"
+  },
+  {
+   "form": "tänu",
+   "step": "1.4.4",
+   "first_seen_in": "Oi, suur tänu!"
+  },
+  {
+   "form": "pole",
+   "step": "1.4.4",
+   "first_seen_in": "Pole tänu väärt!"
+  },
+  {
+   "form": "väärt",
+   "step": "1.4.4",
+   "first_seen_in": "Pole tänu väärt!"
+  },
+  {
+   "form": "palun-palun",
+   "step": "1.4.6",
+   "first_seen_in": "Palun-palun."
+  },
+  {
+   "form": "midagi",
+   "step": "1.4.8",
+   "first_seen_in": "Pole midagi!"
+  },
+  {
+   "form": "viga",
+   "step": "1.4.10",
+   "first_seen_in": "Pole viga!"
+  },
+  {
+   "form": "klient",
+   "step": "1.4.10",
+   "first_seen_in": "Klient:"
+  },
+  {
+   "form": "ai",
+   "step": "1.4.10",
+   "first_seen_in": "Ai!"
+  },
+  {
+   "form": "juuksur",
+   "step": "1.4.10",
+   "first_seen_in": "Juuksur:"
+  },
+  {
+   "form": "anna",
+   "step": "1.4.12",
+   "first_seen_in": "Anna andeks!"
+  },
+  {
+   "form": "andeks",
+   "step": "1.4.12",
+   "first_seen_in": "Anna andeks!"
+  },
+  {
+   "form": "hullu",
+   "step": "1.4.12",
+   "first_seen_in": "Pole hullu!"
+  },
+  {
+   "form": "suur-suur",
+   "step": "1.4.15",
+   "first_seen_in": "Suur-suur aitäh!"
+  },
+  {
+   "form": "vabandage",
+   "step": "1.4.18",
+   "first_seen_in": "Vabandage!"
+  },
+  {
+   "form": "andke",
+   "step": "1.4.18",
+   "first_seen_in": "Andke andeks!"
+  },
+  {
+   "form": "mis",
+   "step": "1.5.2",
+   "first_seen_in": "Mis kell on?"
+  },
+  {
+   "form": "kell",
+   "step": "1.5.2",
+   "first_seen_in": "Mis kell on?"
+  },
+  {
+   "form": "on",
+   "step": "1.5.2",
+   "first_seen_in": "Mis kell on?"
+  },
+  {
+   "form": "noormees",
+   "step": "1.5.2",
+   "first_seen_in": "Noormees:"
+  },
+  {
+   "form": "üks",
+   "step": "1.5.2",
+   "first_seen_in": "Kell on üks."
+  },
+  {
+   "form": "juba",
+   "step": "1.5.4",
+   "first_seen_in": "Kell on juba seitse."
+  },
+  {
+   "form": "seitse",
+   "step": "1.5.4",
+   "first_seen_in": "Kell on juba seitse."
+  },
+  {
+   "form": "pool",
+   "step": "1.5.6",
+   "first_seen_in": "Kell on pool seitse."
+  },
+  {
+   "form": "kui",
+   "step": "1.5.6",
+   "first_seen_in": "Kui palju kell on?"
+  },
+  {
+   "form": "palju",
+   "step": "1.5.6",
+   "first_seen_in": "Kui palju kell on?"
+  },
+  {
+   "form": "veerand",
+   "step": "1.5.8",
+   "first_seen_in": "Kell on veerand kolm."
+  },
+  {
+   "form": "kolm",
+   "step": "1.5.8",
+   "first_seen_in": "Kell on veerand kolm."
+  },
+  {
+   "form": "reisija",
+   "step": "1.5.8",
+   "first_seen_in": "Reisija:"
+  },
+  {
+   "form": "reisisaatja",
+   "step": "1.5.8",
+   "first_seen_in": "Reisisaatja:"
+  },
+  {
+   "form": "hetk",
+   "step": "1.5.8",
+   "first_seen_in": "Üks hetk, ma kohe vaatan. Veerand kolm."
+  },
+  {
+   "form": "vaatan",
+   "step": "1.5.8",
+   "first_seen_in": "Üks hetk, ma kohe vaatan. Veerand kolm."
+  },
+  {
+   "form": "kolmveerand",
+   "step": "1.5.10",
+   "first_seen_in": "Kell on kolmveerand kaksteist."
+  },
+  {
+   "form": "kaksteist",
+   "step": "1.5.10",
+   "first_seen_in": "Kell on kolmveerand kaksteist."
+  },
+  {
+   "form": "piret",
+   "step": "1.5.10",
+   "first_seen_in": "Piret:"
+  },
+  {
+   "form": "ülle",
+   "step": "1.5.10",
+   "first_seen_in": "Ülle:"
+  },
+  {
+   "form": "appi",
+   "step": "1.5.10",
+   "first_seen_in": "Appi! Kell on juba kolmveerand kaksteist!"
+  },
+  {
+   "form": "kaks",
+   "step": "1.5.11",
+   "first_seen_in": "kaks"
+  },
+  {
+   "form": "neli",
+   "step": "1.5.11",
+   "first_seen_in": "neli"
+  },
+  {
+   "form": "viis",
+   "step": "1.5.11",
+   "first_seen_in": "viis"
+  },
+  {
+   "form": "kuus",
+   "step": "1.5.11",
+   "first_seen_in": "kuus"
+  },
+  {
+   "form": "kaheksa",
+   "step": "1.5.11",
+   "first_seen_in": "kaheksa"
+  },
+  {
+   "form": "üheksa",
+   "step": "1.5.11",
+   "first_seen_in": "üheksa"
+  },
+  {
+   "form": "kümme",
+   "step": "1.5.11",
+   "first_seen_in": "kümme"
+  },
+  {
+   "form": "üksteist",
+   "step": "1.5.11",
+   "first_seen_in": "üksteist"
+  },
+  {
+   "form": "tervist",
+   "step": "1.5.33",
+   "first_seen_in": "Tervist!"
+  },
+  {
+   "form": "tänan",
+   "step": "1.5.33",
+   "first_seen_in": "Tänan!"
+  },
+  {
+   "form": "kohtumiseni",
+   "step": "1.5.33",
+   "first_seen_in": "Kohtumiseni!"
+  },
+  {
+   "form": "söön",
+   "step": "1.5.33",
+   "first_seen_in": "Ma söön!"
+  }
+ ]
+}

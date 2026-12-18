@@ -1,8 +1,11 @@
 {
-  "1": "https://claude.ai/artifact/58opmWEDSmt5yZA8XfpfsM",
   "archive_v6": {
     "1": "https://claude.ai/artifact/CR9BB7Vbrr9Yav2cknu3VQ",
     "2": "https://claude.ai/artifact/Ph9sECoeZD4nfe6bSN8SHx"
   },
-  "2": "https://claude.ai/artifact/QZqjXiNde31kbQb3jUF3tD"
+  "archive_v7": {
+    "1": "https://claude.ai/artifact/58opmWEDSmt5yZA8XfpfsM",
+    "2": "https://claude.ai/artifact/QZqjXiNde31kbQb3jUF3tD"
+  },
+  "1": "https://claude.ai/artifact/R2Aaxbo6X9ZYiovVQydPAG"
 }

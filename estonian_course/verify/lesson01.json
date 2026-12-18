@@ -3,58 +3,45 @@
   "gec": "ok",
   "mt": "ok"
  },
- "gec_flagged": 13,
+ "gec_flagged": 2,
  "items": [
   {
    "kind": "word",
-   "et": "ema",
-   "fa": "مادر | EN: mother",
-   "en": "mom"
+   "et": "tere",
+   "fa": "سلام | EN: hello",
+   "en": "hello"
   },
   {
    "kind": "sentence",
-   "et": "Ema, kus on kohv?",
-   "fa": "مامان، قهوه کجاست؟ | EN: Mom, where is the coffee?",
-   "en": "Mum, where is the coffee?",
+   "et": "Tere hommikust!",
+   "fa": "صبح بخیر! | EN: Good morning!",
+   "en": "- Good morning!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "hommik",
-   "fa": "صبح | EN: morning",
-   "en": "in the morning"
-  },
-  {
-   "kind": "sentence",
-   "et": "Head hommikut, isa!",
-   "fa": "صبح بخیر، بابا! | EN: Good morning, Dad!",
-   "en": "Good morning, father!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Hommikust!",
-   "fa": "صبح بخیر! (خودمانی) | EN: Morning!",
-   "en": "Good morning!"
+   "et": "hommikust",
+   "fa": "صبح (در «صبح بخیر») | EN: morning (in greetings)",
+   "en": "from the morning"
   },
   {
    "kind": "sentence",
    "et": "Hommikust, kullake!",
-   "fa": "صبح بخیر، عزیزم! | EN: Morning, sweetheart!",
+   "fa": "صبح بخیر، عزیزم! | EN: Good morning, sweetheart!",
    "en": "Good morning, darling!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kullake",
-   "fa": "عزیزم | EN: sweetheart, dear",
-   "en": "sweetheart"
+   "et": "ema",
+   "fa": "مادر، مامان | EN: mother, mom",
+   "en": "mom"
   },
   {
    "kind": "sentence",
-   "et": "Aitäh, kullake!",
-   "fa": "ممنون، عزیزم! | EN: Thanks, dear!",
-   "en": "Thank you, darling!",
+   "et": "Tere, ema!",
+   "fa": "سلام مامان! | EN: Hello, Mom!",
+   "en": "Hello, Mom!",
    "gec": "ok"
   },
   {
@@ -65,22 +52,22 @@
   },
   {
    "kind": "sentence",
-   "et": "Ära tee niimoodi, laps!",
-   "fa": "این‌طور نکن، بچه! | EN: Don't do that, child!",
-   "en": "Don't do that, kid!",
+   "et": "Hommikust, laps!",
+   "fa": "صبح بخیر، بچه! | EN: Good morning, child!",
+   "en": "Good morning, kid!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Tere hommikust!",
-   "fa": "صبح بخیر! | EN: Good morning!",
-   "en": "- Good morning!"
+   "et": "kullake",
+   "fa": "عزیزم | EN: sweetheart, darling",
+   "en": "sweetheart"
   },
   {
    "kind": "sentence",
-   "et": "Tere hommikust, Anna!",
-   "fa": "صبح بخیر، آنا! | EN: Good morning, Anna!",
-   "en": "- Good morning, Anna!",
+   "et": "Head ööd, kullake!",
+   "fa": "شب بخیر، عزیزم! | EN: Good night, sweetheart!",
+   "en": "Good night, darling!",
    "gec": "ok"
   },
   {
@@ -91,321 +78,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Minu mees on kodus.",
-   "fa": "شوهرم خانه است. | EN: My husband is at home.",
-   "en": "My husband is home.",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "noh",
-   "fa": "خب | EN: well, so",
-   "en": "well then"
-  },
-  {
-   "kind": "sentence",
-   "et": "Noh, nägemiseni siis!",
-   "fa": "خب، پس به امید دیدار! | EN: Well, see you then!",
-   "en": "Well, see you later then!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Nägemiseni!",
-   "fa": "به امید دیدار! | EN: Goodbye! See you!",
-   "en": "See you later!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Aitäh ja nägemiseni!",
-   "fa": "ممنون و به امید دیدار! | EN: Thank you and goodbye!",
-   "en": "Thank you and see you later!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Oi!",
-   "fa": "اوه! | EN: Oh!",
-   "en": "Oh, no!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Oi, ema on siin!",
-   "fa": "اوه، مامان این‌جاست! | EN: Oh, Mom is here!",
-   "en": "Oh, Mom's here!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Tere!",
-   "fa": "سلام! | EN: Hello!",
-   "en": "Hi!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Tere, isa!",
-   "fa": "سلام، بابا! | EN: Hello, Dad!",
-   "en": "Hello, Dad!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "isa",
-   "fa": "پدر | EN: father",
-   "en": "daddy"
-  },
-  {
-   "kind": "sentence",
-   "et": "Isa on tööl.",
-   "fa": "بابا سر کار است. | EN: Dad is at work.",
-   "en": "Dad is at work.",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Kõike head!",
-   "fa": "همه‌چیز به خیر! موفق باشی! | EN: All the best!",
-   "en": "All the best!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Kõike head, Ants!",
-   "fa": "موفق باشی، آنتس! | EN: All the best, Ants!",
-   "en": "All the best, Ants!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Nägemist!",
-   "fa": "به امید دیدار! خداحافظ! | EN: Bye! See you!",
-   "en": "See you later!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Nägemist, ema!",
-   "fa": "خداحافظ، مامان! | EN: Bye, Mom!",
-   "en": "See you later, Mom!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Tere päevast!",
-   "fa": "روز بخیر! | EN: Good afternoon!",
-   "en": "Good day to you!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Tere päevast, noormees!",
-   "fa": "روز بخیر، آقای جوان! | EN: Good afternoon, young man!",
-   "en": "Hello there, young man!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Tere-tere!",
-   "fa": "سلام سلام! (گرم و خودمانی) | EN: Hello there!",
-   "en": "Hello, hello!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Tere-tere, Jaan!",
-   "fa": "سلام سلام، یان! | EN: Hello there, Jaan!",
-   "en": "Hello, hello, Jaan!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Kuulmiseni!",
-   "fa": "تا بعد! (آخر تلفن) | EN: Talk to you later! (on the phone)",
-   "en": "See you soon!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Aitäh, kuulmiseni!",
-   "fa": "ممنون، تا بعد! | EN: Thanks, talk to you later!",
-   "en": "Thank you, see you later!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Tere õhtust!",
-   "fa": "عصر بخیر! | EN: Good evening!",
-   "en": "- Good evening!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Tere õhtust, neiu!",
-   "fa": "عصر بخیر، خانم! | EN: Good evening, miss!",
-   "en": "Good evening, miss!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Head õhtut!",
-   "fa": "عصر خوبی داشته باشی! | EN: Have a nice evening!",
-   "en": "Good evening!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Head õhtut, kullake!",
-   "fa": "عصر خوبی داشته باشی، عزیزم! | EN: Have a nice evening, dear!",
-   "en": "Good evening, sweetheart!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Head aega!",
-   "fa": "خداحافظ! | EN: Goodbye!",
-   "en": "Have a good day!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Head aega, isa!",
-   "fa": "خداحافظ، بابا! | EN: Goodbye, Dad!",
-   "en": "Have a good time, Dad!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Kohe tulen!",
-   "fa": "الان می‌آیم! | EN: I'm coming right away!",
-   "en": "I'll be right there!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Jah, jah, kohe tulen!",
-   "fa": "باشه، باشه، الان می‌آیم! | EN: Yes, yes, I'm coming right away!",
-   "en": "Yeah, yeah, I'll be right there!",
-   "gec": "Jah, jah, tulen kohe!"
-  },
-  {
-   "kind": "word",
-   "et": "neiu",
-   "fa": "دختر جوان؛ خانم (برای صدا زدن) | EN: young woman; miss",
-   "en": "girlie"
-  },
-  {
-   "kind": "sentence",
-   "et": "Neiu, kohvi palun!",
-   "fa": "خانم، قهوه لطفاً! | EN: Miss, coffee, please!",
-   "en": "Miss, coffee, please!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "noormees",
-   "fa": "مرد جوان؛ آقا (برای صدا زدن) | EN: young man",
-   "en": "a young man"
-  },
-  {
-   "kind": "sentence",
-   "et": "Noormees, kuhu sa lähed?",
-   "fa": "آقا، کجا می‌روی؟ | EN: Young man, where are you going?",
-   "en": "Young man, where are you going?",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "siis",
-   "fa": "بعد؛ پس | EN: then; so",
-   "en": "so then"
-  },
-  {
-   "kind": "sentence",
-   "et": "Ma helistan ja siis tulen.",
-   "fa": "زنگ می‌زنم و بعد می‌آیم. | EN: I'll call and then come.",
-   "en": "I'll call and then I'll come.",
-   "gec": "Ma helistan ja tulen siis."
-  },
-  {
-   "kind": "word",
-   "et": "Tšau!",
-   "fa": "سلام! خداحافظ! (بین دوستان) | EN: Hi! Bye! (informal)",
-   "en": "Ciao!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Tšau, Jaan!",
-   "fa": "خداحافظ، یان! | EN: Bye, Jaan!",
-   "en": "Hi, Jaan!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Helista!",
-   "fa": "زنگ بزن! | EN: Call!",
-   "en": "Call me!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Helista siis mulle, palun!",
-   "fa": "پس لطفاً به من زنگ بزن! | EN: Please call me then!",
-   "en": "Then call me, please!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "helistan",
-   "fa": "زنگ می‌زنم | EN: I call",
-   "en": "I'll call you"
-  },
-  {
-   "kind": "sentence",
-   "et": "Olgu, helistan!",
-   "fa": "باشه، زنگ می‌زنم! | EN: OK, I'll call!",
-   "en": "All right, I'll call!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "teller",
-   "fa": "تحویلدار بانک | EN: bank teller",
-   "en": "waiter"
-  },
-  {
-   "kind": "sentence",
-   "et": "Ma olen teller.",
-   "fa": "من تحویلدار بانکم. | EN: I am a bank teller.",
-   "en": "I am a teller.",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Homseni!",
-   "fa": "تا فردا! | EN: Till tomorrow!",
-   "en": "See you tomorrow!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Jah, homseni!",
-   "fa": "آره، تا فردا! | EN: Right, till tomorrow!",
-   "en": "Yes, until tomorrow!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "jah",
-   "fa": "بله؛ آره | EN: yes",
-   "en": "Yes."
-  },
-  {
-   "kind": "sentence",
-   "et": "Jah, ma tulen.",
-   "fa": "آره، می‌آیم. | EN: Yes, I'm coming.",
-   "en": "Yeah, I'll come.",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "enam",
-   "fa": "دیگر (در جملهٔ منفی) | EN: anymore",
-   "en": "no more"
-  },
-  {
-   "kind": "sentence",
-   "et": "Ma enam ei tee.",
-   "fa": "دیگر این کار را نمی‌کنم. | EN: I won't do that anymore.",
-   "en": "I won't do it anymore.",
+   "et": "Mees: Tere!",
+   "fa": "مرد: سلام! | EN: Man: Hello!",
+   "en": "Man: Hello!",
    "gec": "ok"
   },
   {
@@ -416,55 +91,499 @@
   },
   {
    "kind": "sentence",
-   "et": "Naine joob kohvi.",
-   "fa": "زن قهوه می‌نوشد. | EN: The woman is drinking coffee.",
-   "en": "The woman is drinking coffee.",
+   "et": "Naine: Oi, tere!",
+   "fa": "زن: اوه، سلام! | EN: Woman: Oh, hello!",
+   "en": "Woman: Oh, hello!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Palun ära tee niimoodi!",
-   "fa": "لطفاً این‌طور نکن! | EN: Please don't do that!",
-   "en": "Please don't do that!"
+   "et": "oi",
+   "fa": "اوه!، وای! | EN: oh!",
+   "en": "Oh."
   },
   {
    "kind": "sentence",
-   "et": "Kullake, palun ära tee niimoodi!",
-   "fa": "عزیزم، لطفاً این‌طور نکن! | EN: Dear, please don't do that!",
-   "en": "Honey, please don't do that!",
+   "et": "Oi, ema!",
+   "fa": "اوه، مامان! | EN: Oh, Mom!",
+   "en": "Oh, Mom!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "päevast",
+   "fa": "روز (در «روز بخیر») | EN: day (in greetings)",
+   "en": "from day to day"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere päevast!",
+   "fa": "روز بخیر! | EN: Good afternoon!",
+   "en": "Good day to you!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "isa",
+   "fa": "پدر، بابا | EN: father, dad",
+   "en": "daddy"
+  },
+  {
+   "kind": "sentence",
+   "et": "Isa: Tere-tere!",
+   "fa": "بابا: سلام سلام! | EN: Dad: Hello there!",
+   "en": "Dad: Hello, hello!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tere-tere",
+   "fa": "سلام سلام! (گرم و خودمانی) | EN: hello there!",
+   "en": "hello-hello"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere-tere, isa!",
+   "fa": "سلام سلام، بابا! | EN: Hello there, Dad!",
+   "en": "Hello, hello, father!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "õhtust",
+   "fa": "عصر (در «عصر بخیر») | EN: evening (in greetings)",
+   "en": "in the evening"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere õhtust!",
+   "fa": "عصر بخیر! | EN: Good evening!",
+   "en": "- Good evening!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "hommik",
+   "fa": "صبح | EN: morning",
+   "en": "in the morning"
+  },
+  {
+   "kind": "word",
+   "et": "päev",
+   "fa": "روز | EN: day",
+   "en": "the day"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis päev on?",
+   "fa": "چه روزی است؟ | EN: What day is it?",
+   "en": "What day is it today?",
    "gec": "ok"
   },
   {
    "kind": "word",
    "et": "õhtu",
-   "fa": "عصر؛ اول شب | EN: evening",
+   "fa": "عصر، سرِ شب | EN: evening",
+   "en": "in the evening"
+  },
+  {
+   "kind": "word",
+   "et": "öö",
+   "fa": "شب | EN: night",
+   "en": "the night"
+  },
+  {
+   "kind": "word",
+   "et": "head",
+   "fa": "خوب (در آرزوها: «… بخیر») | EN: good (in wishes)",
+   "en": "good"
+  },
+  {
+   "kind": "sentence",
+   "et": "Head aega!",
+   "fa": "خداحافظ! | EN: Goodbye!",
+   "en": "Have a good day!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ööd",
+   "fa": "شب (در «شب بخیر») | EN: night (in \"good night\")",
+   "en": "the nights"
+  },
+  {
+   "kind": "sentence",
+   "et": "Head ööd, isa!",
+   "fa": "شب بخیر، بابا! | EN: Good night, Dad!",
+   "en": "Good night, Daddy!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "aega",
+   "fa": "وقت (در «خداحافظ») | EN: time (in \"goodbye\")",
+   "en": "of time"
+  },
+  {
+   "kind": "sentence",
+   "et": "Head aega, ema!",
+   "fa": "خداحافظ، مامان! | EN: Goodbye, Mom!",
+   "en": "Have a good time, Mom!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tšau",
+   "fa": "خداحافظ!؛ سلام! (خودمانی) | EN: bye!; hi! (informal)",
+   "en": "bye-bye"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tšau, kullake!",
+   "fa": "خداحافظ، عزیزم! | EN: Bye, sweetheart!",
+   "en": "Bye, honey!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "poiss",
+   "fa": "پسر | EN: boy",
+   "en": "the boy"
+  },
+  {
+   "kind": "sentence",
+   "et": "Poiss: Noh, nägemiseni siis!",
+   "fa": "پسر: خب، پس به امید دیدار! | EN: Boy: Well, see you then!",
+   "en": "Boy: Well, see you later then!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "noh",
+   "fa": "خب | EN: well, so",
+   "en": "well then"
+  },
+  {
+   "kind": "sentence",
+   "et": "Noh, head aega!",
+   "fa": "خب، خداحافظ! | EN: Well, goodbye!",
+   "en": "Well, have a good time!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "nägemiseni",
+   "fa": "به امید دیدار | EN: see you, goodbye",
+   "en": "see you later"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nägemiseni, ema!",
+   "fa": "به امید دیدار، مامان! | EN: See you, Mom!",
+   "en": "See you later, Mom!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "siis",
+   "fa": "پس؛ بعد | EN: then",
+   "en": "so then"
+  },
+  {
+   "kind": "sentence",
+   "et": "Helista siis mulle, palun!",
+   "fa": "پس لطفاً به من زنگ بزن! | EN: Please call me then!",
+   "en": "Then call me, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tüdruk",
+   "fa": "دختر | EN: girl",
+   "en": "girl"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tüdruk: Tšau!",
+   "fa": "دختر: خداحافظ! | EN: Girl: Bye!",
+   "en": "Girl: Hi!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "nägemist",
+   "fa": "خداحافظ، به امید دیدار | EN: see you, goodbye",
+   "en": "seeing"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nägemist, isa!",
+   "fa": "خداحافظ، بابا! | EN: See you, Dad!",
+   "en": "See you later, Dad!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "proua",
+   "fa": "خانم | EN: madam, Mrs",
+   "en": "Mrs."
+  },
+  {
+   "kind": "sentence",
+   "et": "Proua: Nägemist!",
+   "fa": "خانم: خداحافظ! | EN: Madam: See you!",
+   "en": "Goodbye, madam!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "teller",
+   "fa": "تحویلدارِ بانک | EN: (bank) teller",
+   "en": "waiter"
+  },
+  {
+   "kind": "sentence",
+   "et": "Teller: Kõike head!",
+   "fa": "تحویلدار: موفق باشید! | EN: Teller: All the best!",
+   "en": "Teller: All the best!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kõike",
+   "fa": "همه‌چیز (در «موفق باشی») | EN: everything (in \"all the best\")",
+   "en": "of everything"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kõike head, proua!",
+   "fa": "موفق باشید، خانم! | EN: All the best, madam!",
+   "en": "All the best, madam!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "homseni",
+   "fa": "تا فردا | EN: till tomorrow",
+   "en": "until tomorrow"
+  },
+  {
+   "kind": "sentence",
+   "et": "Homseni, isa!",
+   "fa": "تا فردا، بابا! | EN: Till tomorrow, Dad!",
+   "en": "Homseni, father!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Jaan",
+   "fa": "یان (اسم مرد) | EN: Jaan (man's name)",
+   "en": "Jaanus"
+  },
+  {
+   "kind": "sentence",
+   "et": "Jaan: Kuulmiseni!",
+   "fa": "یان: تا بعد! | EN: Jaan: Talk to you later!",
+   "en": "Jaan: See you later!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kuulmiseni",
+   "fa": "تا بعد (بیشتر پشت تلفن) | EN: talk to you later",
+   "en": "until we meet again"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuulmiseni, Jaan!",
+   "fa": "تا بعد، یان! | EN: Talk to you later, Jaan!",
+   "en": "See you later, Jaan!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Ants",
+   "fa": "آنتس (اسم مرد) | EN: Ants (man's name)",
+   "en": "Uncle Ants"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ants: Jah, homseni!",
+   "fa": "آنتس: آره، تا فردا! | EN: Ants: Right, till tomorrow!",
+   "en": "Ants: Yeah, until tomorrow!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "jah",
+   "fa": "بله، آره | EN: yes, right",
+   "en": "Yes."
+  },
+  {
+   "kind": "sentence",
+   "et": "Jah, nägemiseni!",
+   "fa": "آره، به امید دیدار! | EN: Yes, see you!",
+   "en": "Yeah, see you later!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "õhtut",
+   "fa": "عصر (در «عصر خوبی داشته باشی») | EN: evening (in wishes)",
    "en": "in the evening"
   },
   {
    "kind": "sentence",
-   "et": "Ilus õhtu!",
-   "fa": "چه عصر قشنگی! | EN: What a beautiful evening!",
-   "en": "Have a nice evening!",
+   "et": "Head õhtut!",
+   "fa": "عصر خوبی داشته باشی! | EN: Have a good evening!",
+   "en": "Good evening!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kohe",
-   "fa": "فوراً؛ همین الان | EN: right away, in a moment",
-   "en": "right now"
+   "et": "esmaspäev",
+   "fa": "دوشنبه | EN: Monday",
+   "en": "on Monday"
+  },
+  {
+   "kind": "word",
+   "et": "teisipäev",
+   "fa": "سه‌شنبه | EN: Tuesday",
+   "en": "Tuesdays"
+  },
+  {
+   "kind": "word",
+   "et": "kolmapäev",
+   "fa": "چهارشنبه | EN: Wednesday",
+   "en": "on Wednesday"
+  },
+  {
+   "kind": "word",
+   "et": "neljapäev",
+   "fa": "پنجشنبه | EN: Thursday",
+   "en": "Thursdays"
+  },
+  {
+   "kind": "word",
+   "et": "reede",
+   "fa": "جمعه | EN: Friday",
+   "en": "on Friday"
+  },
+  {
+   "kind": "word",
+   "et": "laupäev",
+   "fa": "شنبه | EN: Saturday",
+   "en": "on Saturday"
+  },
+  {
+   "kind": "word",
+   "et": "pühapäev",
+   "fa": "یکشنبه | EN: Sunday",
+   "en": "Sunday"
+  },
+  {
+   "kind": "word",
+   "et": "jaanuar",
+   "fa": "ژانویه | EN: January",
+   "en": "January"
+  },
+  {
+   "kind": "word",
+   "et": "veebruar",
+   "fa": "فوریه | EN: February",
+   "en": "of February"
+  },
+  {
+   "kind": "word",
+   "et": "märts",
+   "fa": "مارس | EN: March",
+   "en": "in March"
+  },
+  {
+   "kind": "word",
+   "et": "aprill",
+   "fa": "آوریل | EN: April",
+   "en": "in April"
+  },
+  {
+   "kind": "word",
+   "et": "mai",
+   "fa": "مه | EN: May",
+   "en": "May"
+  },
+  {
+   "kind": "word",
+   "et": "juuni",
+   "fa": "ژوئن | EN: June",
+   "en": "june"
+  },
+  {
+   "kind": "word",
+   "et": "juuli",
+   "fa": "ژوئیه | EN: July",
+   "en": "in July"
+  },
+  {
+   "kind": "word",
+   "et": "august",
+   "fa": "اوت | EN: August",
+   "en": "in August"
+  },
+  {
+   "kind": "word",
+   "et": "september",
+   "fa": "سپتامبر | EN: September",
+   "en": "September"
+  },
+  {
+   "kind": "word",
+   "et": "oktoober",
+   "fa": "اکتبر | EN: October",
+   "en": "in October"
+  },
+  {
+   "kind": "word",
+   "et": "november",
+   "fa": "نوامبر | EN: November",
+   "en": "in November"
+  },
+  {
+   "kind": "word",
+   "et": "detsember",
+   "fa": "دسامبر | EN: December",
+   "en": "in December"
+  },
+  {
+   "kind": "word",
+   "et": "ülehomseni",
+   "fa": "تا پس‌فردا | EN: till the day after tomorrow",
+   "en": "until tomorrow morning"
   },
   {
    "kind": "sentence",
-   "et": "Isa tuleb kohe.",
-   "fa": "بابا الان می‌آید. | EN: Dad is coming right away.",
-   "en": "Dad's coming right away.",
+   "et": "Ülehomseni, Jaan!",
+   "fa": "تا پس‌فردا، یان! | EN: Till the day after tomorrow, Jaan!",
+   "en": "Till tomorrow, Jaan!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "siia",
-   "fa": "به این‌جا | EN: here (to this place)",
-   "en": "to here"
+   "et": "esmaspäevani",
+   "fa": "تا دوشنبه | EN: till Monday",
+   "en": "until Monday"
+  },
+  {
+   "kind": "sentence",
+   "et": "Head aega, esmaspäevani!",
+   "fa": "خداحافظ، تا دوشنبه! | EN: Goodbye, till Monday!",
+   "en": "Have a good time, until Monday!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tule",
+   "fa": "بیا! | EN: come! (to one person)",
+   "en": "to come"
   },
   {
    "kind": "sentence",
@@ -475,61 +594,74 @@
   },
   {
    "kind": "word",
-   "et": "Tule!",
-   "fa": "بیا! | EN: Come!",
-   "en": "Come on!"
+   "et": "siia",
+   "fa": "این‌جا (به این‌جا) | EN: here (to this place)",
+   "en": "to here"
   },
   {
    "kind": "sentence",
-   "et": "Tule homme!",
-   "fa": "فردا بیا! | EN: Come tomorrow!",
-   "en": "See you tomorrow!",
+   "et": "Tule palun siia!",
+   "fa": "لطفاً بیا این‌جا! | EN: Please come here!",
+   "en": "Come here, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kohe",
+   "fa": "الان، فوراً | EN: right away",
+   "en": "right now"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kohe tulen!",
+   "fa": "الان می‌آیم! | EN: I'll be right there!",
+   "en": "I'll be right there!",
    "gec": "ok"
   },
   {
    "kind": "word",
    "et": "tulen",
-   "fa": "می‌آیم | EN: I come; I'm coming",
-   "en": "I will come"
+   "fa": "می‌آیم | EN: I come, I'm coming",
+   "en": "I come"
   },
   {
    "kind": "sentence",
-   "et": "Ma tulen ka.",
-   "fa": "من هم می‌آیم. | EN: I'm coming too.",
-   "en": "I'm coming, too.",
+   "et": "Jah, tulen kohe!",
+   "fa": "آره، الان می‌آیم! | EN: Yes, I'm coming right away!",
+   "en": "Yeah, I'll be right there!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Istu!",
-   "fa": "بنشین! | EN: Sit!",
-   "en": "Sit down! Sit down!"
+   "et": "istu",
+   "fa": "بنشین! | EN: sit! (to one person)",
+   "en": "sit down"
   },
   {
    "kind": "sentence",
-   "et": "Istu palun!",
-   "fa": "لطفاً بنشین! | EN: Please sit down!",
+   "et": "Istu, palun!",
+   "fa": "لطفاً بنشین! | EN: Please take a seat!",
    "en": "Sit down, please!",
    "gec": "Istuge palun!"
   },
   {
    "kind": "word",
-   "et": "istun",
-   "fa": "می‌نشینم | EN: I sit",
-   "en": "I am sitting"
+   "et": "palun",
+   "fa": "لطفاً؛ خواهش می‌کنم | EN: please",
+   "en": "please"
   },
   {
    "kind": "sentence",
-   "et": "Ma istun siin.",
-   "fa": "من این‌جا می‌نشینم. | EN: I'll sit here.",
-   "en": "I am sitting here.",
+   "et": "Tule siia, palun!",
+   "fa": "لطفاً بیا این‌جا! | EN: Come here, please!",
+   "en": "Come here, please!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Kuhu?",
-   "fa": "کجا؟ (به کجا) | EN: Where (to)?",
-   "en": "- Where?"
+   "et": "kuhu",
+   "fa": "کجا؟ (به کجا) | EN: where (to)?",
+   "en": "where"
   },
   {
    "kind": "sentence",
@@ -546,48 +678,145 @@
   },
   {
    "kind": "sentence",
+   "et": "Jah, ma tulen!",
+   "fa": "آره، من می‌آیم! | EN: Yes, I'm coming!",
+   "en": "Yeah, I'll come!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "istun",
+   "fa": "می‌نشینم | EN: I sit",
+   "en": "I am sitting"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuhu ma siis istun?",
+   "fa": "پس کجا بنشینم؟ | EN: Where should I sit then?",
+   "en": "Where am I supposed to sit?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "helista",
+   "fa": "زنگ بزن! | EN: call! (to one person)",
+   "en": "call me"
+  },
+  {
+   "kind": "sentence",
+   "et": "Helista mulle, palun!",
+   "fa": "لطفاً به من زنگ بزن! | EN: Please call me!",
+   "en": "Call me, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mulle",
+   "fa": "به من | EN: to me",
+   "en": "to me"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ära helista mulle!",
+   "fa": "به من زنگ نزن! | EN: Don't call me!",
+   "en": "Don't call me!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "olgu",
+   "fa": "باشه | EN: OK",
+   "en": "okay?"
+  },
+  {
+   "kind": "sentence",
+   "et": "Olgu, helistan!",
+   "fa": "باشه، زنگ می‌زنم! | EN: OK, I'll call!",
+   "en": "All right, I'll call!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "helistan",
+   "fa": "زنگ می‌زنم | EN: I call",
+   "en": "I'll call you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Jah, helistan!",
+   "fa": "آره، زنگ می‌زنم! | EN: Yes, I'll call!",
+   "en": "Yeah, I'll call!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "joo",
+   "fa": "بنوش! | EN: drink! (to one person)",
+   "en": "to drink"
+  },
+  {
+   "kind": "sentence",
+   "et": "Joo veel kohvi!",
+   "fa": "باز هم قهوه بنوش! | EN: Drink more coffee!",
+   "en": "Drink some more coffee!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "veel",
+   "fa": "باز هم، بیشتر؛ هنوز | EN: more; still",
+   "en": "one more"
+  },
+  {
+   "kind": "sentence",
+   "et": "Söö veel šokolaadi!",
+   "fa": "باز هم شکلات بخور! | EN: Eat more chocolate!",
+   "en": "Eat some more chocolate!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kohvi",
+   "fa": "قهوه (شکلِ مفعولی) | EN: coffee (object form)",
+   "en": "the coffee"
+  },
+  {
+   "kind": "sentence",
    "et": "Ma joon kohvi.",
-   "fa": "من قهوه می‌نوشم. | EN: I'm drinking coffee.",
-   "en": "I am drinking coffee.",
+   "fa": "من قهوه می‌نوشم. | EN: I drink coffee.",
+   "en": "I'm drinking coffee.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "palun",
-   "fa": "لطفاً؛ بفرمایید | EN: please; here you are",
-   "en": "please"
+   "et": "noor",
+   "fa": "جوان | EN: young",
+   "en": "youngster"
+  },
+  {
+   "kind": "word",
+   "et": "vana",
+   "fa": "پیر؛ کهنه | EN: old",
+   "en": "the old"
   },
   {
    "kind": "sentence",
-   "et": "Kohvi, palun.",
-   "fa": "قهوه، لطفاً. | EN: Coffee, please.",
-   "en": "- Coffee, please.",
+   "et": "Vana naine: Ei, aitäh.",
+   "fa": "زنِ پیر: نه، ممنون. | EN: Old woman: No, thanks.",
+   "en": "Old woman: No, thank you.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Pole tänu väärt!",
-   "fa": "قابلی ندارد! خواهش می‌کنم! | EN: Don't mention it!",
-   "en": "Not worthy of thanks!"
+   "et": "ei",
+   "fa": "نه؛ نـ (منفی) | EN: no; not",
+   "en": "not"
   },
   {
    "kind": "sentence",
-   "et": "Aitäh! — Pole tänu väärt!",
-   "fa": "ممنون! — قابلی ندارد! | EN: Thanks! — Don't mention it!",
-   "en": "Thank you very much! - Not worth the thanks!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Olgu!",
-   "fa": "باشه! | EN: OK!",
-   "en": "All right!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Olgu, ma tulen!",
-   "fa": "باشه، می‌آیم! | EN: OK, I'm coming!",
-   "en": "All right, I'm coming!",
+   "et": "Ei joo rohkem kohvi!",
+   "fa": "دیگر قهوه نمی‌نوشم! | EN: I won't drink any more coffee!",
+   "en": "I'm not drinking any more coffee!",
    "gec": "ok"
   },
   {
@@ -605,495 +834,307 @@
   },
   {
    "kind": "word",
-   "et": "ei",
-   "fa": "نه | EN: no",
-   "en": "not"
+   "et": "rohkem",
+   "fa": "بیشتر | EN: more",
+   "en": "more than"
   },
   {
    "kind": "sentence",
-   "et": "Ei, aitäh.",
-   "fa": "نه، ممنون. | EN: No, thanks.",
-   "en": "No, thank you.",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Joo!",
-   "fa": "بنوش! | EN: Drink!",
-   "en": "Cheers!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Joo veel kohvi!",
-   "fa": "باز هم قهوه بنوش! | EN: Drink some more coffee!",
-   "en": "Drink some more coffee!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "kohv",
-   "fa": "قهوه | EN: coffee",
-   "en": "the coffee"
-  },
-  {
-   "kind": "sentence",
-   "et": "Kohv on valmis.",
-   "fa": "قهوه آماده است. | EN: The coffee is ready.",
-   "en": "The coffee is ready.",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
    "et": "Ma rohkem ei taha.",
    "fa": "دیگر نمی‌خواهم. | EN: I don't want any more.",
-   "en": "I don't want anymore."
-  },
-  {
-   "kind": "sentence",
-   "et": "Kohvi? Ma rohkem ei taha.",
-   "fa": "قهوه؟ دیگر نمی‌خواهم. | EN: Coffee? I don't want any more.",
-   "en": "- Coffee? I don't want anymore.",
+   "en": "I don't want to do this anymore.",
    "gec": "Ma ei taha enam."
   },
   {
-   "kind": "text",
-   "et": "On hommik.",
-   "fa": "صبح است. | EN: It is morning.",
-   "en": "It is the morning.",
+   "kind": "word",
+   "et": "taha",
+   "fa": "خواستن (بعد از ei) | EN: want (after ei)",
+   "en": "I want to"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma ei taha!",
+   "fa": "نمی‌خواهم! | EN: I don't want to!",
+   "en": "I don't want to!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Ema ütleb: Tere hommikust, laps!",
-   "fa": "مامان می‌گوید: صبح بخیر، بچه! | EN: Mom says: good morning, child!",
-   "en": "Mum says: Good morning, child!",
+   "kind": "word",
+   "et": "ära",
+   "fa": "نـ… (برای دستورِ منفی) | EN: don't (in commands)",
+   "en": "do not"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun ära tee niimoodi!",
+   "fa": "لطفاً این‌طوری نکن! | EN: Please don't do that!",
+   "en": "Please don't do that!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Laps ütleb: Hommikust, ema!",
-   "fa": "بچه می‌گوید: صبح بخیر، مامان! | EN: The child says: morning, Mom!",
-   "en": "The child says: Good morning, mom!",
-   "gec": "Laps ütleb: Tere hommikust, ema!"
+   "kind": "word",
+   "et": "tee",
+   "fa": "بکن!؛ (بعد از ei) کردن | EN: do!; do (after ei)",
+   "en": "make"
   },
   {
-   "kind": "text",
-   "et": "Isa joob kohvi.",
-   "fa": "بابا قهوه می‌نوشد. | EN: Dad is drinking coffee.",
-   "en": "Dad is drinking coffee.",
+   "kind": "sentence",
+   "et": "Vabandust! Ma enam ei tee.",
+   "fa": "ببخشید! دیگر نمی‌کنم. | EN: Sorry! I won't do that anymore.",
+   "en": "I'm sorry! I don't do it anymore.",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Kullake, tule siia ja istu!",
-   "fa": "عزیزم، بیا این‌جا و بنشین! | EN: Dear, come here and sit down!",
-   "en": "Honey, come here and sit down!",
+   "kind": "word",
+   "et": "niimoodi",
+   "fa": "این‌طوری | EN: like that, this way",
+   "en": "like that"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma ei tee niimoodi.",
+   "fa": "من این‌طوری نمی‌کنم. | EN: I don't do it like that.",
+   "en": "I don't do things like that.",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Kuhu ma siis istun?",
-   "fa": "پس کجا بنشینم؟ | EN: So where do I sit?",
-   "en": "Where am I supposed to sit?",
+   "kind": "word",
+   "et": "vabandust",
+   "fa": "ببخشید | EN: sorry; excuse me",
+   "en": "I'm sorry."
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun vabandust!",
+   "fa": "خیلی ببخشید! | EN: I'm so sorry!",
+   "en": "I'm sorry!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Istu siia, kullake.",
-   "fa": "این‌جا بنشین، عزیزم. | EN: Sit here, dear.",
-   "en": "Sit down here, sweetheart.",
+   "kind": "word",
+   "et": "enam",
+   "fa": "دیگر (در جملهٔ منفی) | EN: (not) anymore",
+   "en": "no more"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma enam ei joo kohvi.",
+   "fa": "من دیگر قهوه نمی‌نوشم. | EN: I don't drink coffee anymore.",
+   "en": "I don't drink coffee anymore.",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Isa ütleb: Ma rohkem ei taha.",
-   "fa": "بابا می‌گوید: دیگر نمی‌خواهم. | EN: Dad says: I don't want any more.",
-   "en": "Dad says: I don't want to anymore.",
-   "gec": "Isa ütleb: Ma ei taha enam."
+   "kind": "word",
+   "et": "söö",
+   "fa": "بخور! | EN: eat! (to one person)",
+   "en": "to feed"
   },
   {
-   "kind": "text",
-   "et": "Ema ütleb: Oi, kohv on külm!",
-   "fa": "مامان می‌گوید: اوه، قهوه سرد است! | EN: Mom says: oh, the coffee is cold!",
-   "en": "Mum says: Oh, the coffee is cold!",
+   "kind": "sentence",
+   "et": "Ära söö šokolaadi!",
+   "fa": "شکلات نخور! | EN: Don't eat chocolate!",
+   "en": "Don't eat the chocolate!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Noh, ma lähen tööle.",
-   "fa": "خب، من می‌روم سر کار. | EN: Well, I'm going to work.",
-   "en": "Well, I'm gonna go to work.",
+   "kind": "word",
+   "et": "šokolaadi",
+   "fa": "شکلات (شکلِ مفعولی) | EN: chocolate (object form)",
+   "en": "chocolates"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ära söö šokolaadi, söö parem banaani!",
+   "fa": "شکلات نخور، به‌جایش موز بخور! | EN: Don't eat chocolate, eat a banana instead!",
+   "en": "Don't eat chocolate, eat a banana instead!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Head aega, ema! Head aega, laps!",
-   "fa": "خداحافظ، مامان! خداحافظ، بچه! | EN: Goodbye, Mom! Goodbye, child!",
-   "en": "Have a good time, Mom! Have a good time, kid!",
+   "kind": "word",
+   "et": "parem",
+   "fa": "بهتر؛ به‌جایش | EN: better; rather, instead",
+   "en": "the better"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ära söö šokolaadi, joo parem kohvi!",
+   "fa": "شکلات نخور، به‌جایش قهوه بنوش! | EN: Don't eat chocolate, drink coffee instead!",
+   "en": "Don't eat chocolate, drink coffee instead!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Nägemist, isa!",
-   "fa": "خداحافظ، بابا! | EN: Bye, Dad!",
-   "en": "See you, Dad!",
+   "kind": "word",
+   "et": "banaani",
+   "fa": "موز (شکلِ مفعولی) | EN: banana (object form)",
+   "en": "a banana"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ära söö banaani!",
+   "fa": "موز نخور! | EN: Don't eat a banana!",
+   "en": "Don't eat the banana!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Isa ütleb: Kõike head!",
-   "fa": "بابا می‌گوید: موفق باشی! | EN: Dad says: all the best!",
-   "en": "Dad says: All the best!",
+   "kind": "word",
+   "et": "joon",
+   "fa": "می‌نوشم | EN: I drink",
+   "en": "string"
+  },
+  {
+   "kind": "sentence",
+   "et": "Jah, ma joon.",
+   "fa": "آره، می‌نوشم. | EN: Yes, I'm drinking.",
+   "en": "Yeah, I drink.",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Anna on teller.",
-   "fa": "آنا تحویلدار بانک است. | EN: Anna is a bank teller.",
-   "en": "Anna is a cashier.",
+   "kind": "word",
+   "et": "sulle",
+   "fa": "به تو | EN: to you",
+   "en": "you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Helistan sulle!",
+   "fa": "به تو زنگ می‌زنم! | EN: I'll call you!",
+   "en": "I'll call you!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Anna mees on Jaan.",
-   "fa": "شوهر آنا یان است. | EN: Anna's husband is Jaan.",
-   "en": "Anna's husband is Jaan.",
+   "kind": "word",
+   "et": "homme",
+   "fa": "فردا | EN: tomorrow",
+   "en": "tomorrow?"
+  },
+  {
+   "kind": "sentence",
+   "et": "Helista mulle homme, palun!",
+   "fa": "لطفاً فردا به من زنگ بزن! | EN: Please call me tomorrow!",
+   "en": "Call me tomorrow, please!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Anna on Jaani naine.",
-   "fa": "آنا همسر یان است. | EN: Anna is Jaan's wife.",
-   "en": "Anna is Jaani's wife.",
+   "kind": "word",
+   "et": "aga",
+   "fa": "اما، ولی | EN: but",
+   "en": "but"
+  },
+  {
+   "kind": "sentence",
+   "et": "Aga ma ei taha!",
+   "fa": "ولی من نمی‌خواهم! | EN: But I don't want to!",
+   "en": "But I don't want to!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Noormees ütleb: Tere päevast!",
-   "fa": "مرد جوان می‌گوید: روز بخیر! | EN: A young man says: good afternoon!",
-   "en": "The young man says: Good day to you!",
-   "gec": "Noormees ütleb: tere päevast!"
+   "kind": "word",
+   "et": "tahan",
+   "fa": "می‌خواهم | EN: I want",
+   "en": "I want to"
   },
   {
-   "kind": "text",
-   "et": "Anna ütleb: Tere-tere! Istu palun!",
-   "fa": "آنا می‌گوید: سلام سلام! لطفاً بنشین! | EN: Anna says: hello there! Please sit down!",
-   "en": "Anna says: Hello, hello! Sit down, please!",
-   "gec": "Istuge palun!"
-  },
-  {
-   "kind": "text",
-   "et": "Noormees istub.",
-   "fa": "مرد جوان می‌نشیند. | EN: The young man sits down.",
-   "en": "The young man is sitting.",
+   "kind": "sentence",
+   "et": "Ma tahan veel.",
+   "fa": "باز هم می‌خواهم. | EN: I want more.",
+   "en": "I want more.",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Siis tuleb neiu.",
-   "fa": "بعد یک دختر جوان می‌آید. | EN: Then a young woman comes.",
-   "en": "Then the girl comes.",
+   "kind": "word",
+   "et": "limonaadi",
+   "fa": "لیموناد (شکلِ مفعولی) | EN: lemonade (object form)",
+   "en": "limonade"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ära joo kohvi, joo limonaadi!",
+   "fa": "قهوه ننوش، لیموناد بنوش! | EN: Don't drink coffee, drink lemonade!",
+   "en": "Don't drink coffee, drink lemonade!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Neiu ütleb: Tšau, Anna!",
-   "fa": "دختر جوان می‌گوید: سلام، آنا! | EN: The young woman says: hi, Anna!",
-   "en": "The girl says: Hi, Anna!",
+   "kind": "word",
+   "et": "böö",
+   "fa": "پخ! (برای ترساندن) | EN: boo!",
+   "en": "bear"
+  },
+  {
+   "kind": "word",
+   "et": "suur",
+   "fa": "بزرگ؛ (در تشکر) خیلی | EN: big; (in thanks) very much",
+   "en": "great"
+  },
+  {
+   "kind": "sentence",
+   "et": "Suur aitäh!",
+   "fa": "خیلی ممنون! | EN: Thank you very much!",
+   "en": "Thank you very much!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Neiu on Anna sõber.",
-   "fa": "دختر جوان دوست آناست. | EN: The young woman is Anna's friend.",
-   "en": "The girl is Anna's friend.",
+   "kind": "word",
+   "et": "tänu",
+   "fa": "تشکر | EN: thanks, gratitude",
+   "en": "thanks to you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Oi, suur tänu!",
+   "fa": "وای، خیلی ممنون! | EN: Oh, thank you very much!",
+   "en": "Oh, thank you very much!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Oi, tere, kullake!",
-   "fa": "اوه، سلام، عزیزم! | EN: Oh, hello, dear!",
-   "en": "Oh, hello, sweetheart!",
+   "kind": "word",
+   "et": "pole",
+   "fa": "نیست | EN: is not, there is no",
+   "en": "not at all"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pole midagi!",
+   "fa": "چیزی نیست! اشکالی ندارد! | EN: It's nothing!",
+   "en": "It's nothing!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Neiu ütleb: Helista õhtul!",
-   "fa": "دختر جوان می‌گوید: عصر زنگ بزن! | EN: The young woman says: call in the evening!",
-   "en": "The girl says: Call me in the evening!",
+   "kind": "word",
+   "et": "väärt",
+   "fa": "ارزش (دارد) | EN: worth",
+   "en": "worthy"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pole tänu väärt!",
+   "fa": "قابلی ندارد! | EN: Don't mention it!",
+   "en": "Not worthy of thanks!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Anna ütleb: Jah, olgu, ma helistan.",
-   "fa": "آنا می‌گوید: آره، باشه، زنگ می‌زنم. | EN: Anna says: yes, OK, I'll call.",
-   "en": "Anna says: Yes, okay, I'll call.",
+   "kind": "word",
+   "et": "palun-palun",
+   "fa": "خواهش می‌کنم (در جوابِ تشکر) | EN: you're welcome",
+   "en": "please, please"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun-palun, kullake!",
+   "fa": "خواهش می‌کنم، عزیزم! | EN: You're welcome, sweetheart!",
+   "en": "Please, please, sweetheart!",
    "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Siis ütleb neiu: Nägemiseni!",
-   "fa": "بعد دختر جوان می‌گوید: به امید دیدار! | EN: Then the young woman says: see you!",
-   "en": "Then the girl says: See you later!",
-   "gec": "ok"
+   "kind": "word",
+   "et": "midagi",
+   "fa": "چیزی | EN: something, anything",
+   "en": "some things"
   },
   {
-   "kind": "text",
-   "et": "Siis helistab Anna mees.",
-   "fa": "بعد شوهر آنا زنگ می‌زند. | EN: Then Anna's husband calls.",
-   "en": "Then Anna's husband calls.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Mees ütleb: Tere, kullake! Tule koju!",
-   "fa": "شوهرش می‌گوید: سلام، عزیزم! بیا خانه! | EN: Her husband says: hello, dear! Come home!",
-   "en": "The man says: \"Hello, sweetheart!\" Come home!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Anna ütleb: Ma ei tule kohe.",
-   "fa": "آنا می‌گوید: الان نمی‌آیم. | EN: Anna says: I'm not coming right away.",
-   "en": "Anna says: I won't be coming right away.",
-   "gec": "Anna ütleb, et ta ei tule kohe."
-  },
-  {
-   "kind": "text",
-   "et": "Ma olen tööl.",
-   "fa": "من سر کارم. | EN: I'm at work.",
-   "en": "I am working.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Mees ütleb: Olgu, kuulmiseni!",
-   "fa": "شوهرش می‌گوید: باشه، تا بعد! | EN: Her husband says: OK, talk to you later!",
-   "en": "The man says: All right, see you later!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "On õhtu.",
-   "fa": "عصر است. | EN: It is evening.",
-   "en": "It's the evening.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Anna tuleb koju.",
-   "fa": "آنا به خانه می‌آید. | EN: Anna comes home.",
-   "en": "Anna is coming home.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Laps ütleb: Ema, tule siia!",
-   "fa": "بچه می‌گوید: مامان، بیا این‌جا! | EN: The child says: Mom, come here!",
-   "en": "The child says: Mom, come here!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Anna ütleb: Kohe tulen, kullake!",
-   "fa": "آنا می‌گوید: الان می‌آیم، عزیزم! | EN: Anna says: I'm coming right away, dear!",
-   "en": "Anna says: I'll be right there, sweetheart!",
-   "gec": "Anna ütleb: kohe tulen, kullake!"
-  },
-  {
-   "kind": "text",
-   "et": "Laps tahab kohvi.",
-   "fa": "بچه قهوه می‌خواهد. | EN: The child wants coffee.",
-   "en": "The child wants coffee.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Ema ütleb: Ei, laps, ära joo kohvi!",
-   "fa": "مامان می‌گوید: نه، بچه، قهوه نخور! | EN: Mom says: no, child, don't drink coffee!",
-   "en": "Mother says: No, child, don't drink coffee!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Laps ütleb: Palun, ema!",
-   "fa": "بچه می‌گوید: خواهش می‌کنم، مامان! | EN: The child says: please, Mom!",
-   "en": "The child says: Please, Mom!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Ema ütleb: Ei, palun ära tee niimoodi.",
-   "fa": "مامان می‌گوید: نه، لطفاً این‌طور نکن. | EN: Mom says: no, please don't do that.",
-   "en": "Mum says: No, please don't do that.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Laps ütleb: Olgu, ma enam ei joo.",
-   "fa": "بچه می‌گوید: باشه، دیگر نمی‌خورم. | EN: The child says: OK, I won't drink anymore.",
-   "en": "The child says: All right, I won't drink anymore.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Isa tuleb ka koju.",
-   "fa": "بابا هم به خانه می‌آید. | EN: Dad comes home too.",
-   "en": "Dad is coming home, too.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Isa ütleb: Tere õhtust!",
-   "fa": "بابا می‌گوید: عصر بخیر! | EN: Dad says: good evening!",
-   "en": "Dad says: Good evening!",
-   "gec": "Isa ütleb: tere õhtust!"
-  },
-  {
-   "kind": "text",
-   "et": "Isa istub ja joob kohvi.",
-   "fa": "بابا می‌نشیند و قهوه می‌نوشد. | EN: Dad sits down and drinks coffee.",
-   "en": "Dad is sitting and drinking coffee.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Ema ütleb isale: Aitäh!",
-   "fa": "مامان به بابا می‌گوید: ممنون! | EN: Mom says to Dad: thank you!",
-   "en": "Mother says to father: Thank you!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Isa ütleb: Pole tänu väärt!",
-   "fa": "بابا می‌گوید: قابلی ندارد! | EN: Dad says: don't mention it!",
-   "en": "Dad says: It's not worth thanking!",
-   "gec": "Isa ütleb: pole tänu väärt!"
-  },
-  {
-   "kind": "text",
-   "et": "Õhtul helistab Anna ema.",
-   "fa": "عصر مادرِ آنا زنگ می‌زند. | EN: In the evening Anna's mother calls.",
-   "en": "In the evening, Anna's mother calls.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Ema ütleb: Tere õhtust, kullake!",
-   "fa": "مادرش می‌گوید: عصر بخیر، عزیزم! | EN: Her mother says: good evening, dear!",
-   "en": "Mum says: Good evening, sweetheart!",
-   "gec": "Ema ütleb: tere õhtust, kullake!"
-  },
-  {
-   "kind": "text",
-   "et": "Anna ütleb: Tere, ema! Mul läheb hästi.",
-   "fa": "آنا می‌گوید: سلام، مامان! حالم خوب است. | EN: Anna says: hello, Mom! I'm fine.",
-   "en": "Anna says: Hello, Mom! I'm doing fine.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Ema ütleb: Tule homme siia!",
-   "fa": "مادرش می‌گوید: فردا بیا این‌جا! | EN: Her mother says: come here tomorrow!",
-   "en": "Mom says: Come here tomorrow!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Anna ütleb: Jah, ema, homseni!",
-   "fa": "آنا می‌گوید: باشه، مامان، تا فردا! | EN: Anna says: yes, Mom, till tomorrow!",
-   "en": "Anna says: Yes, Mom, until tomorrow!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Siis ütleb Anna: Head õhtut, ema!",
-   "fa": "بعد آنا می‌گوید: عصر خوبی داشته باشی، مامان! | EN: Then Anna says: have a nice evening, Mom!",
-   "en": "Then Anna says: Good evening, Mom!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Ema ütleb: Kõike head, kullake! Nägemist!",
-   "fa": "مادرش می‌گوید: موفق باشی، عزیزم! خداحافظ! | EN: Her mother says: all the best, dear! Bye!",
-   "en": "Mum says: All the best, sweetheart! See you later!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Laps ütleb: Head ööd!",
-   "fa": "بچه می‌گوید: شب بخیر! | EN: The child says: good night!",
-   "en": "The child says: Good night!",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Tere päevast, Jaan!",
-   "fa": "روز بخیر، یان!",
-   "en": "Good afternoon, Jaan!",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Tere õhtust, isa!",
-   "fa": "عصر بخیر، پدر!",
-   "en": "Good evening, father!",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Head hommikut, ema!",
-   "fa": "صبح بخیر، مادر!",
-   "en": "Good morning, mom!",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Nägemiseni, neiu!",
-   "fa": "به امید دیدار، خانم!",
-   "en": "See you later, girl!",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Homseni, kullake!",
-   "fa": "تا فردا، عزیزم!",
-   "en": "See you tomorrow, darling!",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Tule siia, laps!",
-   "fa": "بیا این‌جا، بچه!",
-   "en": "Come here, kid!",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Ära helista, ma tulen!",
-   "fa": "زنگ نزن، دارم می‌آیم!",
-   "en": "Don't call me, I'm coming!",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Ma tulen ja istun.",
-   "fa": "می‌آیم و می‌نشینم.",
-   "en": "I'll come and sit with you.",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Ma ei joo kohvi.",
-   "fa": "من قهوه نمی‌نوشم.",
-   "en": "- I don't drink coffee.",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Ma helistan homme.",
-   "fa": "فردا زنگ می‌زنم.",
-   "en": "I will call you tomorrow.",
+   "kind": "sentence",
+   "et": "Ma ei taha midagi.",
+   "fa": "من چیزی نمی‌خواهم. | EN: I don't want anything.",
+   "en": "No, I don't want anything.",
    "gec": "ok"
   }
  ]

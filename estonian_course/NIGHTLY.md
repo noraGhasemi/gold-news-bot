@@ -61,8 +61,8 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
 ## 02:00 — build
 
 1. N = `progress.json` → `next_lesson`. If N's date is later than today, stop.
-2. If `lessons/lessonNN.json` is missing or not `"format": 7`, write it (format 7 rules below).
-3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems (Vabamorf spelling, 50 + 10 words — lesson 1: 30 + 10 —, teach before use).
+2. If `lessons/lessonNN.json` is missing or not `"format": 8`, write it (format 8 rules below).
+3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems (format 8: Keeleklikk order, 100 words, no repeated sentence, made sentences only with taught words).
    Then `python3 tools/verify_lesson.py N` (TartuNLP grammar correction + Estonian→English translation):
    - any sentence the grammar service would change must be fixed or justified;
    - read every English translation against the Persian meaning; rewrite any sentence that is ambiguous
@@ -77,11 +77,11 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
    `tundNN.html`). The learner cannot open the deck link in their app (2026-12-15): always send the MP4 with
    SendUserFile (display "render") together with the link.
    Needs api.tartunlp.ai. If the TTS API fails, never use another voice for Estonian; report at 07:45.
-   Audio pattern (learner's request 2026-12-17): Estonian slow (a phrase or sentence one word at a time,
-   0.5 s apart), then normal speed. Meanings are NOT spoken; they are written in Persian AND English
+   Audio pattern (learner's request 2026-12-18, format 8): the word twice, then its sentence twice, all at
+   NORMAL speed (no slow reading). Meanings are NOT spoken; they are written in Persian AND English
    everywhere: word cards (fields 2 and 5), "gloss_en" beside "gloss", grammar examples [et, fa, en],
    table "ex" cells [et, fa, en] and an "en" column next to every meaning column.
-   The deck ends with a writing test (built automatically from the 50 words): the learner sees the
+   The deck ends with a writing test (built automatically from the lesson's words): the learner sees the
    meaning, types the Estonian word (buttons for õ ä ö ü š ž), presses check; wrong letters are marked.
    Audio files carry a content hash in their name, so publish new names and remove the old ones.
 5. Open the deck at 390x844 in Playwright (wrap it in a doctype/charset/viewport page): no page errors,
@@ -90,14 +90,41 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
    `deck/offline/tundNN.html` with SendUserFile (display "render") together with the MP4 and the deck link.
 7. `next_lesson` = N+1. Commit video, timeline, lessons, review, PDF, progress; push.
 8. No message or notification at night.
-9. Buffer: make sure lessons N+1 … N+3 exist in format 7; write/upgrade missing ones, check, commit, push.
+9. Buffer: make sure lessons N+1 … N+3 exist in format 8; write/upgrade missing ones, check, commit, push.
 
 ## 07:45 — delivery
 
 Find today's lesson; send its deck link from `deck/links.json` here (Persian, with number and title), then
 PushNotification. If it is missing: build it now (02:00 steps); if that fails, explain in Persian and notify.
 
-## Writing a lesson (format 7 — Keeleklikk order, from 2026-12-17)
+## Writing a lesson (format 8 — every Keeleklikk word in course order, from 2026-12-18)
+
+The learner (2026-12-18): "exactly all the words Keeleklikk says, in the order Keeleklikk says them; 100 words per
+lesson; a sentence for each word where possible, on the same slide, read twice; no slow reading, normal speed".
+- Source: the Keeleklikk lesson pages themselves (https://www.keeleklikk.ee/en/A/lesson/U/L/S), NOT the dictionary:
+  the dictionary's section numbers do not match the pages, and it has no number for words such as the weekdays
+  and months that unit 1 teaches. Units 2–16 need a Keeleklikk login (see below).
+  `tools/kk_extract.py PAGES STEPS OUT` lists every distinct Estonian word form in order of first appearance
+  (dialogues, speaker names, vocabulary and exercise pages; instruction lines are left out; Estonian is told from
+  English with Vabamorf). Clean the list by hand: drop English leftovers (it, s, test, ok); where Keeleklikk teaches
+  a set in a grammar video and only shows it scrambled in an exercise (months, 1.2.20), use the taught order.
+  Save it as `keeleklikk/unitUU_words.json`.
+- Lesson N = forms `kk_words.from`…`kk_words.to` of that list (100 per lesson; `from` = previous `to` + 1).
+  Rows `[emoji, et, fa, s_et, s_fa, en, s_en, src]`; `et` = the form exactly as listed (names capitalised).
+- Sentence: Keeleklikk's own line containing the word (`src` "kk"), the first one not yet used anywhere in the
+  course. If none is left, a made sentence (`src` "own") that uses ONLY words taught on earlier cards (or the card
+  itself) — never words from later in Keeleklikk. If no natural sentence is possible (weekdays, months, single
+  interjections), leave `s_et`, `s_fa`, `s_en`, `src` empty. Words of a Keeleklikk sentence that come later get a
+  note (`gloss` + `gloss_en`; card meanings are used automatically).
+- No sentence appears twice in the course. Speaker lines («Mees: Tere!») count as Keeleklikk sentences.
+- No grammar pages and no story in format 8 (the learner wants the word list itself); the deck is title, 100 cards,
+  typing test. Checks: check_lesson, verify_lesson (flags on Keeleklikk's own lines are kept and reported; made
+  sentences must pass or be rewritten), deck build (misread/long-sound checks), Playwright.
+- Keeleklikk login: units 2–16 redirect to /en/login. The learner must create the account and put the e-mail and
+  password in the environment's settings as variables KEELEKLIKK_EMAIL / KEELEKLIKK_PASSWORD (never in chat).
+  Download politely (one page at a time, ≥ 0.3 s apart) and keep the pages out of the repository.
+
+## Writing a lesson (format 7 — archived, replaced by format 8 on 2026-12-18)
 
 The learner asked (2026-12-17) for all words of the free Keeleklikk course (A1–A2), then Keeletee (B1), in the
 course's own order, 50 per lesson, nothing repeated. Lessons in `lessons/archive_v6/` are the old series.

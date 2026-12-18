@@ -98,7 +98,7 @@ def main():
     ui = json.load(open(COURSE / "ui.json", encoding="utf-8"))
     meta = {"num": n, "title_et": syl[n]["title_et"], "title_fa": syl[n]["title_fa"],
             "version": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
-            "ui": {k: v for k, v in ui.items() if k.startswith("quiz_") or k == "gloss_head"}}
+            "ui": {k: v for k, v in ui.items() if k.startswith(("quiz_", "sent_")) or k == "gloss_head"}}
     tpl = (COURSE / "tools" / "deck_template.html").read_text(encoding="utf-8")
     data = json.dumps({"meta": meta, "pages": pages}, ensure_ascii=False).replace("</", "<\\/")
     html = tpl.replace("__TITLE__", f"Eesti keel – tund {n}").replace("__DATA__", data)

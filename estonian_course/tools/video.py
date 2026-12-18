@@ -219,7 +219,7 @@ def earlier_known(n: int):
     known = set()
     for f in sorted((COURSE / "lessons").glob("lesson*.json")):
         o = json.load(open(f, encoding="utf-8"))
-        if o.get("format") not in (5, 6, 7) or o["num"] >= n:
+        if o.get("format") not in (5, 6, 7, 8) or o["num"] >= n:
             continue
         for w in o["words"] + o.get("work", []):
             known.update(t.lower() for t in TOKEN.findall(w[1]))
@@ -231,6 +231,39 @@ def earlier_known(n: int):
         for k in o.get("gloss", {}):
             known.update(t.lower() for t in TOKEN.findall(k))
     return known
+
+
+NORMAL_GAP = 1.0  # between the two normal-speed readings of the same word or sentence
+
+
+def format8(les, ui, items, known, glossary, title, pron):
+    """Format 8: every Keeleklikk word form in course order, one card each.
+
+    A card holds the word and, where there is one, a sentence (Keeleklikk's own, or a made one
+    that only uses words taught before it, marked "own"). Audio: the word twice, then the
+    sentence twice, all at normal speed. The lesson ends with the typing test.
+    """
+    words = les["words"]
+    title(ui["words_title"], "Uued sõnad", f"{len(words)} {ui['words_unit']}")
+    for i, w in enumerate(words, 1):
+        emo, et, fa, s_et, s_fa, en, s_en, src = w[:8]
+        word_tts = tts_form(et)
+        slide = {"type": "word", "emoji": emo, "et": et, "pron": pron(et), "fa": fa, "en": en,
+                 "sent_et": s_et, "sent_pron": pron(s_et) if s_et else "", "sent_fa": s_fa, "sent_en": s_en,
+                 "sent_src": src, "counter": f"{i} / {len(words)}", "tag": ""}
+        plan = [("sil", 0.8), ("tts", word_tts), ("sil", NORMAL_GAP), ("tts", word_tts), ("sil", STEP_GAP)]
+        here = {t.lower() for t in TOKEN.findall(et)}
+        if s_et:
+            plan += [("tts", s_et), ("sil", NORMAL_GAP + 0.3), ("tts", s_et), ("sil", STEP_GAP)]
+            slide["gloss"] = gloss_for([s_et], known, glossary, here)
+        else:
+            slide["gloss"] = []
+        known.update(here)
+        items.append({"slide": slide, "kind": "word", "plan": plan})
+    quiz = [{"emoji": w[0], "et": w[1], "fa": w[2], "en": w[5]} for w in words]
+    title(ui["quiz_title"], "Kirjuta!", ui["quiz_sub"])
+    items.append({"slide": {"type": "quiz", "items": quiz, "tag": ui["quiz_tag"]}, "plan": [], "kind": "quiz"})
+    return items
 
 
 def build_items(n: int):
@@ -285,6 +318,8 @@ def build_items(n: int):
 
     meta = syl[n]
     title(f"{ui['lesson']} {n}", meta["title_et"], meta["title_fa"])
+    if les.get("format") == 8:
+        return format8(les, ui, items, known, glossary, title, pron)
     g = les["grammar"]
     title(ui["grammar_title"], "Grammatika", g["title_fa"])
     for pg in g.get("pages", []):

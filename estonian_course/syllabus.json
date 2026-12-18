@@ -16,10 +16,10 @@
   "lessons": [
     {
       "num": 1,
-      "title_et": "Tere hommikust!",
-      "title_fa": "سلام، خداحافظی و «بیا!»",
-      "grammar_fa": "صداها · سلام: [[Tere]] + [[-st]] · آرزو: [[Head …]] · خداحافظی با [[-ni]] · دستور: [[Tule!]] · نهی: [[Ära tule!]] · من: [[ma tulen]]",
-      "keeleklikk": "1.1.3–1.3.8"
+      "title_et": "Tere! Head aega!",
+      "title_fa": "سلام، خداحافظی، روزهای هفته، ماه‌ها، تشکر",
+      "grammar_fa": "",
+      "keeleklikk": "1.1.3–1.4.8"
     },
     {
       "num": 2,
