@@ -11,20 +11,20 @@
    "👋",
    "tere",
    "سلام",
-   "Tere hommikust!",
-   "صبح بخیر!",
+   "Oi, tere!",
+   "اوه، سلام!",
    "hello",
-   "Good morning!",
+   "Oh, hello!",
    "kk"
   ],
   [
    "🌅",
    "hommikust",
    "صبح (در «صبح بخیر»)",
-   "Hommikust, kullake!",
-   "صبح بخیر، عزیزم!",
+   "Tere hommikust!",
+   "صبح بخیر!",
    "morning (in greetings)",
-   "Good morning, sweetheart!",
+   "Good morning!",
    "kk"
   ],
   [
@@ -51,10 +51,10 @@
    "💛",
    "kullake",
    "عزیزم",
-   "Head ööd, kullake!",
-   "شب بخیر، عزیزم!",
+   "Hommikust, kullake!",
+   "صبح بخیر، عزیزم!",
    "sweetheart, darling",
-   "Good night, sweetheart!",
+   "Good morning, sweetheart!",
    "kk"
   ],
   [
@@ -71,10 +71,10 @@
    "👩‍🦰",
    "naine",
    "زن؛ همسر",
-   "Naine: Oi, tere!",
-   "زن: اوه، سلام!",
+   "Naine: Head õhtut!",
+   "زن: عصر خوبی داشته باشی!",
    "woman; wife",
-   "Woman: Oh, hello!",
+   "Woman: Have a good evening!",
    "kk"
   ],
   [
@@ -171,41 +171,41 @@
    "👍",
    "head",
    "خوب (در آرزوها: «… بخیر»)",
-   "Head aega!",
-   "خداحافظ!",
+   "",
+   "",
    "good (in wishes)",
-   "Goodbye!",
-   "kk"
+   "",
+   ""
   ],
   [
    "🌌",
    "ööd",
    "شب (در «شب بخیر»)",
-   "Head ööd, isa!",
-   "شب بخیر، بابا!",
+   "Head ööd!",
+   "شب بخیر!",
    "night (in \"good night\")",
-   "Good night, Dad!",
-   "own"
+   "Good night!",
+   "kk"
   ],
   [
    "⏳",
    "aega",
    "وقت (در «خداحافظ»)",
-   "Head aega, ema!",
-   "خداحافظ، مامان!",
+   "Head aega!",
+   "خداحافظ!",
    "time (in \"goodbye\")",
-   "Goodbye, Mom!",
-   "own"
+   "Goodbye!",
+   "kk"
   ],
   [
    "✌️",
    "tšau",
    "خداحافظ!؛ سلام! (خودمانی)",
-   "Tšau, kullake!",
-   "خداحافظ، عزیزم!",
+   "Tüdruk: Tšau!",
+   "دختر: خداحافظ!",
    "bye!; hi! (informal)",
-   "Bye, sweetheart!",
-   "own"
+   "Girl: Bye!",
+   "kk"
   ],
   [
    "👦",
@@ -251,11 +251,11 @@
    "👧",
    "tüdruk",
    "دختر",
-   "Tüdruk: Tšau!",
-   "دختر: خداحافظ!",
+   "Tere, tüdruk!",
+   "سلام، دختر!",
    "girl",
-   "Girl: Bye!",
-   "kk"
+   "Hello, girl!",
+   "own"
   ],
   [
    "👋",
@@ -291,10 +291,10 @@
    "🍀",
    "kõike",
    "همه‌چیز (در «موفق باشی»)",
-   "Kõike head, proua!",
-   "موفق باشید، خانم!",
+   "Kõike head, Ants!",
+   "موفق باشی، آنتس!",
    "everything (in \"all the best\")",
-   "All the best, madam!",
+   "All the best, Ants!",
    "own"
   ],
   [
@@ -721,10 +721,10 @@
    "☕",
    "kohvi",
    "قهوه (شکلِ مفعولی)",
-   "Ma joon kohvi.",
-   "من قهوه می‌نوشم.",
+   "Ära joo kohvi, joo limonaadi!",
+   "قهوه ننوش، لیموناد بنوش!",
    "coffee (object form)",
-   "I drink coffee.",
+   "Don't drink coffee, drink lemonade!",
    "kk"
   ],
   [
@@ -931,11 +931,11 @@
    "🍋",
    "limonaadi",
    "لیموناد (شکلِ مفعولی)",
-   "Ära joo kohvi, joo limonaadi!",
-   "قهوه ننوش، لیموناد بنوش!",
+   "Ma joon limonaadi.",
+   "من لیموناد می‌نوشم.",
    "lemonade (object form)",
-   "Don't drink coffee, drink lemonade!",
-   "kk"
+   "I drink lemonade.",
+   "own"
   ],
   [
    "👻",
@@ -1021,185 +1021,384 @@
    "et": "Tervitused",
    "en": "Greetings",
    "fa": "سلام‌ها",
-   "words": [
-    "tere",
-    "hommikust",
-    "päevast",
-    "tere-tere",
-    "õhtust"
+   "pages": [
+    [
+     "tere",
+     "tere-tere",
+     "tervist"
+    ]
+   ]
+  },
+  {
+   "et": "Päeva osad ja soovid",
+   "en": "Times of day, greetings and wishes",
+   "fa": "صبح، روز، عصر، شب",
+   "pages": [
+    [
+     "head",
+     "hommik",
+     "hommikust",
+     "hommikut",
+     "päev",
+     "päevast",
+     "päeva"
+    ],
+    [
+     "õhtu",
+     "õhtust",
+     "õhtut",
+     "öö",
+     "ööd"
+    ]
    ]
   },
   {
    "et": "Inimesed",
    "en": "People and family",
    "fa": "خانواده و آدم‌ها",
-   "words": [
-    "ema",
-    "laps",
-    "kullake",
-    "mees",
-    "naine",
-    "isa",
-    "poiss",
-    "tüdruk",
-    "proua",
-    "teller",
-    "Jaan",
-    "Ants",
-    "noor",
-    "vana"
+   "pages": [
+    [
+     "ema",
+     "isa",
+     "laps",
+     "kullake",
+     "mees",
+     "naine",
+     "poiss",
+     "tüdruk"
+    ],
+    [
+     "proua",
+     "härra",
+     "teller",
+     "Jaan",
+     "Ants",
+     "noor",
+     "vana"
+    ]
    ]
   },
   {
    "et": "Hüüatused",
    "en": "Exclamations",
    "fa": "صداهای تعجب",
-   "words": [
-    "oi",
-    "böö"
-   ]
-  },
-  {
-   "et": "Aeg",
-   "en": "Times of day",
-   "fa": "صبح، روز، عصر، شب",
-   "words": [
-    "hommik",
-    "päev",
-    "õhtu",
-    "öö",
-    "homme"
+   "pages": [
+    [
+     "oi",
+     "böö"
+    ]
    ]
   },
   {
    "et": "Hüvastijätud",
-   "en": "Goodbyes and wishes",
+   "en": "Goodbyes",
    "fa": "خداحافظی‌ها",
-   "words": [
-    "head",
-    "ööd",
-    "aega",
-    "tšau",
-    "nägemiseni",
-    "nägemist",
-    "kõike",
-    "homseni",
-    "kuulmiseni",
-    "õhtut",
-    "ülehomseni",
-    "esmaspäevani"
+   "pages": [
+    [
+     "aega",
+     "tšau",
+     "nägemist",
+     "nägemiseni",
+     "kohtumiseni",
+     "kuulmiseni",
+     "kõike"
+    ],
+    [
+     "homme",
+     "homseni",
+     "ülehomme",
+     "ülehomseni"
+    ]
    ]
   },
   {
    "et": "Väikesed sõnad",
    "en": "Small words",
    "fa": "کلمه‌های کوچک و پرکاربرد",
-   "words": [
-    "noh",
-    "siis",
-    "jah",
-    "siia",
-    "kohe",
-    "kuhu",
-    "mulle",
-    "olgu",
-    "veel",
-    "ei",
-    "rohkem",
-    "niimoodi",
-    "enam",
-    "parem",
-    "sulle",
-    "aga"
+   "pages": [
+    [
+     "jah",
+     "ei",
+     "mulle",
+     "sulle",
+     "siia",
+     "kuhu",
+     "kohe",
+     "siis"
+    ],
+    [
+     "noh",
+     "olgu",
+     "veel",
+     "rohkem",
+     "enam",
+     "niimoodi",
+     "parem",
+     "aga"
+    ]
    ]
   },
   {
    "et": "Nädalapäevad",
    "en": "Days of the week",
    "fa": "روزهای هفته",
-   "words": [
-    "esmaspäev",
-    "teisipäev",
-    "kolmapäev",
-    "neljapäev",
-    "reede",
-    "laupäev",
-    "pühapäev"
+   "pages": [
+    [
+     "esmaspäev",
+     "esmaspäevani",
+     "teisipäev",
+     "kolmapäev",
+     "neljapäev",
+     "reede",
+     "laupäev",
+     "pühapäev"
+    ]
    ]
   },
   {
    "et": "Kuud",
    "en": "Months",
    "fa": "ماه‌ها",
-   "words": [
-    "jaanuar",
-    "veebruar",
-    "märts",
-    "aprill",
-    "mai",
-    "juuni",
-    "juuli",
-    "august",
-    "september",
-    "oktoober",
-    "november",
-    "detsember"
+   "pages": [
+    [
+     "jaanuar",
+     "veebruar",
+     "märts",
+     "aprill",
+     "mai",
+     "juuni"
+    ],
+    [
+     "juuli",
+     "august",
+     "september",
+     "oktoober",
+     "november",
+     "detsember"
+    ]
    ]
   },
   {
-   "et": "Käsud",
-   "en": "Commands",
-   "fa": "دستورها (امری)",
-   "words": [
-    "tule",
-    "istu",
-    "helista",
-    "joo",
-    "ära",
-    "tee",
-    "söö"
-   ]
-  },
-  {
-   "et": "Mina",
-   "en": "I (ma …)",
-   "fa": "من: «… می‌کنم»",
-   "words": [
-    "tulen",
-    "ma",
-    "istun",
-    "helistan",
-    "taha",
-    "joon",
-    "tahan"
+   "et": "Käsud ja mina",
+   "en": "Commands and \"I …\"",
+   "fa": "دستورها و «من … می‌کنم»",
+   "pages": [
+    [
+     "ma",
+     "tule",
+     "tulen",
+     "mine",
+     "istu",
+     "istun",
+     "helista",
+     "helistan"
+    ],
+    [
+     "joo",
+     "joon",
+     "söö",
+     "söön",
+     "tee",
+     "teen",
+     "ära",
+     "tahan",
+     "taha"
+    ]
    ]
   },
   {
    "et": "Tänamine ja vabandamine",
    "en": "Please, thanks and sorry",
    "fa": "لطفاً، تشکر و عذرخواهی",
-   "words": [
-    "palun",
-    "aitäh",
-    "vabandust",
-    "suur",
-    "tänu",
-    "pole",
-    "väärt",
-    "palun-palun",
-    "midagi"
+   "pages": [
+    [
+     "palun",
+     "palun-palun",
+     "aitäh",
+     "tänu",
+     "suur",
+     "väike",
+     "väärt"
+    ],
+    [
+     "vabandust",
+     "pole",
+     "midagi"
+    ]
    ]
   },
   {
    "et": "Söök ja jook",
    "en": "Food and drink",
    "fa": "خوردنی و نوشیدنی",
-   "words": [
-    "kohvi",
-    "šokolaadi",
-    "banaani",
-    "limonaadi"
+   "pages": [
+    [
+     "kohv",
+     "kohvi",
+     "šokolaad",
+     "šokolaadi",
+     "banaan",
+     "banaani",
+     "limonaad",
+     "limonaadi"
+    ]
    ]
   }
- ]
+ ],
+ "extra": [
+  [
+   "🙂",
+   "tervist",
+   "سلام (کمی رسمی‌تر؛ یعنی «سلامتی»)",
+   "",
+   "",
+   "hello (lit. health)",
+   "",
+   ""
+  ],
+  [
+   "🌅",
+   "hommikut",
+   "صبح (در «صبح خوبی داشته باشی»)",
+   "Head hommikut!",
+   "صبح بخیر! (صبح خوبی داشته باشی)",
+   "morning (in \"Head hommikut!\")",
+   "Good morning! (have a good morning)",
+   "own"
+  ],
+  [
+   "☀️",
+   "päeva",
+   "روز (در «روز خوبی داشته باشی»)",
+   "Head päeva!",
+   "روز خوبی داشته باشی!",
+   "day (in \"Head päeva!\")",
+   "Have a nice day!",
+   "own"
+  ],
+  [
+   "🎩",
+   "härra",
+   "آقا",
+   "Tere päevast, härra!",
+   "روز بخیر، آقا!",
+   "Mr, sir",
+   "Good afternoon, sir!",
+   "own"
+  ],
+  [
+   "🤝",
+   "kohtumiseni",
+   "تا دیدارِ بعدی",
+   "Kohtumiseni, proua!",
+   "تا دیدار بعدی، خانم!",
+   "till we meet again",
+   "See you, madam!",
+   "own"
+  ],
+  [
+   "📆",
+   "ülehomme",
+   "پس‌فردا",
+   "",
+   "",
+   "the day after tomorrow",
+   "",
+   ""
+  ],
+  [
+   "🚶‍♂️",
+   "mine",
+   "برو!",
+   "",
+   "",
+   "go! (to one person)",
+   "",
+   ""
+  ],
+  [
+   "🍴",
+   "söön",
+   "می‌خورم",
+   "Ma söön!",
+   "من می‌خورم!",
+   "I eat",
+   "I'm eating!",
+   "kk"
+  ],
+  [
+   "🔧",
+   "teen",
+   "انجام می‌دهم، می‌کنم",
+   "Ma teen kohe.",
+   "الان انجامش می‌دهم.",
+   "I do",
+   "I'll do it right away.",
+   "own"
+  ],
+  [
+   "🐭",
+   "väike",
+   "کوچک",
+   "",
+   "",
+   "small",
+   "",
+   ""
+  ],
+  [
+   "☕",
+   "kohv",
+   "قهوه",
+   "",
+   "",
+   "coffee",
+   "",
+   ""
+  ],
+  [
+   "🍫",
+   "šokolaad",
+   "شکلات",
+   "",
+   "",
+   "chocolate",
+   "",
+   ""
+  ],
+  [
+   "🍌",
+   "banaan",
+   "موز",
+   "",
+   "",
+   "banana",
+   "",
+   ""
+  ],
+  [
+   "🍋",
+   "limonaad",
+   "لیموناد",
+   "",
+   "",
+   "lemonade",
+   "",
+   ""
+  ]
+ ],
+ "opposites": {
+  "hommik": "õhtu",
+  "päev": "öö",
+  "ema": "isa",
+  "mees": "naine",
+  "poiss": "tüdruk",
+  "proua": "härra",
+  "noor": "vana",
+  "suur": "väike",
+  "tule": "mine",
+  "jah": "ei",
+  "mulle": "sulle",
+  "tere": "head aega"
+ }
 }

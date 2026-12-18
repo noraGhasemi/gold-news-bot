@@ -34,7 +34,7 @@ def post(url, payload, tries=4):
 
 
 def sentences(les):
-    for w in les["words"]:
+    for w in les["words"] + les.get("extra", []):
         yield "word", w[1], w[2] + (f" | EN: {w[5]}" if len(w) >= 7 else "")
         if w[3]:
             yield "sentence", w[3], w[4] + (f" | EN: {w[6]}" if len(w) >= 7 else "")

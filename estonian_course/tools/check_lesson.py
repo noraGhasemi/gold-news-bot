@@ -141,7 +141,9 @@ def format8(path, lesson):
     start = prev["kk_words"]["to"] + 1 if prev else 0
     if lesson["kk_words"]["from"] != start:
         problems.append(f"word range must start at {start}, starts at {lesson['kk_words']['from']}")
-    want = order[lesson["kk_words"]["from"]:lesson["kk_words"]["to"] + 1]
+    # forms an earlier lesson already taught as an extra family word are not cards again
+    taught_extra = {w[1].lower() for num, o in lessons.items() if num < lesson["num"] for w in o.get("extra", [])}
+    want = [f for f in order[lesson["kk_words"]["from"]:lesson["kk_words"]["to"] + 1] if f.lower() not in taught_extra]
     cards = [w[1].lower() for w in lesson["words"]]
     if cards != want:
         problems.append(f"cards are not the Keeleklikk word forms in order: first difference at "
@@ -151,14 +153,27 @@ def format8(path, lesson):
     known = set()
     for num, o in lessons.items():
         if num < lesson["num"]:
-            known.update(w[1].lower() for w in o["words"])
+            known.update(w[1].lower() for w in o["words"] + o.get("extra", []))
+    extra = lesson.get("extra", [])
+    for w in extra:
+        if len(w) != 8 or not all(isinstance(x, str) for x in w) or not all(x.strip() for x in w[:3] + [w[5]]):
+            problems.append(f"extra row: expected [emoji, et, fa, s_et, s_fa, en, s_en, src]: {w}")
+        elif w[1].lower() in set(cards) or w[1].lower() in known:
+            problems.append(f"extra word {w[1]!r} is already a card of this or an earlier lesson")
+    for a, b in lesson.get("opposites", {}).items():
+        forms = {w[1] for w in lesson["words"] + extra}
+        if a not in forms or not (b in forms or all(t in forms for t in b.split())):
+            problems.append(f"opposite pair {a!r} / {b!r}: both must be words of this lesson")
     gloss = {k.lower() for k in lesson.get("gloss", {})}
     # the order the learner meets the words: Keeleklikk order, or page by page when grouped
     seen_before = {}
     if lesson.get("groups"):
-        grouped = [x for g in lesson["groups"] for x in g["words"]]
-        if sorted(grouped) != sorted(w[1] for w in lesson["words"]) or len(set(grouped)) != len(grouped):
-            problems.append("groups must hold every word of the lesson exactly once")
+        grouped = [x for g in lesson["groups"] for x in (sum(g["pages"], []) if "pages" in g else g["words"])]
+        if sorted(grouped) != sorted(w[1] for w in lesson["words"] + extra) or len(set(grouped)) != len(grouped):
+            problems.append("groups must hold every word (and extra word) of the lesson exactly once")
+        for g in lesson["groups"]:
+            if any(len(p) > 10 for p in g.get("pages", [])):
+                problems.append(f"group {g['et']!r}: a page holds more than 10 words")
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         import video
         shown = set(known)
@@ -167,7 +182,11 @@ def format8(path, lesson):
             for w in ws:
                 seen_before[w[1]] = set(shown)
     sents = []
-    for i, w in enumerate(lesson["words"]):
+    rows = lesson["words"] + extra
+    for i, w in enumerate(rows):
+        if i >= len(lesson["words"]) and not seen_before:
+            problems.append("extra words need groups (they are shown on their family's page)")
+            break
         if len(w) != 8 or not all(isinstance(x, str) for x in w) or not all(x.strip() for x in w[:3] + [w[5]]):
             problems.append(f"word row {i + 1}: expected [emoji, et, fa, s_et, s_fa, en, s_en, src]: {w}")
             continue
@@ -179,7 +198,7 @@ def format8(path, lesson):
             new = [t for t in et_tokens(w[3]) if t.lower() not in here]
             if w[7] == "own" and new:
                 problems.append(f"made sentence for {w[1]!r} uses words not taught yet: {new}")
-            missing = [t for t in new if t.lower() not in set(cards) and t.lower() not in gloss]
+            missing = [t for t in new if t.lower() not in set(cards) | {x[1].lower() for x in extra} and t.lower() not in gloss]
             if missing:
                 problems.append(f"sentence for {w[1]!r}: no note for {missing}")
     dup = sorted({s for s in sents if sents.count(s) > 1})
@@ -187,7 +206,7 @@ def format8(path, lesson):
         problems.append(f"repeated sentences in this lesson: {dup}")
     for num, o in lessons.items():
         if num < lesson["num"]:
-            again = sorted(set(sents) & {w[3] for w in o["words"] if w[3]})
+            again = sorted(set(sents) & {w[3] for w in o["words"] + o.get("extra", []) if w[3]})
             if again:
                 problems.append(f"sentences already used in lesson {num}: {again}")
     return problems

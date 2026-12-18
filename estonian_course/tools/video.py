@@ -168,7 +168,7 @@ class Glossary(dict):
 def make_glossary(les):
     """Meaning of every word form the lesson uses: headwords, opposites, plus the lesson's own gloss list."""
     g, en = Glossary(), {}
-    for w in les["words"] + les.get("work", []):
+    for w in les["words"] + les.get("work", []) + les.get("extra", []):
         # phrase cards are keyed by their words, without punctuation
         key = " ".join(TOKEN.findall(w[1])).lower() or w[1].lower()
         g[key] = w[2]
@@ -221,7 +221,7 @@ def earlier_known(n: int):
         o = json.load(open(f, encoding="utf-8"))
         if o.get("format") not in (5, 6, 7, 8) or o["num"] >= n:
             continue
-        for w in o["words"] + o.get("work", []):
+        for w in o["words"] + o.get("work", []) + o.get("extra", []):
             known.update(t.lower() for t in TOKEN.findall(w[1]))
             if isinstance(w[-1], dict):
                 known.update(t.lower() for t in TOKEN.findall(w[-1]["opp"]))
@@ -240,18 +240,31 @@ GROUP_PAGE = 8  # at most this many words on one group page
 
 
 def group_pages(les):
-    """Format 8 pages: lists of word rows. With "groups", each group (split into pages of at most
-    GROUP_PAGE words) is one page; without, one word per page. Returns [(group or None, part, parts, rows)]."""
-    rows = {w[1]: w for w in les["words"]}
+    """Format 8 pages: lists of word rows. With "groups", each group is shown as its explicit "pages"
+    (lists of forms, lesson words or "extra" family words), or its "words" split into pages of at most
+    GROUP_PAGE; without groups, one word per page. Returns [(group or None, part, parts, rows)]."""
+    rows = {w[1]: w for w in les["words"] + les.get("extra", [])}
     if not les.get("groups"):
         return [(None, 1, 1, [w]) for w in les["words"]]
     out = []
     for g in les["groups"]:
-        ws = [rows[x] for x in g["words"]]
-        k = -(-len(ws) // GROUP_PAGE)
-        size = -(-len(ws) // k)
-        parts = [ws[i:i + size] for i in range(0, len(ws), size)]
+        if "pages" in g:
+            parts = [[rows[x] for x in p] for p in g["pages"]]
+        else:
+            ws = [rows[x] for x in g["words"]]
+            k = -(-len(ws) // GROUP_PAGE)
+            size = -(-len(ws) // k)
+            parts = [ws[i:i + size] for i in range(0, len(ws), size)]
         out += [(g, j + 1, len(parts), part) for j, part in enumerate(parts)]
+    return out
+
+
+def opposites(les):
+    """Both directions of the lesson's "opposites" map, for the forms that are rows of the lesson."""
+    out = {}
+    for a, b in les.get("opposites", {}).items():
+        out.setdefault(a, b)
+        out.setdefault(b, a)
     return out
 
 
@@ -263,8 +276,11 @@ def format8(les, ui, items, known, glossary, title, pron):
     sentence twice, all at normal speed; on a group page the rows are read in order and a "mark"
     in the plan tells the deck which row is being read. The lesson ends with the typing test.
     """
-    words = les["words"]
-    title(ui["words_title"], "Uued sõnad", f"{len(words)} {ui['words_unit']}")
+    words, extra = les["words"], les.get("extra", [])
+    extra_forms = {w[1] for w in extra}
+    opp = opposites(les)
+    count = f"{len(words)} + {len(extra)}" if extra else f"{len(words)}"
+    title(ui["words_title"], "Uued sõnad", f"{count} {ui['words_unit']}")
     pages = group_pages(les)
     order = []
     for pi, (g, part, parts, ws) in enumerate(pages, 1):
@@ -276,7 +292,8 @@ def format8(les, ui, items, known, glossary, title, pron):
             word_tts = tts_form(et)
             rows.append({"emoji": emo, "et": et, "pron": pron(et), "fa": fa, "en": en,
                          "sent_et": s_et, "sent_pron": pron(s_et) if s_et else "", "sent_fa": s_fa,
-                         "sent_en": s_en, "sent_src": src})
+                         "sent_en": s_en, "sent_src": src, "extra": et in extra_forms,
+                         "opp_et": opp.get(et, ""), "opp_pron": pron(opp[et]) if et in opp else ""})
             plan += [("mark", r), ("tts", word_tts), ("sil", NORMAL_GAP), ("tts", word_tts), ("sil", STEP_GAP)]
             if s_et:
                 plan += [("tts", s_et), ("sil", NORMAL_GAP + 0.3), ("tts", s_et), ("sil", STEP_GAP)]

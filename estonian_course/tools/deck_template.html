@@ -92,6 +92,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 .gr.on{background:var(--soft);outline:2px solid var(--blue)}
 .grw{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;direction:ltr}
 .gemo{font-size:30px;line-height:1}
+.gopp{font-size:clamp(16px,2.2vh,20px);color:var(--en);margin-inline-start:auto}
+.gopp b{color:var(--et)}
+.xtag{display:inline-block;margin-top:4px;font-size:13px;padding:1px 8px;border-radius:9px;background:var(--soft);color:var(--pr)}
 .gw{font-size:clamp(26px,3.8vh,34px);font-weight:700;color:var(--et)}
 .grw .pr{font-size:clamp(16px,2.2vh,20px);color:var(--pr)}
 .gm{margin-top:2px;font-size:clamp(17px,2.4vh,21px)}
@@ -199,8 +202,8 @@ function card(p) {
   if (p.kind === 'text') return `<div class="card"><div class="big et">${esc(p.et)}</div><div class="spr pr">${esc(p.pron)}</div>
     <div class="sfa fa">${esc(p.fa)}</div>${p.en ? `<div class="sen en">${esc(p.en)}</div>` : ''}${glossHtml(p.gloss)}</div>`;
   if (p.kind === 'group') return `<div class="card grp"><div class="gh"><div class="gt fa">${esc(p.title_fa)}</div><div class="get et">${esc(p.title_et)}</div><div class="gen en">${esc(p.title_en)}</div>${p.part ? `<div class="gpart">${esc(p.part)}</div>` : ''}</div>
-    ${p.rows.map((w, r) => `<div class="gr" data-r="${r}"><div class="grw"><span class="gemo">${esc(w.emoji)}</span><span class="gw et">${esc(w.et)}</span><span class="pr" dir="rtl">${esc(w.pron)}</span></div>
-    <div class="gm"><span class="fa">${esc(w.fa)}</span> · <bdi class="en">${esc(w.en)}</bdi></div>
+    ${p.rows.map((w, r) => `<div class="gr" data-r="${r}"><div class="grw"><span class="gemo">${esc(w.emoji)}</span><span class="gw et">${esc(w.et)}</span><span class="pr" dir="rtl">${esc(w.pron)}</span>${w.opp_et ? `<span class="gopp">↔ <b class="et">${esc(w.opp_et)}</b></span>` : ''}</div>
+    ${w.extra ? `<div class="xtag fa">${esc(UI.extra_tag || '')}</div>` : ''}<div class="gm"><span class="fa">${esc(w.fa)}</span> · <bdi class="en">${esc(w.en)}</bdi></div>
     ${w.sent_et ? `<div class="gs"><div class="et">${esc(w.sent_et)}</div><div class="pr">${esc(w.sent_pron)}</div><div class="fa">${esc(w.sent_fa)}</div><div class="en">${esc(w.sent_en)}</div><div class="src fa">${esc(w.sent_src === 'kk' ? (UI.sent_kk || '') : (UI.sent_own || ''))}</div></div>` : ''}</div>`).join('')}${glossHtml(p.gloss)}</div>`;
   if (p.kind === 'quiz') return `<div class="card quiz" id="quiz"></div>`;
   if (p.kind === 'explain') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div><div class="ex fa">${p.lines.map(l => `<p>${rich(l)}</p>`).join('')}</div></div>`;

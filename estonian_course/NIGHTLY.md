@@ -123,6 +123,16 @@ lesson; a sentence for each word where possible, on the same slide, read twice; 
   group; inside a group keep Keeleklikk order; groups ordered by their first word in Keeleklikk order. One page per
   group (split into pages of at most 8 words); each row is read word ×2 + sentence ×2 and highlighted while read.
   A made sentence may only use words on this page or earlier pages (check_lesson follows the page order).
+- Families and opposites (learner, 2026-12-18): "hommik, then Tere hommikust, then Head hommikut … related words
+  and opposites next to each other; extra words beyond the lesson are fine; never drop a lesson word". So:
+  - Each group lists explicit `pages` (`[[form, …], …]`, at most 10 per page). Put a word's whole family together
+    (base word → greeting form → wish form: päev, päevast, päeva) and each opposite pair side by side.
+  - Family members or opposites that Keeleklikk has not reached yet go in `extra` (same 8-field rows; shown with
+    the "extra" tag; read like any row; part of the typing test). An extra must not be a card of this or an
+    earlier lesson. Later lessons do NOT make a card again for a form already taught as an extra (check_lesson
+    drops those forms from the expected Keeleklikk order); `kk_words.to` still counts list positions.
+  - `opposites` `{form: opposite}` shows "↔ opposite" on both rows; both forms must be in the lesson.
+  - New extras: Vabamorf spelling check + Tartu GEC/MT (verify_lesson includes them).
 - No grammar pages and no story in format 8 (the learner wants the word list itself); the deck is title, 100 cards,
   typing test. Checks: check_lesson, verify_lesson (flags on Keeleklikk's own lines are kept and reported; made
   sentences must pass or be rewritten), deck build (misread/long-sound checks), Playwright.

@@ -13,9 +13,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Tere hommikust!",
-   "fa": "صبح بخیر! | EN: Good morning!",
-   "en": "- Good morning!",
+   "et": "Oi, tere!",
+   "fa": "اوه، سلام! | EN: Oh, hello!",
+   "en": "Oh, hello!",
    "gec": "ok"
   },
   {
@@ -26,9 +26,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Hommikust, kullake!",
-   "fa": "صبح بخیر، عزیزم! | EN: Good morning, sweetheart!",
-   "en": "Good morning, darling!",
+   "et": "Tere hommikust!",
+   "fa": "صبح بخیر! | EN: Good morning!",
+   "en": "- Good morning!",
    "gec": "ok"
   },
   {
@@ -65,9 +65,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Head ööd, kullake!",
-   "fa": "شب بخیر، عزیزم! | EN: Good night, sweetheart!",
-   "en": "Good night, darling!",
+   "et": "Hommikust, kullake!",
+   "fa": "صبح بخیر، عزیزم! | EN: Good morning, sweetheart!",
+   "en": "Good morning, darling!",
    "gec": "ok"
   },
   {
@@ -91,9 +91,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Naine: Oi, tere!",
-   "fa": "زن: اوه، سلام! | EN: Woman: Oh, hello!",
-   "en": "Woman: Oh, hello!",
+   "et": "Naine: Head õhtut!",
+   "fa": "زن: عصر خوبی داشته باشی! | EN: Woman: Have a good evening!",
+   "en": "Woman: Good evening!",
    "gec": "ok"
   },
   {
@@ -130,9 +130,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Isa: Tere-tere!",
-   "fa": "بابا: سلام سلام! | EN: Dad: Hello there!",
-   "en": "Dad: Hello, hello!",
+   "et": "Tere-tere, isa!",
+   "fa": "سلام سلام، بابا! | EN: Hello there, Dad!",
+   "en": "Hello, hello, father!",
    "gec": "ok"
   },
   {
@@ -143,9 +143,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Tere-tere, isa!",
-   "fa": "سلام سلام، بابا! | EN: Hello there, Dad!",
-   "en": "Hello, hello, father!",
+   "et": "Isa: Tere-tere!",
+   "fa": "بابا: سلام سلام! | EN: Dad: Hello there!",
+   "en": "Dad: Hello, hello!",
    "gec": "ok"
   },
   {
@@ -200,9 +200,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Head aega!",
-   "fa": "خداحافظ! | EN: Goodbye!",
-   "en": "Have a good day!",
+   "et": "Head ööd!",
+   "fa": "شب بخیر! | EN: Good night!",
+   "en": "- Good night!",
    "gec": "ok"
   },
   {
@@ -213,9 +213,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Head ööd, isa!",
-   "fa": "شب بخیر، بابا! | EN: Good night, Dad!",
-   "en": "Good night, Daddy!",
+   "et": "Head ööd, kullake!",
+   "fa": "شب بخیر، عزیزم! | EN: Good night, sweetheart!",
+   "en": "Good night, sweetheart!",
    "gec": "ok"
   },
   {
@@ -226,9 +226,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Head aega, ema!",
-   "fa": "خداحافظ، مامان! | EN: Goodbye, Mom!",
-   "en": "Have a good time, Mom!",
+   "et": "Head aega!",
+   "fa": "خداحافظ! | EN: Goodbye!",
+   "en": "Have a good day!",
    "gec": "ok"
   },
   {
@@ -239,9 +239,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Tšau, kullake!",
-   "fa": "خداحافظ، عزیزم! | EN: Bye, sweetheart!",
-   "en": "Bye, honey!",
+   "et": "Tüdruk: Tšau!",
+   "fa": "دختر: خداحافظ! | EN: Girl: Bye!",
+   "en": "Girl: Hi!",
    "gec": "ok"
   },
   {
@@ -261,7 +261,7 @@
    "kind": "word",
    "et": "noh",
    "fa": "خب | EN: well, so",
-   "en": "well then"
+   "en": "well"
   },
   {
    "kind": "sentence",
@@ -304,9 +304,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Tüdruk: Tšau!",
-   "fa": "دختر: خداحافظ! | EN: Girl: Bye!",
-   "en": "Girl: Hi!",
+   "et": "Tere, tüdruk!",
+   "fa": "سلام، دختر! | EN: Hello, girl!",
+   "en": "Hello, girl!",
    "gec": "ok"
   },
   {
@@ -356,9 +356,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Kõike head, proua!",
-   "fa": "موفق باشید، خانم! | EN: All the best, madam!",
-   "en": "All the best, madam!",
+   "et": "Kõike head, Ants!",
+   "fa": "موفق باشی، آنتس! | EN: All the best, Ants!",
+   "en": "All the best, Ants!",
    "gec": "ok"
   },
   {
@@ -782,9 +782,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Ma joon kohvi.",
-   "fa": "من قهوه می‌نوشم. | EN: I drink coffee.",
-   "en": "I'm drinking coffee.",
+   "et": "Ära joo kohvi, joo limonaadi!",
+   "fa": "قهوه ننوش، لیموناد بنوش! | EN: Don't drink coffee, drink lemonade!",
+   "en": "Don't drink coffee, drink lemonade!",
    "gec": "ok"
   },
   {
@@ -866,9 +866,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Palun ära tee niimoodi!",
-   "fa": "لطفاً این‌طوری نکن! | EN: Please don't do that!",
-   "en": "Please don't do that!",
+   "et": "Ära tule siia!",
+   "fa": "این‌جا نیا! | EN: Don't come here!",
+   "en": "Don't come here!",
    "gec": "ok"
   },
   {
@@ -879,9 +879,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Vabandust! Ma enam ei tee.",
-   "fa": "ببخشید! دیگر نمی‌کنم. | EN: Sorry! I won't do that anymore.",
-   "en": "I'm sorry! I don't do it anymore.",
+   "et": "Ära tee niimoodi, laps!",
+   "fa": "این‌طوری نکن، بچه! | EN: Don't do that, child!",
+   "en": "Don't do that, kid!",
    "gec": "ok"
   },
   {
@@ -892,9 +892,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Ma ei tee niimoodi.",
-   "fa": "من این‌طوری نمی‌کنم. | EN: I don't do it like that.",
-   "en": "I don't do things like that.",
+   "et": "Palun ära tee niimoodi!",
+   "fa": "لطفاً این‌طوری نکن! | EN: Please don't do that!",
+   "en": "Please don't do that!",
    "gec": "ok"
   },
   {
@@ -918,9 +918,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Ma enam ei joo kohvi.",
-   "fa": "من دیگر قهوه نمی‌نوشم. | EN: I don't drink coffee anymore.",
-   "en": "I don't drink coffee anymore.",
+   "et": "Vabandust! Ma enam ei tee.",
+   "fa": "ببخشید! دیگر نمی‌کنم. | EN: Sorry! I won't do that anymore.",
+   "en": "I'm sorry! I won't do it anymore.",
    "gec": "ok"
   },
   {
@@ -944,9 +944,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Ära söö šokolaadi, söö parem banaani!",
-   "fa": "شکلات نخور، به‌جایش موز بخور! | EN: Don't eat chocolate, eat a banana instead!",
-   "en": "Don't eat chocolate, eat a banana instead!",
+   "et": "Ära söö šokolaadi, joo parem kohvi!",
+   "fa": "شکلات نخور، به‌جایش قهوه بنوش! | EN: Don't eat chocolate, drink coffee instead!",
+   "en": "Don't eat chocolate, drink coffee instead!",
    "gec": "ok"
   },
   {
@@ -957,9 +957,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Ära söö šokolaadi, joo parem kohvi!",
-   "fa": "شکلات نخور، به‌جایش قهوه بنوش! | EN: Don't eat chocolate, drink coffee instead!",
-   "en": "Don't eat chocolate, drink coffee instead!",
+   "et": "Ära söö šokolaadi, söö parem banaani!",
+   "fa": "شکلات نخور، به‌جایش موز بخور! | EN: Don't eat chocolate, eat a banana instead!",
+   "en": "Don't eat chocolate, eat a banana instead!",
    "gec": "ok"
   },
   {
@@ -1022,9 +1022,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Aga ma ei taha!",
-   "fa": "ولی من نمی‌خواهم! | EN: But I don't want to!",
-   "en": "But I don't want to!",
+   "et": "Olgu, aga homme!",
+   "fa": "باشه، ولی فردا! | EN: OK, but tomorrow!",
+   "en": "All right, but tomorrow!",
    "gec": "ok"
   },
   {
@@ -1048,16 +1048,16 @@
   },
   {
    "kind": "sentence",
-   "et": "Ära joo kohvi, joo limonaadi!",
-   "fa": "قهوه ننوش، لیموناد بنوش! | EN: Don't drink coffee, drink lemonade!",
-   "en": "Don't drink coffee, drink lemonade!",
+   "et": "Ma joon limonaadi.",
+   "fa": "من لیموناد می‌نوشم. | EN: I drink lemonade.",
+   "en": "I'm drinking lemonade.",
    "gec": "ok"
   },
   {
    "kind": "word",
    "et": "böö",
    "fa": "پخ! (برای ترساندن) | EN: boo!",
-   "en": "bear"
+   "en": "beep"
   },
   {
    "kind": "word",
@@ -1076,7 +1076,7 @@
    "kind": "word",
    "et": "tänu",
    "fa": "تشکر | EN: thanks, gratitude",
-   "en": "thanks to you"
+   "en": "thank you"
   },
   {
    "kind": "sentence",
@@ -1136,6 +1136,132 @@
    "fa": "من چیزی نمی‌خواهم. | EN: I don't want anything.",
    "en": "No, I don't want anything.",
    "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tervist",
+   "fa": "سلام (کمی رسمی‌تر؛ یعنی «سلامتی») | EN: hello (lit. health)",
+   "en": "good health"
+  },
+  {
+   "kind": "word",
+   "et": "hommikut",
+   "fa": "صبح (در «صبح خوبی داشته باشی») | EN: morning (in \"Head hommikut!\")",
+   "en": "in the morning"
+  },
+  {
+   "kind": "sentence",
+   "et": "Head hommikut!",
+   "fa": "صبح بخیر! (صبح خوبی داشته باشی) | EN: Good morning! (have a good morning)",
+   "en": "- Good morning!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "päeva",
+   "fa": "روز (در «روز خوبی داشته باشی») | EN: day (in \"Head päeva!\")",
+   "en": "of the day"
+  },
+  {
+   "kind": "sentence",
+   "et": "Head päeva!",
+   "fa": "روز خوبی داشته باشی! | EN: Have a nice day!",
+   "en": "Have a good day!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "härra",
+   "fa": "آقا | EN: Mr, sir",
+   "en": "Mr."
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere päevast, härra!",
+   "fa": "روز بخیر، آقا! | EN: Good afternoon, sir!",
+   "en": "Good afternoon, sir!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kohtumiseni",
+   "fa": "تا دیدارِ بعدی | EN: till we meet again",
+   "en": "until we meet again"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kohtumiseni, proua!",
+   "fa": "تا دیدار بعدی، خانم! | EN: See you, madam!",
+   "en": "Until we meet again, madam!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ülehomme",
+   "fa": "پس‌فردا | EN: the day after tomorrow",
+   "en": "the day after tomorrow"
+  },
+  {
+   "kind": "word",
+   "et": "mine",
+   "fa": "برو! | EN: go! (to one person)",
+   "en": "let's go"
+  },
+  {
+   "kind": "word",
+   "et": "söön",
+   "fa": "می‌خورم | EN: I eat",
+   "en": "eat"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma söön!",
+   "fa": "من می‌خورم! | EN: I'm eating!",
+   "en": "I will eat!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "teen",
+   "fa": "انجام می‌دهم، می‌کنم | EN: I do",
+   "en": "teenager"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma teen kohe.",
+   "fa": "الان انجامش می‌دهم. | EN: I'll do it right away.",
+   "en": "I'll do it right now.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "väike",
+   "fa": "کوچک | EN: small",
+   "en": "a little"
+  },
+  {
+   "kind": "word",
+   "et": "kohv",
+   "fa": "قهوه | EN: coffee",
+   "en": "the coffee"
+  },
+  {
+   "kind": "word",
+   "et": "šokolaad",
+   "fa": "شکلات | EN: chocolate",
+   "en": "chocolates"
+  },
+  {
+   "kind": "word",
+   "et": "banaan",
+   "fa": "موز | EN: banana",
+   "en": "a banana"
+  },
+  {
+   "kind": "word",
+   "et": "limonaad",
+   "fa": "لیموناد | EN: lemonade",
+   "en": "limonade"
   }
  ]
 }
