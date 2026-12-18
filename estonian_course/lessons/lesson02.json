@@ -1,0 +1,1367 @@
+{
+ "num": 2,
+ "format": 7,
+ "kk": {
+  "from": 62,
+  "to": 128
+ },
+ "taught_forms": [
+  "olen"
+ ],
+ "grammar": {
+  "title_fa": "عذرخواهی، ساعت، «من هستم» و آشنا شدن",
+  "formula_fa": [
+   "عذرخواهی: [[Vabandust! · Palun vabandust! · Anna andeks!]]",
+   "جواب: [[Pole midagi! · Pole viga! · Pole hullu!]]",
+   "ساعت: [[Mis kell on?]] ← [[Kell on]] + عدد",
+   "[[pool / veerand / kolmveerand]] + ساعتِ بعدی",
+   "[[ma olen]] · [[ta on]] · [[see on]]",
+   "صفت + اسم: [[suur koer]] · [[väga]] + صفت"
+  ],
+  "examples": [
+   [
+    "Palun vabandust, Ülle!",
+    "خیلی ببخشید، اوله!",
+    "I'm so sorry, Ülle!"
+   ],
+   [
+    "Anna andeks, isa!",
+    "ببخش، بابا!",
+    "Forgive me, Dad!"
+   ],
+   [
+    "Pole viga, Piret!",
+    "اشکالی ندارد، پیرت!",
+    "No problem, Piret!"
+   ],
+   [
+    "Kell on kolm.",
+    "ساعت سه است.",
+    "It's three o'clock."
+   ],
+   [
+    "Kell on pool kaksteist.",
+    "ساعت یازده و نیم است.",
+    "It's half past eleven."
+   ],
+   [
+    "Kell on veerand üks.",
+    "ساعت دوازده و ربع است.",
+    "It's a quarter past twelve."
+   ],
+   [
+    "Kell on kolmveerand üks.",
+    "ساعت یک ربع به یک است.",
+    "It's a quarter to one."
+   ],
+   [
+    "Mina olen õpetaja.",
+    "من معلم هستم.",
+    "I am a teacher."
+   ],
+   [
+    "Tema on reisija.",
+    "او مسافر است.",
+    "He is a passenger."
+   ],
+   [
+    "See on suur õunapuu.",
+    "این یک درخت سیب بزرگ است.",
+    "This is a big apple tree."
+   ],
+   [
+    "Väga meeldiv, Piret!",
+    "خوشوقتم، پیرت!",
+    "Nice to meet you, Piret!"
+   ]
+  ],
+  "pages": [
+   {
+    "h": "۱. عذرخواهی و جواب آن",
+    "p": [
+     "برای عذرخواهی سه جمله هست. [[Vabandust!]] کوتاه و معمولی است. [[Palun vabandust!]] مؤدبانه‌تر است و برای جلب توجه هم به کار می‌رود (مثل «ببخشید، …» قبل از سؤال). [[Anna andeks!]] یعنی «مرا ببخش» و صمیمی‌تر است.",
+     "جواب عذرخواهی یکی از این سه است و هر سه یعنی «اشکالی ندارد»: [[Pole midagi!]]، [[Pole viga!]]، [[Pole hullu!]]. [[pole]] یعنی «نیست»."
+    ],
+    "table": {
+     "head": [
+      "جمله",
+      "معنی",
+      "English"
+     ],
+     "cols": [
+      "et",
+      "fa",
+      "en"
+     ],
+     "rows": [
+      [
+       "Vabandust!",
+       "ببخشید!",
+       "Sorry!"
+      ],
+      [
+       "Palun vabandust!",
+       "خیلی ببخشید! / ببخشید، …",
+       "I'm sorry! / Excuse me!"
+      ],
+      [
+       "Anna andeks!",
+       "ببخش! (مرا ببخش)",
+       "Forgive me!"
+      ],
+      [
+       "Pole midagi!",
+       "مهم نیست!",
+       "It's nothing!"
+      ],
+      [
+       "Pole viga!",
+       "اشکالی ندارد!",
+       "No problem!"
+      ],
+      [
+       "Pole hullu!",
+       "عیبی ندارد!",
+       "It's OK!"
+      ]
+     ]
+    },
+    "teaches": [
+     "pole"
+    ]
+   },
+   {
+    "h": "۲. عددها و «ساعت چند است؟»",
+    "p": [
+     "عددهای این درس: [[üks]] (۱)، [[kolm]] (۳)، [[seitse]] (۷) و [[kaksteist]] (۱۲). عددهای دیگر در درس‌های بعد می‌آیند.",
+     "سؤال: [[Mis kell on?]] یا [[Kui palju kell on?]] (هر دو: ساعت چند است؟). [[kell]] یعنی «ساعت» و [[on]] یعنی «است». جواب: [[Kell on]] + عدد."
+    ],
+    "table": {
+     "head": [
+      "عدد",
+      "ساعت"
+     ],
+     "cols": [
+      "ex",
+      "ex"
+     ],
+     "rows": [
+      [
+       [
+        "üks",
+        "یک",
+        "one"
+       ],
+       [
+        "Kell on üks.",
+        "ساعت یک است.",
+        "It's one o'clock."
+       ]
+      ],
+      [
+       [
+        "kolm",
+        "سه",
+        "three"
+       ],
+       [
+        "Kell on kolm.",
+        "ساعت سه است.",
+        "It's three o'clock."
+       ]
+      ],
+      [
+       [
+        "seitse",
+        "هفت",
+        "seven"
+       ],
+       [
+        "Kell on seitse.",
+        "ساعت هفت است.",
+        "It's seven o'clock."
+       ]
+      ],
+      [
+       [
+        "kaksteist",
+        "دوازده",
+        "twelve"
+       ],
+       [
+        "Kell on kaksteist.",
+        "ساعت دوازده است.",
+        "It's twelve o'clock."
+       ]
+      ]
+     ]
+    },
+    "p2": [
+     "«ساعتِ …» (یعنی «در ساعت …») را با [[kell]] + عدد می‌گوییم، بدون حرف اضافه: [[kell seitse]] = ساعت هفت."
+    ],
+    "teaches": [
+     "on"
+    ]
+   },
+   {
+    "h": "۳. نیم، ربع، سه‌ربع: به ساعتِ بعدی نگاه کن!",
+    "p": [
+     "در استونیایی نیم و ربع را با ساعتِ بعدی می‌گویند، نه با ساعتِ قبلی:",
+     "[[pool]] = نیم: [[pool seitse]] یعنی «نیمه‌راهِ ساعت هفت» = ۶:۳۰ (نه ۷:۳۰!).",
+     "[[veerand]] = یک ربع: [[veerand kolm]] = یک ربع از ساعتِ سوم گذشته = ۲:۱۵.",
+     "[[kolmveerand]] = سه ربع: [[kolmveerand kaksteist]] = سه ربع از ساعتِ دوازدهم گذشته = ۱۱:۴۵."
+    ],
+    "table": {
+     "head": [
+      "⏰",
+      "استونیایی"
+     ],
+     "cols": [
+      "L",
+      "ex"
+     ],
+     "rows": [
+      [
+       "6:30",
+       [
+        "pool seitse",
+        "شش و نیم",
+        "half past six"
+       ]
+      ],
+      [
+       "12:30",
+       [
+        "pool üks",
+        "دوازده و نیم",
+        "half past twelve"
+       ]
+      ],
+      [
+       "2:15",
+       [
+        "veerand kolm",
+        "دو و ربع",
+        "a quarter past two"
+       ]
+      ],
+      [
+       "6:15",
+       [
+        "veerand seitse",
+        "شش و ربع",
+        "a quarter past six"
+       ]
+      ],
+      [
+       "11:45",
+       [
+        "kolmveerand kaksteist",
+        "یک ربع به دوازده",
+        "a quarter to twelve"
+       ]
+      ],
+      [
+       "6:45",
+       [
+        "kolmveerand seitse",
+        "یک ربع به هفت",
+        "a quarter to seven"
+       ]
+      ]
+     ]
+    },
+    "p2": [
+     "پس [[pool]]، [[veerand]] و [[kolmveerand]] همیشه با ساعتِ بعدی می‌آیند."
+    ]
+   },
+   {
+    "h": "۴. من، او، این + «هستم / است»",
+    "p": [
+     "ضمیرها دو شکل دارند: بلند و کوتاه. [[mina]] = [[ma]] (من)، [[tema]] = [[ta]] (او؛ برای مرد و زن یکی است). شکل بلند برای تأکید است.",
+     "فعل «بودن»: [[ma olen]] = من هستم، [[ta on]] = او است، [[see on]] = این … است."
+    ],
+    "table": {
+     "head": [
+      "ضمیر",
+      "+ بودن"
+     ],
+     "cols": [
+      "ex",
+      "ex"
+     ],
+     "rows": [
+      [
+       [
+        "mina",
+        "من (شکل بلند)",
+        "I (long form)"
+       ],
+       [
+        "mina olen",
+        "من هستم",
+        "I am"
+       ]
+      ],
+      [
+       [
+        "ma",
+        "من (شکل کوتاه)",
+        "I (short form)"
+       ],
+       [
+        "ma olen",
+        "من هستم",
+        "I am"
+       ]
+      ],
+      [
+       [
+        "tema",
+        "او (شکل بلند)",
+        "he / she (long form)"
+       ],
+       [
+        "tema on",
+        "او است",
+        "he / she is"
+       ]
+      ],
+      [
+       [
+        "ta",
+        "او (شکل کوتاه)",
+        "he / she (short form)"
+       ],
+       [
+        "ta on",
+        "او است",
+        "he / she is"
+       ]
+      ],
+      [
+       [
+        "see",
+        "این؛ آن",
+        "this; it"
+       ],
+       [
+        "see on",
+        "این است",
+        "this is"
+       ]
+      ]
+     ]
+    },
+    "p2": [
+     "فعل در جمله‌های ساده جای دوم است: [[Tema on Peeter.]] = او پیتر است."
+    ],
+    "teaches": [
+     "olen",
+     "mina",
+     "tema",
+     "ta",
+     "see"
+    ]
+   },
+   {
+    "h": "۵. صفت قبل از اسم؛ «خیلی» = väga",
+    "p": [
+     "صفت قبل از اسم می‌آید و در این شکل تغییری نمی‌کند: [[suur koer]] = سگِ بزرگ، [[vana kell]] = ساعتِ کهنه.",
+     "صفت بعد از [[on]] هم می‌آید: [[Koer on suur.]] = سگ بزرگ است.",
+     "[[väga]] (خیلی) قبل از صفت می‌آید: [[väga noor]] = خیلی جوان."
+    ],
+    "table": {
+     "head": [
+      "صفت",
+      "مثال"
+     ],
+     "cols": [
+      "ex",
+      "ex"
+     ],
+     "rows": [
+      [
+       [
+        "noor",
+        "جوان",
+        "young"
+       ],
+       [
+        "noor õpetaja",
+        "معلمِ جوان",
+        "a young teacher"
+       ]
+      ],
+      [
+       [
+        "vana",
+        "پیر؛ کهنه",
+        "old"
+       ],
+       [
+        "vana kell",
+        "ساعتِ کهنه",
+        "an old watch"
+       ]
+      ],
+      [
+       [
+        "suur",
+        "بزرگ",
+        "big"
+       ],
+       [
+        "suur koer",
+        "سگِ بزرگ",
+        "a big dog"
+       ]
+      ],
+      [
+       [
+        "nunnu",
+        "ناز",
+        "cute"
+       ],
+       [
+        "väga nunnu",
+        "خیلی ناز",
+        "very cute"
+       ]
+      ],
+      [
+       [
+        "meeldiv",
+        "خوشایند",
+        "pleasant"
+       ],
+       [
+        "väga meeldiv",
+        "خیلی خوشایند؛ خوشوقتم",
+        "very pleasant; nice to meet you"
+       ]
+      ]
+     ]
+    },
+    "p2": [
+     "[[vana]] برای آدم و حیوان یعنی «پیر» و برای چیز یعنی «کهنه»."
+    ]
+   },
+   {
+    "h": "۶. آشنا شدن",
+    "p": [
+     "وقتی دو نفر را به هم معرفی می‌کنید: [[Saage tuttavaks!]] (با هم آشنا شوید!) و بعد [[See on …]] (این … است).",
+     "جواب: [[Väga meeldiv!]] (خوشوقتم!) و جوابِ آن: [[Samad sõnad!]] (همچنین! یعنی «همان کلمه‌ها»)."
+    ],
+    "table": {
+     "head": [
+      "جمله",
+      "معنی",
+      "English"
+     ],
+     "cols": [
+      "et",
+      "fa",
+      "en"
+     ],
+     "rows": [
+      [
+       "Saage tuttavaks!",
+       "با هم آشنا شوید!",
+       "Meet each other!"
+      ],
+      [
+       "See on Maria.",
+       "این ماریا است.",
+       "This is Maria."
+      ],
+      [
+       "Väga meeldiv!",
+       "خوشوقتم!",
+       "Nice to meet you!"
+      ],
+      [
+       "Samad sõnad!",
+       "همچنین!",
+       "Same to you!"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "۷. بخور! / نخور! و «نگاه می‌کنم»",
+    "p": [
+     "مثل درس ۱: [[Söö!]] = بخور! و [[Ära söö!]] = نخور!",
+     "بعد از [[Ära söö]] اسم شکلِ دیگری می‌گیرد: [[šokolaad]] ← [[Ära söö šokolaadi!]] (شکلات نخور!). این شکل را بعداً کامل یاد می‌گیرید."
+    ],
+    "table": {
+     "head": [
+      "دستور",
+      "نهی",
+      "معنی",
+      "English"
+     ],
+     "cols": [
+      "et",
+      "et",
+      "fa",
+      "en"
+     ],
+     "rows": [
+      [
+       "Söö!",
+       "Ära söö!",
+       "بخور! / نخور!",
+       "Eat! / Don't eat!"
+      ]
+     ]
+    },
+    "p2": [
+     "[[vaatan]] = نگاه می‌کنم (مثل [[tulen]] در درس ۱): [[Ma kohe vaatan.]] = الان نگاه می‌کنم."
+    ]
+   }
+  ]
+ },
+ "words": [
+  [
+   "🧑",
+   "noor",
+   "جوان",
+   "Õpetaja on noor.",
+   "معلم جوان است.",
+   "young",
+   "The teacher is young."
+  ],
+  [
+   "🙏",
+   "Palun vabandust!",
+   "خیلی ببخشید! / ببخشید، …",
+   "Palun vabandust, mis kell on?",
+   "ببخشید، ساعت چند است؟",
+   "I'm sorry! / Excuse me!",
+   "Excuse me, what time is it?"
+  ],
+  [
+   "👌",
+   "Pole midagi!",
+   "مهم نیست! اشکالی ندارد!",
+   "Pole midagi, kullake!",
+   "مهم نیست، عزیزم!",
+   "It's nothing! It's OK.",
+   "It's nothing, sweetheart!"
+  ],
+  [
+   "👴",
+   "vana",
+   "پیر؛ کهنه",
+   "Isa koer on vana.",
+   "سگِ بابا پیر است.",
+   "old",
+   "Dad's dog is old."
+  ],
+  [
+   "➕",
+   "veel",
+   "باز هم؛ هنوز",
+   "Palun veel kohvi!",
+   "لطفاً باز هم قهوه!",
+   "more; still",
+   "More coffee, please!"
+  ],
+  [
+   "😬",
+   "Vabandust!",
+   "ببخشید!",
+   "Vabandust, ma tulen kohe!",
+   "ببخشید، الان می‌آیم!",
+   "Sorry!",
+   "Sorry, I'm coming right away!"
+  ],
+  [
+   "🍌",
+   "banaan",
+   "موز",
+   "See banaan on suur.",
+   "این موز بزرگ است.",
+   "banana",
+   "This banana is big."
+  ],
+  [
+   "🙂",
+   "Pole hullu!",
+   "عیبی ندارد! چیزی نیست!",
+   "Pole hullu, laps, tule siia!",
+   "عیبی ندارد بچه، بیا این‌جا!",
+   "It's OK! (lit. nothing crazy)",
+   "It's OK, child, come here!"
+  ],
+  [
+   "🍽️",
+   "Söö!",
+   "بخور!",
+   "Söö ja joo, kullake!",
+   "بخور و بنوش، عزیزم!",
+   "Eat!",
+   "Eat and drink, sweetheart!"
+  ],
+  [
+   "🍫",
+   "šokolaad",
+   "شکلات",
+   "Laps, ära söö šokolaadi!",
+   "بچه، شکلات نخور!",
+   "chocolate",
+   "Child, don't eat chocolate!"
+  ],
+  [
+   "🐘",
+   "suur",
+   "بزرگ",
+   "Muki on suur koer.",
+   "موکی سگِ بزرگی است.",
+   "big",
+   "Muki is a big dog."
+  ],
+  [
+   "🤗",
+   "Suur tänu!",
+   "خیلی ممنون!",
+   "Suur tänu, õpetaja!",
+   "خیلی ممنون، معلم!",
+   "Thank you very much!",
+   "Thank you very much, teacher!"
+  ],
+  [
+   "🕰️",
+   "Kui palju kell on?",
+   "ساعت چند است؟",
+   "Vabandust, kui palju kell on?",
+   "ببخشید، ساعت چند است؟",
+   "What's the time?",
+   "Sorry, what's the time?"
+  ],
+  [
+   "👀",
+   "Ma kohe vaatan.",
+   "الان نگاه می‌کنم.",
+   "Üks hetk, ma kohe vaatan.",
+   "یک لحظه، الان نگاه می‌کنم.",
+   "I'll have a look right away.",
+   "One moment, I'll have a look right away."
+  ],
+  [
+   "◔",
+   "veerand",
+   "یک ربع",
+   "Kell on veerand kolm.",
+   "ساعت دو و ربع است.",
+   "quarter",
+   "It's a quarter past two."
+  ],
+  [
+   "😣",
+   "Ai!",
+   "آخ!",
+   "Ai, see kohv on kuum!",
+   "آخ، این قهوه داغ است!",
+   "Ouch!",
+   "Ouch, this coffee is hot!"
+  ],
+  [
+   "😱",
+   "Appi!",
+   "وای! (کمک!)",
+   "Appi, kell on juba kaksteist!",
+   "وای، ساعت دیگر دوازده است!",
+   "Oh no! (lit. Help!)",
+   "Oh no, it's already twelve!"
+  ],
+  [
+   "💇",
+   "juuksur",
+   "آرایشگر",
+   "Piret on juuksur.",
+   "پیرت آرایشگر است.",
+   "hairdresser",
+   "Piret is a hairdresser."
+  ],
+  [
+   "🧑‍💼",
+   "klient",
+   "مشتری",
+   "Klient tuleb kell kolm.",
+   "مشتری ساعت سه می‌آید.",
+   "client, customer",
+   "The client comes at three."
+  ],
+  [
+   "◕",
+   "kolmveerand",
+   "سه ربع",
+   "Kell on kolmveerand kaksteist.",
+   "ساعت یک ربع به دوازده است.",
+   "three quarters",
+   "It's a quarter to twelve."
+  ],
+  [
+   "👍",
+   "Pole viga!",
+   "اشکالی ندارد!",
+   "Pole viga, ma ootan.",
+   "اشکالی ندارد، صبر می‌کنم.",
+   "No problem!",
+   "No problem, I'll wait."
+  ],
+  [
+   "🥺",
+   "Anna andeks!",
+   "ببخش! (مرا ببخش)",
+   "Anna andeks, kullake!",
+   "ببخش، عزیزم!",
+   "Forgive me! I'm sorry!",
+   "I'm sorry, sweetheart!"
+  ],
+  [
+   "⌚",
+   "kell",
+   "ساعت",
+   "See kell on vana.",
+   "این ساعت کهنه است.",
+   "clock; watch; o'clock",
+   "This watch is old."
+  ],
+  [
+   "🕐",
+   "Mis kell on?",
+   "ساعت چند است؟",
+   "Ema, mis kell on?",
+   "مامان، ساعت چند است؟",
+   "What time is it?",
+   "Mom, what time is it?"
+  ],
+  [
+   "❓",
+   "Mis?",
+   "چی؟",
+   "Mis? Kes see on?",
+   "چی؟ این کیست؟",
+   "What?",
+   "What? Who is this?"
+  ],
+  [
+   "1️⃣",
+   "üks",
+   "یک",
+   "Kell on üks.",
+   "ساعت یک است.",
+   "one",
+   "It's one o'clock."
+  ],
+  [
+   "✅",
+   "juba",
+   "دیگر؛ از قبل",
+   "Isa on juba kodus.",
+   "بابا دیگر خانه است.",
+   "already",
+   "Dad is already at home."
+  ],
+  [
+   "7️⃣",
+   "seitse",
+   "هفت",
+   "Isa tuleb kell seitse.",
+   "بابا ساعت هفت می‌آید.",
+   "seven",
+   "Dad comes at seven."
+  ],
+  [
+   "◑",
+   "pool",
+   "نیم",
+   "Kell on pool seitse.",
+   "ساعت شش و نیم است.",
+   "half",
+   "It's half past six."
+  ],
+  [
+   "⏱️",
+   "hetk",
+   "لحظه",
+   "Palun oota üks hetk!",
+   "لطفاً یک لحظه صبر کن!",
+   "moment",
+   "Please wait a moment!"
+  ],
+  [
+   "3️⃣",
+   "kolm",
+   "سه",
+   "Laual on kolm banaani.",
+   "روی میز سه تا موز هست.",
+   "three",
+   "There are three bananas on the table."
+  ],
+  [
+   "🚆",
+   "reisisaatja",
+   "مأمور قطار (یا اتوبوس)",
+   "Reisisaatja ütleb: Tere õhtust!",
+   "مأمور قطار می‌گوید: عصر بخیر!",
+   "conductor (on a train or bus)",
+   "The conductor says: Good evening!"
+  ],
+  [
+   "🧳",
+   "reisija",
+   "مسافر",
+   "Reisija on väga noor.",
+   "مسافر خیلی جوان است.",
+   "passenger",
+   "The passenger is very young."
+  ],
+  [
+   "👁️",
+   "vaatan",
+   "نگاه می‌کنم",
+   "Ma vaatan kella.",
+   "به ساعت نگاه می‌کنم.",
+   "I look",
+   "I look at the clock."
+  ],
+  [
+   "🕛",
+   "kaksteist",
+   "دوازده",
+   "Kell on kaksteist.",
+   "ساعت دوازده است.",
+   "twelve",
+   "It's twelve o'clock."
+  ],
+  [
+   "🐕",
+   "koer",
+   "سگ",
+   "Epu koer on väga nunnu.",
+   "سگِ اِپ خیلی ناز است.",
+   "dog",
+   "Epp's dog is very cute."
+  ],
+  [
+   "🙋",
+   "mina (ma)",
+   "من",
+   "Mina olen Tiina.",
+   "من تیینا هستم.",
+   "I (long form mina, short form ma)",
+   "I am Tiina."
+  ],
+  [
+   "🥰",
+   "nunnu",
+   "ناز؛ بامزه",
+   "Oi, kui nunnu laps!",
+   "وای، چه بچهٔ نازی!",
+   "cute",
+   "Oh, what a cute child!"
+  ],
+  [
+   "👉",
+   "see",
+   "این؛ آن",
+   "See on minu kohv.",
+   "این قهوهٔ من است.",
+   "this; it",
+   "This is my coffee."
+  ],
+  [
+   "🧑‍🦱",
+   "tema (ta)",
+   "او",
+   "Tema on Peeter.",
+   "او پیتر است.",
+   "he; she (long form tema, short form ta)",
+   "He is Peeter."
+  ],
+  [
+   "🏫",
+   "direktor",
+   "مدیر",
+   "Peep on direktor.",
+   "پیپ مدیر است.",
+   "director; headmaster",
+   "Peep is the director."
+  ],
+  [
+   "🔗",
+   "ja",
+   "و",
+   "Ema ja isa on kodus.",
+   "مامان و بابا خانه هستند.",
+   "and",
+   "Mom and Dad are at home."
+  ],
+  [
+   "😊",
+   "meeldiv",
+   "خوشایند؛ خوش‌برخورد",
+   "Väga meeldiv, mina olen Maria.",
+   "خوشوقتم، من ماریا هستم.",
+   "pleasant",
+   "Nice to meet you, I'm Maria."
+  ],
+  [
+   "🤝",
+   "Saage tuttavaks!",
+   "با هم آشنا شوید!",
+   "Saage tuttavaks, see on Peeter!",
+   "با هم آشنا شوید، این پیتر است!",
+   "Meet each other! (introducing people)",
+   "Meet each other, this is Peeter!"
+  ],
+  [
+   "🟰",
+   "sama",
+   "همان؛ یکسان",
+   "See on sama koer!",
+   "این همان سگ است!",
+   "same",
+   "It's the same dog!"
+  ],
+  [
+   "😄",
+   "Samad sõnad!",
+   "همچنین! (من هم خوشوقتم)",
+   "Samad sõnad, Peeter!",
+   "همچنین، پیتر!",
+   "Same to you! (lit. the same words)",
+   "Same to you, Peeter!"
+  ],
+  [
+   "💬",
+   "sõna",
+   "کلمه",
+   "Mis sõna see on?",
+   "این چه کلمه‌ای است؟",
+   "word",
+   "What word is this?"
+  ],
+  [
+   "‼️",
+   "väga",
+   "خیلی",
+   "Šokolaad on väga hea.",
+   "شکلات خیلی خوب است.",
+   "very",
+   "Chocolate is very good."
+  ],
+  [
+   "👩‍🏫",
+   "õpetaja",
+   "معلم",
+   "Ülle on õpetaja.",
+   "اوله معلم است.",
+   "teacher",
+   "Ülle is a teacher."
+  ],
+  [
+   "🌳",
+   "õunapuu",
+   "درخت سیب",
+   "Muki istub õunapuu all.",
+   "موکی زیر درخت سیب نشسته است.",
+   "apple tree",
+   "Muki is sitting under the apple tree."
+  ]
+ ],
+ "work": [],
+ "text": {
+  "title_et": "Tiina päev",
+  "title_fa": "یک روزِ تیینا",
+  "sentences": [
+   [
+    "Kell on seitse.",
+    "ساعت هفت است.",
+    "It's seven o'clock."
+   ],
+   [
+    "Tiina on noor õpetaja.",
+    "تیینا معلمِ جوانی است.",
+    "Tiina is a young teacher."
+   ],
+   [
+    "Tiina koer on Muki.",
+    "سگِ تیینا موکی است.",
+    "Tiina's dog is Muki."
+   ],
+   [
+    "Muki on vana, aga väga nunnu.",
+    "موکی پیر است، ولی خیلی ناز است.",
+    "Muki is old, but very cute."
+   ],
+   [
+    "Tiina ütleb: Tere hommikust, Muki!",
+    "تیینا می‌گوید: صبح بخیر، موکی!",
+    "Tiina says: Good morning, Muki!"
+   ],
+   [
+    "Muki tahab šokolaadi.",
+    "موکی شکلات می‌خواهد.",
+    "Muki wants chocolate."
+   ],
+   [
+    "Tiina ütleb: Ei, Muki, ära söö šokolaadi!",
+    "تیینا می‌گوید: نه موکی، شکلات نخور!",
+    "Tiina says: No, Muki, don't eat chocolate!"
+   ],
+   [
+    "Tiina sööb banaani.",
+    "تیینا موز می‌خورد.",
+    "Tiina eats a banana."
+   ],
+   [
+    "Siis joob ta kohvi.",
+    "بعد قهوه می‌نوشد.",
+    "Then she drinks coffee."
+   ],
+   [
+    "Oi, kohv on väga kuum!",
+    "وای، قهوه خیلی داغ است!",
+    "Oh, the coffee is very hot!"
+   ],
+   [
+    "Mis kell on, Muki?",
+    "ساعت چند است، موکی؟",
+    "What time is it, Muki?"
+   ],
+   [
+    "Tiina vaatab kella.",
+    "تیینا به ساعت نگاه می‌کند.",
+    "Tiina looks at the clock."
+   ],
+   [
+    "Appi, kell on juba pool kaheksa!",
+    "وای، ساعت دیگر هفت و نیم است!",
+    "Oh no, it's already half past seven!"
+   ],
+   [
+    "Head aega, Muki! Ma lähen tööle.",
+    "خداحافظ موکی! من می‌روم سر کار.",
+    "Goodbye, Muki! I'm going to work."
+   ],
+   [
+    "Tiina läheb kooli.",
+    "تیینا به مدرسه می‌رود.",
+    "Tiina goes to school."
+   ],
+   [
+    "Kooli ees on suur õunapuu.",
+    "جلوی مدرسه یک درخت سیب بزرگ هست.",
+    "In front of the school there is a big apple tree."
+   ],
+   [
+    "Direktor Peep ütleb: Tere, Tiina!",
+    "مدیر، پیپ، می‌گوید: سلام تیینا!",
+    "The director, Peep, says: Hello, Tiina!"
+   ],
+   [
+    "Saage tuttavaks, see on Maria!",
+    "با هم آشنا شوید، این ماریا است!",
+    "Meet each other, this is Maria!"
+   ],
+   [
+    "Maria on ka õpetaja.",
+    "ماریا هم معلم است.",
+    "Maria is a teacher too."
+   ],
+   [
+    "Tiina ütleb: Väga meeldiv!",
+    "تیینا می‌گوید: خوشوقتم!",
+    "Tiina says: Nice to meet you!"
+   ],
+   [
+    "Maria ütleb: Samad sõnad!",
+    "ماریا می‌گوید: همچنین!",
+    "Maria says: Same to you!"
+   ],
+   [
+    "Siis tuleb Peeter.",
+    "بعد پیتر می‌آید.",
+    "Then Peeter comes."
+   ],
+   [
+    "Peeter on noor ja meeldiv.",
+    "پیتر جوان و خوش‌برخورد است.",
+    "Peeter is young and pleasant."
+   ],
+   [
+    "Peeter ütleb: Palun vabandust, direktor!",
+    "پیتر می‌گوید: خیلی ببخشید، آقای مدیر!",
+    "Peeter says: I'm very sorry, director!"
+   ],
+   [
+    "Direktor ütleb: Pole midagi!",
+    "مدیر می‌گوید: مهم نیست!",
+    "The director says: It's nothing!"
+   ],
+   [
+    "Kell kaksteist sööb Tiina šokolaadi.",
+    "ساعت دوازده تیینا شکلات می‌خورد.",
+    "At twelve Tiina eats chocolate."
+   ],
+   [
+    "Kell kolm joob Tiina veel kohvi.",
+    "ساعت سه تیینا باز هم قهوه می‌نوشد.",
+    "At three Tiina drinks more coffee."
+   ],
+   [
+    "Õhtul läheb Tiina juuksuri juurde.",
+    "عصر تیینا پیش آرایشگر می‌رود.",
+    "In the evening Tiina goes to the hairdresser."
+   ],
+   [
+    "Juuksur on Piret.",
+    "آرایشگر پیرت است.",
+    "The hairdresser is Piret."
+   ],
+   [
+    "Piret ütleb: Tere-tere, Tiina! Istu siia!",
+    "پیرت می‌گوید: سلام سلام تیینا! این‌جا بنشین!",
+    "Piret says: Hi there, Tiina! Sit here!"
+   ],
+   [
+    "Tiina istub.",
+    "تیینا می‌نشیند.",
+    "Tiina sits down."
+   ],
+   [
+    "Tiina on Pireti klient.",
+    "تیینا مشتریِ پیرت است.",
+    "Tiina is Piret's client."
+   ],
+   [
+    "Siis tuleb veel üks klient.",
+    "بعد یک مشتری دیگر هم می‌آید.",
+    "Then one more client comes."
+   ],
+   [
+    "Klient on Ülle.",
+    "مشتری اوله است.",
+    "The client is Ülle."
+   ],
+   [
+    "Piret ütleb: Vabandust, Ülle!",
+    "پیرت می‌گوید: ببخشید، اوله!",
+    "Piret says: Sorry, Ülle!"
+   ],
+   [
+    "Ülle ütleb: Pole viga, ma ootan.",
+    "اوله می‌گوید: اشکالی ندارد، صبر می‌کنم.",
+    "Ülle says: No problem, I'll wait."
+   ],
+   [
+    "Ülle ütleb: Vabandust, kui palju kell on?",
+    "اوله می‌گوید: ببخشید، ساعت چند است؟",
+    "Ülle says: Sorry, what's the time?"
+   ],
+   [
+    "Piret ütleb: Üks hetk, ma kohe vaatan.",
+    "پیرت می‌گوید: یک لحظه، الان نگاه می‌کنم.",
+    "Piret says: One moment, I'll have a look right away."
+   ],
+   [
+    "Kell on veerand seitse.",
+    "ساعت شش و ربع است.",
+    "It's a quarter past six."
+   ],
+   [
+    "Ülle ütleb: Oi, suur tänu!",
+    "اوله می‌گوید: وای، خیلی ممنون!",
+    "Ülle says: Oh, thank you very much!"
+   ],
+   [
+    "Piret ütleb: Pole tänu väärt!",
+    "پیرت می‌گوید: قابلی ندارد!",
+    "Piret says: Don't mention it!"
+   ],
+   [
+    "Tiina ütleb: Aitäh, Piret! Nägemiseni!",
+    "تیینا می‌گوید: ممنون پیرت! به امید دیدار!",
+    "Tiina says: Thanks, Piret! See you!"
+   ],
+   [
+    "Tiina sõidab rongiga koju.",
+    "تیینا با قطار به خانه می‌رود.",
+    "Tiina goes home by train."
+   ],
+   [
+    "Reisisaatja on väga meeldiv.",
+    "مأمور قطار خیلی خوش‌برخورد است.",
+    "The conductor is very pleasant."
+   ],
+   [
+    "Üks reisija ütleb: Ai!",
+    "یک مسافر می‌گوید: آخ!",
+    "A passenger says: Ouch!"
+   ],
+   [
+    "Tiina ütleb: Anna andeks!",
+    "تیینا می‌گوید: ببخشید!",
+    "Tiina says: I'm sorry!"
+   ],
+   [
+    "Reisija ütleb: Pole hullu!",
+    "مسافر می‌گوید: عیبی ندارد!",
+    "The passenger says: It's OK!"
+   ],
+   [
+    "Reisija on vana naine.",
+    "مسافر یک خانمِ پیر است.",
+    "The passenger is an old woman."
+   ],
+   [
+    "Ta ütleb: Mina olen Epp.",
+    "او می‌گوید: من اِپ هستم.",
+    "She says: I'm Epp."
+   ],
+   [
+    "Tiina ütleb: Väga meeldiv, Epp! Mina olen Tiina.",
+    "تیینا می‌گوید: خوشوقتم اِپ! من تیینا هستم.",
+    "Tiina says: Nice to meet you, Epp! I'm Tiina."
+   ],
+   [
+    "Epp ütleb: Minu koer on ka Muki!",
+    "اِپ می‌گوید: سگِ من هم موکی است!",
+    "Epp says: My dog is Muki too!"
+   ],
+   [
+    "Tiina ütleb: Mis? Sama nimi!",
+    "تیینا می‌گوید: چی؟ همان اسم!",
+    "Tiina says: What? The same name!"
+   ],
+   [
+    "Kell on juba kolmveerand seitse.",
+    "ساعت دیگر یک ربع به هفت است.",
+    "It's already a quarter to seven."
+   ],
+   [
+    "Tiina tuleb koju.",
+    "تیینا به خانه می‌آید.",
+    "Tiina comes home."
+   ],
+   [
+    "Muki ootab.",
+    "موکی منتظر است.",
+    "Muki is waiting."
+   ],
+   [
+    "Tiina ütleb: Muki, tule siia ja söö!",
+    "تیینا می‌گوید: موکی، بیا این‌جا و بخور!",
+    "Tiina says: Muki, come here and eat!"
+   ],
+   [
+    "Tiina ütleb: Head ööd, Muki!",
+    "تیینا می‌گوید: شب بخیر، موکی!",
+    "Tiina says: Good night, Muki!"
+   ]
+  ]
+ },
+ "gloss": {
+  "kodus": "در خانه",
+  "minu": "مالِ من",
+  "oota": "صبر کن",
+  "kuum": "داغ",
+  "ootan": "صبر می‌کنم",
+  "kes": "چه کسی",
+  "hea": "خوب",
+  "all": "زیرِ",
+  "ütleb": "می‌گوید",
+  "tahab": "می‌خواهد",
+  "banaani": "موز (شکلِ دیگر، بعد از عدد یا به‌عنوان مفعول)",
+  "šokolaadi": "شکلات (شکلِ مفعولی)",
+  "kella": "ساعت (شکلِ مفعولی)",
+  "Epu": "مالِ اِپ",
+  "kohvi": "قهوه (شکلِ مفعولی)",
+  "aga": "ولی",
+  "sööb": "می‌خورد",
+  "joob": "می‌نوشد",
+  "vaatab": "نگاه می‌کند",
+  "kaheksa": "هشت",
+  "lähen": "می‌روم",
+  "tööle": "به سر کار",
+  "läheb": "می‌رود",
+  "kooli": "مدرسه (به مدرسه؛ kooli ees = جلوی مدرسه)",
+  "ees": "جلوی",
+  "ka": "هم",
+  "õhtul": "عصر (در عصر)",
+  "juuksuri": "آرایشگر (juuksuri juurde = پیشِ آرایشگر)",
+  "juurde": "پیشِ؛ نزدِ",
+  "Pireti": "مالِ پیرت",
+  "sõidab": "(با وسیلهٔ نقلیه) می‌رود",
+  "rongiga": "با قطار",
+  "koju": "به خانه",
+  "ootab": "منتظر است",
+  "nimi": "اسم",
+  "istub": "می‌نشیند",
+  "tuleb": "می‌آید",
+  "ööd": "شب؛ head ööd = شب بخیر",
+  "laual": "روی میز",
+  "Tiina": "تیینا؛ اسم زن",
+  "Ülle": "اوله؛ اسم زن",
+  "Piret": "پیرت؛ اسم زن",
+  "Epp": "اِپ؛ اسم زن",
+  "Maria": "ماریا؛ اسم زن",
+  "Peep": "پیپ؛ اسم مرد",
+  "Peeter": "پیتر؛ اسم مرد",
+  "Muki": "موکی؛ اسم سگ"
+ },
+ "gloss_en": {
+  "kodus": "at home",
+  "minu": "my",
+  "oota": "wait!",
+  "kuum": "hot",
+  "ootan": "I wait",
+  "kes": "who",
+  "hea": "good",
+  "all": "under",
+  "ütleb": "says",
+  "tahab": "wants",
+  "banaani": "banana (another form, after a number or as an object)",
+  "šokolaadi": "chocolate (object form)",
+  "kella": "clock (object form)",
+  "Epu": "Epp's",
+  "kohvi": "coffee (object form)",
+  "aga": "but",
+  "sööb": "eats",
+  "joob": "drinks",
+  "vaatab": "looks",
+  "kaheksa": "eight",
+  "lähen": "I go",
+  "tööle": "to work",
+  "läheb": "goes",
+  "kooli": "school (to school; kooli ees = in front of the school)",
+  "ees": "in front of",
+  "ka": "also, too",
+  "õhtul": "in the evening",
+  "juuksuri": "hairdresser (juuksuri juurde = to the hairdresser)",
+  "juurde": "to (someone's place)",
+  "Pireti": "Piret's",
+  "sõidab": "travels, rides",
+  "rongiga": "by train",
+  "koju": "(to) home",
+  "ootab": "waits",
+  "nimi": "name",
+  "istub": "sits",
+  "tuleb": "comes",
+  "ööd": "night; head ööd = good night",
+  "laual": "on the table",
+  "Tiina": "Tiina (woman's name)",
+  "Ülle": "Ülle (woman's name)",
+  "Piret": "Piret (woman's name)",
+  "Epp": "Epp (woman's name)",
+  "Maria": "Maria (woman's name)",
+  "Peep": "Peep (man's name)",
+  "Peeter": "Peeter (man's name)",
+  "Muki": "Muki (dog's name)"
+ }
+}
