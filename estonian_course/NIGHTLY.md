@@ -136,6 +136,9 @@ lesson; a sentence for each word where possible, on the same slide, read twice; 
 - No grammar pages and no story in format 8 (the learner wants the word list itself); the deck is title, 100 cards,
   typing test. Checks: check_lesson, verify_lesson (flags on Keeleklikk's own lines are kept and reported; made
   sentences must pass or be rewritten), deck build (misread/long-sound checks), Playwright.
+- Lesson 2 (2026-12-21) took the last 40 unit-1 forms (100–142; 3 were extras in lesson 1), so it is shorter than
+  100. Lesson 3 starts unit 2: it needs the login below and a `keeleklikk/unit02_words.json` (check_lesson reads
+  one source list per lesson; lesson 3 sets `kk_words.source` to the unit-2 list and `from` 0).
 - Keeleklikk login: units 2–16 redirect to /en/login. The learner must create the account and put the e-mail and
   password in the environment's settings as variables KEELEKLIKK_EMAIL / KEELEKLIKK_PASSWORD (never in chat).
   Download politely (one page at a time, ≥ 0.3 s apart) and keep the pages out of the repository.

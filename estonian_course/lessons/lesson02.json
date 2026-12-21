@@ -1,0 +1,548 @@
+{
+ "num": 2,
+ "format": 8,
+ "kk_words": {
+  "from": 100,
+  "to": 142,
+  "source": "keeleklikk/unit01_words.json"
+ },
+ "words": [
+  [
+   "❌",
+   "viga",
+   "اشتباه، ایراد؛ «Pole viga!» = اشکالی ندارد!",
+   "Klient: Pole viga!",
+   "مشتری: اشکالی ندارد!",
+   "mistake, fault",
+   "Customer: It's OK!",
+   "kk"
+  ],
+  [
+   "🧑‍💼",
+   "klient",
+   "مشتری",
+   "",
+   "",
+   "client, customer",
+   "",
+   ""
+  ],
+  [
+   "🤕",
+   "ai",
+   "آخ!",
+   "Klient: Ai!",
+   "مشتری: آخ!",
+   "ouch!",
+   "Customer: Ouch!",
+   "kk"
+  ],
+  [
+   "💇",
+   "juuksur",
+   "آرایشگر",
+   "Juuksur: Vabandust!",
+   "آرایشگر: ببخشید!",
+   "hairdresser",
+   "Hairdresser: Sorry!",
+   "kk"
+  ],
+  [
+   "🤲",
+   "anna",
+   "بده! (به یک نفر)؛ در «Anna andeks!» = ببخش!",
+   "Naine: Anna andeks!",
+   "زن: ببخش!",
+   "give! (to one person)",
+   "Woman: Forgive me!",
+   "kk"
+  ],
+  [
+   "💞",
+   "andeks",
+   "بخشش؛ فقط در «anna andeks / andke andeks» = ببخش، ببخشید",
+   "Anna andeks, ema!",
+   "ببخش، مامان!",
+   "forgiveness (in \"anna andeks\": forgive me)",
+   "Forgive me, Mom!",
+   "own"
+  ],
+  [
+   "🤷",
+   "hullu",
+   "در «Pole hullu!» = مهم نیست، اشکالی ندارد",
+   "Mees: Pole hullu!",
+   "مرد: مهم نیست!",
+   "(in \"Pole hullu!\") it's not bad",
+   "Man: It's OK, no big deal!",
+   "kk"
+  ],
+  [
+   "🤩",
+   "suur-suur",
+   "خیلی خیلی (بزرگ بزرگ)",
+   "Suur-suur aitäh!",
+   "خیلی خیلی ممنون!",
+   "very very (lit. big-big)",
+   "Thank you very, very much!",
+   "kk"
+  ],
+  [
+   "😅",
+   "vabandage",
+   "ببخشید (رسمی، یا به چند نفر)",
+   "Vabandage!",
+   "ببخشید!",
+   "excuse me, sorry (formal / to several people)",
+   "Excuse me!",
+   "kk"
+  ],
+  [
+   "🙏",
+   "andke",
+   "بدهید! (رسمی، یا به چند نفر)؛ در «Andke andeks!» = ببخشید!",
+   "Andke andeks!",
+   "ببخشید! (مرا ببخشید)",
+   "give! (formal / to several people)",
+   "Forgive me!",
+   "kk"
+  ],
+  [
+   "❓",
+   "mis",
+   "چه، چی",
+   "Noormees: Mis kell on?",
+   "مرد جوان: ساعت چند است؟",
+   "what",
+   "Young man: What time is it?",
+   "kk"
+  ],
+  [
+   "🕐",
+   "kell",
+   "ساعت",
+   "Kell on üks.",
+   "ساعت یک است.",
+   "clock; o'clock, time",
+   "It's one o'clock.",
+   "kk"
+  ],
+  [
+   "🟰",
+   "on",
+   "است، هست",
+   "",
+   "",
+   "is",
+   "",
+   ""
+  ],
+  [
+   "👱‍♂️",
+   "noormees",
+   "مرد جوان، آقای جوان",
+   "Tere, noormees!",
+   "سلام، آقای جوان!",
+   "young man",
+   "Hello, young man!",
+   "own"
+  ],
+  [
+   "1️⃣",
+   "üks",
+   "یک",
+   "",
+   "",
+   "one",
+   "",
+   ""
+  ],
+  [
+   "✅",
+   "juba",
+   "دیگر، همین حالا (زودتر از انتظار)",
+   "Appi, juba kaksteist!",
+   "وای، ساعت دوازده شد!",
+   "already",
+   "Oh dear, it's already twelve!",
+   "kk"
+  ],
+  [
+   "7️⃣",
+   "seitse",
+   "هفت",
+   "Kell on juba seitse.",
+   "ساعت دیگر هفت است.",
+   "seven",
+   "It's already seven o'clock.",
+   "kk"
+  ],
+  [
+   "🕡",
+   "pool",
+   "نیم؛ «pool seitse» = نیم ساعت مانده به هفت = شش و نیم",
+   "Kell on pool seitse.",
+   "ساعت شش و نیم است.",
+   "half (\"pool seitse\" = half to seven = 6:30)",
+   "It's half past six.",
+   "kk"
+  ],
+  [
+   "📏",
+   "kui",
+   "چقدر (در «kui palju»)",
+   "",
+   "",
+   "how (in \"kui palju\": how much)",
+   "",
+   ""
+  ],
+  [
+   "📈",
+   "palju",
+   "زیاد، خیلی",
+   "Kohvi on palju.",
+   "قهوه زیاد است.",
+   "much, a lot",
+   "There is a lot of coffee.",
+   "own"
+  ],
+  [
+   "🕒",
+   "veerand",
+   "ربع؛ «veerand kolm» = یک ربع از راهِ سه = دو و ربع",
+   "Kell on veerand kolm.",
+   "ساعت دو و ربع است.",
+   "quarter (\"veerand kolm\" = 2:15)",
+   "It's quarter past two.",
+   "kk"
+  ],
+  [
+   "3️⃣",
+   "kolm",
+   "سه",
+   "Kell on kolm.",
+   "ساعت سه است.",
+   "three",
+   "It's three o'clock.",
+   "own"
+  ],
+  [
+   "🧳",
+   "reisija",
+   "مسافر",
+   "Reisija: Kui palju kell on?",
+   "مسافر: ساعت چند است؟",
+   "passenger, traveller",
+   "Passenger: What time is it?",
+   "kk"
+  ],
+  [
+   "🧑‍✈️",
+   "reisisaatja",
+   "مهماندار (هواپیما، قطار)",
+   "",
+   "",
+   "flight attendant",
+   "",
+   ""
+  ],
+  [
+   "⏱️",
+   "hetk",
+   "لحظه",
+   "Üks hetk, ma kohe vaatan.",
+   "یک لحظه، الان نگاه می‌کنم.",
+   "moment",
+   "Just a moment, I'll have a look.",
+   "kk"
+  ],
+  [
+   "👀",
+   "vaatan",
+   "نگاه می‌کنم",
+   "Kohe vaatan.",
+   "الان نگاه می‌کنم.",
+   "I look",
+   "I'll have a look right away.",
+   "kk"
+  ],
+  [
+   "🕦",
+   "kolmveerand",
+   "سه ربع؛ «kolmveerand kaksteist» = یک ربع به دوازده",
+   "Kell on kolmveerand kaksteist.",
+   "ساعت یک ربع به دوازده است.",
+   "three quarters (\"kolmveerand kaksteist\" = 11:45)",
+   "It's quarter to twelve.",
+   "kk"
+  ],
+  [
+   "🕛",
+   "kaksteist",
+   "دوازده",
+   "Kell on kaksteist.",
+   "ساعت دوازده است.",
+   "twelve",
+   "It's twelve o'clock.",
+   "kk"
+  ],
+  [
+   "👩",
+   "Piret",
+   "پیرت (اسم زنانه)",
+   "Nägemist, Piret!",
+   "خداحافظ، پیرت!",
+   "Piret (a woman's name)",
+   "Goodbye, Piret!",
+   "own"
+  ],
+  [
+   "👩‍🦰",
+   "Ülle",
+   "اوله (اسم زنانه)",
+   "Tere, Ülle!",
+   "سلام، اوله!",
+   "Ülle (a woman's name)",
+   "Hello, Ülle!",
+   "own"
+  ],
+  [
+   "🆘",
+   "appi",
+   "کمک!؛ وای!",
+   "Ülle: Appi!",
+   "اوله: وای!",
+   "help!; oh dear!",
+   "Ülle: Oh dear!",
+   "kk"
+  ],
+  [
+   "2️⃣",
+   "kaks",
+   "دو",
+   "Kell on kaks.",
+   "ساعت دو است.",
+   "two",
+   "It's two o'clock.",
+   "own"
+  ],
+  [
+   "4️⃣",
+   "neli",
+   "چهار",
+   "Kell on neli.",
+   "ساعت چهار است.",
+   "four",
+   "It's four o'clock.",
+   "kk"
+  ],
+  [
+   "5️⃣",
+   "viis",
+   "پنج",
+   "Kell on viis.",
+   "ساعت پنج است.",
+   "five",
+   "It's five o'clock.",
+   "kk"
+  ],
+  [
+   "6️⃣",
+   "kuus",
+   "شش",
+   "Kell on kuus.",
+   "ساعت شش است.",
+   "six",
+   "It's six o'clock.",
+   "kk"
+  ],
+  [
+   "8️⃣",
+   "kaheksa",
+   "هشت",
+   "Kell on kaheksa.",
+   "ساعت هشت است.",
+   "eight",
+   "It's eight o'clock.",
+   "own"
+  ],
+  [
+   "9️⃣",
+   "üheksa",
+   "نه",
+   "Kell on üheksa.",
+   "ساعت نه است.",
+   "nine",
+   "It's nine o'clock.",
+   "kk"
+  ],
+  [
+   "🔟",
+   "kümme",
+   "ده",
+   "Kell on kümme.",
+   "ساعت ده است.",
+   "ten",
+   "It's ten o'clock.",
+   "own"
+  ],
+  [
+   "🕚",
+   "üksteist",
+   "یازده",
+   "Kell on üksteist.",
+   "ساعت یازده است.",
+   "eleven",
+   "It's eleven o'clock.",
+   "own"
+  ],
+  [
+   "😊",
+   "tänan",
+   "ممنونم، تشکر می‌کنم",
+   "Tänan, ema!",
+   "ممنونم، مامان!",
+   "thank you (lit. I thank)",
+   "Thank you, Mom!",
+   "own"
+  ]
+ ],
+ "extra": [
+  [
+   "👱‍♀️",
+   "neiu",
+   "دختر جوان، خانم جوان",
+   "Tere, neiu!",
+   "سلام، خانم جوان!",
+   "young woman, miss",
+   "Hello, miss!",
+   "own"
+  ],
+  [
+   "📉",
+   "vähe",
+   "کم",
+   "Kohvi on vähe.",
+   "قهوه کم است.",
+   "little, not much",
+   "There is little coffee.",
+   "own"
+  ]
+ ],
+ "gloss": {},
+ "gloss_en": {},
+ "opposites": {
+  "palju": "vähe",
+  "noormees": "neiu"
+ },
+ "groups": [
+  {
+   "et": "Vabandamine",
+   "en": "Sorry, and \"it's OK\"",
+   "fa": "عذرخواهی و «اشکالی ندارد»",
+   "pages": [
+    [
+     "vabandage",
+     "anna",
+     "andke",
+     "andeks",
+     "viga",
+     "hullu"
+    ]
+   ]
+  },
+  {
+   "et": "Inimesed",
+   "en": "People",
+   "fa": "آدم‌ها",
+   "pages": [
+    [
+     "klient",
+     "juuksur",
+     "noormees",
+     "neiu",
+     "reisija",
+     "reisisaatja",
+     "Piret",
+     "Ülle"
+    ]
+   ]
+  },
+  {
+   "et": "Hüüatused",
+   "en": "Exclamations",
+   "fa": "صداهای تعجب",
+   "pages": [
+    [
+     "ai",
+     "appi"
+    ]
+   ]
+  },
+  {
+   "et": "Tänamine",
+   "en": "Thanks",
+   "fa": "تشکر",
+   "pages": [
+    [
+     "suur-suur",
+     "tänan"
+    ]
+   ]
+  },
+  {
+   "et": "Mis kell on?",
+   "en": "What time is it?",
+   "fa": "ساعت چند است؟",
+   "pages": [
+    [
+     "mis",
+     "kell",
+     "on",
+     "kui",
+     "palju",
+     "vähe",
+     "juba",
+     "hetk",
+     "vaatan"
+    ]
+   ]
+  },
+  {
+   "et": "Numbrid 1–12",
+   "en": "Numbers 1–12",
+   "fa": "عددها",
+   "pages": [
+    [
+     "üks",
+     "kaks",
+     "kolm",
+     "neli",
+     "viis",
+     "kuus"
+    ],
+    [
+     "seitse",
+     "kaheksa",
+     "üheksa",
+     "kümme",
+     "üksteist",
+     "kaksteist"
+    ]
+   ]
+  },
+  {
+   "et": "Pool ja veerand",
+   "en": "Half and quarter",
+   "fa": "نیم و ربع",
+   "pages": [
+    [
+     "pool",
+     "veerand",
+     "kolmveerand"
+    ]
+   ]
+  }
+ ]
+}

@@ -3,227 +3,38 @@
   "gec": "ok",
   "mt": "ok"
  },
- "gec_flagged": 13,
+ "gec_flagged": 1,
  "items": [
   {
    "kind": "word",
-   "et": "noor",
-   "fa": "جوان | EN: young",
-   "en": "youngster"
+   "et": "viga",
+   "fa": "اشتباه، ایراد؛ «Pole viga!» = اشکالی ندارد! | EN: mistake, fault",
+   "en": "defect"
   },
   {
    "kind": "sentence",
-   "et": "Õpetaja on noor.",
-   "fa": "معلم جوان است. | EN: The teacher is young.",
-   "en": "- The teacher is young.",
+   "et": "Klient: Pole viga!",
+   "fa": "مشتری: اشکالی ندارد! | EN: Customer: It's OK!",
+   "en": "Client: No problem!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Palun vabandust!",
-   "fa": "خیلی ببخشید! / ببخشید، … | EN: I'm sorry! / Excuse me!",
-   "en": "I'm sorry!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Palun vabandust, mis kell on?",
-   "fa": "ببخشید، ساعت چند است؟ | EN: Excuse me, what time is it?",
-   "en": "I'm sorry, what time is it?",
-   "gec": "ok"
+   "et": "klient",
+   "fa": "مشتری | EN: client, customer",
+   "en": "the customer"
   },
   {
    "kind": "word",
-   "et": "Pole midagi!",
-   "fa": "مهم نیست! اشکالی ندارد! | EN: It's nothing! It's OK.",
-   "en": "It's nothing!"
+   "et": "ai",
+   "fa": "آخ! | EN: ouch!",
+   "en": "in the garden"
   },
   {
    "kind": "sentence",
-   "et": "Pole midagi, kullake!",
-   "fa": "مهم نیست، عزیزم! | EN: It's nothing, sweetheart!",
-   "en": "It's all right, sweetheart!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "vana",
-   "fa": "پیر؛ کهنه | EN: old",
-   "en": "the old"
-  },
-  {
-   "kind": "sentence",
-   "et": "Isa koer on vana.",
-   "fa": "سگِ بابا پیر است. | EN: Dad's dog is old.",
-   "en": "My father's dog is old.",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "veel",
-   "fa": "باز هم؛ هنوز | EN: more; still",
-   "en": "even more"
-  },
-  {
-   "kind": "sentence",
-   "et": "Palun veel kohvi!",
-   "fa": "لطفاً باز هم قهوه! | EN: More coffee, please!",
-   "en": "One more coffee, please!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Vabandust!",
-   "fa": "ببخشید! | EN: Sorry!",
-   "en": "I'm sorry!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Vabandust, ma tulen kohe!",
-   "fa": "ببخشید، الان می‌آیم! | EN: Sorry, I'm coming right away!",
-   "en": "Excuse me, I'll be right there!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "banaan",
-   "fa": "موز | EN: banana",
-   "en": "a banana"
-  },
-  {
-   "kind": "sentence",
-   "et": "See banaan on suur.",
-   "fa": "این موز بزرگ است. | EN: This banana is big.",
-   "en": "This banana is big.",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Pole hullu!",
-   "fa": "عیبی ندارد! چیزی نیست! | EN: It's OK! (lit. nothing crazy)",
-   "en": "It's all right!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Pole hullu, laps, tule siia!",
-   "fa": "عیبی ندارد بچه، بیا این‌جا! | EN: It's OK, child, come here!",
-   "en": "It's okay, kid, come here!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Söö!",
-   "fa": "بخور! | EN: Eat!",
-   "en": "Eat!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Söö ja joo, kullake!",
-   "fa": "بخور و بنوش، عزیزم! | EN: Eat and drink, sweetheart!",
-   "en": "Eat and drink, darling!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "šokolaad",
-   "fa": "شکلات | EN: chocolate",
-   "en": "chocolates"
-  },
-  {
-   "kind": "sentence",
-   "et": "Laps, ära söö šokolaadi!",
-   "fa": "بچه، شکلات نخور! | EN: Child, don't eat chocolate!",
-   "en": "Child, don't eat the chocolate!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "suur",
-   "fa": "بزرگ | EN: big",
-   "en": "great"
-  },
-  {
-   "kind": "sentence",
-   "et": "Muki on suur koer.",
-   "fa": "موکی سگِ بزرگی است. | EN: Muki is a big dog.",
-   "en": "- Muki is a big dog.",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Suur tänu!",
-   "fa": "خیلی ممنون! | EN: Thank you very much!",
-   "en": "Thank you very much!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Suur tänu, õpetaja!",
-   "fa": "خیلی ممنون، معلم! | EN: Thank you very much, teacher!",
-   "en": "Thank you very much, teacher!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Kui palju kell on?",
-   "fa": "ساعت چند است؟ | EN: What's the time?",
-   "en": "How much time is it?"
-  },
-  {
-   "kind": "sentence",
-   "et": "Vabandust, kui palju kell on?",
-   "fa": "ببخشید، ساعت چند است؟ | EN: Sorry, what's the time?",
-   "en": "Excuse me, what time is it?",
-   "gec": "Vabandust, palju kell on?"
-  },
-  {
-   "kind": "word",
-   "et": "Ma kohe vaatan.",
-   "fa": "الان نگاه می‌کنم. | EN: I'll have a look right away.",
-   "en": "I'll check right away."
-  },
-  {
-   "kind": "sentence",
-   "et": "Üks hetk, ma kohe vaatan.",
-   "fa": "یک لحظه، الان نگاه می‌کنم. | EN: One moment, I'll have a look right away.",
-   "en": "One moment, I'll check.",
-   "gec": "Üks hetk, ma vaatan kohe."
-  },
-  {
-   "kind": "word",
-   "et": "veerand",
-   "fa": "یک ربع | EN: quarter",
-   "en": "one quarter"
-  },
-  {
-   "kind": "sentence",
-   "et": "Kell on veerand kolm.",
-   "fa": "ساعت دو و ربع است. | EN: It's a quarter past two.",
-   "en": "It's a quarter to three.",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Ai!",
-   "fa": "آخ! | EN: Ouch!",
-   "en": "Oh!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Ai, see kohv on kuum!",
-   "fa": "آخ، این قهوه داغ است! | EN: Ouch, this coffee is hot!",
-   "en": "Oh, this coffee is hot!",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Appi!",
-   "fa": "وای! (کمک!) | EN: Oh no! (lit. Help!)",
-   "en": "Help me!"
-  },
-  {
-   "kind": "sentence",
-   "et": "Appi, kell on juba kaksteist!",
-   "fa": "وای، ساعت دیگر دوازده است! | EN: Oh no, it's already twelve!",
-   "en": "Come on, it's already twelve o'clock!",
+   "et": "Klient: Ai!",
+   "fa": "مشتری: آخ! | EN: Customer: Ouch!",
+   "en": "Client: Ai!",
    "gec": "ok"
   },
   {
@@ -234,107 +45,107 @@
   },
   {
    "kind": "sentence",
-   "et": "Piret on juuksur.",
-   "fa": "پیرت آرایشگر است. | EN: Piret is a hairdresser.",
-   "en": "Piret is a hairdresser.",
+   "et": "Juuksur: Vabandust!",
+   "fa": "آرایشگر: ببخشید! | EN: Hairdresser: Sorry!",
+   "en": "Hairdresser: Excuse me!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "klient",
-   "fa": "مشتری | EN: client, customer",
-   "en": "the customer"
+   "et": "anna",
+   "fa": "بده! (به یک نفر)؛ در «Anna andeks!» = ببخش! | EN: give! (to one person)",
+   "en": "to give"
   },
   {
    "kind": "sentence",
-   "et": "Klient tuleb kell kolm.",
-   "fa": "مشتری ساعت سه می‌آید. | EN: The client comes at three.",
-   "en": "The client will be here at three.",
+   "et": "Naine: Anna andeks!",
+   "fa": "زن: ببخش! | EN: Woman: Forgive me!",
+   "en": "Woman: Forgive me!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kolmveerand",
-   "fa": "سه ربع | EN: three quarters",
-   "en": "three-quarters"
+   "et": "andeks",
+   "fa": "بخشش؛ فقط در «anna andeks / andke andeks» = ببخش، ببخشید | EN: forgiveness (in \"anna andeks\": forgive me)",
+   "en": "forgive me"
   },
   {
    "kind": "sentence",
-   "et": "Kell on kolmveerand kaksteist.",
-   "fa": "ساعت یک ربع به دوازده است. | EN: It's a quarter to twelve.",
-   "en": "It's a quarter to twelve.",
+   "et": "Anna andeks, ema!",
+   "fa": "ببخش، مامان! | EN: Forgive me, Mom!",
+   "en": "I'm sorry, Mom!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Pole viga!",
-   "fa": "اشکالی ندارد! | EN: No problem!",
-   "en": "It's all right!"
+   "et": "hullu",
+   "fa": "در «Pole hullu!» = مهم نیست، اشکالی ندارد | EN: (in \"Pole hullu!\") it's not bad",
+   "en": "madness"
   },
   {
    "kind": "sentence",
-   "et": "Pole viga, ma ootan.",
-   "fa": "اشکالی ندارد، صبر می‌کنم. | EN: No problem, I'll wait.",
-   "en": "It's all right, I'll wait.",
+   "et": "Mees: Pole hullu!",
+   "fa": "مرد: مهم نیست! | EN: Man: It's OK, no big deal!",
+   "en": "Man: No worries!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Anna andeks!",
-   "fa": "ببخش! (مرا ببخش) | EN: Forgive me! I'm sorry!",
-   "en": "I'm sorry!"
+   "et": "suur-suur",
+   "fa": "خیلی خیلی (بزرگ بزرگ) | EN: very very (lit. big-big)",
+   "en": "very big"
   },
   {
    "kind": "sentence",
-   "et": "Anna andeks, kullake!",
-   "fa": "ببخش، عزیزم! | EN: I'm sorry, sweetheart!",
-   "en": "Forgive me, sweetheart!",
+   "et": "Suur-suur aitäh!",
+   "fa": "خیلی خیلی ممنون! | EN: Thank you very, very much!",
+   "en": "Thank you very, very much!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "vabandage",
+   "fa": "ببخشید (رسمی، یا به چند نفر) | EN: excuse me, sorry (formal / to several people)",
+   "en": "Excuse me."
+  },
+  {
+   "kind": "sentence",
+   "et": "Vabandage!",
+   "fa": "ببخشید! | EN: Excuse me!",
+   "en": "Excuse me!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "andke",
+   "fa": "بدهید! (رسمی، یا به چند نفر)؛ در «Andke andeks!» = ببخشید! | EN: give! (formal / to several people)",
+   "en": "give"
+  },
+  {
+   "kind": "sentence",
+   "et": "Andke andeks!",
+   "fa": "ببخشید! (مرا ببخشید) | EN: Forgive me!",
+   "en": "I'm sorry!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mis",
+   "fa": "چه، چی | EN: what",
+   "en": "what"
+  },
+  {
+   "kind": "sentence",
+   "et": "Noormees: Mis kell on?",
+   "fa": "مرد جوان: ساعت چند است؟ | EN: Young man: What time is it?",
+   "en": "Boy: What time is it?",
    "gec": "ok"
   },
   {
    "kind": "word",
    "et": "kell",
-   "fa": "ساعت | EN: clock; watch; o'clock",
+   "fa": "ساعت | EN: clock; o'clock, time",
    "en": "at what time"
-  },
-  {
-   "kind": "sentence",
-   "et": "See kell on vana.",
-   "fa": "این ساعت کهنه است. | EN: This watch is old.",
-   "en": "That clock is old.",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Mis kell on?",
-   "fa": "ساعت چند است؟ | EN: What time is it?",
-   "en": "- What time is it?"
-  },
-  {
-   "kind": "sentence",
-   "et": "Ema, mis kell on?",
-   "fa": "مامان، ساعت چند است؟ | EN: Mom, what time is it?",
-   "en": "Mom, what time is it?",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "Mis?",
-   "fa": "چی؟ | EN: What?",
-   "en": "What's that?"
-  },
-  {
-   "kind": "sentence",
-   "et": "Mis? Kes see on?",
-   "fa": "چی؟ این کیست؟ | EN: What? Who is this?",
-   "en": "What's that? Who is that?",
-   "gec": "ok"
-  },
-  {
-   "kind": "word",
-   "et": "üks",
-   "fa": "یک | EN: one",
-   "en": "a one"
   },
   {
    "kind": "sentence",
@@ -345,15 +156,40 @@
   },
   {
    "kind": "word",
+   "et": "on",
+   "fa": "است، هست | EN: is",
+   "en": "is on"
+  },
+  {
+   "kind": "word",
+   "et": "noormees",
+   "fa": "مرد جوان، آقای جوان | EN: young man",
+   "en": "the young man"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere, noormees!",
+   "fa": "سلام، آقای جوان! | EN: Hello, young man!",
+   "en": "Hello, young man!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "üks",
+   "fa": "یک | EN: one",
+   "en": "a one"
+  },
+  {
+   "kind": "word",
    "et": "juba",
-   "fa": "دیگر؛ از قبل | EN: already",
+   "fa": "دیگر، همین حالا (زودتر از انتظار) | EN: already",
    "en": "already"
   },
   {
    "kind": "sentence",
-   "et": "Isa on juba kodus.",
-   "fa": "بابا دیگر خانه است. | EN: Dad is already at home.",
-   "en": "Dad is already home.",
+   "et": "Appi, juba kaksteist!",
+   "fa": "وای، ساعت دوازده شد! | EN: Oh dear, it's already twelve!",
+   "en": "Come on, it's already twelve!",
    "gec": "ok"
   },
   {
@@ -364,15 +200,15 @@
   },
   {
    "kind": "sentence",
-   "et": "Isa tuleb kell seitse.",
-   "fa": "بابا ساعت هفت می‌آید. | EN: Dad comes at seven.",
-   "en": "Dad is coming at seven.",
+   "et": "Kell on juba seitse.",
+   "fa": "ساعت دیگر هفت است. | EN: It's already seven o'clock.",
+   "en": "It's already seven o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
    "et": "pool",
-   "fa": "نیم | EN: half",
+   "fa": "نیم؛ «pool seitse» = نیم ساعت مانده به هفت = شش و نیم | EN: half (\"pool seitse\" = half to seven = 6:30)",
    "en": "half"
   },
   {
@@ -384,15 +220,34 @@
   },
   {
    "kind": "word",
-   "et": "hetk",
-   "fa": "لحظه | EN: moment",
-   "en": "a moment"
+   "et": "kui",
+   "fa": "چقدر (در «kui palju») | EN: how (in \"kui palju\": how much)",
+   "en": "if so"
+  },
+  {
+   "kind": "word",
+   "et": "palju",
+   "fa": "زیاد، خیلی | EN: much, a lot",
+   "en": "a lot of"
   },
   {
    "kind": "sentence",
-   "et": "Palun oota üks hetk!",
-   "fa": "لطفاً یک لحظه صبر کن! | EN: Please wait a moment!",
-   "en": "Please wait a moment!",
+   "et": "Kohvi on palju.",
+   "fa": "قهوه زیاد است. | EN: There is a lot of coffee.",
+   "en": "There's a lot of coffee.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "veerand",
+   "fa": "ربع؛ «veerand kolm» = یک ربع از راهِ سه = دو و ربع | EN: quarter (\"veerand kolm\" = 2:15)",
+   "en": "one quarter"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kell on veerand kolm.",
+   "fa": "ساعت دو و ربع است. | EN: It's quarter past two.",
+   "en": "It's a quarter to three.",
    "gec": "ok"
   },
   {
@@ -403,48 +258,67 @@
   },
   {
    "kind": "sentence",
-   "et": "Laual on kolm banaani.",
-   "fa": "روی میز سه تا موز هست. | EN: There are three bananas on the table.",
-   "en": "On the table, there are three bananas.",
+   "et": "Kell on kolm.",
+   "fa": "ساعت سه است. | EN: It's three o'clock.",
+   "en": "It's three o'clock.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "reisija",
+   "fa": "مسافر | EN: passenger, traveller",
+   "en": "the passenger"
+  },
+  {
+   "kind": "sentence",
+   "et": "Reisija: Kui palju kell on?",
+   "fa": "مسافر: ساعت چند است؟ | EN: Passenger: What time is it?",
+   "en": "Passenger: What time is it, please?",
    "gec": "ok"
   },
   {
    "kind": "word",
    "et": "reisisaatja",
-   "fa": "مأمور قطار (یا اتوبوس) | EN: conductor (on a train or bus)",
+   "fa": "مهماندار (هواپیما، قطار) | EN: flight attendant",
    "en": "travelling companion"
   },
   {
-   "kind": "sentence",
-   "et": "Reisisaatja ütleb: Tere õhtust!",
-   "fa": "مأمور قطار می‌گوید: عصر بخیر! | EN: The conductor says: Good evening!",
-   "en": "The travel companion says: Good evening!",
-   "gec": "Reisijuhend ütleb: Tere õhtust!"
-  },
-  {
    "kind": "word",
-   "et": "reisija",
-   "fa": "مسافر | EN: passenger",
-   "en": "the passenger"
+   "et": "hetk",
+   "fa": "لحظه | EN: moment",
+   "en": "a moment"
   },
   {
    "kind": "sentence",
-   "et": "Reisija on väga noor.",
-   "fa": "مسافر خیلی جوان است. | EN: The passenger is very young.",
-   "en": "The passenger is very young.",
-   "gec": "ok"
+   "et": "Üks hetk, ma kohe vaatan.",
+   "fa": "یک لحظه، الان نگاه می‌کنم. | EN: Just a moment, I'll have a look.",
+   "en": "One moment, I'll check.",
+   "gec": "Üks hetk, ma vaatan kohe."
   },
   {
    "kind": "word",
    "et": "vaatan",
    "fa": "نگاه می‌کنم | EN: I look",
-   "en": "I look"
+   "en": "i look"
   },
   {
    "kind": "sentence",
-   "et": "Ma vaatan kella.",
-   "fa": "به ساعت نگاه می‌کنم. | EN: I look at the clock.",
-   "en": "I'm looking at the clock.",
+   "et": "Kohe vaatan.",
+   "fa": "الان نگاه می‌کنم. | EN: I'll have a look right away.",
+   "en": "I'll check right away.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kolmveerand",
+   "fa": "سه ربع؛ «kolmveerand kaksteist» = یک ربع به دوازده | EN: three quarters (\"kolmveerand kaksteist\" = 11:45)",
+   "en": "three-quarters"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kell on kolmveerand kaksteist.",
+   "fa": "ساعت یک ربع به دوازده است. | EN: It's quarter to twelve.",
+   "en": "It's a quarter to twelve.",
    "gec": "ok"
   },
   {
@@ -462,673 +336,184 @@
   },
   {
    "kind": "word",
-   "et": "koer",
-   "fa": "سگ | EN: dog",
-   "en": "dog"
+   "et": "Piret",
+   "fa": "پیرت (اسم زنانه) | EN: Piret (a woman's name)",
+   "en": "Piret"
   },
   {
    "kind": "sentence",
-   "et": "Epu koer on väga nunnu.",
-   "fa": "سگِ اِپ خیلی ناز است. | EN: Epp's dog is very cute.",
-   "en": "Epu's dog is very stubborn.",
+   "et": "Nägemist, Piret!",
+   "fa": "خداحافظ، پیرت! | EN: Goodbye, Piret!",
+   "en": "See you later, Piret!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "mina (ma)",
-   "fa": "من | EN: I (long form mina, short form ma)",
-   "en": "I (me)"
+   "et": "Ülle",
+   "fa": "اوله (اسم زنانه) | EN: Ülle (a woman's name)",
+   "en": "Ulle"
   },
   {
    "kind": "sentence",
-   "et": "Mina olen Tiina.",
-   "fa": "من تیینا هستم. | EN: I am Tiina.",
-   "en": "Hi, I'm Tiina.",
+   "et": "Tere, Ülle!",
+   "fa": "سلام، اوله! | EN: Hello, Ülle!",
+   "en": "Hello, Ülle!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "nunnu",
-   "fa": "ناز؛ بامزه | EN: cute",
-   "en": "nunny"
+   "et": "appi",
+   "fa": "کمک!؛ وای! | EN: help!; oh dear!",
+   "en": "help"
   },
   {
    "kind": "sentence",
-   "et": "Oi, kui nunnu laps!",
-   "fa": "وای، چه بچهٔ نازی! | EN: Oh, what a cute child!",
-   "en": "Oh, what a naughty child!",
+   "et": "Ülle: Appi!",
+   "fa": "اوله: وای! | EN: Ülle: Oh dear!",
+   "en": "Ülle: Help!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "see",
-   "fa": "این؛ آن | EN: this; it",
-   "en": "this"
+   "et": "kaks",
+   "fa": "دو | EN: two",
+   "en": "twos"
   },
   {
    "kind": "sentence",
-   "et": "See on minu kohv.",
-   "fa": "این قهوهٔ من است. | EN: This is my coffee.",
-   "en": "That's my coffee.",
+   "et": "Kell on kaks.",
+   "fa": "ساعت دو است. | EN: It's two o'clock.",
+   "en": "It's two o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "tema (ta)",
-   "fa": "او | EN: he; she (long form tema, short form ta)",
-   "en": "his (he)"
+   "et": "neli",
+   "fa": "چهار | EN: four",
+   "en": "number four"
   },
   {
    "kind": "sentence",
-   "et": "Tema on Peeter.",
-   "fa": "او پیتر است. | EN: He is Peeter.",
-   "en": "His name is Peeter.",
+   "et": "Kell on neli.",
+   "fa": "ساعت چهار است. | EN: It's four o'clock.",
+   "en": "It's four o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "direktor",
-   "fa": "مدیر | EN: director; headmaster",
-   "en": "the director"
+   "et": "viis",
+   "fa": "پنج | EN: five",
+   "en": "visa"
   },
   {
    "kind": "sentence",
-   "et": "Peep on direktor.",
-   "fa": "پیپ مدیر است. | EN: Peep is the director.",
-   "en": "Peep is the director.",
+   "et": "Kell on viis.",
+   "fa": "ساعت پنج است. | EN: It's five o'clock.",
+   "en": "It's five o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "ja",
-   "fa": "و | EN: and",
-   "en": "and."
+   "et": "kuus",
+   "fa": "شش | EN: six",
+   "en": "six months"
   },
   {
    "kind": "sentence",
-   "et": "Ema ja isa on kodus.",
-   "fa": "مامان و بابا خانه هستند. | EN: Mom and Dad are at home.",
-   "en": "Mom and Dad are at home.",
+   "et": "Kell on kuus.",
+   "fa": "ساعت شش است. | EN: It's six o'clock.",
+   "en": "It's six o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "meeldiv",
-   "fa": "خوشایند؛ خوش‌برخورد | EN: pleasant",
-   "en": "pleasure"
+   "et": "kaheksa",
+   "fa": "هشت | EN: eight",
+   "en": "eight"
   },
   {
    "kind": "sentence",
-   "et": "Väga meeldiv, mina olen Maria.",
-   "fa": "خوشوقتم، من ماریا هستم. | EN: Nice to meet you, I'm Maria.",
-   "en": "Very nice to meet you, I'm Maria.",
+   "et": "Kell on kaheksa.",
+   "fa": "ساعت هشت است. | EN: It's eight o'clock.",
+   "en": "It's eight o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Saage tuttavaks!",
-   "fa": "با هم آشنا شوید! | EN: Meet each other! (introducing people)",
-   "en": "Get to know each other!"
+   "et": "üheksa",
+   "fa": "نه | EN: nine",
+   "en": "ninety"
   },
   {
    "kind": "sentence",
-   "et": "Saage tuttavaks, see on Peeter!",
-   "fa": "با هم آشنا شوید، این پیتر است! | EN: Meet each other, this is Peeter!",
-   "en": "Let me introduce you to Peeter!",
-   "gec": "Tutvuge, see on Peeter!"
-  },
-  {
-   "kind": "word",
-   "et": "sama",
-   "fa": "همان؛ یکسان | EN: same",
-   "en": "the same"
-  },
-  {
-   "kind": "sentence",
-   "et": "See on sama koer!",
-   "fa": "این همان سگ است! | EN: It's the same dog!",
-   "en": "That's the same dog!",
+   "et": "Kell on üheksa.",
+   "fa": "ساعت نه است. | EN: It's nine o'clock.",
+   "en": "It's nine o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Samad sõnad!",
-   "fa": "همچنین! (من هم خوشوقتم) | EN: Same to you! (lit. the same words)",
-   "en": "The same words!"
+   "et": "kümme",
+   "fa": "ده | EN: ten",
+   "en": "tens"
   },
   {
    "kind": "sentence",
-   "et": "Samad sõnad, Peeter!",
-   "fa": "همچنین، پیتر! | EN: Same to you, Peeter!",
-   "en": "The same words, Peeter!",
+   "et": "Kell on kümme.",
+   "fa": "ساعت ده است. | EN: It's ten o'clock.",
+   "en": "It's ten o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "sõna",
-   "fa": "کلمه | EN: word",
-   "en": "the word"
+   "et": "üksteist",
+   "fa": "یازده | EN: eleven",
+   "en": "to each other"
   },
   {
    "kind": "sentence",
-   "et": "Mis sõna see on?",
-   "fa": "این چه کلمه‌ای است؟ | EN: What word is this?",
-   "en": "What is that word?",
+   "et": "Kell on üksteist.",
+   "fa": "ساعت یازده است. | EN: It's eleven o'clock.",
+   "en": "It's eleven o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "väga",
-   "fa": "خیلی | EN: very",
-   "en": "very much"
+   "et": "tänan",
+   "fa": "ممنونم، تشکر می‌کنم | EN: thank you (lit. I thank)",
+   "en": "Thank you."
   },
   {
    "kind": "sentence",
-   "et": "Šokolaad on väga hea.",
-   "fa": "شکلات خیلی خوب است. | EN: Chocolate is very good.",
-   "en": "Chocolate is very good.",
+   "et": "Tänan, ema!",
+   "fa": "ممنونم، مامان! | EN: Thank you, Mom!",
+   "en": "Thank you, Mom!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "õpetaja",
-   "fa": "معلم | EN: teacher",
-   "en": "teachers"
+   "et": "neiu",
+   "fa": "دختر جوان، خانم جوان | EN: young woman, miss",
+   "en": "the girl"
   },
   {
    "kind": "sentence",
-   "et": "Ülle on õpetaja.",
-   "fa": "اوله معلم است. | EN: Ülle is a teacher.",
-   "en": "Ülle is a teacher.",
+   "et": "Tere, neiu!",
+   "fa": "سلام، خانم جوان! | EN: Hello, miss!",
+   "en": "Hello, girl!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "õunapuu",
-   "fa": "درخت سیب | EN: apple tree",
-   "en": "an apple tree"
+   "et": "vähe",
+   "fa": "کم | EN: little, not much",
+   "en": "a little"
   },
   {
    "kind": "sentence",
-   "et": "Muki istub õunapuu all.",
-   "fa": "موکی زیر درخت سیب نشسته است. | EN: Muki is sitting under the apple tree.",
-   "en": "Muki is sitting under the apple tree.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Kell on seitse.",
-   "fa": "ساعت هفت است. | EN: It's seven o'clock.",
-   "en": "It's seven o'clock.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina on noor õpetaja.",
-   "fa": "تیینا معلمِ جوانی است. | EN: Tiina is a young teacher.",
-   "en": "Tiina is a young teacher.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina koer on Muki.",
-   "fa": "سگِ تیینا موکی است. | EN: Tiina's dog is Muki.",
-   "en": "Tiina's dog is Muki.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Muki on vana, aga väga nunnu.",
-   "fa": "موکی پیر است، ولی خیلی ناز است. | EN: Muki is old, but very cute.",
-   "en": "Muki is old, but very cute.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina ütleb: Tere hommikust, Muki!",
-   "fa": "تیینا می‌گوید: صبح بخیر، موکی! | EN: Tiina says: Good morning, Muki!",
-   "en": "Tiina says: Good morning, Muki!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Muki tahab šokolaadi.",
-   "fa": "موکی شکلات می‌خواهد. | EN: Muki wants chocolate.",
-   "en": "Muki wants chocolate.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina ütleb: Ei, Muki, ära söö šokolaadi!",
-   "fa": "تیینا می‌گوید: نه موکی، شکلات نخور! | EN: Tiina says: No, Muki, don't eat chocolate!",
-   "en": "Tiina says: No, Muki, don't eat the chocolate!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina sööb banaani.",
-   "fa": "تیینا موز می‌خورد. | EN: Tiina eats a banana.",
-   "en": "Tiina is eating a banana.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Siis joob ta kohvi.",
-   "fa": "بعد قهوه می‌نوشد. | EN: Then she drinks coffee.",
-   "en": "Then he drinks coffee.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Oi, kohv on väga kuum!",
-   "fa": "وای، قهوه خیلی داغ است! | EN: Oh, the coffee is very hot!",
-   "en": "Oi, the coffee is very hot!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Mis kell on, Muki?",
-   "fa": "ساعت چند است، موکی؟ | EN: What time is it, Muki?",
-   "en": "- What time is it, Muki?",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina vaatab kella.",
-   "fa": "تیینا به ساعت نگاه می‌کند. | EN: Tiina looks at the clock.",
-   "en": "Tiina looks at the clock.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Appi, kell on juba pool kaheksa!",
-   "fa": "وای، ساعت دیگر هفت و نیم است! | EN: Oh no, it's already half past seven!",
-   "en": "Come on, it's already half past eight!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Head aega, Muki! Ma lähen tööle.",
-   "fa": "خداحافظ موکی! من می‌روم سر کار. | EN: Goodbye, Muki! I'm going to work.",
-   "en": "Have a good time, Muki! I'm going to work.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina läheb kooli.",
-   "fa": "تیینا به مدرسه می‌رود. | EN: Tiina goes to school.",
-   "en": "- Tiina is going to school.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Kooli ees on suur õunapuu.",
-   "fa": "جلوی مدرسه یک درخت سیب بزرگ هست. | EN: In front of the school there is a big apple tree.",
-   "en": "There is a big apple tree in front of the school.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Direktor Peep ütleb: Tere, Tiina!",
-   "fa": "مدیر، پیپ، می‌گوید: سلام تیینا! | EN: The director, Peep, says: Hello, Tiina!",
-   "en": "Director Peep says: Hello, Tiina!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Saage tuttavaks, see on Maria!",
-   "fa": "با هم آشنا شوید، این ماریا است! | EN: Meet each other, this is Maria!",
-   "en": "Let me introduce you to Maria!",
-   "gec": "Tutvuge, see on Maria!"
-  },
-  {
-   "kind": "text",
-   "et": "Maria on ka õpetaja.",
-   "fa": "ماریا هم معلم است. | EN: Maria is a teacher too.",
-   "en": "Maria is a teacher, too.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina ütleb: Väga meeldiv!",
-   "fa": "تیینا می‌گوید: خوشوقتم! | EN: Tiina says: Nice to meet you!",
-   "en": "Tiina says: Very nice to meet you!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Maria ütleb: Samad sõnad!",
-   "fa": "ماریا می‌گوید: همچنین! | EN: Maria says: Same to you!",
-   "en": "Maria says: The same words!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Siis tuleb Peeter.",
-   "fa": "بعد پیتر می‌آید. | EN: Then Peeter comes.",
-   "en": "Then Peeter will come.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Peeter on noor ja meeldiv.",
-   "fa": "پیتر جوان و خوش‌برخورد است. | EN: Peeter is young and pleasant.",
-   "en": "Peeter is young and pleasant.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Peeter ütleb: Palun vabandust, direktor!",
-   "fa": "پیتر می‌گوید: خیلی ببخشید، آقای مدیر! | EN: Peeter says: I'm very sorry, director!",
-   "en": "Peeter says: Excuse me, director!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Direktor ütleb: Pole midagi!",
-   "fa": "مدیر می‌گوید: مهم نیست! | EN: The director says: It's nothing!",
-   "en": "The director says: No problem!",
-   "gec": "Direktor ütleb: pole midagi!"
-  },
-  {
-   "kind": "text",
-   "et": "Kell kaksteist sööb Tiina šokolaadi.",
-   "fa": "ساعت دوازده تیینا شکلات می‌خورد. | EN: At twelve Tiina eats chocolate.",
-   "en": "At twelve o'clock, Tiina eats chocolate.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Kell kolm joob Tiina veel kohvi.",
-   "fa": "ساعت سه تیینا باز هم قهوه می‌نوشد. | EN: At three Tiina drinks more coffee.",
-   "en": "At three o'clock, Tiina is still drinking coffee.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Õhtul läheb Tiina juuksuri juurde.",
-   "fa": "عصر تیینا پیش آرایشگر می‌رود. | EN: In the evening Tiina goes to the hairdresser.",
-   "en": "In the evening, Tiina goes to the hairdresser.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Juuksur on Piret.",
-   "fa": "آرایشگر پیرت است. | EN: The hairdresser is Piret.",
-   "en": "The hairdresser is Piret.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Piret ütleb: Tere-tere, Tiina! Istu siia!",
-   "fa": "پیرت می‌گوید: سلام سلام تیینا! این‌جا بنشین! | EN: Piret says: Hi there, Tiina! Sit here!",
-   "en": "Piret says: Hello, hello, Tiina! Sit down here!",
-   "gec": "Istuge siia!"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina istub.",
-   "fa": "تیینا می‌نشیند. | EN: Tiina sits down.",
-   "en": "Tiina is sitting down.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina on Pireti klient.",
-   "fa": "تیینا مشتریِ پیرت است. | EN: Tiina is Piret's client.",
-   "en": "Tiina is a client of Pireti.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Siis tuleb veel üks klient.",
-   "fa": "بعد یک مشتری دیگر هم می‌آید. | EN: Then one more client comes.",
-   "en": "Then another customer will come.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Klient on Ülle.",
-   "fa": "مشتری اوله است. | EN: The client is Ülle.",
-   "en": "The client is Ülle.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Piret ütleb: Vabandust, Ülle!",
-   "fa": "پیرت می‌گوید: ببخشید، اوله! | EN: Piret says: Sorry, Ülle!",
-   "en": "Piret says: Sorry, Ülle!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Ülle ütleb: Pole viga, ma ootan.",
-   "fa": "اوله می‌گوید: اشکالی ندارد، صبر می‌کنم. | EN: Ülle says: No problem, I'll wait.",
-   "en": "Ülle says: No worries, I'll wait.",
-   "gec": "Ülle ütleb: pole viga, ma ootan."
-  },
-  {
-   "kind": "text",
-   "et": "Ülle ütleb: Vabandust, kui palju kell on?",
-   "fa": "اوله می‌گوید: ببخشید، ساعت چند است؟ | EN: Ülle says: Sorry, what's the time?",
-   "en": "Ülle says: Excuse me, what time is it?",
-   "gec": "Ülle ütleb: Vabandust, palju kell on?"
-  },
-  {
-   "kind": "text",
-   "et": "Piret ütleb: Üks hetk, ma kohe vaatan.",
-   "fa": "پیرت می‌گوید: یک لحظه، الان نگاه می‌کنم. | EN: Piret says: One moment, I'll have a look right away.",
-   "en": "Piret says: One moment, I'll check.",
-   "gec": "Piret ütleb: Üks hetk, ma vaatan kohe."
-  },
-  {
-   "kind": "text",
-   "et": "Kell on veerand seitse.",
-   "fa": "ساعت شش و ربع است. | EN: It's a quarter past six.",
-   "en": "It's a quarter past seven.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Ülle ütleb: Oi, suur tänu!",
-   "fa": "اوله می‌گوید: وای، خیلی ممنون! | EN: Ülle says: Oh, thank you very much!",
-   "en": "Ülle says: Oh, thank you very much!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Piret ütleb: Pole tänu väärt!",
-   "fa": "پیرت می‌گوید: قابلی ندارد! | EN: Piret says: Don't mention it!",
-   "en": "Piret says: Not worth thanks!",
-   "gec": "Piret ütleb: pole tänu väärt!"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina ütleb: Aitäh, Piret! Nägemiseni!",
-   "fa": "تیینا می‌گوید: ممنون پیرت! به امید دیدار! | EN: Tiina says: Thanks, Piret! See you!",
-   "en": "Tiina says: Thank you, Piret! See you later!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina sõidab rongiga koju.",
-   "fa": "تیینا با قطار به خانه می‌رود. | EN: Tiina goes home by train.",
-   "en": "Tiina is going home by train.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Reisisaatja on väga meeldiv.",
-   "fa": "مأمور قطار خیلی خوش‌برخورد است. | EN: The conductor is very pleasant.",
-   "en": "The travel companion is very pleasant.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Üks reisija ütleb: Ai!",
-   "fa": "یک مسافر می‌گوید: آخ! | EN: A passenger says: Ouch!",
-   "en": "One passenger says: Ai!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina ütleb: Anna andeks!",
-   "fa": "تیینا می‌گوید: ببخشید! | EN: Tiina says: I'm sorry!",
-   "en": "Tiina says: Forgive me!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Reisija ütleb: Pole hullu!",
-   "fa": "مسافر می‌گوید: عیبی ندارد! | EN: The passenger says: It's OK!",
-   "en": "Passenger says: No worries!",
-   "gec": "Reisija ütleb: pole hullu!"
-  },
-  {
-   "kind": "text",
-   "et": "Reisija on vana naine.",
-   "fa": "مسافر یک خانمِ پیر است. | EN: The passenger is an old woman.",
-   "en": "The passenger is an old woman.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Ta ütleb: Mina olen Epp.",
-   "fa": "او می‌گوید: من اِپ هستم. | EN: She says: I'm Epp.",
-   "en": "She says: I am Epp.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina ütleb: Väga meeldiv, Epp! Mina olen Tiina.",
-   "fa": "تیینا می‌گوید: خوشوقتم اِپ! من تیینا هستم. | EN: Tiina says: Nice to meet you, Epp! I'm Tiina.",
-   "en": "Tiina says: Very nice to meet you, Epp! I'm Tiina.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Epp ütleb: Minu koer on ka Muki!",
-   "fa": "اِپ می‌گوید: سگِ من هم موکی است! | EN: Epp says: My dog is Muki too!",
-   "en": "Epp says: My dog is also called Muki!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina ütleb: Mis? Sama nimi!",
-   "fa": "تیینا می‌گوید: چی؟ همان اسم! | EN: Tiina says: What? The same name!",
-   "en": "Tiina says: What? It's the same name!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Kell on juba kolmveerand seitse.",
-   "fa": "ساعت دیگر یک ربع به هفت است. | EN: It's already a quarter to seven.",
-   "en": "It's already a quarter to seven.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina tuleb koju.",
-   "fa": "تیینا به خانه می‌آید. | EN: Tiina comes home.",
-   "en": "Tiina is coming home.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Muki ootab.",
-   "fa": "موکی منتظر است. | EN: Muki is waiting.",
-   "en": "Muki is waiting.",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina ütleb: Muki, tule siia ja söö!",
-   "fa": "تیینا می‌گوید: موکی، بیا این‌جا و بخور! | EN: Tiina says: Muki, come here and eat!",
-   "en": "Tiina says: Muki, come here and eat!",
-   "gec": "ok"
-  },
-  {
-   "kind": "text",
-   "et": "Tiina ütleb: Head ööd, Muki!",
-   "fa": "تیینا می‌گوید: شب بخیر، موکی! | EN: Tiina says: Good night, Muki!",
-   "en": "Tiina says: Good night, Muki!",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Palun vabandust, Ülle!",
-   "fa": "خیلی ببخشید، اوله! | EN: I'm so sorry, Ülle!",
-   "en": "I'm sorry, Ülle!",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Anna andeks, isa!",
-   "fa": "ببخش، بابا! | EN: Forgive me, Dad!",
-   "en": "I'm sorry, Dad!",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Pole viga, Piret!",
-   "fa": "اشکالی ندارد، پیرت! | EN: No problem, Piret!",
-   "en": "It's okay, Piret!",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Kell on kolm.",
-   "fa": "ساعت سه است. | EN: It's three o'clock.",
-   "en": "It's three o'clock.",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Kell on pool kaksteist.",
-   "fa": "ساعت یازده و نیم است. | EN: It's half past eleven.",
-   "en": "It is half past eleven.",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Kell on veerand üks.",
-   "fa": "ساعت دوازده و ربع است. | EN: It's a quarter past twelve.",
-   "en": "It's a quarter past one.",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Kell on kolmveerand üks.",
-   "fa": "ساعت یک ربع به یک است. | EN: It's a quarter to one.",
-   "en": "It's a quarter to one.",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Mina olen õpetaja.",
-   "fa": "من معلم هستم. | EN: I am a teacher.",
-   "en": "I am the teacher.",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Tema on reisija.",
-   "fa": "او مسافر است. | EN: He is a passenger.",
-   "en": "He's a traveller.",
-   "gec": "Ta on reisija."
-  },
-  {
-   "kind": "grammar",
-   "et": "See on suur õunapuu.",
-   "fa": "این یک درخت سیب بزرگ است. | EN: This is a big apple tree.",
-   "en": "That's a big apple tree.",
-   "gec": "ok"
-  },
-  {
-   "kind": "grammar",
-   "et": "Väga meeldiv, Piret!",
-   "fa": "خوشوقتم، پیرت! | EN: Nice to meet you, Piret!",
-   "en": "Very nice to meet you, Piret!",
+   "et": "Kohvi on vähe.",
+   "fa": "قهوه کم است. | EN: There is little coffee.",
+   "en": "There's not much coffee.",
    "gec": "ok"
   }
  ]

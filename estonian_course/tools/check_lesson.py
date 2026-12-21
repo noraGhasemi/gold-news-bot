@@ -138,7 +138,8 @@ def format8(path, lesson):
         if o.get("format") == 8:
             lessons[o["num"]] = o
     prev = lessons.get(lesson["num"] - 1)
-    start = prev["kk_words"]["to"] + 1 if prev else 0
+    same_list = prev and prev["kk_words"]["source"] == lesson["kk_words"]["source"]
+    start = prev["kk_words"]["to"] + 1 if same_list else 0
     if lesson["kk_words"]["from"] != start:
         problems.append(f"word range must start at {start}, starts at {lesson['kk_words']['from']}")
     # forms an earlier lesson already taught as an extra family word are not cards again

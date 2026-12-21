@@ -24,9 +24,9 @@
     {
       "num": 2,
       "title_et": "Vabandust! Mis kell on?",
-      "title_fa": "عذرخواهی، ساعت و آشنا شدن",
-      "grammar_fa": "عذرخواهی و جواب · ساعت: [[Mis kell on?]] · [[pool / veerand / kolmveerand]] · [[ma olen]] / [[ta on]] / [[see on]] · صفت + اسم · [[Saage tuttavaks!]]",
-      "keeleklikk": "1.3.8–2.1.4"
+      "title_fa": "عذرخواهی، ساعت، عددهای ۱ تا ۱۲",
+      "grammar_fa": "",
+      "keeleklikk": "1.4.10–1.5.33"
     }
   ],
   "grammar_plan": {
