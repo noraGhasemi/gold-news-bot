@@ -1,5 +1,5 @@
 {
- "asked_for_lesson": null,
- "answered": true,
- "note": "no active quiz; old lesson 1 quiz retired, lesson 2 being rewritten"
+ "asked_for_lesson": 2,
+ "asked_at": "2026-12-21T20:05+02:00",
+ "answered": false
 }

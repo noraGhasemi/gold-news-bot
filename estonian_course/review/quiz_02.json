@@ -1,0 +1,297 @@
+{
+ "lesson": 2,
+ "asked_at": "2026-12-21T20:05+02:00",
+ "answered": false,
+ "hints_fa": {
+  "I": "گوش کنید و جواب درست را انتخاب کنید. هر صدا دو بار پخش می‌شود.",
+  "II": "متن را بخوانید و جواب درست را انتخاب کنید. بعد جاهای خالی را با کلمه‌های بانک پر کنید (دو کلمه اضافه است).",
+  "III": "کلمه‌ها را مرتب کنید / جمله را منفی کنید / جواب درست را انتخاب کنید.",
+  "IV": "ساعت‌ها را به استونیایی بنویسید.",
+  "V": "اول بلند جواب بدهید، بعد جواب را تایپ کنید."
+ },
+ "instructions": {
+  "I": "Kuulake ja valige õige vastus.",
+  "II": "Lugege teksti ja valige õige vastus.",
+  "II_gaps": "Täitke lüngad. Kasutage sõnu kastist.",
+  "III_order": "Pange sõnad õigesse järjekorda.",
+  "III_negative": "Muutke lause eitavaks.",
+  "III_choice": "Valige õige vastus.",
+  "IV": "Kirjutage.",
+  "V": "Vastake küsimustele."
+ },
+ "listening": [
+  {
+   "n": "I.1",
+   "audio": [
+    "Mis kell on?",
+    "Kell on pool kolm."
+   ],
+   "q": "Mis kell on?",
+   "options": {
+    "a": "2:30",
+    "b": "3:30",
+    "c": "3:00"
+   },
+   "key": "a"
+  },
+  {
+   "n": "I.2",
+   "audio": [
+    "Vabandust, kui palju kell on?",
+    "Üks hetk, ma kohe vaatan. Kell on veerand kaheksa."
+   ],
+   "q": "Mis kell on?",
+   "options": {
+    "a": "8:15",
+    "b": "7:15",
+    "c": "7:45"
+   },
+   "key": "b"
+  },
+  {
+   "n": "I.3",
+   "audio": [
+    "Appi! Kell on juba kolmveerand üks!"
+   ],
+   "q": "Mis kell on?",
+   "options": {
+    "a": "12:45",
+    "b": "1:45",
+    "c": "1:15"
+   },
+   "key": "a"
+  },
+  {
+   "n": "I.4",
+   "audio": [
+    "Homme on reede."
+   ],
+   "q": "Mis päev on homme?",
+   "options": {
+    "a": "neljapäev",
+    "b": "reede",
+    "c": "laupäev"
+   },
+   "key": "b"
+  },
+  {
+   "n": "I.5",
+   "audio": [
+    "Ära joo kohvi, joo limonaadi!"
+   ],
+   "q": "Mis on parem?",
+   "options": {
+    "a": "☕",
+    "b": "🍋",
+    "c": "🍫"
+   },
+   "key": "b"
+  }
+ ],
+ "reading": {
+  "text": [
+   "Juuksur: Tere, neiu! Istu siia, palun.",
+   "Klient: Aitäh! Vabandust, mis kell on?",
+   "Juuksur: Üks hetk, ma vaatan. Kell on pool kaks.",
+   "Klient: Appi, juba pool kaks!",
+   "Juuksur: Pole hullu. Kohvi?",
+   "Klient: Ei, aitäh. Ma joon parem limonaadi.",
+   "Juuksur: Palun!",
+   "Klient: Suur-suur aitäh! Head aega!"
+  ],
+  "questions": [
+   {
+    "n": "II.1",
+    "q": "Klient on …",
+    "options": {
+     "a": "noormees",
+     "b": "neiu",
+     "c": "proua"
+    },
+    "key": "b"
+   },
+   {
+    "n": "II.2",
+    "q": "Mis kell on?",
+    "options": {
+     "a": "1:30",
+     "b": "2:30",
+     "c": "12:30"
+    },
+    "key": "a"
+   },
+   {
+    "n": "II.3",
+    "q": "Klient: «Ma joon parem …»",
+    "options": {
+     "a": "kohvi",
+     "b": "limonaadi",
+     "c": "šokolaadi"
+    },
+    "key": "b"
+   },
+   {
+    "n": "II.4",
+    "q": "Klient: «Suur-suur …!»",
+    "options": {
+     "a": "aitäh",
+     "b": "hullu",
+     "c": "hetk"
+    },
+    "key": "a"
+   }
+  ],
+  "bank": [
+   "hullu",
+   "andeks",
+   "kell",
+   "juba",
+   "tänu",
+   "palju"
+  ],
+  "gaps": [
+   {
+    "n": "II.5",
+    "s": "Anna ___!",
+    "key": "andeks"
+   },
+   {
+    "n": "II.6",
+    "s": "Pole ___!",
+    "key": "hullu"
+   },
+   {
+    "n": "II.7",
+    "s": "Mis ___ on?",
+    "key": "kell"
+   },
+   {
+    "n": "II.8",
+    "s": "Oi, suur ___!",
+    "key": "tänu"
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "n": "III.1",
+   "type": "order",
+   "words": [
+    "on",
+    "kell",
+    "mis"
+   ],
+   "key": [
+    "Mis kell on?"
+   ]
+  },
+  {
+   "n": "III.2",
+   "type": "order",
+   "words": [
+    "kell",
+    "pool",
+    "on",
+    "kolm"
+   ],
+   "key": [
+    "Kell on pool kolm."
+   ]
+  },
+  {
+   "n": "III.3",
+   "type": "order",
+   "words": [
+    "andeks",
+    "palun",
+    "anna"
+   ],
+   "key": [
+    "Palun anna andeks!",
+    "Anna palun andeks!",
+    "Anna andeks, palun!"
+   ]
+  },
+  {
+   "n": "III.4",
+   "type": "negative",
+   "s": "Ma joon kohvi.",
+   "key": [
+    "Ma ei joo kohvi."
+   ]
+  },
+  {
+   "n": "III.5",
+   "type": "negative",
+   "s": "Ma tahan šokolaadi.",
+   "key": [
+    "Ma ei taha šokolaadi."
+   ]
+  },
+  {
+   "n": "III.6",
+   "type": "choice",
+   "q": "6:30 — Kell on …",
+   "options": {
+    "a": "pool seitse",
+    "b": "pool kuus",
+    "c": "veerand seitse"
+   },
+   "key": "a"
+  },
+  {
+   "n": "III.7",
+   "type": "choice",
+   "q": "11:45 — Kell on …",
+   "options": {
+    "a": "veerand kaksteist",
+    "b": "kolmveerand kaksteist",
+    "c": "kolmveerand üksteist"
+   },
+   "key": "b"
+  },
+  {
+   "n": "III.8",
+   "type": "choice",
+   "q": "Proua, …",
+   "options": {
+    "a": "anna andeks!",
+    "b": "andke andeks!",
+    "c": "pole hullu!"
+   },
+   "key": "b"
+  },
+  {
+   "n": "III.9",
+   "type": "choice",
+   "q": "palju ↔ …",
+   "options": {
+    "a": "vähe",
+    "b": "veel",
+    "c": "juba"
+   },
+   "key": "a"
+  }
+ ],
+ "writing": {
+  "n": "IV",
+  "task": "Kirjutage: mis kell on? 🕖 7:00 · 🕢 7:30 · 🕑 2:15 · 🕦 11:45 · 🕓 4:00",
+  "key": [
+   "Kell on seitse.",
+   "Kell on pool kaheksa.",
+   "Kell on veerand kolm.",
+   "Kell on kolmveerand kaksteist.",
+   "Kell on neli."
+  ]
+ },
+ "speaking": [
+  {
+   "n": "V.1",
+   "q": "Mis kell on?"
+  },
+  {
+   "n": "V.2",
+   "q": "Mis päev on homme?"
+  }
+ ]
+}
