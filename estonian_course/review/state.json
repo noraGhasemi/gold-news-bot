@@ -1,5 +1,6 @@
 {
  "asked_for_lesson": null,
  "answered": true,
- "note": "pizza series started 2026-12-22; the Keeleklikk lesson-2 quiz is archived unanswered in review/archive_v8/quiz_02.json"
+ "note": "pizza series started 2026-12-22; the Keeleklikk lesson-2 quiz is archived unanswered in review/archive_v8/quiz_02.json",
+ "draft": "review/quiz_01.json (pizza lesson 1) written 2026-12-22 18:10 UTC; not sent: api.tartunlp.ai unreachable (no GEC check, no audio yet)"
 }

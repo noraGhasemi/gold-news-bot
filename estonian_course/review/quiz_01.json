@@ -1,0 +1,314 @@
+{
+ "lesson": 1,
+ "series": "pizza",
+ "asked_at": "2026-12-22T20:05+02:00",
+ "answered": false,
+ "hints_fa": {
+  "I": "گوش کنید و جواب درست را انتخاب کنید. هر صدا دو بار پخش می‌شود.",
+  "II": "متن را بخوانید و جواب درست را انتخاب کنید. بعد جاهای خالی را با کلمه‌های بانک پر کنید (دو کلمه اضافه است).",
+  "III": "کلمه‌ها را مرتب کنید / جمله را منفی کنید / جمله را سؤالی کنید (با kas) / جواب درست را انتخاب کنید.",
+  "IV": "۳ تا ۵ جمله بنویسید: شما در پیتزافروشی هستید؛ چه سفارش می‌دهید و چطور پول می‌دهید؟",
+  "V": "اول بلند جواب بدهید، بعد جواب را تایپ کنید."
+ },
+ "instructions": {
+  "I": "Kuulake ja valige õige vastus.",
+  "II": "Lugege teksti ja valige õige vastus.",
+  "II_gaps": "Täitke lüngad. Kasutage sõnu kastist.",
+  "III_order": "Pange sõnad õigesse järjekorda.",
+  "III_negative": "Muutke lause eitavaks.",
+  "III_question": "Muutke lause küsimuseks.",
+  "III_choice": "Valige õige vastus.",
+  "IV": "Kirjutage.",
+  "V": "Vastake küsimustele."
+ },
+ "listening": [
+  {
+   "n": "I.1",
+   "audio": [
+    "Mida te soovite?",
+    "Üks pitsa seentega, palun."
+   ],
+   "q": "Mis pitsa klient tahab?",
+   "options": {
+    "a": "🍄",
+    "b": "🍍",
+    "c": "🐟"
+   },
+   "key": "a"
+  },
+  {
+   "n": "I.2",
+   "audio": [
+    "Pitsa maksab kaksteist eurot.",
+    "Ma maksan kaardiga."
+   ],
+   "q": "Pitsa maksab …",
+   "options": {
+    "a": "2 eurot",
+    "b": "12 eurot",
+    "c": "10 eurot"
+   },
+   "key": "b"
+  },
+  {
+   "n": "I.3",
+   "audio": [
+    "Kas laud on vaba?",
+    "Ei, laud on kinni. Palun oodake üks hetk!"
+   ],
+   "q": "Laud on …",
+   "options": {
+    "a": "vaba",
+    "b": "kinni",
+    "c": "väike"
+   },
+   "key": "b"
+  },
+  {
+   "n": "I.4",
+   "audio": [
+    "Ma ei söö liha. Ma võtan salati."
+   ],
+   "q": "Mida klient võtab?",
+   "options": {
+    "a": "🥩",
+    "b": "🥗",
+    "c": "🍕"
+   },
+   "key": "b"
+  },
+  {
+   "n": "I.5",
+   "audio": [
+    "Ahi on kuum. Pitsa on kohe valmis."
+   ],
+   "q": "Mis on kuum?",
+   "options": {
+    "a": "ahi",
+    "b": "pitsa",
+    "c": "vesi"
+   },
+   "key": "a"
+  }
+ ],
+ "reading": {
+  "text": [
+   "Ettekandja: Tere! Mida te soovite?",
+   "Mees: Tere! Üks keskmine pitsa salaamiga, palun.",
+   "Ettekandja: Salaami on terav!",
+   "Mees: Pole hullu. Palun vett!",
+   "Ettekandja: Kas kohapeal?",
+   "Mees: Ei, kaasa, palun.",
+   "Ettekandja: Pitsa maksab üksteist eurot. Vesi maksab üks euro.",
+   "Mees: Ma maksan sularahas."
+  ],
+  "questions": [
+   {
+    "n": "II.1",
+    "q": "Pitsa on …",
+    "options": {
+     "a": "väike",
+     "b": "keskmine",
+     "c": "suur"
+    },
+    "key": "b"
+   },
+   {
+    "n": "II.2",
+    "q": "Salaami on …",
+    "options": {
+     "a": "magus",
+     "b": "terav",
+     "c": "hapu"
+    },
+    "key": "b"
+   },
+   {
+    "n": "II.3",
+    "q": "Mees: «Ei, …, palun.»",
+    "options": {
+     "a": "kaasa",
+     "b": "kinni",
+     "c": "lahti"
+    },
+    "key": "a"
+   },
+   {
+    "n": "II.4",
+    "q": "Mis maksab üks euro?",
+    "options": {
+     "a": "pitsa",
+     "b": "vesi",
+     "c": "salaami"
+    },
+    "key": "b"
+   },
+   {
+    "n": "II.5",
+    "q": "Mees maksab …",
+    "options": {
+     "a": "kaardiga",
+     "b": "sularahas",
+     "c": "homme"
+    },
+    "key": "b"
+   }
+  ],
+  "bank": [
+   "arve",
+   "menüü",
+   "kassasse",
+   "vaba",
+   "ahjus",
+   "terav"
+  ],
+  "gaps": [
+   {
+    "n": "II.6",
+    "s": "Palun tule ___!",
+    "key": "kassasse"
+   },
+   {
+    "n": "II.7",
+    "s": "Kas laud on ___?",
+    "key": "vaba"
+   },
+   {
+    "n": "II.8",
+    "s": "Ma maksan kohe. ___, palun!",
+    "key": "arve"
+   },
+   {
+    "n": "II.9",
+    "s": "Ettekandja, ___ palun! Mida ma võtan?",
+    "key": "menüü"
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "n": "III.1",
+   "type": "order",
+   "words": [
+    "pitsa",
+    "palun",
+    "üks",
+    "keskmine"
+   ],
+   "key": [
+    "Üks keskmine pitsa, palun.",
+    "Palun üks keskmine pitsa."
+   ]
+  },
+  {
+   "n": "III.2",
+   "type": "order",
+   "words": [
+    "maksan",
+    "kaardiga",
+    "ma"
+   ],
+   "key": [
+    "Ma maksan kaardiga."
+   ]
+  },
+  {
+   "n": "III.3",
+   "type": "order",
+   "words": [
+    "kokk",
+    "pitsat",
+    "küpsetab"
+   ],
+   "key": [
+    "Kokk küpsetab pitsat."
+   ]
+  },
+  {
+   "n": "III.4",
+   "type": "negative",
+   "s": "Ma tahan ketšupit.",
+   "key": [
+    "Ma ei taha ketšupit."
+   ]
+  },
+  {
+   "n": "III.5",
+   "type": "negative",
+   "s": "Ma joon vett.",
+   "key": [
+    "Ma ei joo vett."
+   ]
+  },
+  {
+   "n": "III.6",
+   "type": "question",
+   "s": "Pitsa on valmis.",
+   "key": [
+    "Kas pitsa on valmis?"
+   ]
+  },
+  {
+   "n": "III.7",
+   "type": "choice",
+   "q": "kuum ↔ …",
+   "options": {
+    "a": "külm",
+    "b": "soe",
+    "c": "soolane"
+   },
+   "key": "a"
+  },
+  {
+   "n": "III.8",
+   "type": "choice",
+   "q": "Kaks …, palun.",
+   "options": {
+    "a": "euro",
+    "b": "eurot",
+    "c": "eurod"
+   },
+   "key": "b"
+  },
+  {
+   "n": "III.9",
+   "type": "choice",
+   "q": "soolane ↔ …",
+   "options": {
+    "a": "hapu",
+    "b": "magus",
+    "c": "terav"
+   },
+   "key": "b"
+  },
+  {
+   "n": "III.10",
+   "type": "choice",
+   "q": "Pitsa on … (📦)",
+   "options": {
+    "a": "ahjus",
+    "b": "karbis",
+    "c": "laual"
+   },
+   "key": "b"
+  }
+ ],
+ "writing": {
+  "n": "IV",
+  "task": "Kirjutage 3–5 lauset: te olete pitsabaaris. Mida te soovite? Kasutage: Üks … pitsa, palun! / Ma tahan … / Ma ei taha … / Ma maksan …"
+ },
+ "speaking": [
+  {
+   "n": "V.1",
+   "q": "Mida te soovite?"
+  },
+  {
+   "n": "V.2",
+   "q": "Kas te maksate kaardiga?"
+  },
+  {
+   "n": "V.3",
+   "q": "Kas te sööte liha?"
+  }
+ ]
+}
