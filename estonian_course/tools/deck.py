@@ -37,7 +37,7 @@ def main():
     (out / "a").mkdir(parents=True, exist_ok=True)
     for old in (out / "a").glob("*.mp3"):
         old.unlink()  # page numbers shift between builds; drop stale audio
-    items = video.build_items(n, extra[0] if extra else None)
+    items = video.build_items(n, extra[0] if extra else None, (extra[2], extra[3]) if extra else None)
     speeds = {"tts": video.SPEED, "slow": video.SLOW_SPEED}
     texts = list(dict.fromkeys((k, x) for it in items for k, x in it["plan"] if k in speeds))
     clips, bad, misread = {}, [], []

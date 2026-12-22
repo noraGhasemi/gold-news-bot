@@ -24,10 +24,16 @@ def run(cmd):
     return subprocess.run(cmd, check=True, capture_output=True, text=True)
 
 
+def small_mp3(path: Path) -> bytes:
+    """The clip at 32 kb/s mono: the offline file carries every clip inline, and phones open it more reliably small."""
+    return subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-c:a", "libmp3lame", "-b:a", "32k",
+                           "-f", "mp3", "-"], check=True, capture_output=True).stdout
+
+
 def offline_html(deck: Path, out: Path):
     html = (deck / "index.html").read_text(encoding="utf-8")
     html = re.sub(r'"audio": "(a/[\w-]+\.mp3)"',
-                  lambda m: '"audio": "data:audio/mpeg;base64,' + base64.b64encode((deck / m.group(1)).read_bytes()).decode() + '"',
+                  lambda m: '"audio": "data:audio/mpeg;base64,' + base64.b64encode(small_mp3(deck / m.group(1))).decode() + '"',
                   html)
     head = '<!doctype html>\n<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
     out.write_text(head + html, encoding="utf-8")

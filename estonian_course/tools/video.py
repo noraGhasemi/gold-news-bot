@@ -398,7 +398,7 @@ def format8(les, ui, items, known, glossary, title, pron):
     return items
 
 
-def build_items(n: int, lesson_file=None):
+def build_items(n: int, lesson_file=None, title_override=None):
     from translit import pron
     les = json.load(open(lesson_file or COURSE / "lessons" / f"lesson{n:02d}.json", encoding="utf-8"))
     ui = json.load(open(COURSE / "ui.json", encoding="utf-8"))
@@ -448,7 +448,7 @@ def build_items(n: int, lesson_file=None):
         plan += [("sil", 2.0)]
         items.append({"slide": slide, "kind": "word", "plan": plan})
 
-    meta = syl[n]
+    meta = dict(zip(("title_et", "title_fa"), title_override)) if title_override else syl[n]
     title(f"{ui['lesson']} {n}", meta["title_et"], meta["title_fa"])
     if les.get("format") == 9:
         theme_knowledge(les, ui, known, glossary)
