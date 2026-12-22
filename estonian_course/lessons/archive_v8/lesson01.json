@@ -675,7 +675,7 @@
    "به من زنگ نزن!",
    "to me",
    "Don't call me!",
-   "kk"
+   "kk_opt"
   ],
   [
    "👌",
@@ -751,10 +751,10 @@
    "🚫",
    "ei",
    "نه؛ نـ (منفی)",
-   "Ei joo rohkem kohvi!",
-   "دیگر قهوه نمی‌نوشم!",
+   "Ma ei joo kohvi.",
+   "من قهوه نمی‌نوشم.",
    "no; not",
-   "I won't drink any more coffee!",
+   "I don't drink coffee.",
    "kk"
   ],
   [
@@ -925,7 +925,7 @@
    "باز هم می‌خواهم.",
    "I want",
    "I want more.",
-   "kk"
+   "kk_opt"
   ],
   [
    "🍋",

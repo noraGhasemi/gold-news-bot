@@ -263,3 +263,11 @@ request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present
 - The archived Keeleklikk lesson 1 is rebuilt with:
   python3 tools/deck.py 1 /tmp/estonian_build lessons/archive_v8/lesson01.json deck/archive_v8/lesson01 "Keeleklikk 1" "<title_fa from git>"
   and lives at deck/links.json archive_v8."1".
+- Sentences marked as Keeleklikk's own ("kk") must pass tools/kk_audit.py against the saved Keeleklikk
+  pages. On 2026-12-22 five were found to be WRONG options of Keeleklikk exercises (data-vastus="false"):
+  "Ei joo rohkem kohvi!" (also not proper Estonian) was replaced by "Ma ei joo kohvi." (1.3.17); the four
+  correct ones are marked "kk_opt" and say so on the slide. Never take a sentence from an exercise option list.
+- Persian meanings of Keeleklikk words are checked against the Keeleklikk dictionary's English
+  (scratchpad keeleklikk/order.json); reisisaatja was corrected to Keeleklikk's "conductor".
+- forms.json "lemma_fix" lists Vabamorf lemma errors found by reading the notes (tomatikaste, taignas).
+

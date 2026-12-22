@@ -532,6 +532,22 @@
   "q": "چون «{}» (عدد یا مقدار) در جمله است",
   "verb": "مفعولِ فعلِ {} (مفعولِ این فعل معمولاً partitiiv است)",
   "agree": "در آرزوها: Head + partitiiv",
-  "req": "در درخواست با Palun: «کمی …»"
+  "req": "در درخواست با Palun: «کمی …»",
+  "wish": "در آرزوها و خداحافظی‌ها (Head aega!، Head päeva!، Kõike head!)"
+ },
+ "token_case": {
+  "head": [
+   "sg p",
+   "wish"
+  ],
+  "kõike": [
+   "sg p",
+   "wish"
+  ]
+ },
+ "lemma_fix": {
+  "note": "Vabamorf lemma errors found by reading the notes: word -> correct lemma, or null when the word is itself a base form",
+  "tomatikaste": null,
+  "taignas": "tainas"
  }
 }

@@ -214,20 +214,20 @@ def gloss_for(texts, known, glossary, on_page=()):
             for k in out]
 
 
-def earlier_rows(n: int):
-    """Word rows of the format-8 lessons before lesson n (lessons/ only)."""
+def earlier_rows(n: int, folder=None):
+    """Word rows of the format-8 lessons before lesson n, in the lesson's own folder (lessons/ or an archive)."""
     rows = []
-    for f in sorted((COURSE / "lessons").glob("lesson*.json")):
+    for f in sorted(Path(folder or COURSE / "lessons").glob("lesson*.json")):
         o = json.load(open(f, encoding="utf-8"))
         if o.get("format") == 8 and o["num"] < n:
             rows += o["words"] + o.get("extra", [])
     return rows
 
 
-def earlier_known(n: int):
+def earlier_known(n: int, folder=None):
     """Word forms taught in earlier format-5/6 lessons (headwords, opposites, taught forms, page forms, names)."""
     known = set()
-    for f in sorted((COURSE / "lessons").glob("lesson*.json")):
+    for f in sorted(Path(folder or COURSE / "lessons").glob("lesson*.json")):
         o = json.load(open(f, encoding="utf-8"))
         if o.get("format") not in (5, 6, 7, 8, 9) or o["num"] >= n:
             continue
@@ -353,7 +353,7 @@ def format8(les, ui, items, known, glossary, title, pron):
     order = []
     from breakdown import Breakdown
     card_rows = (taught_rows(les) if les.get("format") == 9 else
-                 earlier_rows(les["num"]) + les["words"] + les.get("extra", []) + les.get("review", []))
+                 earlier_rows(les["num"], les.get("_folder")) + les["words"] + les.get("extra", []) + les.get("review", []))
     cards = {}
     for w in card_rows:
         cards.setdefault(" ".join(TOKEN.findall(w[1])).lower() or w[1].lower(), w[2])
@@ -401,12 +401,13 @@ def format8(les, ui, items, known, glossary, title, pron):
 def build_items(n: int, lesson_file=None, title_override=None):
     from translit import pron
     les = json.load(open(lesson_file or COURSE / "lessons" / f"lesson{n:02d}.json", encoding="utf-8"))
+    les["_folder"] = str(Path(lesson_file).parent) if lesson_file else None
     ui = json.load(open(COURSE / "ui.json", encoding="utf-8"))
     syl = {m["num"]: m for m in json.load(open(COURSE / "syllabus.json", encoding="utf-8"))["lessons"]}
     rev_path = COURSE / "review" / f"lesson{n:02d}.json"
     review = json.load(open(rev_path, encoding="utf-8")) if rev_path.exists() else []
     items = []
-    known = earlier_known(n)
+    known = earlier_known(n, les["_folder"])
     glossary = make_glossary(les)
 
     def title(title_fa, title_et="", sub_fa=""):

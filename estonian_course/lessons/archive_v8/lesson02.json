@@ -95,7 +95,7 @@
    "ببخشید!",
    "excuse me, sorry (formal / to several people)",
    "Excuse me!",
-   "kk"
+   "kk_opt"
   ],
   [
    "🙏",
@@ -105,7 +105,7 @@
    "ببخشید! (مرا ببخشید)",
    "give! (formal / to several people)",
    "Forgive me!",
-   "kk"
+   "kk_opt"
   ],
   [
    "❓",
@@ -240,10 +240,10 @@
   [
    "🧑‍✈️",
    "reisisaatja",
-   "مهماندار (هواپیما، قطار)",
+   "مأمورِ همراهِ مسافران در سفر (Keeleklikk: conductor)",
    "",
    "",
-   "flight attendant",
+   "conductor",
    "",
    ""
   ],

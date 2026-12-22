@@ -1,0 +1,429 @@
+<title>Keeleklikk tund 2 (arhiiv)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study tool, calm and clear
+   IDEA a flashcard deck you leaf through while the teacher's voice repeats the current card
+   PICTURE the current card itself: picture, word, pronunciation, meanings, example
+   COLOUR white or night ground, ink, Estonian green for Estonian text, flag blue for controls, grey guide
+   TYPE Noto Sans for Estonian and English, Vazirmatn for Persian
+   LAYOUT one screen: slim top bar, the card filling the middle, three big buttons at the bottom */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10161c);--ink:light-dark(#111418,#eef2f6);--et:light-dark(#1b6e2a,#79d38e);--en:light-dark(#2b5d8a,#8cc2f5);--pr:light-dark(#6a6f75,#a3abb4);--blue:light-dark(#0072ce,#4ea6f0);--line:light-dark(#e3e7ec,#26313b);--soft:light-dark(#f1f6fb,#18222c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",system-ui,sans-serif;overflow:hidden;display:flex;flex-direction:column}
+.fa{font-family:Vazirmatn,"Noto Sans",sans-serif;direction:rtl;unicode-bidi:isolate}
+.et,bdi.et{color:var(--et);direction:ltr;unicode-bidi:isolate;font-family:"Noto Sans",sans-serif}
+.pr{color:var(--pr);font-family:Vazirmatn,"Noto Sans",sans-serif;direction:rtl;unicode-bidi:isolate}
+.en{color:var(--en);font-style:italic}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(5vw,16px,env(safe-area-inset-right,0px)) 8px max(5vw,16px,env(safe-area-inset-left,0px));padding-top:calc(10px + env(safe-area-inset-top,0px));border-bottom:1px solid var(--line)}
+.top h1{font-size:16px;margin:0;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .meta{display:flex;gap:10px;align-items:center;color:var(--pr);font-size:14px;white-space:nowrap}
+.tag{font-family:Vazirmatn,sans-serif}
+.bar{height:3px;background:var(--line)}
+.bar i{display:block;height:100%;width:0;background:var(--blue);transition:width .2s}
+.track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.page{flex:0 0 100%;scroll-snap-align:center;overflow-y:auto;display:flex;justify-content:center;padding:12px max(5vw,16px,env(safe-area-inset-left,0px))}
+.card{margin:auto 0;width:100%;max-width:760px;text-align:center;display:flex;flex-direction:column;gap:6px}
+.emo{font-size:clamp(84px,15vh,150px);line-height:1.1}
+.w{font-size:min(clamp(42px,8vh,78px),var(--fit,999px));font-weight:700;line-height:1.1;overflow-wrap:anywhere}
+.wpr{font-size:clamp(20px,3vh,28px)}
+.wfa{font-size:clamp(24px,3.6vh,34px);font-weight:700}
+.wen{font-size:clamp(18px,2.6vh,24px)}
+.sent{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.s{font-size:clamp(21px,3.2vh,30px)}
+.spr{font-size:clamp(16px,2.4vh,21px)}
+.sfa{font-size:clamp(18px,2.7vh,24px)}
+.sen{font-size:clamp(16px,2.4vh,21px)}
+.src{font-size:clamp(11px,1.6vh,14px);color:#8a8f98;margin-top:4px}
+.big{font-size:clamp(28px,5vh,46px);font-weight:700;line-height:1.25}
+.opp{margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--soft);display:flex;flex-direction:column;gap:2px}
+.oh{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:2px 12px;font-size:clamp(17px,2.5vh,21px)}
+.ow{font-weight:700;font-size:clamp(22px,3.3vh,30px)}
+.arrow{color:var(--blue);font-weight:700}
+.has-opp{gap:3px}
+.has-opp .emo{font-size:clamp(46px,7.5vh,96px)}
+.has-opp .w{font-size:min(clamp(32px,5.4vh,58px),var(--fit,999px))}
+.has-opp .wpr,.has-opp .wen{font-size:clamp(16px,2.3vh,24px)}
+.has-opp .wfa{font-size:clamp(19px,2.9vh,30px)}
+.has-opp .sent{margin-top:6px;padding-top:6px;gap:2px}
+.has-opp .s{font-size:clamp(18px,2.7vh,28px)}
+.has-opp .spr,.has-opp .sen{font-size:clamp(14px,2vh,19px)}
+.has-opp .sfa{font-size:clamp(15px,2.3vh,22px)}
+.has-opp .opp{margin-top:6px;padding:6px 10px}
+.ttl{font-size:clamp(34px,6vh,56px);font-weight:700}
+.sub{font-size:clamp(18px,2.8vh,24px);color:var(--pr)}
+.formula{background:var(--soft);border-radius:14px;padding:12px 16px;font-size:clamp(16px,2.4vh,20px);line-height:1.7}
+.gt{font-size:clamp(20px,3vh,26px);font-weight:700;color:var(--blue)}
+.ex bdi.et,.formula bdi.et,.lp bdi.et{white-space:nowrap}
+.ex p{margin:0 0 10px;font-size:clamp(17px,2.6vh,21px);line-height:1.8;text-align:right}
+.ctl{display:flex;gap:12px;justify-content:center;align-items:center;padding:10px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+.ctl button{font:700 16px Vazirmatn,sans-serif;min-height:52px;border-radius:14px;border:1px solid var(--line);background:var(--soft);color:var(--ink);padding:0 18px;cursor:pointer}
+.ctl button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.ctl button:active{transform:translateY(1px)}
+.ctl .nb{display:flex;flex-direction:row;direction:ltr;align-items:center;gap:8px}
+.ctl .play{background:var(--blue);border-color:var(--blue);color:#fff;min-width:124px}
+.ctl button:disabled{opacity:.4}
+.start{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:var(--bg);text-align:center;padding:24px}
+.start p{margin:0;max-width:420px;color:var(--pr)}
+.start button{font:700 20px Vazirmatn,sans-serif;min-height:60px;padding:0 34px;border-radius:16px;border:0;background:var(--blue);color:#fff;cursor:pointer}
+.note{font-size:13px;color:var(--pr)}
+.lesson{text-align:right;gap:8px}
+.lp{margin:0;font-size:clamp(16px,2.4vh,19px);line-height:1.8}
+.lt{width:100%;border-collapse:collapse;font-size:clamp(15px,2.2vh,18px);margin:4px 0}
+.lt th{font:700 13px Vazirmatn,sans-serif;color:var(--pr);padding:4px 6px;border-bottom:1px solid var(--line);text-align:center}
+.lt td{padding:5px 6px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle;line-height:1.35}
+.lt td .et{font-weight:700}
+.lt td .pr,.lt td .tf{display:block;font-size:.85em}
+.lt td .tf{font-family:Vazirmatn,sans-serif;direction:rtl}
+.lt td.L{font-size:1.5em;font-weight:700}
+.grp{gap:0;text-align:start}
+.gh{text-align:center;padding-bottom:8px;border-bottom:2px solid var(--line);margin-bottom:4px}
+.gh .gt{font-size:clamp(22px,3.2vh,30px);font-weight:700}
+.gh .get{font-size:clamp(18px,2.6vh,24px);color:var(--et);font-weight:700}
+.gh .gen{font-size:clamp(14px,2vh,18px);color:var(--en)}
+.gh .gpart{font-size:13px;color:var(--pr)}
+.bd{margin-top:8px;padding:8px 10px;background:var(--bdbg,rgba(127,127,127,.08));border-radius:10px;font-size:.86em;line-height:1.9}
+.bdl{direction:rtl}
+.bdc{padding:3px 0;border-bottom:1px dotted var(--line)}
+.bdc:last-child{border-bottom:0}
+.bdc .et{font-family:"Noto Sans",sans-serif;unicode-bidi:isolate}
+.bdw .et{font-size:1.05em}
+.bdn{opacity:.75;font-size:.92em;line-height:1.6;padding-right:10px}
+.bds{opacity:.4}
+.bda{opacity:.6}
+.bdt{margin-top:6px;border-top:1px dashed var(--line)}
+.bdt summary{cursor:pointer;padding:4px 0;direction:rtl}
+.bdt summary .et{font-family:"Noto Sans",sans-serif;unicode-bidi:isolate}
+.bdt table{border-collapse:collapse;width:100%;margin:2px 0 4px}
+.bdt td{padding:2px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.bdt td.et{direction:ltr;text-align:left;font-family:"Noto Sans",sans-serif;font-weight:600;white-space:nowrap;font-size:.95em;width:42%}
+.bdt td.et .pr{font-size:.8em;opacity:.7;font-weight:400;direction:rtl;text-align:left;line-height:1.3}
+.bdt td.fa{text-align:right;direction:rtl}
+.bdh{font-weight:700;margin-top:4px;direction:rtl}
+.gr{padding:10px 10px;border-bottom:1px solid var(--line);border-radius:12px;transition:background .2s}
+.gr.on{background:var(--soft);outline:2px solid var(--blue)}
+.grw{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;direction:ltr}
+.gemo{font-size:30px;line-height:1}
+.gopp{font-size:clamp(16px,2.2vh,20px);color:var(--en);margin-inline-start:auto}
+.gopp b{color:var(--et)}
+.xtag{display:inline-block;margin-top:4px;font-size:13px;padding:1px 8px;border-radius:9px;background:var(--soft);color:var(--pr)}
+.gw{font-size:clamp(26px,3.8vh,34px);font-weight:700;color:var(--et)}
+.grw .pr{font-size:clamp(16px,2.2vh,20px);color:var(--pr)}
+.gm{margin-top:2px;font-size:clamp(17px,2.4vh,21px)}
+.gm .fa{font-weight:700}
+.gm .en{color:var(--en);font-style:italic}
+.gs{margin-top:6px;padding-inline-start:12px;border-inline-start:3px solid var(--line)}
+.gs .et{font-size:clamp(18px,2.6vh,22px);color:var(--et);direction:ltr;text-align:left}
+.gs .pr{font-size:clamp(14px,2vh,17px);color:var(--pr)}
+.gs .fa{font-size:clamp(15px,2.2vh,18px)}
+.gs .en{font-size:clamp(14px,2vh,17px);color:var(--en);font-style:italic;direction:ltr;text-align:left}
+.gs .src{text-align:start}
+.gl{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:clamp(13px,1.9vh,15px);color:var(--pr);line-height:1.9;text-align:center}
+.gl .glh{font-weight:700}
+.gl .et{font-weight:700}
+.gl .gi{display:inline-block;unicode-bidi:isolate;margin:0 4px}
+.gl .en,.lt td .te{font-family:"Noto Sans",sans-serif;direction:ltr;unicode-bidi:isolate}
+.lt td .te{display:block;font-size:.8em}
+.lt td.en{font-size:.9em}
+.quiz{gap:10px;max-width:560px}
+.qn{color:var(--pr);font-size:14px}
+.qfa{font-size:clamp(24px,3.6vh,32px);font-weight:700}
+.qen{font-size:clamp(18px,2.6vh,22px)}
+.qin{width:100%;font:700 clamp(22px,3.4vh,30px) "Noto Sans",sans-serif;color:var(--et);background:var(--soft);border:2px solid var(--line);border-radius:14px;padding:10px 14px;text-align:center;direction:ltr}
+.qin:focus{outline:none;border-color:var(--blue)}
+.qin.ok{border-color:var(--et)}
+.qin.bad{border-color:#c0392b}
+.keys{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;direction:ltr}
+.keys button,.qb button{font:700 20px "Noto Sans",sans-serif;min-width:48px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
+.qb{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.qb button{font:700 17px Vazirmatn,sans-serif;padding:0 18px}
+.qb .main{background:var(--blue);border-color:var(--blue);color:#fff;min-width:140px}
+.fb{min-height:1.6em;font-size:clamp(17px,2.5vh,21px);line-height:1.7}
+.fb .good{color:var(--et);font-weight:700}
+.fb .bad{color:#c0392b;font-weight:700}
+.fb .ans{font:700 clamp(22px,3.4vh,30px) "Noto Sans",sans-serif;color:var(--et);direction:ltr;unicode-bidi:isolate;display:block}
+.fb .ans mark{background:#ffd54f;color:#111;border-radius:4px;padding:0 2px}
+.fb .yours{font-family:"Noto Sans",sans-serif;direction:ltr;unicode-bidi:isolate;text-decoration:line-through;color:var(--pr)}
+.qlist{font-size:16px;line-height:2}
+</style>
+
+<header class="top">
+  <h1 id="title"></h1>
+  <div class="meta"><span class="tag" id="tag"></span><span id="count"></span></div>
+</header>
+<div class="bar"><i id="prog"></i></div>
+<main class="track" id="track"></main>
+<nav class="ctl">
+  <button id="prev" class="nb" aria-label="previous"><span aria-hidden="true">←</span><span class="fa">قبلی</span></button>
+  <button id="play" class="play fa">⏸ توقف</button>
+  <button id="next" class="nb" aria-label="next"><span class="fa">بعدی</span><span aria-hidden="true">→</span></button>
+</nav>
+<div class="start" id="start">
+  <div class="ttl fa" id="startTitle"></div>
+  <div class="note" id="ver"></div>
+  <p class="fa">تا وقتی روی هر صفحه هستید، صدا تکرار می‌شود: کلمه یک بار آرام و یک بار با سرعت معمولی، بعد جمله یک بار آرام و یک بار با سرعت معمولی (اگر متضاد دارد، همین کار برای متضاد)، با ۲ ثانیه فاصله؛ سپس ۵ ثانیه مکث و دوباره از اول. با دکمه‌ها یا کشیدن انگشت صفحه را عوض کنید.</p>
+  <button id="go" class="fa">▶ شروع</button>
+  <span class="note fa">صدا: صدای مصنوعی استونیایی دانشگاه تارتو (گوینده: mari)</span>
+</div>
+
+<script type="application/json" id="data">{"meta": {"num": 2, "title_et": "Keeleklikk 2", "title_fa": "عذرخواهی، ساعت، عددهای ۱ تا ۱۲", "version": "2026-12-22 21:28", "ui": {"quiz_title": "آزمون نوشتن", "quiz_sub": "معنی را می‌بینی، کلمهٔ استونیایی را بنویس", "quiz_tag": "آزمون", "quiz_intro": "معنی فارسی و انگلیسی را می‌بینی. کلمه را به استونیایی بنویس و «بررسی» را بزن. اگر خواستی، 🔊 را بزن تا تلفظ را بشنوی. حرف‌های ویژه (õ ä ö ü š ž) دکمهٔ جدا دارند.", "quiz_start": "شروع آزمون", "quiz_check": "بررسی", "quiz_next": "سؤال بعد", "quiz_skip": "نمی‌دانم", "quiz_listen": "🔊 تلفظ", "quiz_right": "درست است!", "quiz_almost": "تقریباً درست؛ ولی حرف‌های ویژه درست نیست. شکل درست:", "quiz_wrong": "غلط است. شکل درست:", "quiz_yours": "تو نوشتی:", "quiz_placeholder": "اینجا بنویس…", "quiz_done": "آزمون تمام شد", "quiz_score": "درست", "quiz_review": "این کلمه‌ها را دوباره تمرین کن:", "quiz_retry": "تکرار غلط‌ها", "quiz_restart": "آزمون از اول", "sent_kk": "جمله از خودِ Keeleklikk", "sent_own": "جملهٔ ساخته‌شده (در Keeleklikk نیست؛ فقط با کلمه‌های قبلی)", "quiz_note": "بزرگی و کوچکی حرف و علامت‌های ! ? . , مهم نیست.", "quiz_other": "این هم کلمهٔ همین درس است و معنی نزدیکی دارد:", "quiz_other2": "ولی این سؤال کلمهٔ دیگری را می‌خواهد؛ دوباره بنویس.", "extra_tag": "کلمهٔ اضافه (هم‌خانواده؛ هنوز در این بخش Keeleklikk نیامده)", "extra_review": "مرور (کلمهٔ درس‌های قبل، جملهٔ تازه)", "extra_base": "شکلِ اصلی:", "sent_kk_opt": "از Keeleklikk، ولی آنجا گزینهٔ غلطِ یک تمرین است: جمله درست است، فقط به آن موقعیت نمی‌خورد"}}, "pages": [{"title_fa": "درس 2", "title_et": "Keeleklikk 2", "sub_fa": "عذرخواهی، ساعت، عددهای ۱ تا ۱۲", "kind": "title"}, {"title_fa": "لغت‌های جدید", "title_et": "Uued sõnad", "sub_fa": "40 + 2 کلمه", "kind": "title"}, {"title_fa": "عذرخواهی و «اشکالی ندارد»", "title_et": "Vabandamine", "title_en": "Sorry, and \"it's OK\"", "part": "", "rows": [{"emoji": "😅", "et": "vabandage", "pron": "وابانداگه", "fa": "ببخشید (رسمی، یا به چند نفر)", "en": "excuse me, sorry (formal / to several people)", "sent_et": "Vabandage!", "sent_pron": "وابانداگه!", "sent_fa": "ببخشید!", "sent_en": "Excuse me!", "sent_src": "kk_opt", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Vabandage", "base": "vabandama", "fa": "عذرخواهی کردن", "note": "امری به «شما»"}], "tables": [{"key": "v:vabandama", "head": "vabandama / vabandada", "head_fa": "عذرخواهی کردن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["vabandama, vabandada", "وابانداما، واباندادا", "عذرخواهی کردن"]]], ["زمانِ حال", [["ma vabandan", "ما واباندان", "من عذرخواهی می‌کنم"], ["sa vabandad", "سا وابانداد", "تو عذرخواهی می‌کنی"], ["ta vabandab", "تا وابانداب", "او عذرخواهی می‌کند"], ["me vabandame", "مه واباندامه", "ما عذرخواهی می‌کنیم"], ["te vabandate", "ته وابانداته", "شما عذرخواهی می‌کنید"], ["nad vabandavad", "ناد وابانداواد", "آن‌ها عذرخواهی می‌کنند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei vabanda", "اِی واباندا", "عذرخواهی نمی‌کنم، عذرخواهی نمی‌کنی، عذرخواهی نمی‌کند، …"]]], ["امری", [["vabanda!", "واباندا", "ببخش!"], ["vabandage!", "وابانداگه", "ببخشید!"], ["ära vabanda!", "اَرا واباندا", "نبخش!"], ["ärge vabandage!", "اَرگه وابانداگه", "نبخشید!"]]]], "note": "Vabanda! / Vabandage! = ببخش! / ببخشید!", "open": true}]}}, {"emoji": "🤲", "et": "anna", "pron": "آنّا", "fa": "بده! (به یک نفر)؛ در «Anna andeks!» = ببخش!", "en": "give! (to one person)", "sent_et": "Naine: Anna andeks!", "sent_pron": "ناینه: آنّا آندِکس!", "sent_fa": "زن: ببخش!", "sent_en": "Woman: Forgive me!", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Naine", "fa": "زن؛ همسر"}, {"et": "Anna", "base": "andma", "fa": "دادن", "note": "امری به «تو»"}, {"et": "andeks", "fa": "بخشش؛ فقط در «anna andeks / andke andeks» = ببخش، ببخشید"}], "tables": [{"key": "v:andma", "head": "andma / anda", "head_fa": "دادن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["andma, anda", "آندما، آندا", "دادن"]]], ["زمانِ حال", [["ma annan", "ما آنّان", "من می‌دهم"], ["sa annad", "سا آنّاد", "تو می‌دهی"], ["ta annab", "تا آنّاب", "او می‌دهد"], ["me anname", "مه آنّامه", "ما می‌دهیم"], ["te annate", "ته آنّاته", "شما می‌دهید"], ["nad annavad", "ناد آنّاواد", "آن‌ها می‌دهند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei anna", "اِی آنّا", "نمی‌دهم، نمی‌دهی، نمی‌دهد، …"]]], ["امری", [["anna!", "آنّا", "بده!"], ["andke!", "آندکه", "بدهید!"], ["ära anna!", "اَرا آنّا", "نده!"], ["ärge andke!", "اَرگه آندکه", "ندهید!"]]]], "note": "", "open": true}]}}, {"emoji": "🙏", "et": "andke", "pron": "آندکه", "fa": "بدهید! (رسمی، یا به چند نفر)؛ در «Andke andeks!» = ببخشید!", "en": "give! (formal / to several people)", "sent_et": "Andke andeks!", "sent_pron": "آندکه آندِکس!", "sent_fa": "ببخشید! (مرا ببخشید)", "sent_en": "Forgive me!", "sent_src": "kk_opt", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Andke", "base": "andma", "fa": "دادن", "note": "امری به «شما»"}, {"et": "andeks", "fa": "بخشش؛ فقط در «anna andeks / andke andeks» = ببخش، ببخشید"}], "tables": [{"key": "v:andma", "head": "andma / anda", "head_fa": "دادن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["andma, anda", "آندما، آندا", "دادن"]]], ["زمانِ حال", [["ma annan", "ما آنّان", "من می‌دهم"], ["sa annad", "سا آنّاد", "تو می‌دهی"], ["ta annab", "تا آنّاب", "او می‌دهد"], ["me anname", "مه آنّامه", "ما می‌دهیم"], ["te annate", "ته آنّاته", "شما می‌دهید"], ["nad annavad", "ناد آنّاواد", "آن‌ها می‌دهند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei anna", "اِی آنّا", "نمی‌دهم، نمی‌دهی، نمی‌دهد، …"]]], ["امری", [["anna!", "آنّا", "بده!"], ["andke!", "آندکه", "بدهید!"], ["ära anna!", "اَرا آنّا", "نده!"], ["ärge andke!", "اَرگه آندکه", "ندهید!"]]]], "note": "", "open": false}]}}, {"emoji": "💞", "et": "andeks", "pron": "آندِکس", "fa": "بخشش؛ فقط در «anna andeks / andke andeks» = ببخش، ببخشید", "en": "forgiveness (in \"anna andeks\": forgive me)", "sent_et": "Anna andeks, ema!", "sent_pron": "آنّا آندِکس، اِما!", "sent_fa": "ببخش، مامان!", "sent_en": "Forgive me, Mom!", "sent_src": "own", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Anna", "base": "andma", "fa": "دادن", "note": "امری به «تو»"}, {"et": "andeks", "fa": "بخشش؛ فقط در «anna andeks / andke andeks» = ببخش، ببخشید"}, {"et": "ema", "fa": "مادر، مامان"}], "tables": [{"key": "v:andma", "head": "andma / anda", "head_fa": "دادن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["andma, anda", "آندما، آندا", "دادن"]]], ["زمانِ حال", [["ma annan", "ما آنّان", "من می‌دهم"], ["sa annad", "سا آنّاد", "تو می‌دهی"], ["ta annab", "تا آنّاب", "او می‌دهد"], ["me anname", "مه آنّامه", "ما می‌دهیم"], ["te annate", "ته آنّاته", "شما می‌دهید"], ["nad annavad", "ناد آنّاواد", "آن‌ها می‌دهند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei anna", "اِی آنّا", "نمی‌دهم، نمی‌دهی، نمی‌دهد، …"]]], ["امری", [["anna!", "آنّا", "بده!"], ["andke!", "آندکه", "بدهید!"], ["ära anna!", "اَرا آنّا", "نده!"], ["ärge andke!", "اَرگه آندکه", "ندهید!"]]]], "note": "", "open": false}]}}, {"emoji": "❌", "et": "viga", "pron": "ویگا", "fa": "اشتباه، ایراد؛ «Pole viga!» = اشکالی ندارد!", "en": "mistake, fault", "sent_et": "Klient: Pole viga!", "sent_pron": "کلیئِنت: پُله ویگا!", "sent_fa": "مشتری: اشکالی ندارد!", "sent_en": "Customer: It's OK!", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Klient", "fa": "مشتری"}, {"et": "Pole", "fa": "نیست — همان ei ole"}, {"et": "viga", "fa": "اشتباه، ایراد؛ «Pole viga!» = اشکالی ندارد!"}], "tables": []}}, {"emoji": "🤷", "et": "hullu", "pron": "هولّو", "fa": "در «Pole hullu!» = مهم نیست، اشکالی ندارد", "en": "(in \"Pole hullu!\") it's not bad", "sent_et": "Mees: Pole hullu!", "sent_pron": "مِئس: پُله هولّو!", "sent_fa": "مرد: مهم نیست!", "sent_en": "Man: It's OK, no big deal!", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Mees", "fa": "مرد؛ شوهر"}, {"et": "Pole", "fa": "نیست — همان ei ole"}, {"et": "hullu", "fa": "در «Pole hullu!» = مهم نیست، اشکالی ندارد", "base": "hull", "note": "partitiiv، چون جمله منفی است"}], "tables": []}}], "gloss": [["klient", "کلیئِنت", "مشتری", "client, customer"]], "counter": "1 / 8", "tag": "عذرخواهی و «اشکالی ندارد»", "kind": "group", "marks": [[0.0, 0], [10.07, 1], [20.21, 2], [30.26, 3], [41.24, 4], [52.01, 5]], "audio": "a/002-14ee488b.mp3"}, {"title_fa": "آدم‌ها", "title_et": "Inimesed", "title_en": "People", "part": "", "rows": [{"emoji": "🧑‍💼", "et": "klient", "pron": "کلیئِنت", "fa": "مشتری", "en": "client, customer", "sent_et": "", "sent_pron": "", "sent_fa": "", "sent_en": "", "sent_src": "", "extra": false, "review": false, "opp_et": "", "opp_pron": ""}, {"emoji": "💇", "et": "juuksur", "pron": "یووکسور", "fa": "آرایشگر", "en": "hairdresser", "sent_et": "Juuksur: Vabandust!", "sent_pron": "یووکسور: واباندوست!", "sent_fa": "آرایشگر: ببخشید!", "sent_en": "Hairdresser: Sorry!", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Juuksur", "fa": "آرایشگر"}, {"et": "Vabandust", "fa": "ببخشید"}], "tables": []}}, {"emoji": "👱‍♂️", "et": "noormees", "pron": "نُئورمِئس", "fa": "مرد جوان، آقای جوان", "en": "young man", "sent_et": "Tere, noormees!", "sent_pron": "تِره، نُئورمِئس!", "sent_fa": "سلام، آقای جوان!", "sent_en": "Hello, young man!", "sent_src": "own", "extra": false, "review": false, "opp_et": "neiu", "opp_pron": "نِیئو", "bd": {"chips": [{"et": "Tere", "fa": "سلام"}, {"et": "noormees", "fa": "مرد جوان، آقای جوان"}], "tables": []}}, {"emoji": "👱‍♀️", "et": "neiu", "pron": "نِیئو", "fa": "دختر جوان، خانم جوان", "en": "young woman, miss", "sent_et": "Tere, neiu!", "sent_pron": "تِره، نِیئو!", "sent_fa": "سلام، خانم جوان!", "sent_en": "Hello, miss!", "sent_src": "own", "extra": true, "review": false, "opp_et": "noormees", "opp_pron": "نُئورمِئس", "bd": {"chips": [{"et": "Tere", "fa": "سلام"}, {"et": "neiu", "fa": "دختر جوان، خانم جوان"}], "tables": []}}, {"emoji": "🧳", "et": "reisija", "pron": "رِیسیا", "fa": "مسافر", "en": "passenger, traveller", "sent_et": "Reisija: Kui palju kell on?", "sent_pron": "رِیسیا: کوی پالیو کِلّ اُن؟", "sent_fa": "مسافر: ساعت چند است؟", "sent_en": "Passenger: What time is it?", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Reisija", "fa": "مسافر"}, {"et": "Kui", "fa": "چقدر (در «kui palju»)"}, {"et": "palju", "fa": "زیاد، خیلی"}, {"et": "kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": true}]}}, {"emoji": "🧑‍✈️", "et": "reisisaatja", "pron": "رِیسیسااتیا", "fa": "مأمورِ همراهِ مسافران در سفر (Keeleklikk: conductor)", "en": "conductor", "sent_et": "", "sent_pron": "", "sent_fa": "", "sent_en": "", "sent_src": "", "extra": false, "review": false, "opp_et": "", "opp_pron": ""}, {"emoji": "👩", "et": "Piret", "pron": "پیرِت", "fa": "پیرت (اسم زنانه)", "en": "Piret (a woman's name)", "sent_et": "Nägemist, Piret!", "sent_pron": "نَگِمیست، پیرِت!", "sent_fa": "خداحافظ، پیرت!", "sent_en": "Goodbye, Piret!", "sent_src": "own", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Nägemist", "fa": "خداحافظ، به امید دیدار"}, {"et": "Piret", "fa": "پیرت (اسم زنانه)"}], "tables": []}}, {"emoji": "👩‍🦰", "et": "Ülle", "pron": "üلّه", "fa": "اوله (اسم زنانه)", "en": "Ülle (a woman's name)", "sent_et": "Tere, Ülle!", "sent_pron": "تِره، üلّه!", "sent_fa": "سلام، اوله!", "sent_en": "Hello, Ülle!", "sent_src": "own", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Tere", "fa": "سلام"}, {"et": "Ülle", "fa": "اوله (اسم زنانه)"}], "tables": []}}], "gloss": [["kui", "کوی", "چقدر، در «kui palju»", "how, in \"kui palju\": how much"], ["palju", "پالیو", "زیاد، خیلی", "much, a lot"], ["kell", "کِلّ", "ساعت", "clock; o'clock, time"]], "counter": "2 / 8", "tag": "آدم‌ها", "kind": "group", "marks": [[0.0, 0], [4.78, 1], [15.69, 2], [26.39, 3], [36.74, 4], [48.25, 5], [53.52, 6], [63.98, 7]], "audio": "a/003-19371296.mp3"}, {"title_fa": "صداهای تعجب", "title_et": "Hüüatused", "title_en": "Exclamations", "part": "", "rows": [{"emoji": "🤕", "et": "ai", "pron": "آی", "fa": "آخ!", "en": "ouch!", "sent_et": "Klient: Ai!", "sent_pron": "کلیئِنت: آی!", "sent_fa": "مشتری: آخ!", "sent_en": "Customer: Ouch!", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Klient", "fa": "مشتری"}, {"et": "Ai", "fa": "آخ!"}], "tables": []}}, {"emoji": "🆘", "et": "appi", "pron": "آپّی", "fa": "کمک!؛ وای!", "en": "help!; oh dear!", "sent_et": "Ülle: Appi!", "sent_pron": "üلّه: آپّی!", "sent_fa": "اوله: وای!", "sent_en": "Ülle: Oh dear!", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Ülle", "fa": "اوله (اسم زنانه)"}, {"et": "Appi", "fa": "کمک!؛ وای!"}], "tables": []}}], "gloss": [], "counter": "3 / 8", "tag": "صداهای تعجب", "kind": "group", "marks": [[0.0, 0], [10.19, 1]], "audio": "a/004-09233b9e.mp3"}, {"title_fa": "تشکر", "title_et": "Tänamine", "title_en": "Thanks", "part": "", "rows": [{"emoji": "🤩", "et": "suur-suur", "pron": "سوور-سوور", "fa": "خیلی خیلی (بزرگ بزرگ)", "en": "very very (lit. big-big)", "sent_et": "Suur-suur aitäh!", "sent_pron": "سوور-سوور آیتَه!", "sent_fa": "خیلی خیلی ممنون!", "sent_en": "Thank you very, very much!", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Suur-suur", "fa": "خیلی خیلی (بزرگ بزرگ)"}, {"et": "aitäh", "fa": "ممنون"}], "tables": []}}, {"emoji": "😊", "et": "tänan", "pron": "تَنان", "fa": "ممنونم، تشکر می‌کنم", "en": "thank you (lit. I thank)", "sent_et": "Tänan, ema!", "sent_pron": "تَنان، اِما!", "sent_fa": "ممنونم، مامان!", "sent_en": "Thank you, Mom!", "sent_src": "own", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Tänan", "fa": "ممنونم (از tänama «تشکر کردن»)"}, {"et": "ema", "fa": "مادر، مامان"}], "tables": []}}], "gloss": [], "counter": "4 / 8", "tag": "تشکر", "kind": "group", "marks": [[0.0, 0], [11.2, 1]], "audio": "a/005-537cca0a.mp3"}, {"title_fa": "ساعت چند است؟", "title_et": "Mis kell on?", "title_en": "What time is it?", "part": "", "rows": [{"emoji": "❓", "et": "mis", "pron": "میس", "fa": "چه، چی", "en": "what", "sent_et": "Noormees: Mis kell on?", "sent_pron": "نُئورمِئس: میس کِلّ اُن؟", "sent_fa": "مرد جوان: ساعت چند است؟", "sent_en": "Young man: What time is it?", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Noormees", "fa": "مرد جوان، آقای جوان"}, {"et": "Mis", "fa": "چه، چی"}, {"et": "kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "🕐", "et": "kell", "pron": "کِلّ", "fa": "ساعت", "en": "clock; o'clock, time", "sent_et": "Kell on üks.", "sent_pron": "کِلّ اُن üکس.", "sent_fa": "ساعت یک است.", "sent_en": "It's one o'clock.", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "üks", "fa": "یک"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "🟰", "et": "on", "pron": "اُن", "fa": "است، هست", "en": "is", "sent_et": "", "sent_pron": "", "sent_fa": "", "sent_en": "", "sent_src": "", "extra": false, "review": false, "opp_et": "", "opp_pron": ""}, {"emoji": "📏", "et": "kui", "pron": "کوی", "fa": "چقدر (در «kui palju»)", "en": "how (in \"kui palju\": how much)", "sent_et": "", "sent_pron": "", "sent_fa": "", "sent_en": "", "sent_src": "", "extra": false, "review": false, "opp_et": "", "opp_pron": ""}, {"emoji": "📈", "et": "palju", "pron": "پالیو", "fa": "زیاد، خیلی", "en": "much, a lot", "sent_et": "Kohvi on palju.", "sent_pron": "کُهوی اُن پالیو.", "sent_fa": "قهوه زیاد است.", "sent_en": "There is a lot of coffee.", "sent_src": "own", "extra": false, "review": false, "opp_et": "vähe", "opp_pron": "وَهه", "bd": {"chips": [{"et": "Kohvi", "fa": "قهوه (شکلِ مفعولی)", "base": "kohv", "note": "partitiiv، چون «palju» (عدد یا مقدار) در جمله است"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "palju", "fa": "زیاد، خیلی"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "📉", "et": "vähe", "pron": "وَهه", "fa": "کم", "en": "little, not much", "sent_et": "Kohvi on vähe.", "sent_pron": "کُهوی اُن وَهه.", "sent_fa": "قهوه کم است.", "sent_en": "There is little coffee.", "sent_src": "own", "extra": true, "review": false, "opp_et": "palju", "opp_pron": "پالیو", "bd": {"chips": [{"et": "Kohvi", "fa": "قهوه (شکلِ مفعولی)", "base": "kohv", "note": "partitiiv، چون «vähe» (عدد یا مقدار) در جمله است"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "vähe", "fa": "کم"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "✅", "et": "juba", "pron": "یوبا", "fa": "دیگر، همین حالا (زودتر از انتظار)", "en": "already", "sent_et": "Appi, juba kaksteist!", "sent_pron": "آپّی، یوبا کاکستِیست!", "sent_fa": "وای، ساعت دوازده شد!", "sent_en": "Oh dear, it's already twelve!", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Appi", "fa": "کمک!؛ وای!"}, {"et": "juba", "fa": "دیگر، همین حالا (زودتر از انتظار)"}, {"et": "kaksteist", "fa": "دوازده"}], "tables": []}}, {"emoji": "⏱️", "et": "hetk", "pron": "هِتک", "fa": "لحظه", "en": "moment", "sent_et": "Üks hetk, ma kohe vaatan.", "sent_pron": "üکس هِتک، ما کُهه وااتان.", "sent_fa": "یک لحظه، الان نگاه می‌کنم.", "sent_en": "Just a moment, I'll have a look.", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Üks", "fa": "یک"}, {"et": "hetk", "fa": "لحظه"}, {"et": "ma", "base": "", "fa": "من", "note": ""}, {"et": "kohe", "fa": "الان، فوراً"}, {"et": "vaatan", "base": "vaatama", "fa": "نگاه کردن", "note": "شکلِ «من»"}], "tables": [{"key": "p:n", "head": "ma, sa, ta, …", "head_fa": "فاعل — همین شکل برای همهٔ ضمیرها", "parts": [["", [["ma / mina", "ما", "من"], ["sa / sina", "سا", "تو"], ["ta / tema", "تا", "او"], ["me / meie", "مه", "ما"], ["te / teie", "ته", "شما"], ["nad / nemad", "ناد", "آن‌ها"]]]], "note": "", "open": true}, {"key": "v:vaatama", "head": "vaatama / vaadata", "head_fa": "نگاه کردن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["vaatama, vaadata", "وااتاما، وااداتا", "نگاه کردن"]]], ["زمانِ حال", [["ma vaatan", "ما وااتان", "من نگاه می‌کنم"], ["sa vaatad", "سا وااتاد", "تو نگاه می‌کنی"], ["ta vaatab", "تا وااتاب", "او نگاه می‌کند"], ["me vaatame", "مه وااتامه", "ما نگاه می‌کنیم"], ["te vaatate", "ته وااتاته", "شما نگاه می‌کنید"], ["nad vaatavad", "ناد وااتاواد", "آن‌ها نگاه می‌کنند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei vaata", "اِی وااتا", "نگاه نمی‌کنم، نگاه نمی‌کنی، نگاه نمی‌کند، …"]]], ["امری", [["vaata!", "وااتا", "نگاه کن!"], ["vaadake!", "وااداکه", "نگاه کنید!"], ["ära vaata!", "اَرا وااتا", "نگاه نکن!"], ["ärge vaadake!", "اَرگه وااداکه", "نگاه نکنید!"]]]], "note": "", "open": true}]}}, {"emoji": "👀", "et": "vaatan", "pron": "وااتان", "fa": "نگاه می‌کنم", "en": "I look", "sent_et": "Kohe vaatan.", "sent_pron": "کُهه وااتان.", "sent_fa": "الان نگاه می‌کنم.", "sent_en": "I'll have a look right away.", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kohe", "fa": "الان، فوراً"}, {"et": "vaatan", "base": "vaatama", "fa": "نگاه کردن", "note": "شکلِ «من»"}], "tables": [{"key": "v:vaatama", "head": "vaatama / vaadata", "head_fa": "نگاه کردن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["vaatama, vaadata", "وااتاما، وااداتا", "نگاه کردن"]]], ["زمانِ حال", [["ma vaatan", "ما وااتان", "من نگاه می‌کنم"], ["sa vaatad", "سا وااتاد", "تو نگاه می‌کنی"], ["ta vaatab", "تا وااتاب", "او نگاه می‌کند"], ["me vaatame", "مه وااتامه", "ما نگاه می‌کنیم"], ["te vaatate", "ته وااتاته", "شما نگاه می‌کنید"], ["nad vaatavad", "ناد وااتاواد", "آن‌ها نگاه می‌کنند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei vaata", "اِی وااتا", "نگاه نمی‌کنم، نگاه نمی‌کنی، نگاه نمی‌کند، …"]]], ["امری", [["vaata!", "وااتا", "نگاه کن!"], ["vaadake!", "وااداکه", "نگاه کنید!"], ["ära vaata!", "اَرا وااتا", "نگاه نکن!"], ["ärge vaadake!", "اَرگه وااداکه", "نگاه نکنید!"]]]], "note": "", "open": false}]}}], "gloss": [["üks", "üکس", "یک", "one"], ["kaksteist", "کاکستِیست", "دوازده", "twelve"]], "counter": "5 / 8", "tag": "ساعت چند است؟", "kind": "group", "marks": [[0.0, 0], [11.23, 1], [21.33, 2], [25.36, 3], [29.5, 4], [39.67, 5], [49.63, 6], [60.67, 7], [71.27, 8]], "audio": "a/006-867fc7f3.mp3"}, {"title_fa": "عددها", "title_et": "Numbrid 1–12", "title_en": "Numbers 1–12", "part": "1 / 2", "rows": [{"emoji": "1️⃣", "et": "üks", "pron": "üکس", "fa": "یک", "en": "one", "sent_et": "", "sent_pron": "", "sent_fa": "", "sent_en": "", "sent_src": "", "extra": false, "review": false, "opp_et": "", "opp_pron": ""}, {"emoji": "2️⃣", "et": "kaks", "pron": "کاکس", "fa": "دو", "en": "two", "sent_et": "Kell on kaks.", "sent_pron": "کِلّ اُن کاکس.", "sent_fa": "ساعت دو است.", "sent_en": "It's two o'clock.", "sent_src": "own", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "kaks", "fa": "دو"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "3️⃣", "et": "kolm", "pron": "کُلم", "fa": "سه", "en": "three", "sent_et": "Kell on kolm.", "sent_pron": "کِلّ اُن کُلم.", "sent_fa": "ساعت سه است.", "sent_en": "It's three o'clock.", "sent_src": "own", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "kolm", "fa": "سه"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "4️⃣", "et": "neli", "pron": "نِلی", "fa": "چهار", "en": "four", "sent_et": "Kell on neli.", "sent_pron": "کِلّ اُن نِلی.", "sent_fa": "ساعت چهار است.", "sent_en": "It's four o'clock.", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "neli", "fa": "چهار"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "5️⃣", "et": "viis", "pron": "وییس", "fa": "پنج", "en": "five", "sent_et": "Kell on viis.", "sent_pron": "کِلّ اُن وییس.", "sent_fa": "ساعت پنج است.", "sent_en": "It's five o'clock.", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "viis", "fa": "پنج"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "6️⃣", "et": "kuus", "pron": "کووس", "fa": "شش", "en": "six", "sent_et": "Kell on kuus.", "sent_pron": "کِلّ اُن کووس.", "sent_fa": "ساعت شش است.", "sent_en": "It's six o'clock.", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "kuus", "fa": "شش"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}], "gloss": [], "counter": "6 / 8", "tag": "عددها", "kind": "group", "marks": [[0.0, 0], [4.13, 1], [14.5, 2], [24.39, 3], [34.58, 4], [44.74, 5]], "audio": "a/007-c429fdfb.mp3"}, {"title_fa": "عددها", "title_et": "Numbrid 1–12", "title_en": "Numbers 1–12", "part": "2 / 2", "rows": [{"emoji": "7️⃣", "et": "seitse", "pron": "سِیتسه", "fa": "هفت", "en": "seven", "sent_et": "Kell on juba seitse.", "sent_pron": "کِلّ اُن یوبا سِیتسه.", "sent_fa": "ساعت دیگر هفت است.", "sent_en": "It's already seven o'clock.", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "juba", "fa": "دیگر، همین حالا (زودتر از انتظار)"}, {"et": "seitse", "fa": "هفت"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "8️⃣", "et": "kaheksa", "pron": "کاهِکسا", "fa": "هشت", "en": "eight", "sent_et": "Kell on kaheksa.", "sent_pron": "کِلّ اُن کاهِکسا.", "sent_fa": "ساعت هشت است.", "sent_en": "It's eight o'clock.", "sent_src": "own", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "kaheksa", "fa": "هشت"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "9️⃣", "et": "üheksa", "pron": "üهِکسا", "fa": "نه", "en": "nine", "sent_et": "Kell on üheksa.", "sent_pron": "کِلّ اُن üهِکسا.", "sent_fa": "ساعت نه است.", "sent_en": "It's nine o'clock.", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "üheksa", "fa": "نه"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "🔟", "et": "kümme", "pron": "کüمّه", "fa": "ده", "en": "ten", "sent_et": "Kell on kümme.", "sent_pron": "کِلّ اُن کüمّه.", "sent_fa": "ساعت ده است.", "sent_en": "It's ten o'clock.", "sent_src": "own", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "kümme", "fa": "ده"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "🕚", "et": "üksteist", "pron": "üکستِیست", "fa": "یازده", "en": "eleven", "sent_et": "Kell on üksteist.", "sent_pron": "کِلّ اُن üکستِیست.", "sent_fa": "ساعت یازده است.", "sent_en": "It's eleven o'clock.", "sent_src": "own", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "üksteist", "fa": "یازده"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "🕛", "et": "kaksteist", "pron": "کاکستِیست", "fa": "دوازده", "en": "twelve", "sent_et": "Kell on kaksteist.", "sent_pron": "کِلّ اُن کاکستِیست.", "sent_fa": "ساعت دوازده است.", "sent_en": "It's twelve o'clock.", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "kaksteist", "fa": "دوازده"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}], "gloss": [], "counter": "7 / 8", "tag": "عددها", "kind": "group", "marks": [[0.0, 0], [11.05, 1], [21.49, 2], [31.78, 3], [41.72, 4], [52.55, 5]], "audio": "a/008-d7ebf489.mp3"}, {"title_fa": "نیم و ربع", "title_et": "Pool ja veerand", "title_en": "Half and quarter", "part": "", "rows": [{"emoji": "🕡", "et": "pool", "pron": "پُئول", "fa": "نیم؛ «pool seitse» = نیم ساعت مانده به هفت = شش و نیم", "en": "half (\"pool seitse\" = half to seven = 6:30)", "sent_et": "Kell on pool seitse.", "sent_pron": "کِلّ اُن پُئول سِیتسه.", "sent_fa": "ساعت شش و نیم است.", "sent_en": "It's half past six.", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "pool", "fa": "نیم؛ «pool seitse» = نیم ساعت مانده به هفت = شش و نیم"}, {"et": "seitse", "fa": "هفت"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "🕒", "et": "veerand", "pron": "وِئراند", "fa": "ربع؛ «veerand kolm» = یک ربع از راهِ سه = دو و ربع", "en": "quarter (\"veerand kolm\" = 2:15)", "sent_et": "Kell on veerand kolm.", "sent_pron": "کِلّ اُن وِئراند کُلم.", "sent_fa": "ساعت دو و ربع است.", "sent_en": "It's quarter past two.", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "veerand", "fa": "ربع؛ «veerand kolm» = یک ربع از راهِ سه = دو و ربع"}, {"et": "kolm", "fa": "سه"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}, {"emoji": "🕦", "et": "kolmveerand", "pron": "کُلموِئراند", "fa": "سه ربع؛ «kolmveerand kaksteist» = یک ربع به دوازده", "en": "three quarters (\"kolmveerand kaksteist\" = 11:45)", "sent_et": "Kell on kolmveerand kaksteist.", "sent_pron": "کِلّ اُن کُلموِئراند کاکستِیست.", "sent_fa": "ساعت یک ربع به دوازده است.", "sent_en": "It's quarter to twelve.", "sent_src": "kk", "extra": false, "review": false, "opp_et": "", "opp_pron": "", "bd": {"chips": [{"et": "Kell", "fa": "ساعت"}, {"et": "on", "base": "olema", "fa": "بودن", "note": "شکلِ «او» و «آن‌ها» (هر دو on)"}, {"et": "kolmveerand", "fa": "سه ربع؛ «kolmveerand kaksteist» = یک ربع به دوازده"}, {"et": "kaksteist", "fa": "دوازده"}], "tables": [{"key": "v:olema", "head": "olema / olla", "head_fa": "بودن — همهٔ شکل‌ها", "parts": [["دو شکلِ مصدر", [["olema, olla", "اُلِما، اُلّا", "بودن"]]], ["زمانِ حال", [["ma olen", "ما اُلِن", "من هستم"], ["sa oled", "سا اُلِد", "تو هستی"], ["ta on", "تا اُن", "او است"], ["me oleme", "مه اُلِمه", "ما هستیم"], ["te olete", "ته اُلِته", "شما هستید"], ["nad on", "ناد اُن", "آن‌ها هستند"]]], ["منفی (برای همهٔ ضمیرها یکی است)", [["ei ole", "اِی اُله", "نیستم، نیستی، نیست، …"], ["pole", "پُله", "نیست"]]], ["امری", [["ole!", "اُله", "باش!"], ["olge!", "اُلگه", "باشید!"], ["ära ole!", "اَرا اُله", "نباش!"], ["ärge olge!", "اَرگه اُلگه", "نباشید!"]]]], "note": "on هم برای «او» است هم برای «آن‌ها»؛ ei ole = pole", "open": false}]}}], "gloss": [], "counter": "8 / 8", "tag": "نیم و ربع", "kind": "group", "marks": [[0.0, 0], [10.49, 1], [21.75, 2]], "audio": "a/009-0b8cfa47.mp3"}, {"title_fa": "آزمون نوشتن", "title_et": "Kirjuta!", "sub_fa": "معنی را می‌بینی، کلمهٔ استونیایی را بنویس", "kind": "title"}, {"items": [{"emoji": "😅", "et": "vabandage", "fa": "ببخشید (رسمی، یا به چند نفر)", "en": "excuse me, sorry (formal / to several people)", "audio": "a/q00-d1c5842a.mp3"}, {"emoji": "🤲", "et": "anna", "fa": "بده! (به یک نفر)؛ در «Anna andeks!» = ببخش!", "en": "give! (to one person)", "audio": "a/q01-fa618def.mp3"}, {"emoji": "🙏", "et": "andke", "fa": "بدهید! (رسمی، یا به چند نفر)؛ در «Andke andeks!» = ببخشید!", "en": "give! (formal / to several people)", "audio": "a/q02-b1bc7855.mp3"}, {"emoji": "💞", "et": "andeks", "fa": "بخشش؛ فقط در «anna andeks / andke andeks» = ببخش، ببخشید", "en": "forgiveness (in \"anna andeks\": forgive me)", "audio": "a/q03-ead3e458.mp3"}, {"emoji": "❌", "et": "viga", "fa": "اشتباه، ایراد؛ «Pole viga!» = اشکالی ندارد!", "en": "mistake, fault", "audio": "a/q04-d42738af.mp3"}, {"emoji": "🤷", "et": "hullu", "fa": "در «Pole hullu!» = مهم نیست، اشکالی ندارد", "en": "(in \"Pole hullu!\") it's not bad", "audio": "a/q05-ec51e8a8.mp3"}, {"emoji": "🧑‍💼", "et": "klient", "fa": "مشتری", "en": "client, customer", "audio": "a/q06-68045662.mp3"}, {"emoji": "💇", "et": "juuksur", "fa": "آرایشگر", "en": "hairdresser", "audio": "a/q07-7fa317e3.mp3"}, {"emoji": "👱‍♂️", "et": "noormees", "fa": "مرد جوان، آقای جوان", "en": "young man", "audio": "a/q08-14d20302.mp3"}, {"emoji": "👱‍♀️", "et": "neiu", "fa": "دختر جوان، خانم جوان", "en": "young woman, miss", "audio": "a/q09-123c1be5.mp3"}, {"emoji": "🧳", "et": "reisija", "fa": "مسافر", "en": "passenger, traveller", "audio": "a/q10-a96af2d9.mp3"}, {"emoji": "🧑‍✈️", "et": "reisisaatja", "fa": "مأمورِ همراهِ مسافران در سفر (Keeleklikk: conductor)", "en": "conductor", "audio": "a/q11-0b3d9d8a.mp3"}, {"emoji": "👩", "et": "Piret", "fa": "پیرت (اسم زنانه)", "en": "Piret (a woman's name)", "audio": "a/q12-9b7168cc.mp3"}, {"emoji": "👩‍🦰", "et": "Ülle", "fa": "اوله (اسم زنانه)", "en": "Ülle (a woman's name)", "audio": "a/q13-df4cea36.mp3"}, {"emoji": "🤕", "et": "ai", "fa": "آخ!", "en": "ouch!", "audio": "a/q14-a01130cc.mp3"}, {"emoji": "🆘", "et": "appi", "fa": "کمک!؛ وای!", "en": "help!; oh dear!", "audio": "a/q15-95a1e4dc.mp3"}, {"emoji": "🤩", "et": "suur-suur", "fa": "خیلی خیلی (بزرگ بزرگ)", "en": "very very (lit. big-big)", "audio": "a/q16-3793a2f8.mp3"}, {"emoji": "😊", "et": "tänan", "fa": "ممنونم، تشکر می‌کنم", "en": "thank you (lit. I thank)", "audio": "a/q17-e380dbe0.mp3"}, {"emoji": "❓", "et": "mis", "fa": "چه، چی", "en": "what", "audio": "a/q18-7e2c923a.mp3"}, {"emoji": "🕐", "et": "kell", "fa": "ساعت", "en": "clock; o'clock, time", "audio": "a/q19-21ff9375.mp3"}, {"emoji": "🟰", "et": "on", "fa": "است، هست", "en": "is", "audio": "a/q20-9cbccca0.mp3"}, {"emoji": "📏", "et": "kui", "fa": "چقدر (در «kui palju»)", "en": "how (in \"kui palju\": how much)", "audio": "a/q21-6554e70f.mp3"}, {"emoji": "📈", "et": "palju", "fa": "زیاد، خیلی", "en": "much, a lot", "audio": "a/q22-16b43e42.mp3"}, {"emoji": "📉", "et": "vähe", "fa": "کم", "en": "little, not much", "audio": "a/q23-662e5a50.mp3"}, {"emoji": "✅", "et": "juba", "fa": "دیگر، همین حالا (زودتر از انتظار)", "en": "already", "audio": "a/q24-51fad49a.mp3"}, {"emoji": "⏱️", "et": "hetk", "fa": "لحظه", "en": "moment", "audio": "a/q25-a65a3a9b.mp3"}, {"emoji": "👀", "et": "vaatan", "fa": "نگاه می‌کنم", "en": "I look", "audio": "a/q26-1d3f723a.mp3"}, {"emoji": "1️⃣", "et": "üks", "fa": "یک", "en": "one", "audio": "a/q27-2ef66646.mp3"}, {"emoji": "2️⃣", "et": "kaks", "fa": "دو", "en": "two", "audio": "a/q28-da25e537.mp3"}, {"emoji": "3️⃣", "et": "kolm", "fa": "سه", "en": "three", "audio": "a/q29-871b28fa.mp3"}, {"emoji": "4️⃣", "et": "neli", "fa": "چهار", "en": "four", "audio": "a/q30-4dd761b0.mp3"}, {"emoji": "5️⃣", "et": "viis", "fa": "پنج", "en": "five", "audio": "a/q31-ab9d3e58.mp3"}, {"emoji": "6️⃣", "et": "kuus", "fa": "شش", "en": "six", "audio": "a/q32-c0d31e25.mp3"}, {"emoji": "7️⃣", "et": "seitse", "fa": "هفت", "en": "seven", "audio": "a/q33-cbd63784.mp3"}, {"emoji": "8️⃣", "et": "kaheksa", "fa": "هشت", "en": "eight", "audio": "a/q34-dfd10f33.mp3"}, {"emoji": "9️⃣", "et": "üheksa", "fa": "نه", "en": "nine", "audio": "a/q35-d164c1b5.mp3"}, {"emoji": "🔟", "et": "kümme", "fa": "ده", "en": "ten", "audio": "a/q36-329b9257.mp3"}, {"emoji": "🕚", "et": "üksteist", "fa": "یازده", "en": "eleven", "audio": "a/q37-e080233a.mp3"}, {"emoji": "🕛", "et": "kaksteist", "fa": "دوازده", "en": "twelve", "audio": "a/q38-161bec01.mp3"}, {"emoji": "🕡", "et": "pool", "fa": "نیم؛ «pool seitse» = نیم ساعت مانده به هفت = شش و نیم", "en": "half (\"pool seitse\" = half to seven = 6:30)", "audio": "a/q39-985b7f0e.mp3"}, {"emoji": "🕒", "et": "veerand", "fa": "ربع؛ «veerand kolm» = یک ربع از راهِ سه = دو و ربع", "en": "quarter (\"veerand kolm\" = 2:15)", "audio": "a/q40-cbad4a12.mp3"}, {"emoji": "🕦", "et": "kolmveerand", "fa": "سه ربع؛ «kolmveerand kaksteist» = یک ربع به دوازده", "en": "three quarters (\"kolmveerand kaksteist\" = 11:45)", "audio": "a/q41-8123905e.mp3"}], "tag": "آزمون", "kind": "quiz"}]}</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const UI = D.meta.ui || {};
+const P = D.pages;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rich = s => esc(s).replace(/\[\[(.+?)\]\]/g, '<bdi class="et">$1</bdi>');
+const track = document.getElementById('track');
+const audio = new Audio();
+const KEY = 'eesti-deck-' + D.meta.num + '-' + (D.meta.version || '');
+let cur = 0, playing = true, started = false, timer = null;
+
+document.getElementById('title').textContent = 'Tund ' + D.meta.num + ' · ' + D.meta.title_et;
+document.getElementById('startTitle').textContent = D.meta.title_fa;
+document.getElementById('ver').textContent = 'Tund ' + D.meta.num + ' · ' + D.meta.title_et + (D.meta.version ? ' · ' + D.meta.version : '');
+
+function bdHtml(b) {
+  if (!b || !b.chips || !b.chips.length) return '';
+  const chip = c => `<div class="bdc"><div class="bdw"><b class="et" dir="ltr">${esc(c.et)}</b> <span class="fa">= ${esc(c.fa)}</span></div>${c.base || c.note ? `<div class="bdn fa">${c.base ? `${esc(UI.extra_base || '')} <b class="et" dir="ltr">${esc(c.base)}</b>` : ''}${c.base && c.note ? ' · ' : ''}${c.note ? esc(c.note) : ''}</div>` : ''}</div>`;
+  const row = r => `<tr><td class="et">${esc(r[0])}<div class="pr">${esc(r[1])}</div></td><td class="fa">${esc(r[2])}</td></tr>`;
+  const table = t => `<details class="bdt"${t.open ? ' open' : ''}><summary><b class="et">${esc(t.head)}</b> · <span class="fa">${esc(t.head_fa)}</span></summary>
+    ${t.parts.map(([h, rows]) => `${h ? `<div class="bdh fa">${esc(h)}</div>` : ''}<table>${rows.map(row).join('')}</table>`).join('')}${t.note ? `<div class="bdh fa">${esc(t.note)}</div>` : ''}</details>`;
+  return `<div class="bd"><div class="bdl">${b.chips.map(chip).join('')}</div>${b.tables.map(table).join('')}</div>`;
+}
+function glossHtml(g) {
+  if (!g || !g.length) return '';
+  return `<div class="gl fa"><span class="glh">کلمهٔ تازه:</span> ${g.map(x => `<span class="gi" dir="rtl">(<bdi class="et">${esc(x[0])}</bdi> <span class="pr">${esc(x[1])}</span> = ${esc(x[2])}${x[3] ? ` / <bdi class="en">${esc(x[3])}</bdi>` : ''})</span>`).join(' ')}</div>`;
+}
+function cellHtml(kind, c) {
+  if (kind === 'L') return `<td class="L"><bdi class="et">${esc(c)}</bdi></td>`;
+  if (kind === 'fa') return `<td class="fa">${rich(c)}</td>`;
+  if (kind === 'en') return `<td class="en" dir="ltr">${esc(c)}</td>`;
+  if (!c.et) return '<td></td>';
+  return `<td><bdi class="et">${esc(c.et)}</bdi><span class="pr">${esc(c.pron)}</span>${c.fa ? `<span class="tf">${esc(c.fa)}</span>` : ''}${c.en ? `<span class="te en">${esc(c.en)}</span>` : ''}</td>`;
+}
+function tableHtml(t) {
+  if (!t) return '';
+  return `<table class="lt" dir="rtl"><thead><tr>${t.head.map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map((c, i) => cellHtml(t.cols[i], c)).join('')}</tr>`).join('')}</tbody></table>`;
+}
+function card(p) {
+  if (p.kind === 'lesson') return `<div class="card lesson"><div class="gt fa">${rich(p.h)}</div>
+    ${(p.p || []).map(l => `<p class="lp fa">${rich(l)}</p>`).join('')}${tableHtml(p.table)}
+    ${(p.p2 || []).map(l => `<p class="lp fa">${rich(l)}</p>`).join('')}${glossHtml(p.gloss)}</div>`;
+  if (p.kind === 'title') return `<div class="card"><div class="ttl fa">${rich(p.title_fa)}</div><div class="big et">${esc(p.title_et)}</div><div class="sub fa">${rich(p.sub_fa)}</div></div>`;
+  if (p.kind === 'word') return `<div class="card${p.opp ? ' has-opp' : ''}">
+    <div class="emo">${esc(p.emoji)}</div><div class="w et" style="--fit:${(118 / Math.max(p.et.length, 1)).toFixed(2)}vw">${esc(p.et)}</div>
+    <div class="wpr pr">${esc(p.pron)}</div><div class="wfa fa">${esc(p.fa)}</div>
+    ${p.en ? `<div class="wen en">${esc(p.en)}</div>` : ''}
+    ${p.sent_et ? `<div class="sent"><div class="s et">${esc(p.sent_et)}</div><div class="spr pr">${esc(p.sent_pron)}</div>
+    <div class="sfa fa">${esc(p.sent_fa)}</div>${p.sent_en ? `<div class="sen en">${esc(p.sent_en)}</div>` : ''}${p.sent_src ? `<div class="src fa">${esc(p.sent_src === 'kk' ? (UI.sent_kk || '') : p.sent_src === 'kk_opt' ? (UI.sent_kk_opt || '') : (UI.sent_own || ''))}</div>` : ''}</div>` : ''}
+    ${p.opp ? `<div class="opp"><div class="oh"><span class="arrow">↔</span><span class="ow et">${esc(p.opp.opp)}</span><span class="pr">${esc(p.opp.opp_pron)}</span><span class="fa">${esc(p.opp.opp_fa)}</span><span class="en">${esc(p.opp.opp_en)}</span></div>
+    <div class="s et">${esc(p.opp.sent_et)}</div><div class="spr pr">${esc(p.opp.sent_pron)}</div><div class="sfa fa">${esc(p.opp.sent_fa)}</div><div class="sen en">${esc(p.opp.sent_en)}</div></div>` : ''}${glossHtml(p.gloss)}</div>`;
+  if (p.kind === 'text') return `<div class="card"><div class="big et">${esc(p.et)}</div><div class="spr pr">${esc(p.pron)}</div>
+    <div class="sfa fa">${esc(p.fa)}</div>${p.en ? `<div class="sen en">${esc(p.en)}</div>` : ''}${glossHtml(p.gloss)}</div>`;
+  if (p.kind === 'group') return `<div class="card grp"><div class="gh"><div class="gt fa">${esc(p.title_fa)}</div><div class="get et">${esc(p.title_et)}</div><div class="gen en">${esc(p.title_en)}</div>${p.part ? `<div class="gpart">${esc(p.part)}</div>` : ''}</div>
+    ${p.rows.map((w, r) => `<div class="gr" data-r="${r}"><div class="grw"><span class="gemo">${esc(w.emoji)}</span><span class="gw et">${esc(w.et)}</span><span class="pr" dir="rtl">${esc(w.pron)}</span>${w.opp_et ? `<span class="gopp">↔ <b class="et">${esc(w.opp_et)}</b></span>` : ''}</div>
+    ${w.extra ? `<div class="xtag fa">${esc(UI.extra_tag || '')}</div>` : ''}${w.review ? `<div class="xtag fa">${esc(UI.extra_review || '')}</div>` : ''}<div class="gm"><span class="fa">${esc(w.fa)}</span> · <bdi class="en">${esc(w.en)}</bdi></div>
+    ${w.sent_et ? `<div class="gs"><div class="et">${esc(w.sent_et)}</div><div class="pr">${esc(w.sent_pron)}</div><div class="fa">${esc(w.sent_fa)}</div><div class="en">${esc(w.sent_en)}</div>${w.sent_src ? `<div class="src fa">${esc(w.sent_src === 'kk' ? (UI.sent_kk || '') : w.sent_src === 'kk_opt' ? (UI.sent_kk_opt || '') : (UI.sent_own || ''))}</div>` : ''}${bdHtml(w.bd)}</div>` : ''}</div>`).join('')}${glossHtml(p.gloss)}</div>`;
+  if (p.kind === 'quiz') return `<div class="card quiz" id="quiz"></div>`;
+  if (p.kind === 'explain') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div><div class="ex fa">${p.lines.map(l => `<p>${rich(l)}</p>`).join('')}</div></div>`;
+  if (p.kind === 'grammar') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div>
+    <div class="formula fa">${p.formula_fa.map(l => /[\u0600-\u06FF]/.test(l) ? `<div>${rich(l)}</div>` : `<div dir="ltr">${rich(l)}</div>`).join('')}</div>
+    <div class="big et" style="margin-top:12px">${esc(p.et)}</div><div class="spr pr">${esc(p.pron)}</div><div class="sfa fa">${esc(p.fa)}</div>${p.en ? `<div class="sen en">${esc(p.en)}</div>` : ''}${glossHtml(p.gloss)}</div>`;
+  return '';
+}
+track.innerHTML = P.map((p, i) => `<section class="page" data-i="${i}">${card(p)}</section>`).join('');
+const pages = [...track.children];
+function fitAll() {
+  pages.forEach(pg => {
+    const c = pg.firstElementChild;
+    if (!c || c.id === 'quiz' || c.classList.contains('grp')) return;
+    c.style.zoom = '';
+    let z = 1;
+    while (pg.scrollHeight > pg.clientHeight && z > 0.55) { z -= 0.03; c.style.zoom = z; }
+  });
+}
+let fitTimer = null;
+window.addEventListener('resize', () => { clearTimeout(fitTimer); fitTimer = setTimeout(fitAll, 150); });
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(fitAll);
+
+function stop() { clearTimeout(timer); timer = null; audio.pause(); }
+function loop(i) {
+  stop();
+  const p = P[i];
+  if (!started || !playing || !p.audio) return;
+  audio.src = p.audio;
+  audio.currentTime = 0;
+  audio.play().catch(e => { if (e && e.name === 'NotAllowedError') { playing = false; ui(); } });
+}
+// group pages: highlight the word row that is being read and keep it in view
+let onRow = -1;
+function markRow(r) {
+  if (r === onRow) return;
+  onRow = r;
+  const pg = pages[cur];
+  pg.querySelectorAll('.gr.on').forEach(e => e.classList.remove('on'));
+  const el = r >= 0 ? pg.querySelector(`.gr[data-r="${r}"]`) : null;
+  if (el) { el.classList.add('on'); el.scrollIntoView({block: 'nearest', behavior: 'smooth'}); }
+}
+audio.addEventListener('timeupdate', () => {
+  const m = P[cur].marks;
+  if (!m) return;
+  let r = -1;
+  for (const [t, i] of m) if (audio.currentTime >= t) r = i;
+  markRow(r);
+});
+audio.addEventListener('ended', () => {
+  const i = cur;
+  timer = setTimeout(() => { if (i === cur && playing) loop(i); }, 5000);
+});
+function ui() {
+  const p = P[cur];
+  document.getElementById('count').textContent = (cur + 1) + ' / ' + P.length;
+  document.getElementById('tag').textContent = p.tag || '';
+  document.getElementById('prog').style.width = ((cur + 1) / P.length * 100) + '%';
+  document.getElementById('prev').disabled = cur === 0;
+  document.getElementById('next').disabled = cur === P.length - 1;
+  document.getElementById('play').textContent = playing ? '⏸ توقف' : '▶ پخش';
+}
+function setCur(i) {
+  if (i === cur && audio.src) return;
+  if (pages[cur]) pages[cur].querySelectorAll('.gr.on').forEach(e => e.classList.remove('on'));
+  onRow = -1;
+  cur = i;
+  try { localStorage.setItem(KEY, String(i)); } catch (e) {}
+  ui();
+  loop(i);
+}
+function go(i) {
+  i = Math.max(0, Math.min(P.length - 1, i));
+  pages[i].scrollIntoView({behavior: 'instant', inline: 'center', block: 'nearest'});
+  setCur(i);
+}
+const io = new IntersectionObserver(es => {
+  es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > 0.6) setCur(Number(e.target.dataset.i)); });
+}, {root: track, threshold: [0.6]});
+pages.forEach(p => io.observe(p));
+
+document.getElementById('prev').onclick = () => go(cur - 1);
+document.getElementById('next').onclick = () => go(cur + 1);
+document.getElementById('play').onclick = () => { playing = !playing; ui(); playing ? loop(cur) : stop(); };
+document.getElementById('go').onclick = () => {
+  started = true; playing = true;
+  document.getElementById('start').hidden = true;
+  ui(); loop(cur);
+};
+document.addEventListener('keydown', e => {
+  if (e.target.closest && e.target.closest('input')) return;
+  if (e.key === 'ArrowRight') go(cur + 1);
+  if (e.key === 'ArrowLeft') go(cur - 1);
+  if (e.key === ' ') { e.preventDefault(); document.getElementById('play').click(); }
+});
+// ---------- writing test ----------
+const QP = P.find(p => p.kind === 'quiz');
+const qbox = document.getElementById('quiz');
+if (QP && qbox) {
+  const U = D.meta.ui || {};
+  const qa = new Audio();
+  const norm = s => s.normalize('NFC').toLowerCase().replace(/[.,!?;:…"«»()]/g, ' ').replace(/[\u2010-\u2015-]/g, '-').replace(/\s+/g, ' ').trim();
+  const plain = s => s.replace(/õ/g, 'o').replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/š/g, 's').replace(/ž/g, 'z');
+  const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  // letters of the right answer that the learner's answer does not match (longest common subsequence)
+  function marked(right, got) {
+    const a = [...right], b = [...got], n = a.length, m = b.length;
+    const L = Array.from({length: n + 1}, () => new Array(m + 1).fill(0));
+    for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--)
+      L[i][j] = a[i].toLowerCase() === b[j].toLowerCase() ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+    const keep = new Array(n).fill(false);
+    for (let i = 0, j = 0; i < n && j < m;) {
+      if (a[i].toLowerCase() === b[j].toLowerCase()) { keep[i] = true; i++; j++; }
+      else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++;
+    }
+    return a.map((c, i) => keep[i] || !/\p{L}/u.test(c) ? esc(c) : `<mark>${esc(c)}</mark>`).join('');
+  }
+  let order = [], at = 0, right = 0, wrong = [], answered = false;
+  function intro() {
+    qbox.innerHTML = `<div class="gt fa">${esc(U.quiz_title)}</div><p class="lp fa">${esc(U.quiz_intro)}</p>
+      <p class="note fa">${esc(U.quiz_note)}</p><div class="qb"><button class="main" id="qgo">${esc(U.quiz_start)} (${QP.items.length})</button></div>`;
+    document.getElementById('qgo').onclick = () => begin(QP.items);
+  }
+  const top = () => { qbox.parentElement.scrollTop = 0; };
+  function begin(list) { order = shuffle(list); at = 0; right = 0; wrong = []; ask(); }
+  function ask() {
+    if (at >= order.length) return done();
+    const q = order[at]; answered = false; top();
+    qbox.innerHTML = `<div class="qn">${at + 1} / ${order.length}</div><div class="emo">${esc(q.emoji)}</div>
+      <div class="qfa fa">${esc(q.fa)}</div>${q.en ? `<div class="qen en">${esc(q.en)}</div>` : ''}
+      <input class="qin" id="qin" type="text" dir="ltr" lang="et" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="${esc(U.quiz_placeholder)}">
+      <div class="keys">${['õ', 'ä', 'ö', 'ü', 'š', 'ž'].map(k => `<button type="button" data-k="${k}">${k}</button>`).join('')}</div>
+      <div class="fb fa" id="qfb" aria-live="polite"></div>
+      <div class="qb"><button class="main" id="qok">${esc(U.quiz_check)}</button>${q.audio ? `<button id="qlisten">${esc(U.quiz_listen)}</button>` : ''}<button id="qskip">${esc(U.quiz_skip)}</button></div>`;
+    const inp = document.getElementById('qin');
+    qbox.querySelectorAll('.keys button').forEach(b => {
+      b.onmousedown = e => e.preventDefault();
+      b.onclick = () => {
+        const s = inp.selectionStart ?? inp.value.length, e2 = inp.selectionEnd ?? inp.value.length;
+        inp.value = inp.value.slice(0, s) + b.dataset.k + inp.value.slice(e2);
+        inp.focus(); inp.setSelectionRange(s + 1, s + 1);
+      };
+    });
+    document.getElementById('qok').onclick = () => answered ? next() : check(false);
+    document.getElementById('qskip').onclick = () => answered ? next() : check(true);
+    const l = document.getElementById('qlisten');
+    if (l) l.onclick = () => { stop(); qa.src = q.audio; qa.currentTime = 0; qa.play().catch(() => {}); };
+    inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); answered ? next() : check(false); } });
+    if (at > 0) inp.focus();
+  }
+  function check(skip) {
+    const q = order[at], inp = document.getElementById('qin'), fb = document.getElementById('qfb');
+    const got = norm(inp.value), want = norm(q.et);
+    if (!skip && !got) { inp.focus(); return; }
+    const words = x => new Set((x.fa + ' ' + x.en).toLowerCase().split(/[\s.,!?;:()\/\u060c\u061b\u061f]+/).filter(w => w.length >= 3));
+    const close = x => { const a = words(x), b = words(q); return [...a].some(w => b.has(w)); };
+    // only a word whose meaning overlaps this one is "another right word"; any other answer is wrong
+    const other = !skip && got !== want && QP.items.find(x => norm(x.et) === got && close(x));
+    if (other) {
+      // another word of this lesson with a close meaning: not counted, the learner tries again
+      fb.innerHTML = `<span class="bad">${esc(U.quiz_other)}</span> <bdi class="et"><b>${esc(other.et)}</b></bdi> = ${esc(other.fa)} / <bdi class="en">${esc(other.en)}</bdi><br>${esc(U.quiz_other2)}`;
+      inp.select();
+      return;
+    }
+    answered = true; inp.readOnly = true;
+    if (!skip && got === want) {
+      right++; inp.classList.add('ok');
+      fb.innerHTML = `<span class="good">✓ ${esc(U.quiz_right)}</span><span class="ans">${esc(q.et)}</span>`;
+    } else {
+      wrong.push(q); inp.classList.add('bad');
+      const almost = !skip && plain(got) === plain(want);
+      fb.innerHTML = `<span class="bad">✗ ${esc(almost ? U.quiz_almost : U.quiz_wrong)}</span><span class="ans">${skip ? esc(q.et) : marked(q.et, inp.value)}</span>` +
+        (skip ? '' : `<span>${esc(U.quiz_yours)} <bdi class="yours">${esc(inp.value)}</bdi></span>`);
+    }
+    document.getElementById('qok').textContent = U.quiz_next;
+    document.getElementById('qskip').hidden = true;
+    if (q.audio) { stop(); qa.src = q.audio; qa.currentTime = 0; qa.play().catch(() => {}); }
+  }
+  function next() { at++; ask(); }
+  function done() {
+    top();
+    qbox.innerHTML = `<div class="gt fa">${esc(U.quiz_done)}</div>
+      <div class="big"><bdi>${right} / ${order.length}</bdi> <span class="fa">${esc(U.quiz_score)}</span></div>
+      ${wrong.length ? `<p class="lp fa">${esc(U.quiz_review)}</p><div class="qlist">${wrong.map(q => `<div><bdi class="et"><b>${esc(q.et)}</b></bdi> = <span class="fa">${esc(q.fa)}</span> / <span class="en">${esc(q.en)}</span></div>`).join('')}</div>` : ''}
+      <div class="qb">${wrong.length ? `<button class="main" id="qre">${esc(U.quiz_retry)} (${wrong.length})</button>` : ''}<button id="qall">${esc(U.quiz_restart)}</button></div>`;
+    const w = wrong.slice();
+    if (w.length) document.getElementById('qre').onclick = () => begin(w);
+    document.getElementById('qall').onclick = () => begin(QP.items);
+  }
+  intro();
+}
+let saved = 0;
+try { saved = Number(localStorage.getItem(KEY)) || 0; } catch (e) {}
+cur = Math.min(saved, P.length - 1);
+requestAnimationFrame(() => { pages[cur].scrollIntoView({inline: 'center', block: 'nearest'}); ui(); });
+}
+</script>

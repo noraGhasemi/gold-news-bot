@@ -82,8 +82,8 @@ class Breakdown:
             return self.cards[t], None, None
         for l in lemmas:
             if l != t and (l in self.cards or l in self.by_lemma):
-                base = l if l in self.cards else self.by_lemma[l]
-                return self.cards.get(t, self.cards[base]), base, l
+                card = l if l in self.cards else self.by_lemma[l]
+                return self.cards.get(t, self.cards[card]), l, l  # the base shown is the lemma (kohvi → kohv)
         if t in self.cards:
             return self.cards[t], None, None
         return None, None, None
@@ -118,6 +118,9 @@ class Breakdown:
         forced = F["case_overrides"].get(f"{sentence}||{t}")
         if forced:
             return forced, why
+        if k in F["token_case"]:
+            case, w = F["token_case"][k]
+            return case, F["why"][w]
         if len(forms) == 1:
             return forms[0], why
         if "adt" in forms and verbs & set(C["motion_verbs"]):
@@ -190,7 +193,13 @@ class Breakdown:
                 tables.append(pron_table(case))
                 continue
             reads = [a for a in d] + [a for a in full[i]["analysis"] if a not in d]
+            # a capital at the start of a sentence is not a name (Kohvi on palju: kohv, not a name "Kohvi")
+            reads = [a for a in reads if a["partofspeech"] != "H"] or reads
             lemmas = [clean(a["lemma"]) for a in reads if a["partofspeech"] != "V"] + [clean(a["lemma"]) for a in reads]
+            if k in F["lemma_fix"]:  # Vabamorf got this lemma wrong
+                fix = F["lemma_fix"][k]
+                reads = [dict(a, lemma=fix) for a in reads] if fix else []
+                lemmas = [fix] if fix else [k]
             fa, base, lemma = self.meaning(k, list(dict.fromkeys(lemmas)))
             if fa is None and k in in_phrase:
                 fa = self.cards.get(in_phrase[k])
