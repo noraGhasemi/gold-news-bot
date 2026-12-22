@@ -1,7 +1,8 @@
 """Build the interactive lesson deck: one page per slide, each with its own looping audio.
 
-Usage: python3 deck.py <lesson_number> <work_dir>
-Writes: deck/lessonNN/index.html and deck/lessonNN/a/NNN.mp3
+Usage: python3 deck.py <lesson_number> <work_dir> [<lesson_json> <out_dir> <title_et> <title_fa>]
+Writes: deck/lessonNN/index.html and deck/lessonNN/a/NNN.mp3 (or <out_dir>/...; the optional arguments
+rebuild an archived lesson under its own folder and title)
 
 Audio per page (the page repeats it, with 5 s of silence in between, while it is open): see
 tools/video.py build_items. Every word and sentence is read slowly (the voice's own slow mode,
@@ -31,11 +32,12 @@ def main():
     n, work = int(sys.argv[1]), Path(sys.argv[2])
     (work / "tts_cache").mkdir(parents=True, exist_ok=True)
     (work / "clips").mkdir(parents=True, exist_ok=True)
-    out = COURSE / "deck" / f"lesson{n:02d}"
+    extra = sys.argv[3:7]
+    out = Path(extra[1]) if extra else COURSE / "deck" / f"lesson{n:02d}"
     (out / "a").mkdir(parents=True, exist_ok=True)
     for old in (out / "a").glob("*.mp3"):
         old.unlink()  # page numbers shift between builds; drop stale audio
-    items = video.build_items(n)
+    items = video.build_items(n, extra[0] if extra else None)
     speeds = {"tts": video.SPEED, "slow": video.SLOW_SPEED}
     texts = list(dict.fromkeys((k, x) for it in items for k, x in it["plan"] if k in speeds))
     clips, bad, misread = {}, [], []
@@ -108,12 +110,13 @@ def main():
         pages.append(page)
     syl = {m["num"]: m for m in json.load(open(COURSE / "syllabus.json", encoding="utf-8"))["lessons"]}
     ui = json.load(open(COURSE / "ui.json", encoding="utf-8"))
-    meta = {"num": n, "title_et": syl[n]["title_et"], "title_fa": syl[n]["title_fa"],
+    title_et, title_fa = (extra[2], extra[3]) if extra else (syl[n]["title_et"], syl[n]["title_fa"])
+    meta = {"num": n, "title_et": title_et, "title_fa": title_fa,
             "version": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
             "ui": {k: v for k, v in ui.items() if k.startswith(("quiz_", "sent_", "extra_")) or k == "gloss_head"}}
     tpl = (COURSE / "tools" / "deck_template.html").read_text(encoding="utf-8")
     data = json.dumps({"meta": meta, "pages": pages}, ensure_ascii=False).replace("</", "<\\/")
-    html = tpl.replace("__TITLE__", f"Eesti keel – tund {n}").replace("__DATA__", data)
+    html = tpl.replace("__TITLE__", f"Keeleklikk tund {n} (arhiiv)" if extra else f"Eesti keel – tund {n}").replace("__DATA__", data)
     (out / "index.html").write_text(html, encoding="utf-8")
     size = sum(f.stat().st_size for f in (out / "a").glob("*.mp3"))
     print(f"deck lesson {n}: {len(pages)} pages, {len(list((out / 'a').glob('*.mp3')))} audio files, {size / 1e6:.1f} MB")

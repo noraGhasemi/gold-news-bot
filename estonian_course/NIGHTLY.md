@@ -248,3 +248,18 @@ The learner starts at A1 (2026-12-15). Nothing may appear in a sentence before i
 - Pizzeria language often: besides the 10 work words, use real Peetri Pizza phrases in general-word sentences and in
   the text wherever the taught grammar allows (greeting on the phone, sizes, ready/order/bill, address, number).
 - Grammar order (proposed 2026-12-02, awaiting the learner's approval) is in `syllabus.json` → `grammar_plan`.
+
+## Word-by-word notes under every sentence (from 2026-12-22, user request)
+Every lesson sentence gets notes built by tools/breakdown.py from forms.json: each word with its meaning;
+a changed form with its base form (taha → tahtma) and what changed (person, negative, imperative, case and
+WHY that case: number/amount word, negative clause, object of a partitive verb, Head + partitiiv, Palun
+request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present, ei-negative, imperative and
+ära/ärge), pronouns the same case for every person; a table is open the first time, folded later.
+- A new verb in a sentence must be added to forms.json "verbs" (Persian meaning and stems) — the build does
+  not know it otherwise. Check Vabamorf's generated forms when adding one.
+- An ambiguous case (same spelling, e.g. sg g / sg p / short illative) that the rules cannot settle stops
+  the build: decide it and add forms.json "case_overrides" ("sentence||word": "sg p").
+- Read the generated notes (dump the deck's rows) before delivery; Vabamorf's context guess can be wrong.
+- The archived Keeleklikk lesson 1 is rebuilt with:
+  python3 tools/deck.py 1 /tmp/estonian_build lessons/archive_v8/lesson01.json deck/archive_v8/lesson01 "Keeleklikk 1" "<title_fa from git>"
+  and lives at deck/links.json archive_v8."1".

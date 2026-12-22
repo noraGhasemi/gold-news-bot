@@ -214,6 +214,16 @@ def gloss_for(texts, known, glossary, on_page=()):
             for k in out]
 
 
+def earlier_rows(n: int):
+    """Word rows of the format-8 lessons before lesson n (lessons/ only)."""
+    rows = []
+    for f in sorted((COURSE / "lessons").glob("lesson*.json")):
+        o = json.load(open(f, encoding="utf-8"))
+        if o.get("format") == 8 and o["num"] < n:
+            rows += o["words"] + o.get("extra", [])
+    return rows
+
+
 def earlier_known(n: int):
     """Word forms taught in earlier format-5/6 lessons (headwords, opposites, taught forms, page forms, names)."""
     known = set()
@@ -341,6 +351,15 @@ def format8(les, ui, items, known, glossary, title, pron):
     title(ui["words_title"], "Uued sõnad", f"{count} {ui['words_unit']}")
     pages = group_pages(les)
     order = []
+    from breakdown import Breakdown
+    card_rows = (taught_rows(les) if les.get("format") == 9 else
+                 earlier_rows(les["num"]) + les["words"] + les.get("extra", []) + les.get("review", []))
+    cards = {}
+    for w in card_rows:
+        cards.setdefault(" ".join(TOKEN.findall(w[1])).lower() or w[1].lower(), w[2])
+    for k, v in les.get("gloss", {}).items():  # not the automatic "form of" notes: those name a base form
+        cards.setdefault(k.lower(), v)
+    explain, missing = Breakdown(cards, list(cards)), []
     for pi, (g, part, parts, ws) in enumerate(pages, 1):
         here = {t.lower() for w in ws for t in TOKEN.findall(w[1])}
         rows, plan, sents = [], [("sil", 0.8)], []
@@ -354,6 +373,8 @@ def format8(les, ui, items, known, glossary, title, pron):
                          "opp_et": opp.get(et, ""), "opp_pron": pron(opp[et]) if et in opp else ""})
             plan += [("mark", r), ("tts", word_tts), ("sil", NORMAL_GAP), ("tts", word_tts), ("sil", STEP_GAP)]
             if s_et:
+                rows[-1]["bd"], miss = explain(s_et)
+                missing += [(t, s_et) for t in miss]
                 plan += [("tts", s_et), ("sil", NORMAL_GAP + 0.3), ("tts", s_et), ("sil", STEP_GAP)]
                 sents.append(s_et)
         gloss = gloss_for(sents, known, glossary, here)
@@ -369,15 +390,17 @@ def format8(les, ui, items, known, glossary, title, pron):
                      "part": f"{part} / {parts}" if parts > 1 else "", "rows": rows, "gloss": gloss,
                      "counter": counter, "tag": g["fa"]}
             items.append({"slide": slide, "kind": "group", "plan": plan})
+    if missing:
+        raise SystemExit(f"no meaning for these sentence words (add a card, gloss or forms.json entry): {missing}")
     quiz = [{"emoji": w[0], "et": w[1], "fa": w[2], "en": w[5]} for w in order]
     title(ui["quiz_title"], "Kirjuta!", ui["quiz_sub"])
     items.append({"slide": {"type": "quiz", "items": quiz, "tag": ui["quiz_tag"]}, "plan": [], "kind": "quiz"})
     return items
 
 
-def build_items(n: int):
+def build_items(n: int, lesson_file=None):
     from translit import pron
-    les = json.load(open(COURSE / "lessons" / f"lesson{n:02d}.json", encoding="utf-8"))
+    les = json.load(open(lesson_file or COURSE / "lessons" / f"lesson{n:02d}.json", encoding="utf-8"))
     ui = json.load(open(COURSE / "ui.json", encoding="utf-8"))
     syl = {m["num"]: m for m in json.load(open(COURSE / "syllabus.json", encoding="utf-8"))["lessons"]}
     rev_path = COURSE / "review" / f"lesson{n:02d}.json"
