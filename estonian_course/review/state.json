@@ -1,5 +1,5 @@
 {
- "asked_for_lesson": 2,
- "asked_at": "2026-12-21T20:05+02:00",
- "answered": false
+ "asked_for_lesson": null,
+ "answered": true,
+ "note": "pizza series started 2026-12-22; the Keeleklikk lesson-2 quiz is archived unanswered in review/archive_v8/quiz_02.json"
 }

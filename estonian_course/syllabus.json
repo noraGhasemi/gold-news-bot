@@ -16,10 +16,10 @@
   "lessons": [
     {
       "num": 1,
-      "title_et": "Tere! Head aega!",
-      "title_fa": "سلام، خداحافظی، روزهای هفته، ماه‌ها، تشکر",
+      "title_et": "Pitsabaaris",
+      "title_fa": "در پیتزافروشی: پیتزا، مواد غذایی، سفارش و پرداخت",
       "grammar_fa": "",
-      "keeleklikk": "1.1.3–1.4.8"
+      "keeleklikk": ""
     },
     {
       "num": 2,
@@ -84,5 +84,5 @@
       }
     ]
   },
-  "course_version": "keeleklikk-order (format 7), restarted 2026-12-17"
+  "course_version": "pizza series (format 9) from 2026-12-22"
 }

@@ -1,1404 +1,1247 @@
 {
  "num": 1,
- "format": 8,
- "kk_words": {
-  "from": 0,
-  "to": 99,
-  "source": "keeleklikk/unit01_words.json"
- },
+ "format": 9,
+ "series": "pizza",
+ "theme": "Pitsabaaris: pitsa, toiduained, tellimine, maksmine",
+ "known_base": [
+  "lessons/archive_v8/lesson01.json",
+  "lessons/archive_v8/lesson02.json"
+ ],
  "words": [
   [
-   "👋",
-   "tere",
-   "سلام",
-   "Oi, tere!",
-   "اوه، سلام!",
-   "hello",
-   "Oh, hello!",
-   "kk"
-  ],
-  [
-   "🌅",
-   "hommikust",
-   "صبح (در «صبح بخیر»)",
-   "Tere hommikust!",
-   "صبح بخیر!",
-   "morning (in greetings)",
-   "Good morning!",
-   "kk"
-  ],
-  [
-   "👩",
-   "ema",
-   "مادر، مامان",
-   "Tere, ema!",
-   "سلام مامان!",
-   "mother, mom",
-   "Hello, Mom!",
-   "own"
-  ],
-  [
-   "🧒",
-   "laps",
-   "بچه",
-   "Hommikust, laps!",
-   "صبح بخیر، بچه!",
-   "child",
-   "Good morning, child!",
-   "own"
-  ],
-  [
-   "💛",
-   "kullake",
-   "عزیزم",
-   "Hommikust, kullake!",
-   "صبح بخیر، عزیزم!",
-   "sweetheart, darling",
-   "Good morning, sweetheart!",
-   "kk"
-  ],
-  [
-   "👨",
-   "mees",
-   "مرد؛ شوهر",
-   "Mees: Tere!",
-   "مرد: سلام!",
-   "man; husband",
-   "Man: Hello!",
-   "kk"
-  ],
-  [
-   "👩‍🦰",
-   "naine",
-   "زن؛ همسر",
-   "Naine: Head õhtut!",
-   "زن: عصر خوبی داشته باشی!",
-   "woman; wife",
-   "Woman: Have a good evening!",
-   "kk"
-  ],
-  [
-   "😮",
-   "oi",
-   "اوه!، وای!",
-   "Oi, ema!",
-   "اوه، مامان!",
-   "oh!",
-   "Oh, Mom!",
-   "own"
-  ],
-  [
-   "☀️",
-   "päevast",
-   "روز (در «روز بخیر»)",
-   "Tere päevast!",
-   "روز بخیر!",
-   "day (in greetings)",
-   "Good afternoon!",
-   "kk"
-  ],
-  [
-   "👨‍🦳",
-   "isa",
-   "پدر، بابا",
-   "Tere-tere, isa!",
-   "سلام سلام، بابا!",
-   "father, dad",
-   "Hello there, Dad!",
-   "own"
-  ],
-  [
-   "🙌",
-   "tere-tere",
-   "سلام سلام! (گرم و خودمانی)",
-   "Isa: Tere-tere!",
-   "بابا: سلام سلام!",
-   "hello there!",
-   "Dad: Hello there!",
-   "kk"
-  ],
-  [
-   "🌆",
-   "õhtust",
-   "عصر (در «عصر بخیر»)",
-   "Tere õhtust!",
-   "عصر بخیر!",
-   "evening (in greetings)",
-   "Good evening!",
-   "kk"
-  ],
-  [
-   "🌄",
-   "hommik",
-   "صبح",
-   "",
-   "",
-   "morning",
-   "",
+   "🍕",
+   "pitsabaar",
+   "پیتزافروشی",
+   "Pitsabaar on suur.",
+   "پیتزافروشی بزرگ است.",
+   "pizzeria",
+   "The pizzeria is big.",
    ""
   ],
   [
-   "🌞",
-   "päev",
-   "روز",
-   "Mis päev on?",
-   "چه روزی است؟",
-   "day",
-   "What day is it?",
-   "kk"
-  ],
-  [
-   "🌇",
-   "õhtu",
-   "عصر، سرِ شب",
-   "",
-   "",
-   "evening",
-   "",
+   "🍕",
+   "pitsa",
+   "پیتزا",
+   "Üks pitsa, palun!",
+   "یک پیتزا، لطفاً!",
+   "pizza",
+   "One pizza, please!",
    ""
   ],
   [
-   "🌙",
-   "öö",
-   "شب",
-   "",
-   "",
-   "night",
-   "",
+   "🍽️",
+   "restoran",
+   "رستوران",
+   "Ma tulen homme restorani.",
+   "فردا به رستوران می‌آیم.",
+   "restaurant",
+   "I'll come to the restaurant tomorrow.",
    ""
   ],
   [
-   "👍",
-   "head",
-   "خوب (در آرزوها: «… بخیر»)",
-   "",
-   "",
-   "good (in wishes)",
-   "",
+   "🍲",
+   "toit",
+   "غذا",
+   "Toit tuleb kohe.",
+   "غذا الان می‌آید.",
+   "food",
+   "The food is coming right away.",
    ""
   ],
   [
-   "🌌",
-   "ööd",
-   "شب (در «شب بخیر»)",
-   "Head ööd!",
-   "شب بخیر!",
-   "night (in \"good night\")",
-   "Good night!",
-   "kk"
+   "🥤",
+   "jook",
+   "نوشیدنی",
+   "Mis jook on hea?",
+   "چه نوشیدنی‌ای خوب است؟",
+   "drink",
+   "Which drink is good?",
+   ""
   ],
   [
-   "⏳",
-   "aega",
-   "وقت (در «خداحافظ»)",
-   "Head aega!",
-   "خداحافظ!",
-   "time (in \"goodbye\")",
-   "Goodbye!",
-   "kk"
+   "🧑‍🍳",
+   "köök",
+   "آشپزخانه",
+   "Ära tule kööki!",
+   "به آشپزخانه نیا!",
+   "kitchen",
+   "Don't come into the kitchen!",
+   ""
   ],
   [
-   "✌️",
-   "tšau",
-   "خداحافظ!؛ سلام! (خودمانی)",
-   "Tüdruk: Tšau!",
-   "دختر: خداحافظ!",
-   "bye!; hi! (informal)",
-   "Girl: Bye!",
-   "kk"
+   "👨‍🍳",
+   "kokk",
+   "آشپز",
+   "Kokk, palun tule siia!",
+   "آشپز، لطفاً بیا این‌جا!",
+   "cook, chef",
+   "Chef, please come here!",
+   ""
   ],
   [
-   "👦",
-   "poiss",
-   "پسر",
-   "Poiss: Noh, nägemiseni siis!",
-   "پسر: خب، پس به امید دیدار!",
-   "boy",
-   "Boy: Well, see you then!",
-   "kk"
+   "👨‍🍳",
+   "pitsakokk",
+   "پیتزاپز، آشپزِ پیتزا",
+   "Pitsakokk teeb pitsat.",
+   "پیتزاپز پیتزا درست می‌کند.",
+   "pizza chef",
+   "The pizza chef is making pizza.",
+   ""
   ],
   [
-   "🤷",
-   "noh",
-   "خب",
-   "Noh, head aega!",
-   "خب، خداحافظ!",
-   "well, so",
-   "Well, goodbye!",
-   "own"
+   "🤵",
+   "ettekandja",
+   "گارسون، پیش‌خدمت",
+   "Ettekandja, menüü palun!",
+   "گارسون، منو لطفاً!",
+   "waiter, waitress",
+   "Waiter, the menu please!",
+   ""
   ],
   [
-   "🙋",
-   "nägemiseni",
-   "به امید دیدار",
-   "Nägemiseni, ema!",
-   "به امید دیدار، مامان!",
-   "see you, goodbye",
-   "See you, Mom!",
-   "own"
+   "📋",
+   "menüü",
+   "منو، فهرست غذا",
+   "Menüü on suur.",
+   "منو بزرگ است.",
+   "menu",
+   "The menu is big.",
+   ""
   ],
   [
-   "➡️",
-   "siis",
-   "پس؛ بعد",
-   "Helista siis mulle, palun!",
-   "پس لطفاً به من زنگ بزن!",
-   "then",
-   "Please call me then!",
-   "kk"
+   "💳",
+   "kassa",
+   "صندوق (جای پرداخت)",
+   "Palun tule kassasse!",
+   "لطفاً بیا سرِ صندوق!",
+   "till, checkout",
+   "Please come to the checkout!",
+   ""
   ],
   [
-   "👧",
-   "tüdruk",
-   "دختر",
-   "Tere, tüdruk!",
-   "سلام، دختر!",
-   "girl",
-   "Hello, girl!",
-   "own"
+   "🛵",
+   "kuller",
+   "پیک (تحویل‌دهندهٔ سفارش)",
+   "Kuller helistab mulle.",
+   "پیک به من زنگ می‌زند.",
+   "courier, delivery driver",
+   "The courier is calling me.",
+   ""
   ],
   [
-   "👋",
-   "nägemist",
-   "خداحافظ، به امید دیدار",
-   "Nägemist, isa!",
-   "خداحافظ، بابا!",
-   "see you, goodbye",
-   "See you, Dad!",
-   "own"
+   "🪑",
+   "laud",
+   "میز",
+   "Laud on väike.",
+   "میز کوچک است.",
+   "table",
+   "The table is small.",
+   ""
   ],
   [
-   "👵",
-   "proua",
-   "خانم",
-   "Proua: Nägemist!",
-   "خانم: خداحافظ!",
-   "madam, Mrs",
-   "Madam: See you!",
-   "kk"
-  ],
-  [
-   "🏦",
-   "teller",
-   "تحویلدارِ بانک",
-   "Teller: Kõike head!",
-   "تحویلدار: موفق باشید!",
-   "(bank) teller",
-   "Teller: All the best!",
-   "kk"
-  ],
-  [
-   "🍀",
-   "kõike",
-   "همه‌چیز (در «موفق باشی»)",
-   "Kõike head, Ants!",
-   "موفق باشی، آنتس!",
-   "everything (in \"all the best\")",
-   "All the best, Ants!",
-   "own"
-  ],
-  [
-   "📅",
-   "homseni",
-   "تا فردا",
-   "Homseni, isa!",
-   "تا فردا، بابا!",
-   "till tomorrow",
-   "Till tomorrow, Dad!",
-   "own"
-  ],
-  [
-   "🧑",
-   "Jaan",
-   "یان (اسم مرد)",
-   "Jaan: Kuulmiseni!",
-   "یان: تا بعد!",
-   "Jaan (man's name)",
-   "Jaan: Talk to you later!",
-   "kk"
-  ],
-  [
-   "📞",
-   "kuulmiseni",
-   "تا بعد (بیشتر پشت تلفن)",
-   "Kuulmiseni, Jaan!",
-   "تا بعد، یان!",
-   "talk to you later",
-   "Talk to you later, Jaan!",
-   "own"
-  ],
-  [
-   "🧔",
-   "Ants",
-   "آنتس (اسم مرد)",
-   "Ants: Jah, homseni!",
-   "آنتس: آره، تا فردا!",
-   "Ants (man's name)",
-   "Ants: Right, till tomorrow!",
-   "kk"
+   "🪑",
+   "tool",
+   "صندلی",
+   "Tool on vana.",
+   "صندلی کهنه است.",
+   "chair",
+   "The chair is old.",
+   ""
   ],
   [
    "✅",
-   "jah",
-   "بله، آره",
-   "Jah, nägemiseni!",
-   "آره، به امید دیدار!",
-   "yes, right",
-   "Yes, see you!",
-   "own"
-  ],
-  [
-   "🌆",
-   "õhtut",
-   "عصر (در «عصر خوبی داشته باشی»)",
-   "Head õhtut!",
-   "عصر خوبی داشته باشی!",
-   "evening (in wishes)",
-   "Have a good evening!",
-   "kk"
-  ],
-  [
-   "1️⃣",
-   "esmaspäev",
-   "دوشنبه",
-   "",
-   "",
-   "Monday",
-   "",
+   "vaba",
+   "آزاد، خالی",
+   "Laud on vaba.",
+   "میز خالی است.",
+   "free, vacant",
+   "The table is free.",
    ""
   ],
   [
-   "2️⃣",
-   "teisipäev",
-   "سه‌شنبه",
-   "",
-   "",
-   "Tuesday",
-   "",
+   "⛔",
+   "kinni",
+   "بسته؛ اشغال",
+   "Pitsabaar on homme kinni.",
+   "پیتزافروشی فردا بسته است.",
+   "closed; occupied",
+   "The pizzeria is closed tomorrow.",
    ""
   ],
   [
-   "3️⃣",
-   "kolmapäev",
-   "چهارشنبه",
-   "",
-   "",
-   "Wednesday",
-   "",
+   "🔓",
+   "lahti",
+   "باز",
+   "Köök on juba lahti.",
+   "آشپزخانه دیگر باز است.",
+   "open",
+   "The kitchen is already open.",
    ""
   ],
   [
-   "4️⃣",
-   "neljapäev",
-   "پنجشنبه",
-   "",
-   "",
-   "Thursday",
-   "",
+   "🫓",
+   "tainas",
+   "خمیر",
+   "Ma teen tainast.",
+   "من خمیر درست می‌کنم.",
+   "dough",
+   "I'm making dough.",
    ""
   ],
   [
-   "5️⃣",
-   "reede",
-   "جمعه",
-   "",
-   "",
-   "Friday",
-   "",
+   "⚪",
+   "põhi",
+   "کفِ پیتزا، پایه",
+   "Põhi on juba ahjus.",
+   "کفِ پیتزا دیگر توی فر است.",
+   "base (of a pizza)",
+   "The base is already in the oven.",
    ""
   ],
   [
-   "6️⃣",
-   "laupäev",
-   "شنبه",
-   "",
-   "",
-   "Saturday",
-   "",
+   "🥫",
+   "kaste",
+   "سس",
+   "Palun veel kastet!",
+   "لطفاً باز هم سس!",
+   "sauce",
+   "More sauce, please!",
    ""
   ],
   [
-   "7️⃣",
-   "pühapäev",
-   "یکشنبه",
-   "",
-   "",
-   "Sunday",
-   "",
+   "🍅",
+   "tomatikaste",
+   "سس گوجه",
+   "Ma tahan tomatikastet.",
+   "سس گوجه می‌خواهم.",
+   "tomato sauce",
+   "I want tomato sauce.",
    ""
   ],
   [
-   "❄️",
-   "jaanuar",
-   "ژانویه",
-   "",
-   "",
-   "January",
-   "",
+   "🧀",
+   "juust",
+   "پنیر",
+   "Palun rohkem juustu!",
+   "لطفاً پنیر بیشتر!",
+   "cheese",
+   "More cheese, please!",
    ""
   ],
   [
-   "🌨️",
-   "veebruar",
-   "فوریه",
-   "",
-   "",
-   "February",
-   "",
+   "➕",
+   "lisand",
+   "مادهٔ اضافه (روی پیتزا)",
+   "Ma ei taha lisandit.",
+   "مادهٔ اضافه نمی‌خواهم.",
+   "extra topping",
+   "I don't want an extra topping.",
+   ""
+  ],
+  [
+   "🍕",
+   "viil",
+   "برش",
+   "Üks viil pitsat, palun!",
+   "یک برش پیتزا، لطفاً!",
+   "slice",
+   "One slice of pizza, please!",
+   ""
+  ],
+  [
+   "🧩",
+   "tükk",
+   "تکه",
+   "Söö veel üks tükk!",
+   "یک تکهٔ دیگر هم بخور!",
+   "piece",
+   "Eat one more piece!",
+   ""
+  ],
+  [
+   "🔥",
+   "ahi",
+   "فر، تنور",
+   "Pitsa on ahjus.",
+   "پیتزا توی فر است.",
+   "oven",
+   "The pizza is in the oven.",
+   ""
+  ],
+  [
+   "📦",
+   "karp",
+   "جعبه",
+   "Pitsa on karbis.",
+   "پیتزا توی جعبه است.",
+   "box",
+   "The pizza is in the box.",
+   ""
+  ],
+  [
+   "🥩",
+   "liha",
+   "گوشت",
+   "Ma ei söö liha.",
+   "من گوشت نمی‌خورم.",
+   "meat",
+   "I don't eat meat.",
+   ""
+  ],
+  [
+   "🍖",
+   "sink",
+   "ژامبون",
+   "Üks pitsa singiga, palun!",
+   "یک پیتزا با ژامبون، لطفاً!",
+   "ham",
+   "One pizza with ham, please!",
+   ""
+  ],
+  [
+   "🌭",
+   "salaami",
+   "سالامی",
+   "Salaamit on vähe.",
+   "سالامی کم است.",
+   "salami",
+   "There's not much salami.",
+   ""
+  ],
+  [
+   "🥓",
+   "peekon",
+   "بیکن",
+   "Peekonit on palju.",
+   "بیکن زیاد است.",
+   "bacon",
+   "There's a lot of bacon.",
+   ""
+  ],
+  [
+   "🍗",
+   "kana",
+   "مرغ",
+   "Kana on parem.",
+   "مرغ بهتر است.",
+   "chicken",
+   "Chicken is better.",
+   ""
+  ],
+  [
+   "🐄",
+   "veiseliha",
+   "گوشت گاو",
+   "Ma söön veiseliha.",
+   "من گوشت گاو می‌خورم.",
+   "beef",
+   "I eat beef.",
+   ""
+  ],
+  [
+   "🍔",
+   "hakkliha",
+   "گوشت چرخ‌کرده",
+   "Hakkliha on köögis.",
+   "گوشت چرخ‌کرده توی آشپزخانه است.",
+   "minced meat",
+   "The minced meat is in the kitchen.",
+   ""
+  ],
+  [
+   "🐟",
+   "kala",
+   "ماهی",
+   "Isa ei söö kala.",
+   "بابا ماهی نمی‌خورد.",
+   "fish",
+   "Dad doesn't eat fish.",
+   ""
+  ],
+  [
+   "🐟",
+   "tuunikala",
+   "ماهی تُن",
+   "Tuunikala on karbis.",
+   "ماهی تن توی جعبه است.",
+   "tuna",
+   "The tuna is in the box.",
+   ""
+  ],
+  [
+   "🦐",
+   "krevett",
+   "میگو",
+   "Krevette on vähe.",
+   "میگو کم است.",
+   "shrimp, prawn",
+   "There are few prawns.",
+   ""
+  ],
+  [
+   "🍅",
+   "tomat",
+   "گوجه‌فرنگی",
+   "Tomatid on köögis.",
+   "گوجه‌ها توی آشپزخانه‌اند.",
+   "tomato",
+   "The tomatoes are in the kitchen.",
+   ""
+  ],
+  [
+   "🧅",
+   "sibul",
+   "پیاز",
+   "Sibul on laual.",
+   "پیاز روی میز است.",
+   "onion",
+   "The onion is on the table.",
+   ""
+  ],
+  [
+   "🧄",
+   "küüslauk",
+   "سیر",
+   "Küüslauk on hea.",
+   "سیر خوب است.",
+   "garlic",
+   "Garlic is good.",
+   ""
+  ],
+  [
+   "🍄",
+   "seen",
+   "قارچ",
+   "Seened on köögis.",
+   "قارچ‌ها توی آشپزخانه‌اند.",
+   "mushroom",
+   "The mushrooms are in the kitchen.",
+   ""
+  ],
+  [
+   "🫑",
+   "paprika",
+   "فلفل دلمه‌ای",
+   "Söö paprikat!",
+   "فلفل دلمه‌ای بخور!",
+   "bell pepper",
+   "Eat some pepper!",
+   ""
+  ],
+  [
+   "🫒",
+   "oliiv",
+   "زیتون",
+   "Oliivid on karbis.",
+   "زیتون‌ها توی جعبه‌اند.",
+   "olive",
+   "The olives are in the box.",
+   ""
+  ],
+  [
+   "🍍",
+   "ananass",
+   "آناناس",
+   "Pitsal on ananass.",
+   "روی پیتزا آناناس است.",
+   "pineapple",
+   "There's pineapple on the pizza.",
+   ""
+  ],
+  [
+   "🌽",
+   "mais",
+   "ذرت",
+   "Ema tahab maisi.",
+   "مامان ذرت می‌خواهد.",
+   "corn",
+   "Mom wants corn.",
+   ""
+  ],
+  [
+   "🥬",
+   "spinat",
+   "اسفناج",
+   "Laps ei taha spinatit.",
+   "بچه اسفناج نمی‌خواهد.",
+   "spinach",
+   "The child doesn't want spinach.",
+   ""
+  ],
+  [
+   "🌿",
+   "rukola",
+   "روکولا (نوعی سبزی برگی)",
+   "Rukolat on palju.",
+   "روکولا زیاد است.",
+   "rocket, arugula",
+   "There's a lot of rocket.",
+   ""
+  ],
+  [
+   "🥒",
+   "kurk",
+   "خیار",
+   "Kurk on salatis.",
+   "خیار توی سالاد است.",
+   "cucumber",
+   "The cucumber is in the salad.",
+   ""
+  ],
+  [
+   "🥗",
+   "salat",
+   "سالاد؛ کاهو",
+   "Naine sööb salatit.",
+   "زن سالاد می‌خورد.",
+   "salad; lettuce",
+   "The woman is eating salad.",
+   ""
+  ],
+  [
+   "🥔",
+   "kartul",
+   "سیب‌زمینی",
+   "Kartulid on ahjus.",
+   "سیب‌زمینی‌ها توی فرند.",
+   "potato",
+   "The potatoes are in the oven.",
+   ""
+  ],
+  [
+   "🍟",
+   "friikartulid",
+   "سیب‌زمینی سرخ‌کرده",
+   "Laps tahab friikartuleid.",
+   "بچه سیب‌زمینی سرخ‌کرده می‌خواهد.",
+   "French fries",
+   "The child wants fries.",
+   ""
+  ],
+  [
+   "🧂",
+   "sool",
+   "نمک",
+   "Palun soola!",
+   "لطفاً نمک!",
+   "salt",
+   "Salt, please!",
+   ""
+  ],
+  [
+   "⚫",
+   "pipar",
+   "فلفل سیاه",
+   "Ma tahan pipart.",
+   "فلفل می‌خواهم.",
+   "pepper",
+   "I want pepper.",
+   ""
+  ],
+  [
+   "🌿",
+   "pune",
+   "پونهٔ کوهی (اورگانو)",
+   "Punet on vähe.",
+   "پونه کم است.",
+   "oregano",
+   "There's not much oregano.",
    ""
   ],
   [
    "🌱",
-   "märts",
-   "مارس",
-   "",
-   "",
-   "March",
-   "",
+   "basiilik",
+   "ریحان",
+   "Palun basiilikut!",
+   "لطفاً ریحان!",
+   "basil",
+   "Basil, please!",
    ""
   ],
   [
-   "🌷",
-   "aprill",
-   "آوریل",
-   "",
-   "",
-   "April",
-   "",
+   "🛢️",
+   "õli",
+   "روغن",
+   "Õli on vähe.",
+   "روغن کم است.",
+   "oil",
+   "There's little oil.",
    ""
   ],
   [
-   "🌸",
-   "mai",
-   "مه",
-   "",
-   "",
-   "May",
-   "",
+   "🫒",
+   "oliiviõli",
+   "روغن زیتون",
+   "Palun oliiviõli pitsale!",
+   "لطفاً روی پیتزا روغن زیتون!",
+   "olive oil",
+   "Olive oil on the pizza, please!",
    ""
   ],
   [
-   "🌞",
-   "juuni",
-   "ژوئن",
-   "",
-   "",
-   "June",
-   "",
+   "🌾",
+   "jahu",
+   "آرد",
+   "Jahu on palju.",
+   "آرد زیاد است.",
+   "flour",
+   "There's a lot of flour.",
    ""
   ],
   [
-   "🏖️",
-   "juuli",
-   "ژوئیه",
-   "",
-   "",
-   "July",
-   "",
+   "🦠",
+   "pärm",
+   "مخمر",
+   "Pärm on taignas.",
+   "مخمر توی خمیر است.",
+   "yeast",
+   "The yeast is in the dough.",
    ""
   ],
   [
-   "🌻",
-   "august",
-   "اوت",
-   "",
-   "",
-   "August",
-   "",
+   "💧",
+   "vesi",
+   "آب",
+   "Palun vett!",
+   "لطفاً آب!",
+   "water",
+   "Water, please!",
    ""
   ],
   [
-   "🍂",
-   "september",
-   "سپتامبر",
-   "",
-   "",
-   "September",
-   "",
+   "🍬",
+   "suhkur",
+   "شکر",
+   "Ma joon kohvi suhkruga.",
+   "قهوه را با شکر می‌نوشم.",
+   "sugar",
+   "I drink coffee with sugar.",
    ""
   ],
   [
-   "🍁",
-   "oktoober",
-   "اکتبر",
-   "",
-   "",
-   "October",
-   "",
+   "🍅",
+   "ketšup",
+   "سس کچاپ",
+   "Palun ketšupit!",
+   "لطفاً کچاپ!",
+   "ketchup",
+   "Ketchup, please!",
    ""
   ],
   [
-   "🌧️",
-   "november",
-   "نوامبر",
-   "",
-   "",
-   "November",
-   "",
+   "🥚",
+   "majonees",
+   "سس مایونز",
+   "Ma ei taha majoneesi.",
+   "مایونز نمی‌خواهم.",
+   "mayonnaise",
+   "I don't want mayonnaise.",
    ""
   ],
   [
-   "🎄",
-   "detsember",
-   "دسامبر",
-   "",
-   "",
-   "December",
-   "",
+   "📏",
+   "keskmine",
+   "متوسط",
+   "Üks keskmine pitsa, palun!",
+   "یک پیتزای متوسط، لطفاً!",
+   "medium",
+   "One medium pizza, please!",
    ""
   ],
   [
-   "📆",
-   "ülehomseni",
-   "تا پس‌فردا",
-   "Ülehomseni, Jaan!",
-   "تا پس‌فردا، یان!",
-   "till the day after tomorrow",
-   "Till the day after tomorrow, Jaan!",
-   "own"
-  ],
-  [
-   "🗓️",
-   "esmaspäevani",
-   "تا دوشنبه",
-   "Head aega, esmaspäevani!",
-   "خداحافظ، تا دوشنبه!",
-   "till Monday",
-   "Goodbye, till Monday!",
-   "own"
-  ],
-  [
-   "🫴",
-   "tule",
-   "بیا!",
-   "Tule siia!",
-   "بیا این‌جا!",
-   "come! (to one person)",
-   "Come here!",
-   "kk"
-  ],
-  [
-   "📍",
-   "siia",
-   "این‌جا (به این‌جا)",
-   "Tule palun siia!",
-   "لطفاً بیا این‌جا!",
-   "here (to this place)",
-   "Please come here!",
-   "kk"
-  ],
-  [
-   "⚡",
-   "kohe",
-   "الان، فوراً",
-   "Kohe tulen!",
-   "الان می‌آیم!",
-   "right away",
-   "I'll be right there!",
-   "kk"
-  ],
-  [
-   "🚶",
-   "tulen",
-   "می‌آیم",
-   "Jah, tulen kohe!",
-   "آره، الان می‌آیم!",
-   "I come, I'm coming",
-   "Yes, I'm coming right away!",
-   "own"
-  ],
-  [
-   "🪑",
-   "istu",
-   "بنشین!",
-   "Istu, palun!",
-   "لطفاً بنشین!",
-   "sit! (to one person)",
-   "Please take a seat!",
-   "kk"
-  ],
-  [
-   "🙏",
-   "palun",
-   "لطفاً؛ خواهش می‌کنم",
-   "Tule siia, palun!",
-   "لطفاً بیا این‌جا!",
-   "please",
-   "Come here, please!",
-   "own"
-  ],
-  [
-   "❓",
-   "kuhu",
-   "کجا؟ (به کجا)",
-   "Kuhu ma istun?",
-   "کجا بنشینم؟",
-   "where (to)?",
-   "Where should I sit?",
-   "kk"
-  ],
-  [
-   "🙋‍♀️",
-   "ma",
-   "من",
-   "Jah, ma tulen!",
-   "آره، من می‌آیم!",
-   "I",
-   "Yes, I'm coming!",
-   "own"
-  ],
-  [
-   "💺",
-   "istun",
-   "می‌نشینم",
-   "Kuhu ma siis istun?",
-   "پس کجا بنشینم؟",
-   "I sit",
-   "Where should I sit then?",
-   "kk"
-  ],
-  [
-   "📱",
-   "helista",
-   "زنگ بزن!",
-   "Helista mulle, palun!",
-   "لطفاً به من زنگ بزن!",
-   "call! (to one person)",
-   "Please call me!",
-   "kk"
-  ],
-  [
-   "🫵",
-   "mulle",
-   "به من",
-   "Ära helista mulle!",
-   "به من زنگ نزن!",
-   "to me",
-   "Don't call me!",
-   "kk"
-  ],
-  [
-   "👌",
-   "olgu",
-   "باشه",
-   "Olgu, helistan!",
-   "باشه، زنگ می‌زنم!",
-   "OK",
-   "OK, I'll call!",
-   "kk"
-  ],
-  [
-   "☎️",
-   "helistan",
-   "زنگ می‌زنم",
-   "Jah, helistan!",
-   "آره، زنگ می‌زنم!",
-   "I call",
-   "Yes, I'll call!",
-   "own"
-  ],
-  [
-   "🥤",
-   "joo",
-   "بنوش!",
-   "Joo veel kohvi!",
-   "باز هم قهوه بنوش!",
-   "drink! (to one person)",
-   "Drink more coffee!",
-   "kk"
-  ],
-  [
-   "➕",
-   "veel",
-   "باز هم، بیشتر؛ هنوز",
-   "Söö veel šokolaadi!",
-   "باز هم شکلات بخور!",
-   "more; still",
-   "Eat more chocolate!",
-   "kk"
-  ],
-  [
-   "☕",
-   "kohvi",
-   "قهوه (شکلِ مفعولی)",
-   "Ära joo kohvi, joo limonaadi!",
-   "قهوه ننوش، لیموناد بنوش!",
-   "coffee (object form)",
-   "Don't drink coffee, drink lemonade!",
-   "kk"
-  ],
-  [
-   "🧑‍🎓",
-   "noor",
-   "جوان",
-   "",
-   "",
-   "young",
-   "",
+   "🔥",
+   "kuum",
+   "داغ",
+   "Ahi on kuum!",
+   "فر داغ است!",
+   "hot",
+   "The oven is hot!",
    ""
   ],
   [
-   "👴",
-   "vana",
-   "پیر؛ کهنه",
-   "Vana naine: Ei, aitäh.",
-   "زنِ پیر: نه، ممنون.",
-   "old",
-   "Old woman: No, thanks.",
-   "kk"
+   "🧊",
+   "külm",
+   "سرد",
+   "Pitsa on külm.",
+   "پیتزا سرد است.",
+   "cold",
+   "The pizza is cold.",
+   ""
   ],
   [
-   "🚫",
-   "ei",
-   "نه؛ نـ (منفی)",
-   "Ei joo rohkem kohvi!",
-   "دیگر قهوه نمی‌نوشم!",
-   "no; not",
-   "I won't drink any more coffee!",
-   "kk"
+   "♨️",
+   "soe",
+   "گرم (نه داغ)",
+   "Pitsa on veel soe.",
+   "پیتزا هنوز گرم است.",
+   "warm",
+   "The pizza is still warm.",
+   ""
   ],
   [
-   "🙏",
-   "aitäh",
-   "ممنون",
-   "Aitäh, ema!",
-   "ممنون، مامان!",
-   "thanks, thank you",
-   "Thanks, Mom!",
-   "own"
+   "😋",
+   "maitsev",
+   "خوشمزه",
+   "Toit on maitsev!",
+   "غذا خوشمزه است!",
+   "tasty, delicious",
+   "The food is delicious!",
+   ""
   ],
   [
-   "⬆️",
-   "rohkem",
-   "بیشتر",
-   "Ma rohkem ei taha.",
-   "دیگر نمی‌خواهم.",
-   "more",
-   "I don't want any more.",
-   "kk"
+   "🌶️",
+   "terav",
+   "تند",
+   "Pipar on terav.",
+   "فلفل تند است.",
+   "spicy, hot",
+   "Pepper is hot.",
+   ""
   ],
   [
-   "🙅",
-   "taha",
-   "خواستن (بعد از ei)",
-   "Ma ei taha!",
-   "نمی‌خواهم!",
-   "want (after ei)",
-   "I don't want to!",
-   "kk"
+   "🌱",
+   "värske",
+   "تازه",
+   "Tomatid on värsked.",
+   "گوجه‌ها تازه‌اند.",
+   "fresh",
+   "The tomatoes are fresh.",
+   ""
   ],
   [
-   "✋",
-   "ära",
-   "نـ… (برای دستورِ منفی)",
-   "Ära tule siia!",
-   "این‌جا نیا!",
-   "don't (in commands)",
-   "Don't come here!",
-   "own"
+   "🧂",
+   "soolane",
+   "شور",
+   "Juust on soolane.",
+   "پنیر شور است.",
+   "salty",
+   "The cheese is salty.",
+   ""
   ],
   [
-   "🛠️",
-   "tee",
-   "بکن!؛ (بعد از ei) کردن",
-   "Ära tee niimoodi, laps!",
-   "این‌طوری نکن، بچه!",
-   "do!; do (after ei)",
-   "Don't do that, child!",
-   "own"
-  ],
-  [
-   "🔁",
-   "niimoodi",
-   "این‌طوری",
-   "Palun ära tee niimoodi!",
-   "لطفاً این‌طوری نکن!",
-   "like that, this way",
-   "Please don't do that!",
-   "kk"
-  ],
-  [
-   "🙇",
-   "vabandust",
-   "ببخشید",
-   "Palun vabandust!",
-   "خیلی ببخشید!",
-   "sorry; excuse me",
-   "I'm so sorry!",
-   "kk"
-  ],
-  [
-   "⏹️",
-   "enam",
-   "دیگر (در جملهٔ منفی)",
-   "Vabandust! Ma enam ei tee.",
-   "ببخشید! دیگر نمی‌کنم.",
-   "(not) anymore",
-   "Sorry! I won't do that anymore.",
-   "kk"
-  ],
-  [
-   "🍽️",
-   "söö",
-   "بخور!",
-   "Ära söö šokolaadi!",
-   "شکلات نخور!",
-   "eat! (to one person)",
-   "Don't eat chocolate!",
-   "kk"
-  ],
-  [
-   "🍫",
-   "šokolaadi",
-   "شکلات (شکلِ مفعولی)",
-   "Ära söö šokolaadi, joo parem kohvi!",
-   "شکلات نخور، به‌جایش قهوه بنوش!",
-   "chocolate (object form)",
-   "Don't eat chocolate, drink coffee instead!",
-   "own"
-  ],
-  [
-   "👍",
-   "parem",
-   "بهتر؛ به‌جایش",
-   "Ära söö šokolaadi, söö parem banaani!",
-   "شکلات نخور، به‌جایش موز بخور!",
-   "better; rather, instead",
-   "Don't eat chocolate, eat a banana instead!",
-   "kk"
-  ],
-  [
-   "🍌",
-   "banaani",
-   "موز (شکلِ مفعولی)",
-   "Ära söö banaani!",
-   "موز نخور!",
-   "banana (object form)",
-   "Don't eat a banana!",
-   "kk"
-  ],
-  [
-   "🥛",
-   "joon",
-   "می‌نوشم",
-   "Jah, ma joon.",
-   "آره، می‌نوشم.",
-   "I drink",
-   "Yes, I'm drinking.",
-   "own"
-  ],
-  [
-   "🫵",
-   "sulle",
-   "به تو",
-   "Helistan sulle!",
-   "به تو زنگ می‌زنم!",
-   "to you",
-   "I'll call you!",
-   "kk"
-  ],
-  [
-   "📅",
-   "homme",
-   "فردا",
-   "Helista mulle homme, palun!",
-   "لطفاً فردا به من زنگ بزن!",
-   "tomorrow",
-   "Please call me tomorrow!",
-   "kk"
-  ],
-  [
-   "↔️",
-   "aga",
-   "اما، ولی",
-   "Olgu, aga homme!",
-   "باشه، ولی فردا!",
-   "but",
-   "OK, but tomorrow!",
-   "own"
-  ],
-  [
-   "🙋",
-   "tahan",
-   "می‌خواهم",
-   "Ma tahan veel.",
-   "باز هم می‌خواهم.",
-   "I want",
-   "I want more.",
-   "kk"
+   "🍯",
+   "magus",
+   "شیرین",
+   "Ananass on magus.",
+   "آناناس شیرین است.",
+   "sweet",
+   "The pineapple is sweet.",
+   ""
   ],
   [
    "🍋",
-   "limonaadi",
-   "لیموناد (شکلِ مفعولی)",
-   "Ma joon limonaadi.",
-   "من لیموناد می‌نوشم.",
-   "lemonade (object form)",
-   "I drink lemonade.",
-   "own"
-  ],
-  [
-   "👻",
-   "böö",
-   "پخ! (برای ترساندن)",
-   "",
-   "",
-   "boo!",
-   "",
+   "hapu",
+   "ترش",
+   "Tomatikaste on hapu.",
+   "سس گوجه ترش است.",
+   "sour",
+   "The tomato sauce is sour.",
    ""
   ],
   [
-   "🐘",
-   "suur",
-   "بزرگ؛ (در تشکر) خیلی",
-   "Suur aitäh!",
-   "خیلی ممنون!",
-   "big; (in thanks) very much",
-   "Thank you very much!",
-   "kk"
+   "❓",
+   "kas",
+   "آیا (کلمهٔ سؤالی اول جمله)",
+   "Kas laud on vaba?",
+   "آیا میز خالی است؟",
+   "question word (yes/no question)",
+   "Is the table free?",
+   ""
   ],
   [
-   "💐",
-   "tänu",
-   "تشکر",
-   "Oi, suur tänu!",
-   "وای، خیلی ممنون!",
-   "thanks, gratitude",
-   "Oh, thank you very much!",
-   "kk"
+   "❔",
+   "mida",
+   "چه چیزی، چه (در سؤال)",
+   "Mida laps tahab?",
+   "بچه چه می‌خواهد؟",
+   "what (object form of \"mis\")",
+   "What does the child want?",
+   ""
   ],
   [
-   "➖",
-   "pole",
-   "نیست",
-   "Pole midagi!",
-   "چیزی نیست! اشکالی ندارد!",
-   "is not, there is no",
-   "It's nothing!",
-   "kk"
+   "🫵",
+   "te",
+   "شما (رسمی، یا جمع)",
+   "Kas te tulete homme?",
+   "آیا شما فردا می‌آیید؟",
+   "you (formal / plural)",
+   "Are you coming tomorrow?",
+   ""
   ],
   [
-   "💎",
-   "väärt",
-   "ارزش (دارد)",
-   "Pole tänu väärt!",
-   "قابلی ندارد!",
-   "worth",
-   "Don't mention it!",
-   "kk"
+   "🙋",
+   "soovite",
+   "می‌خواهید، میل دارید (شما، مؤدبانه)",
+   "Mida te soovite?",
+   "چه میل دارید؟",
+   "you would like (formal)",
+   "What would you like?",
+   ""
   ],
   [
-   "😊",
-   "palun-palun",
-   "خواهش می‌کنم (در جوابِ تشکر)",
-   "Palun-palun, kullake!",
-   "خواهش می‌کنم، عزیزم!",
-   "you're welcome",
-   "You're welcome, sweetheart!",
-   "own"
+   "🙋‍♂️",
+   "soovin",
+   "می‌خواهم، میل دارم (مؤدبانه)",
+   "Ma soovin pitsat.",
+   "پیتزا میل دارم.",
+   "I would like",
+   "I would like a pizza.",
+   ""
   ],
   [
-   "🔹",
-   "midagi",
-   "چیزی",
-   "Ma ei taha midagi.",
-   "من چیزی نمی‌خواهم.",
-   "something, anything",
-   "I don't want anything.",
-   "own"
+   "📝",
+   "tellin",
+   "سفارش می‌دهم",
+   "Ma tellin kohe.",
+   "الان سفارش می‌دهم.",
+   "I order",
+   "I'll order right away.",
+   ""
+  ],
+  [
+   "🧾",
+   "tellimus",
+   "سفارش",
+   "Tellimus on juba köögis.",
+   "سفارش دیگر توی آشپزخانه است.",
+   "order",
+   "The order is already in the kitchen.",
+   ""
+  ],
+  [
+   "🤲",
+   "võtan",
+   "برمی‌دارم، می‌گیرم (انتخاب می‌کنم)",
+   "Ma võtan salati.",
+   "سالاد را برمی‌دارم.",
+   "I take, I'll have",
+   "I'll have the salad.",
+   ""
+  ],
+  [
+   "🛍️",
+   "kaasa",
+   "(برای) بیرون‌بر، با خود",
+   "Pitsa kaasa, palun!",
+   "پیتزا بیرون‌بر، لطفاً!",
+   "to take away, with me",
+   "A pizza to take away, please!",
+   ""
+  ],
+  [
+   "🍽️",
+   "kohapeal",
+   "همین‌جا (در رستوران)",
+   "Ma söön kohapeal.",
+   "همین‌جا می‌خورم.",
+   "here, on the spot (eat in)",
+   "I'll eat here.",
+   ""
+  ],
+  [
+   "🏷️",
+   "hind",
+   "قیمت",
+   "Hind on hea.",
+   "قیمت خوب است.",
+   "price",
+   "The price is good.",
+   ""
+  ],
+  [
+   "💶",
+   "maksab",
+   "قیمتش … است، می‌ارزد",
+   "Pitsa maksab kümme eurot.",
+   "پیتزا ده یورو است.",
+   "costs",
+   "The pizza costs ten euros.",
+   ""
+  ],
+  [
+   "💶",
+   "euro",
+   "یورو",
+   "Vesi maksab üks euro.",
+   "آب یک یورو است.",
+   "euro",
+   "The water costs one euro.",
+   ""
+  ],
+  [
+   "💶",
+   "eurot",
+   "یورو (بعد از عدد ۲ به بالا)",
+   "Kaks eurot, palun.",
+   "دو یورو، لطفاً.",
+   "euros (after a number from 2 up)",
+   "Two euros, please.",
+   ""
+  ],
+  [
+   "🧾",
+   "arve",
+   "صورت‌حساب",
+   "Arve, palun!",
+   "صورت‌حساب، لطفاً!",
+   "bill",
+   "The bill, please!",
+   ""
+  ],
+  [
+   "🧾",
+   "tšekk",
+   "رسید، فیش",
+   "Kas te soovite tšekki?",
+   "رسید می‌خواهید؟",
+   "receipt",
+   "Would you like a receipt?",
+   ""
+  ],
+  [
+   "💸",
+   "maksan",
+   "پرداخت می‌کنم، حساب می‌کنم",
+   "Ma maksan kohe.",
+   "الان حساب می‌کنم.",
+   "I pay",
+   "I'll pay right away.",
+   ""
+  ],
+  [
+   "💰",
+   "raha",
+   "پول",
+   "Raha on vähe.",
+   "پول کم است.",
+   "money",
+   "There's little money.",
+   ""
+  ],
+  [
+   "💵",
+   "sularaha",
+   "پول نقد",
+   "Sularaha on kassas.",
+   "پول نقد توی صندوق است.",
+   "cash",
+   "The cash is in the till.",
+   ""
+  ],
+  [
+   "💳",
+   "kaart",
+   "کارت (بانکی)",
+   "Kaart on laual.",
+   "کارت روی میز است.",
+   "card",
+   "The card is on the table.",
+   ""
+  ],
+  [
+   "💳",
+   "kaardiga",
+   "با کارت",
+   "Ma maksan kaardiga.",
+   "با کارت حساب می‌کنم.",
+   "by card",
+   "I'll pay by card.",
+   ""
+  ],
+  [
+   "🔥",
+   "küpsetan",
+   "می‌پزم (در فر)",
+   "Ma küpsetan pitsat.",
+   "پیتزا می‌پزم.",
+   "I bake",
+   "I'm baking pizza.",
+   ""
+  ],
+  [
+   "🫳",
+   "panen",
+   "می‌گذارم، می‌ریزم",
+   "Ma panen juustu pitsale.",
+   "پنیر را روی پیتزا می‌گذارم.",
+   "I put",
+   "I put cheese on the pizza.",
+   ""
+  ],
+  [
+   "🔪",
+   "lõikan",
+   "می‌بُرم",
+   "Ma lõikan sibulat.",
+   "پیاز خرد می‌کنم.",
+   "I cut",
+   "I'm cutting onion.",
+   ""
+  ],
+  [
+   "✅",
+   "valmis",
+   "آماده",
+   "Pitsa on valmis!",
+   "پیتزا آماده است!",
+   "ready",
+   "The pizza is ready!",
+   ""
+  ],
+  [
+   "⏳",
+   "ootan",
+   "منتظرم، صبر می‌کنم",
+   "Ma ootan kullerit.",
+   "منتظر پیک هستم.",
+   "I wait",
+   "I'm waiting for the courier.",
+   ""
+  ],
+  [
+   "✋",
+   "oodake",
+   "صبر کنید! (رسمی، یا جمع)",
+   "Palun oodake üks hetk!",
+   "لطفاً یک لحظه صبر کنید!",
+   "wait! (formal / plural)",
+   "Please wait a moment!",
+   ""
   ]
  ],
+ "extra": [],
+ "review": [],
  "gloss": {
-  "mis": "چه؟، چی؟",
-  "on": "است"
+  "tuleb": "می‌آید (← tulen)",
+  "teeb": "درست می‌کند، انجام می‌دهد (← teen)",
+  "helistab": "زنگ می‌زند (← helistan)",
+  "tahab": "می‌خواهد (← tahan)",
+  "sööb": "می‌خورد (← söön)",
+  "tulete": "(شما) می‌آیید (← tulen)",
+  "hea": "خوب",
+  "taignas": "توی خمیر (← tainas)"
  },
  "gloss_en": {
-  "mis": "what?",
-  "on": "is"
+  "tuleb": "comes (← tulen)",
+  "teeb": "makes, does (← teen)",
+  "helistab": "calls (← helistan)",
+  "tahab": "wants (← tahan)",
+  "sööb": "eats (← söön)",
+  "tulete": "you come (formal/plural) (← tulen)",
+  "hea": "good",
+  "taignas": "in the dough (← tainas)"
+ },
+ "opposites": {
+  "kuum": "külm",
+  "soolane": "magus",
+  "lahti": "kinni",
+  "kaasa": "kohapeal",
+  "sularaha": "kaart"
  },
  "groups": [
   {
-   "et": "Tervitused",
-   "en": "Greetings",
-   "fa": "سلام‌ها",
+   "et": "Pitsabaaris",
+   "en": "In the pizzeria",
+   "fa": "در پیتزافروشی",
    "pages": [
     [
-     "tere",
-     "tere-tere",
-     "tervist"
-    ]
-   ]
-  },
-  {
-   "et": "Päeva osad ja soovid",
-   "en": "Times of day, greetings and wishes",
-   "fa": "صبح، روز، عصر، شب",
-   "pages": [
-    [
-     "head",
-     "hommik",
-     "hommikust",
-     "hommikut",
-     "päev",
-     "päevast",
-     "päeva"
+     "pitsabaar",
+     "pitsa",
+     "restoran",
+     "toit",
+     "jook",
+     "köök"
     ],
     [
-     "õhtu",
-     "õhtust",
-     "õhtut",
-     "öö",
-     "ööd"
+     "kokk",
+     "pitsakokk",
+     "ettekandja",
+     "menüü",
+     "kassa",
+     "kuller"
     ]
    ]
   },
   {
-   "et": "Inimesed",
-   "en": "People and family",
-   "fa": "خانواده و آدم‌ها",
+   "et": "Laud ja koht",
+   "en": "Table and seat",
+   "fa": "میز و جا",
    "pages": [
     [
-     "ema",
-     "isa",
-     "laps",
-     "kullake",
-     "mees",
-     "naine",
-     "poiss",
-     "tüdruk"
+     "laud",
+     "tool",
+     "vaba",
+     "kinni",
+     "lahti"
+    ]
+   ]
+  },
+  {
+   "et": "Pitsa osad",
+   "en": "Parts of a pizza",
+   "fa": "اجزای پیتزا",
+   "pages": [
+    [
+     "tainas",
+     "põhi",
+     "kaste",
+     "tomatikaste",
+     "juust",
+     "lisand",
+     "viil",
+     "tükk",
+     "ahi",
+     "karp"
+    ]
+   ]
+  },
+  {
+   "et": "Liha ja kala",
+   "en": "Meat and fish",
+   "fa": "گوشت و ماهی",
+   "pages": [
+    [
+     "liha",
+     "sink",
+     "salaami",
+     "peekon",
+     "kana",
+     "veiseliha",
+     "hakkliha",
+     "kala",
+     "tuunikala",
+     "krevett"
+    ]
+   ]
+  },
+  {
+   "et": "Köögiviljad",
+   "en": "Vegetables",
+   "fa": "سبزیجات",
+   "pages": [
+    [
+     "tomat",
+     "sibul",
+     "küüslauk",
+     "seen",
+     "paprika",
+     "oliiv",
+     "ananass"
     ],
     [
-     "proua",
-     "härra",
-     "teller",
-     "Jaan",
-     "Ants",
-     "noor",
-     "vana"
+     "mais",
+     "spinat",
+     "rukola",
+     "kurk",
+     "salat",
+     "kartul",
+     "friikartulid"
     ]
    ]
   },
   {
-   "et": "Hüüatused",
-   "en": "Exclamations",
-   "fa": "صداهای تعجب",
+   "et": "Maitseained",
+   "en": "Seasonings and basics",
+   "fa": "ادویه و مواد پایه",
    "pages": [
     [
-     "oi",
-     "böö"
-    ]
-   ]
-  },
-  {
-   "et": "Hüvastijätud",
-   "en": "Goodbyes",
-   "fa": "خداحافظی‌ها",
-   "pages": [
-    [
-     "aega",
-     "tšau",
-     "nägemist",
-     "nägemiseni",
-     "kohtumiseni",
-     "kuulmiseni",
-     "kõike"
+     "sool",
+     "pipar",
+     "pune",
+     "basiilik",
+     "õli",
+     "oliiviõli"
     ],
     [
-     "homme",
-     "homseni",
-     "ülehomme",
-     "ülehomseni"
+     "jahu",
+     "pärm",
+     "vesi",
+     "suhkur",
+     "ketšup",
+     "majonees"
     ]
    ]
   },
   {
-   "et": "Väikesed sõnad",
-   "en": "Small words",
-   "fa": "کلمه‌های کوچک و پرکاربرد",
+   "et": "Maitse ja suurus",
+   "en": "Taste and size",
+   "fa": "مزه و اندازه",
    "pages": [
     [
-     "jah",
-     "ei",
-     "mulle",
-     "sulle",
-     "siia",
-     "kuhu",
-     "kohe",
-     "siis"
+     "keskmine",
+     "kuum",
+     "külm",
+     "soe",
+     "maitsev",
+     "terav",
+     "värske",
+     "soolane",
+     "magus",
+     "hapu"
+    ]
+   ]
+  },
+  {
+   "et": "Tellimine",
+   "en": "Ordering",
+   "fa": "سفارش دادن",
+   "pages": [
+    [
+     "kas",
+     "mida",
+     "te",
+     "soovite",
+     "soovin",
+     "tellin",
+     "tellimus"
     ],
     [
-     "noh",
-     "olgu",
-     "veel",
-     "rohkem",
-     "enam",
-     "niimoodi",
-     "parem",
-     "aga"
+     "võtan",
+     "kaasa",
+     "kohapeal"
     ]
    ]
   },
   {
-   "et": "Nädalapäevad",
-   "en": "Days of the week",
-   "fa": "روزهای هفته",
+   "et": "Maksmine",
+   "en": "Paying",
+   "fa": "پرداخت",
    "pages": [
     [
-     "esmaspäev",
-     "esmaspäevani",
-     "teisipäev",
-     "kolmapäev",
-     "neljapäev",
-     "reede",
-     "laupäev",
-     "pühapäev"
-    ]
-   ]
-  },
-  {
-   "et": "Kuud",
-   "en": "Months",
-   "fa": "ماه‌ها",
-   "pages": [
-    [
-     "jaanuar",
-     "veebruar",
-     "märts",
-     "aprill",
-     "mai",
-     "juuni"
+     "hind",
+     "maksab",
+     "euro",
+     "eurot",
+     "arve",
+     "tšekk"
     ],
     [
-     "juuli",
-     "august",
-     "september",
-     "oktoober",
-     "november",
-     "detsember"
+     "maksan",
+     "raha",
+     "sularaha",
+     "kaart",
+     "kaardiga"
     ]
    ]
   },
   {
-   "et": "Käsud ja mina",
-   "en": "Commands and \"I …\"",
-   "fa": "دستورها و «من … می‌کنم»",
+   "et": "Köögis",
+   "en": "In the kitchen",
+   "fa": "در آشپزخانه",
    "pages": [
     [
-     "ma",
-     "tule",
-     "tulen",
-     "mine",
-     "istu",
-     "istun",
-     "helista",
-     "helistan"
-    ],
-    [
-     "joo",
-     "joon",
-     "söö",
-     "söön",
-     "tee",
-     "teen",
-     "ära",
-     "tahan",
-     "taha"
-    ]
-   ]
-  },
-  {
-   "et": "Tänamine ja vabandamine",
-   "en": "Please, thanks and sorry",
-   "fa": "لطفاً، تشکر و عذرخواهی",
-   "pages": [
-    [
-     "palun",
-     "palun-palun",
-     "aitäh",
-     "tänu",
-     "suur",
-     "väike",
-     "väärt"
-    ],
-    [
-     "vabandust",
-     "pole",
-     "midagi"
-    ]
-   ]
-  },
-  {
-   "et": "Söök ja jook",
-   "en": "Food and drink",
-   "fa": "خوردنی و نوشیدنی",
-   "pages": [
-    [
-     "kohv",
-     "kohvi",
-     "šokolaad",
-     "šokolaadi",
-     "banaan",
-     "banaani",
-     "limonaad",
-     "limonaadi"
+     "küpsetan",
+     "panen",
+     "lõikan",
+     "valmis",
+     "ootan",
+     "oodake"
     ]
    ]
   }
  ],
- "extra": [
-  [
-   "🙂",
-   "tervist",
-   "سلام (کمی رسمی‌تر؛ یعنی «سلامتی»)",
-   "",
-   "",
-   "hello (lit. health)",
-   "",
-   ""
-  ],
-  [
-   "🌅",
-   "hommikut",
-   "صبح (در «صبح خوبی داشته باشی»)",
-   "Head hommikut!",
-   "صبح بخیر! (صبح خوبی داشته باشی)",
-   "morning (in \"Head hommikut!\")",
-   "Good morning! (have a good morning)",
-   "own"
-  ],
-  [
-   "☀️",
-   "päeva",
-   "روز (در «روز خوبی داشته باشی»)",
-   "Head päeva!",
-   "روز خوبی داشته باشی!",
-   "day (in \"Head päeva!\")",
-   "Have a nice day!",
-   "own"
-  ],
-  [
-   "🎩",
-   "härra",
-   "آقا",
-   "Tere päevast, härra!",
-   "روز بخیر، آقا!",
-   "Mr, sir",
-   "Good afternoon, sir!",
-   "own"
-  ],
-  [
-   "🤝",
-   "kohtumiseni",
-   "تا دیدارِ بعدی",
-   "Kohtumiseni, proua!",
-   "تا دیدار بعدی، خانم!",
-   "till we meet again",
-   "See you, madam!",
-   "own"
-  ],
-  [
-   "📆",
-   "ülehomme",
-   "پس‌فردا",
-   "",
-   "",
-   "the day after tomorrow",
-   "",
-   ""
-  ],
-  [
-   "🚶‍♂️",
-   "mine",
-   "برو!",
-   "",
-   "",
-   "go! (to one person)",
-   "",
-   ""
-  ],
-  [
-   "🍴",
-   "söön",
-   "می‌خورم",
-   "Ma söön!",
-   "من می‌خورم!",
-   "I eat",
-   "I'm eating!",
-   "kk"
-  ],
-  [
-   "🔧",
-   "teen",
-   "انجام می‌دهم، می‌کنم",
-   "Ma teen kohe.",
-   "الان انجامش می‌دهم.",
-   "I do",
-   "I'll do it right away.",
-   "own"
-  ],
-  [
-   "🐭",
-   "väike",
-   "کوچک",
-   "",
-   "",
-   "small",
-   "",
-   ""
-  ],
-  [
-   "☕",
-   "kohv",
-   "قهوه",
-   "",
-   "",
-   "coffee",
-   "",
-   ""
-  ],
-  [
-   "🍫",
-   "šokolaad",
-   "شکلات",
-   "",
-   "",
-   "chocolate",
-   "",
-   ""
-  ],
-  [
-   "🍌",
-   "banaan",
-   "موز",
-   "",
-   "",
-   "banana",
-   "",
-   ""
-  ],
-  [
-   "🍋",
-   "limonaad",
-   "لیموناد",
-   "",
-   "",
-   "lemonade",
-   "",
-   ""
-  ]
- ],
- "opposites": {
-  "hommik": "õhtu",
-  "päev": "öö",
-  "ema": "isa",
-  "mees": "naine",
-  "poiss": "tüdruk",
-  "proua": "härra",
-  "noor": "vana",
-  "suur": "väike",
-  "tule": "mine",
-  "jah": "ei",
-  "mulle": "sulle",
-  "tere": "head aega"
- }
+ "family_ok": [
+  "mida",
+  "te"
+ ]
 }

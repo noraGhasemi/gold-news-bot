@@ -61,8 +61,8 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
 ## 02:00 — build
 
 1. N = `progress.json` → `next_lesson`. If N's date is later than today, stop.
-2. If `lessons/lessonNN.json` is missing or not `"format": 8`, write it (format 8 rules below).
-3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems (format 8: Keeleklikk order, 100 words, no repeated sentence, made sentences only with taught words).
+2. If `lessons/lessonNN.json` is missing or not `"format": 9`, write it (format 9 rules below).
+3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems (format 9: 100 new words, none taught before, every word with a new sentence, sentences only with known words or noted forms, review rows from earlier lessons).
    Then `python3 tools/verify_lesson.py N` (TartuNLP grammar correction + Estonian→English translation):
    - any sentence the grammar service would change must be fixed or justified;
    - read every English translation against the Persian meaning; rewrite any sentence that is ambiguous
@@ -90,14 +90,48 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
    `deck/offline/tundNN.html` with SendUserFile (display "render") together with the MP4 and the deck link.
 7. `next_lesson` = N+1. Commit video, timeline, lessons, review, PDF, progress; push.
 8. No message or notification at night.
-9. Buffer: make sure lessons N+1 … N+3 exist in format 8; write/upgrade missing ones, check, commit, push.
+9. Buffer: make sure lessons N+1 … N+3 exist in format 9; write/upgrade missing ones, check, commit, push.
 
 ## 07:45 — delivery
 
 Find today's lesson; send its deck link from `deck/links.json` here (Persian, with number and title), then
 PushNotification. If it is missing: build it now (02:00 steps); if that fails, explain in Persian and notify.
 
-## Writing a lesson (format 8 — every Keeleklikk word in course order, from 2026-12-18)
+## Writing a lesson (format 9 — pizzeria and kitchen words, from 2026-12-22)
+
+The learner (2026-12-22): "you do not give the Keeleklikk words correctly and in order, so drop that; I read
+Keeleklikk myself. Make slides the same way (examples and all), but teach me the words used in a pizzeria or a
+kitchen: food ingredients, taking orders and so on, words and verbs around that theme. Do not keep repeating
+words; every word gets a new sentence, never a sentence used before; but review later."
+- Series: lessons/lessonNN.json with `"format": 9`, `"series": "pizza"`, `"known_base"` = the archived Keeleklikk
+  lessons (lessons/archive_v8/lesson01.json, lesson02.json: unit 1 of Keeleklikk, which the learner knows).
+- 100 new words per lesson, none taught before in the base lessons or earlier format-9 lessons (check_lesson
+  compares forms and Vabamorf lemmas; deliberate new forms of an old word, e.g. mida ← mis, te ← sina, go in
+  `family_ok`). Rows `[emoji, et, fa, s_et, s_fa, en, s_en, ""]`: EVERY row has a sentence, never used before
+  anywhere in the course (base lessons included). Same deck as format 8: `groups` with explicit `pages` (≤ 10),
+  families and opposites side by side (`opposites`), each row read word ×2 + sentence ×2 at normal speed,
+  typing test at the end. Card meanings in Persian and English.
+- Sentence words: words on the same or earlier pages, earlier lessons, base lessons; another case form of one
+  of those (restorani ← restoran) gets an automatic note (`form_of` in ui.json, found with Vabamorf lemmas);
+  verb forms the learner has not seen (tuleb, teeb, tahab, sööb …) and anything else need a `gloss` + `gloss_en`
+  entry. check_lesson reports any word that is neither taught nor noted. Prefer known words; few notes.
+- Review (from lesson 2): a first group «Kordamine» (fa «مرور») with ~10–20 rows in `review` = words of earlier
+  format-9 lessons (wrong quiz answers and words the learner called hard first, then the oldest unreviewed ones),
+  each with a NEW sentence. Review rows are not counted in the 100 and appear in the typing test.
+- Topic plan (one lesson per line, 100 words each; adjust if a theme runs dry, never pad with off-theme words):
+  1 pizzeria basics, pizza, toppings, ordering, paying (done 2026-12-22) · 2 kitchen: utensils, appliances,
+  cooking verbs (wash, boil, fry, mix, chop, pour, open, close, clean), quantities · 3 drinks, desserts, breakfast
+  and bread, more ingredients (milk, eggs, butter, cream …) · 4 phone and delivery orders: address, street, time,
+  "how long", problems (late, cold, wrong order), apologies · 5 work in the kitchen: shift, colleague, boss, tasks,
+  hygiene, allergies, vegetarian/vegan, gluten-free · then mix themes the learner asks for.
+- Deck links: publishing deck/lessonNN/index.html from this session updates the artifact that path had before
+  (lesson 1 reused the old Keeleklikk lesson-1 link; its old content is version 5 in that link's history).
+  Always record the URL in deck/links.json and remove the previous version's audio files (null in `files`).
+- GEC is not deterministic: a made sentence it flags in the full run must be rewritten until a full run passes.
+- Checks: check_lesson, verify_lesson (every GEC flag fixed; MT read against the meaning), Vabamorf spelling,
+  deck build, Playwright; then quiz at 20:00 as before (only words of this series + base lessons).
+
+## Writing a lesson (format 8 — archived 2026-12-22; Keeleklikk words in course order, from 2026-12-18)
 
 The learner (2026-12-18): "exactly all the words Keeleklikk says, in the order Keeleklikk says them; 100 words per
 lesson; a sentence for each word where possible, on the same slide, read twice; no slow reading, normal speed".

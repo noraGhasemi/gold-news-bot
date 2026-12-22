@@ -213,6 +213,77 @@ def format8(path, lesson):
     return problems
 
 
+def format9(path, lesson):
+    """Theme series (pizzeria/kitchen): new words only, every word with a new sentence, sentences only with
+    words the learner knows (base lessons, earlier pages, other forms of taught words with a note), review rows
+    are earlier words with new sentences."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import video
+    problems = []
+    course = Path(path).resolve().parent.parent
+    base = video.base_rows(lesson)
+    earlier, old_sents = [], set()
+    for other in sorted(Path(path).parent.glob("lesson*.json")):
+        o = json.load(open(other, encoding="utf-8"))
+        if o.get("format") == 9 and o["num"] < lesson["num"]:
+            earlier += o["words"] + o.get("extra", [])
+            old_sents |= {w[3] for w in o["words"] + o.get("extra", []) + o.get("review", []) if w[3]}
+    old_sents |= {w[3] for w in base if w[3]}
+    before = {w[1].lower() for w in base + earlier}
+    new_rows = lesson["words"] + lesson.get("extra", [])
+    review = lesson.get("review", [])
+    for w in new_rows + review:
+        if len(w) != 8 or not all(isinstance(x, str) for x in w) or not all(x.strip() for x in w[:7]):
+            problems.append(f"row needs [emoji, et, fa, s_et, s_fa, en, s_en, src] with a sentence: {w}")
+    forms = [w[1].lower() for w in new_rows]
+    dup = sorted({f for f in forms if forms.count(f) > 1})
+    if dup:
+        problems.append(f"words twice in this lesson: {dup}")
+    again = sorted(set(forms) & before)
+    if again:
+        problems.append(f"words already taught before (put them in review instead): {again}")
+    lem = video.lemmas(sorted({w[1] for w in new_rows if len(w[1].split()) == 1} | {w[1] for w in base + earlier if len(w[1].split()) == 1}))
+    # only unambiguous old forms count (veel is also a form of vesi); family_ok lists deliberate new forms (mida, te)
+    old_lemmas = {l for w in base + earlier if len(lem.get(w[1], ())) == 1 for l in lem[w[1]]}
+    same = sorted(w[1] for w in new_rows if lem.get(w[1]) and lem[w[1]] <= old_lemmas
+                  and w[1].lower() not in before and w[1] not in lesson.get("family_ok", []))
+    if same:
+        problems.append(f"only another form of a word taught before (teach it as a family row or review): {same}")
+    for w in review:
+        if w[1].lower() not in {x[1].lower() for x in earlier}:
+            problems.append(f"review word {w[1]!r} was not taught in an earlier lesson of this series")
+    sents = [w[3] for w in new_rows + review if len(w) > 3 and w[3]]
+    d = sorted({x for x in sents if sents.count(x) > 1})
+    if d:
+        problems.append(f"repeated sentences in this lesson: {d}")
+    a = sorted(set(sents) & old_sents)
+    if a:
+        problems.append(f"sentences already used before: {a}")
+    groups = lesson.get("groups", [])
+    paged = [x for g in groups for p in g.get("pages", []) for x in p]
+    if sorted(paged) != sorted(w[1] for w in new_rows + review) or len(set(paged)) != len(paged):
+        problems.append("group pages must hold every word, extra and review row exactly once")
+    if any(len(p) > 10 for g in groups for p in g.get("pages", [])):
+        problems.append("a page holds more than 10 words")
+    for a_, b_ in lesson.get("opposites", {}).items():
+        fs = {w[1] for w in new_rows + review}
+        if a_ not in fs or b_ not in fs:
+            problems.append(f"opposite pair {a_!r} / {b_!r}: both must be rows of this lesson")
+    # every sentence word must be known by the time its page is read, or have a note
+    ui = json.load(open(course / "ui.json", encoding="utf-8"))
+    known = {t.lower() for w in base + earlier for t in video.TOKEN.findall(w[1])}
+    glossary = video.make_glossary(lesson)
+    video.theme_knowledge(lesson, ui, set(), glossary)
+    shown = set(known)
+    for _, _, _, ws in video.group_pages(lesson):
+        shown |= {t.lower() for w in ws for t in video.TOKEN.findall(w[1])}
+        for w in ws:
+            for t in video.TOKEN.findall(w[3]):
+                if t.lower() not in shown and t.lower() not in glossary and t not in glossary:
+                    problems.append(f"sentence for {w[1]!r}: {t!r} is neither taught yet nor noted")
+    return problems
+
+
 def controlled_vocabulary(path, lesson):
     """Teach before use: sentences may only contain taught word forms (or names)."""
     forms = taught_forms(path, lesson)
@@ -295,8 +366,8 @@ def check(path):
     lesson = json.load(open(path, encoding="utf-8"))
     problems = []
     for i, w in enumerate(lesson["words"] + lesson.get("work", []), 1):
-        if lesson.get("format") == 8:
-            break  # format 8 rows are checked in format8()
+        if lesson.get("format") in (8, 9):
+            break  # format 8/9 rows are checked in format8() / format9()
         want = 7 if lesson.get("format", 0) >= 4 else 5
         opp = w[7] if len(w) == want + 1 and isinstance(w[-1], dict) else None
         base = w[:want] if opp else w
@@ -353,6 +424,8 @@ def check(path):
         problems += format7(path, lesson)
     if fmt == 8:
         problems += format8(path, lesson)
+    if fmt == 9:
+        problems += format9(path, lesson)
     if fmt == 6:
         problems += controlled_vocabulary(path, lesson)
         count = lambda ws: len(ws) + sum(isinstance(w[-1], dict) for w in ws)

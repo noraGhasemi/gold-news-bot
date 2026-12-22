@@ -219,9 +219,9 @@ def earlier_known(n: int):
     known = set()
     for f in sorted((COURSE / "lessons").glob("lesson*.json")):
         o = json.load(open(f, encoding="utf-8"))
-        if o.get("format") not in (5, 6, 7, 8) or o["num"] >= n:
+        if o.get("format") not in (5, 6, 7, 8, 9) or o["num"] >= n:
             continue
-        for w in o["words"] + o.get("work", []) + o.get("extra", []):
+        for w in o["words"] + o.get("work", []) + o.get("extra", []) + o.get("review", []):
             known.update(t.lower() for t in TOKEN.findall(w[1]))
             if isinstance(w[-1], dict):
                 known.update(t.lower() for t in TOKEN.findall(w[-1]["opp"]))
@@ -243,7 +243,7 @@ def group_pages(les):
     """Format 8 pages: lists of word rows. With "groups", each group is shown as its explicit "pages"
     (lists of forms, lesson words or "extra" family words), or its "words" split into pages of at most
     GROUP_PAGE; without groups, one word per page. Returns [(group or None, part, parts, rows)]."""
-    rows = {w[1]: w for w in les["words"] + les.get("extra", [])}
+    rows = {w[1]: w for w in les["words"] + les.get("extra", []) + les.get("review", [])}
     if not les.get("groups"):
         return [(None, 1, 1, [w]) for w in les["words"]]
     out = []
@@ -268,6 +268,63 @@ def opposites(les):
     return out
 
 
+def lemmas(forms):
+    """Vabamorf lemmas of each word form (all readings, without disambiguation)."""
+    from estnltk.vabamorf.morf import Vabamorf
+    out = {}
+    for r in Vabamorf.instance().analyze(list(forms), disambiguate=False):
+        out[r["text"]] = {a["lemma"].lower() for a in r["analysis"]}
+    return out
+
+
+def base_rows(les):
+    """Rows of the lessons a format-9 lesson builds on (the learner already knows these words)."""
+    rows = []
+    for rel in les.get("known_base", []):
+        o = json.load(open(COURSE / rel, encoding="utf-8"))
+        rows += o["words"] + o.get("extra", [])
+    return rows
+
+
+def taught_rows(les):
+    """Rows the learner has met before or in this format-9 lesson: base lessons, earlier lessons, this one."""
+    rows = base_rows(les)
+    for f in sorted((COURSE / "lessons").glob("lesson*.json")):
+        o = json.load(open(f, encoding="utf-8"))
+        if o.get("format") == 9 and o["num"] < les["num"]:
+            rows += o["words"] + o.get("extra", [])
+    return rows + les["words"] + les.get("extra", [])
+
+
+def theme_knowledge(les, ui, known, glossary):
+    """Format 9: base words count as known; a sentence word that is another form of a taught word
+    (restorani from restoran) gets an automatic note naming the taught form, unless the lesson glosses it."""
+    for w in base_rows(les):
+        known.update(t.lower() for t in TOKEN.findall(w[1]))
+    rows = taught_rows(les)
+    forms = {w[1].lower(): w for w in rows if len(TOKEN.findall(w[1])) == 1}
+    sents = [w[3] for w in les["words"] + les.get("extra", []) + les.get("review", []) if w[3]]
+    toks = {t for s in sents for t in TOKEN.findall(s)}
+    need = sorted({t for t in toks if t.lower() not in forms and t.lower() not in glossary and t not in glossary})
+    if not need:
+        return
+    lem = lemmas(need + sorted(forms))
+    by_lemma = {}
+    # a taught form that is itself the lemma wins, then forms with one reading, then ambiguous ones (veel/vesi)
+    for f in forms:
+        by_lemma.setdefault(f, f)
+    for f in sorted(forms, key=lambda f: len(lem.get(f, ())) != 1):
+        for l in lem.get(f, ()):
+            by_lemma.setdefault(l, f)
+    for t in need:
+        base = next((by_lemma[l] for l in sorted(lem.get(t, ())) if l in by_lemma), None)
+        if base:
+            w = forms[base]
+            # the meaning is on the taught word's own card; the note only names it
+            glossary[t.lower()] = ui["form_of"].format(base)
+            glossary.en[t.lower()] = ui["form_of_en"].format(base)
+
+
 def format8(les, ui, items, known, glossary, title, pron):
     """Format 8: every Keeleklikk word form, one card each or grouped by topic.
 
@@ -280,6 +337,7 @@ def format8(les, ui, items, known, glossary, title, pron):
     extra_forms = {w[1] for w in extra}
     opp = opposites(les)
     count = f"{len(words)} + {len(extra)}" if extra else f"{len(words)}"
+    review_forms = {w[1] for w in les.get("review", [])}
     title(ui["words_title"], "Uued sõnad", f"{count} {ui['words_unit']}")
     pages = group_pages(les)
     order = []
@@ -292,7 +350,7 @@ def format8(les, ui, items, known, glossary, title, pron):
             word_tts = tts_form(et)
             rows.append({"emoji": emo, "et": et, "pron": pron(et), "fa": fa, "en": en,
                          "sent_et": s_et, "sent_pron": pron(s_et) if s_et else "", "sent_fa": s_fa,
-                         "sent_en": s_en, "sent_src": src, "extra": et in extra_forms,
+                         "sent_en": s_en, "sent_src": src, "extra": et in extra_forms, "review": et in review_forms,
                          "opp_et": opp.get(et, ""), "opp_pron": pron(opp[et]) if et in opp else ""})
             plan += [("mark", r), ("tts", word_tts), ("sil", NORMAL_GAP), ("tts", word_tts), ("sil", STEP_GAP)]
             if s_et:
@@ -300,6 +358,8 @@ def format8(les, ui, items, known, glossary, title, pron):
                 sents.append(s_et)
         gloss = gloss_for(sents, known, glossary, here)
         known.update(here)
+        if les.get("format") == 9:
+            known.update(k.lower() for k, *_ in gloss)  # a note is shown once, where the form first appears
         counter = f"{pi} / {len(pages)}"
         if g is None:
             slide = dict(rows[0], type="word", counter=counter, tag="", gloss=gloss)
@@ -367,7 +427,9 @@ def build_items(n: int):
 
     meta = syl[n]
     title(f"{ui['lesson']} {n}", meta["title_et"], meta["title_fa"])
-    if les.get("format") == 8:
+    if les.get("format") == 9:
+        theme_knowledge(les, ui, known, glossary)
+    if les.get("format") in (8, 9):
         return format8(les, ui, items, known, glossary, title, pron)
     g = les["grammar"]
     title(ui["grammar_title"], "Grammatika", g["title_fa"])
