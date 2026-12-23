@@ -1,7 +1,7 @@
 {
  "lesson": 1,
  "series": "pizza",
- "asked_at": "2026-12-22T20:05+02:00",
+ "asked_at": "2026-12-23T20:05+02:00",
  "answered": false,
  "hints_fa": {
   "I": "گوش کنید و جواب درست را انتخاب کنید. هر صدا دو بار پخش می‌شود.",
@@ -94,8 +94,8 @@
  "reading": {
   "text": [
    "Ettekandja: Tere! Mida te soovite?",
-   "Mees: Tere! Üks keskmine pitsa salaamiga, palun.",
-   "Ettekandja: Salaami on terav!",
+   "Mees: Tere! Üks keskmine pitsa peekoniga, palun.",
+   "Ettekandja: Peekon on soolane!",
    "Mees: Pole hullu. Palun vett!",
    "Ettekandja: Kas kohapeal?",
    "Mees: Ei, kaasa, palun.",
@@ -115,10 +115,10 @@
    },
    {
     "n": "II.2",
-    "q": "Salaami on …",
+    "q": "Peekon on …",
     "options": {
      "a": "magus",
-     "b": "terav",
+     "b": "soolane",
      "c": "hapu"
     },
     "key": "b"
@@ -135,13 +135,13 @@
    },
    {
     "n": "II.4",
-    "q": "Mis maksab üks euro?",
+    "q": "Kui palju maksab vesi?",
     "options": {
-     "a": "pitsa",
-     "b": "vesi",
-     "c": "salaami"
+     "a": "üks euro",
+     "b": "üksteist eurot",
+     "c": "kaksteist eurot"
     },
-    "key": "b"
+    "key": "a"
    },
    {
     "n": "II.5",
