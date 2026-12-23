@@ -1,9 +1,15 @@
 {
  "title_et": "Isikulised asesõnad",
  "title_fa": "ضمیرهای شخصی در زبان استونیایی",
- "subtitle_fa": "همهٔ شکل‌ها، کجا و چطور به کار می‌روند",
+ "subtitle_fa": "به ترتیبِ درس‌های Keeleklikk (دورهٔ A1–A2)؛ آنچه در Keeleklikk نیست، آخر",
  "toc_fa": "فهرست (روی هر مورد بزن تا به اسلایدش بروی)",
  "back_fa": "↑ فهرست",
+ "kk_label": "Keeleklikk {}",
+ "nokk_label": "در فهرستِ درس‌های Keeleklikk نیست",
+ "part_fa": [
+  "(من، تو، او)",
+  "(ما، شما، آن‌ها)"
+ ],
  "persons": [
   {
    "lemma": "mina",
@@ -74,17 +80,33 @@
    ]
   }
  ],
- "intro": [
+ "case_labels": {
+  "question": "سؤالِ این حالت",
+  "use": "کجا به کار می‌رود",
+  "forms": "شکل‌ها",
+  "examples": "مثال",
+  "rare": "با ضمیر کم پیش می‌آید.",
+  "noun_ex": "مثال (با اسم، نه ضمیر)"
+ },
+ "sequence": [
   {
-   "title_fa": "شش ضمیرِ اصلی",
    "kind": "basic",
+   "kk": [
+    [
+     "2.1.13",
+     "I, you, he/she."
+    ]
+   ],
+   "title_fa": "شش ضمیرِ اصلی",
    "head": [
     "فارسی",
     "بلند",
     "کوتاه"
    ],
-   "notes": [
-    "معمولاً شکلِ کوتاه را می‌گویی. شکلِ بلند برای تأکید یا مقایسه است.",
+   "lines": [
+    "معمولاً شکلِ کوتاه را می‌گویی. شکلِ بلند برای تأکید یا مقایسه است، و وقتی جوابِ کوتاه فقط همان ضمیر است."
+   ],
+   "examples": [
     [
      "Mina olen Nora, aga tema on Jaan.",
      "«من» نورا هستم، ولی «او» یان است."
@@ -92,32 +114,14 @@
    ]
   },
   {
-   "title_fa": "«او» و «ایشان»",
-   "kind": "text",
-   "lines": [
-    "استونیایی مذکر و مؤنث ندارد: ta / tema هم یعنی «او»ی مرد و هم «او»ی زن.",
-    "برای «ایشان» کلمهٔ جدا نیست: برای یک نفر ta / tema، برای چند نفر nad / nemad.",
-    "«شما»ی مؤدبانه به یک نفر: teie / te.",
-    "برای چیزها (نه آدم‌ها) معمولاً see (این، آن) می‌گویند، نه ta."
-   ],
-   "examples": [
-    [
-     "Ta on kodus.",
-     "او خانه است. (مرد یا زن)"
-    ],
-    [
-     "Nad on kodus.",
-     "آن‌ها خانه‌اند."
-    ],
-    [
-     "See on hea.",
-     "این خوب است."
-    ]
-   ]
-  },
-  {
-   "title_fa": "«olen» ضمیر نیست، فعل است",
    "kind": "olema",
+   "kk": [
+    [
+     "2.1.17",
+     "I am Pilleriin."
+    ]
+   ],
+   "title_fa": "«olen» ضمیر نیست، فعل است",
    "lines": [
     "در «Mina olen Nora» ضمیر فقط mina است.",
     "olen یعنی «هستم» و از فعلِ olema (بودن) است. با هر ضمیر شکلش عوض می‌شود:"
@@ -148,302 +152,276 @@
      "آن‌ها هستند"
     ]
    ]
-  }
- ],
- "overview": [
-  {
-   "title_fa": "جدولِ کامل: من، تو، او",
-   "persons": [
-    0,
-    1,
-    2
-   ]
   },
   {
-   "title_fa": "جدولِ کامل: ما، شما، آن‌ها",
-   "persons": [
-    3,
-    4,
-    5
-   ]
-  }
- ],
- "overview_note_fa": "جایی که دو شکل هست: اولی بلند، دومی کوتاه.",
- "case_labels": {
-  "name": "اسمِ حالت",
-  "question": "سؤالِ این حالت",
-  "use": "کجا به کار می‌رود",
-  "forms": "شکل‌ها",
-  "examples": "مثال",
-  "rare": "با ضمیر کم پیش می‌آید؛ فعلاً لازم نیست حفظش کنی."
- },
- "cases": [
-  {
+   "kind": "case",
    "code": "n",
+   "kk": [
+    [
+     "2.1.13",
+     "I, you, he/she."
+    ]
+   ],
    "name_et": "nimetav",
    "mean_fa": "فاعل",
    "tpl": "{}",
    "q_fa": "چه کسی؟",
    "use_fa": "کسی که کار را می‌کند یا دربارهٔ او حرف می‌زنیم.",
-   "examples": [
+   "ex": [
     [
-     "Ma olen Nora.",
-     "من نورا هستم."
+     [
+      "Ma olen õpetaja.",
+      "من معلم هستم."
+     ],
+     [
+      "Kes seal on? — Mina.",
+      "کی آنجاست؟ — من."
+     ]
     ],
     [
-     "Nad on kodus.",
-     "آن‌ها خانه‌اند."
+     [
+      "Sa oled väga tore.",
+      "تو خیلی نازنینی."
+     ],
+     [
+      "Kes läheb poodi? — Sina!",
+      "کی به فروشگاه می‌رود؟ — تو!"
+     ]
+    ],
+    [
+     [
+      "Ta elab Tallinnas.",
+      "او در تالین زندگی می‌کند."
+     ],
+     [
+      "Kes räägib eesti keelt? — Tema.",
+      "کی استونیایی حرف می‌زند؟ — او."
+     ]
+    ],
+    [
+     [
+      "Me oleme sõbrad.",
+      "ما دوستیم."
+     ],
+     [
+      "Kes tuleb homme? — Meie.",
+      "کی فردا می‌آید؟ — ما."
+     ]
+    ],
+    [
+     [
+      "Te räägite hästi eesti keelt.",
+      "شما خوب استونیایی حرف می‌زنید."
+     ],
+     [
+      "Kes maksab? — Teie!",
+      "کی پول را می‌دهد؟ — شما!"
+     ]
+    ],
+    [
+     [
+      "Nad tulevad kell kuus.",
+      "آن‌ها ساعتِ شش می‌آیند."
+     ],
+     [
+      "Kes need inimesed on? — Nemad on minu naabrid.",
+      "این آدم‌ها کی‌اند؟ — آن‌ها همسایه‌های من‌اند."
+     ]
     ]
    ]
   },
   {
+   "kind": "text",
+   "kk": [
+    [
+     "2.2.24",
+     "Formal and informal forms of address."
+    ]
+   ],
+   "title_fa": "«او»، «ایشان» و «شما»ی مؤدبانه",
+   "lines": [
+    "استونیایی مذکر و مؤنث ندارد: ta / tema هم یعنی «او»ی مرد و هم «او»ی زن.",
+    "برای «ایشان» کلمهٔ جدا نیست: برای یک نفر ta / tema، برای چند نفر nad / nemad.",
+    "«شما»ی مؤدبانه به یک نفر: teie / te (با فعلِ جمع: Te olete …).",
+    "برای چیزها (نه آدم‌ها) معمولاً see (این، آن) می‌گویند."
+   ],
+   "examples": [
+    [
+     "Kas te olete proua Tamm?",
+     "شما خانم تام هستید؟"
+    ],
+    [
+     "Ta on arst. Ta on väga tark.",
+     "او پزشک است. او خیلی باهوش است."
+    ]
+   ]
+  },
+  {
+   "kind": "case",
    "code": "g",
+   "kk": [
+    [
+     "2.3.15",
+     "My telephone, your telephone."
+    ]
+   ],
    "name_et": "omastav",
    "mean_fa": "مالِ …",
    "tpl": "مالِ {}",
    "q_fa": "مالِ چه کسی؟",
-   "use_fa": "مالکیت: «ـِ من، ـِ تو». بعد از آن اسم می‌آید. کلمه‌هایی مثل jaoks (برای) هم بعد از همین شکل می‌آیند.",
-   "examples": [
+   "use_fa": "مالکیت: «ـِ من، ـِ تو». بعد از آن اسم می‌آید. در جوابِ کوتاه: minu (مالِ من) یا tema oma (مالِ او).",
+   "ex": [
     [
-     "See on minu sõber.",
-     "این دوستِ من است."
+     [
+      "Mu nimi on Nora.",
+      "اسمِ من نوراست."
+     ],
+     [
+      "Kelle telefon see on? — Minu.",
+      "این گوشیِ کیست؟ — مالِ من."
+     ]
     ],
     [
-     "Kas see on sinu kass?",
-     "این گربهٔ توست؟"
-    ]
-   ]
-  },
-  {
-   "code": "p",
-   "name_et": "osastav",
-   "mean_fa": "مفعول",
-   "tpl": "{} را",
-   "q_fa": "چه کسی را؟",
-   "use_fa": "وقتی کاری روی کسی انجام می‌شود (مفعول).",
-   "examples": [
-    [
-     "Ta ootab mind.",
-     "او منتظرِ من است."
+     [
+      "Mis su nimi on?",
+      "اسمت چیست؟"
+     ],
+     [
+      "Kelle kott see on? — Sinu.",
+      "این کیف مالِ کیست؟ — مالِ تو."
+     ]
     ],
     [
-     "Ma armastan sind.",
-     "دوستت دارم."
-    ]
-   ]
-  },
-  {
-   "code": "ill",
-   "name_et": "sisseütlev",
-   "mean_fa": "به درونِ …",
-   "tpl": "به درونِ {}",
-   "q_fa": "به (درونِ) چه کسی؟",
-   "rare": true,
-   "use_fa": "با ضمیر بیشتر بعد از فعلِ uskuma (باور داشتن، ایمان داشتن).",
-   "examples": [
+     [
+      "Tema ema on arst.",
+      "مادرِ او پزشک است."
+     ],
+     [
+      "Kelle auto see on? — Tema oma.",
+      "این ماشین مالِ کیست؟ — مالِ او."
+     ]
+    ],
     [
-     "Ma usun sinusse.",
-     "به تو ایمان دارم."
+     [
+      "Meie kodu on väike.",
+      "خانهٔ ما کوچک است."
+     ],
+     [
+      "Kelle koer see on? — Meie oma.",
+      "این سگ مالِ کیست؟ — مالِ ما."
+     ]
+    ],
+    [
+     [
+      "Teie tuba on teisel korrusel.",
+      "اتاقِ شما در طبقهٔ دوم است."
+     ],
+     [
+      "Kelle võtmed need on? — Teie omad.",
+      "این کلیدها مالِ کیست؟ — مالِ شما."
+     ]
+    ],
+    [
+     [
+      "Nende maja on suur.",
+      "خانهٔ آن‌ها بزرگ است."
+     ],
+     [
+      "Kelle pidu see on? — Nende oma.",
+      "این مهمانی مالِ کیست؟ — مالِ آن‌ها."
+     ]
     ]
    ]
   },
   {
+   "kind": "case",
    "code": "in",
+   "kk": [
+    [
+     "3.2.16",
+     "Where are you? I am in Tallinn."
+    ]
+   ],
    "name_et": "seesütlev",
    "mean_fa": "در …",
    "tpl": "در {}",
    "q_fa": "در چه کسی؟",
    "rare": true,
-   "use_fa": "«در کسی»؛ مثلاً بعد از kahtlema (شک داشتن).",
-   "examples": [
+   "use_fa": "با اسم خیلی رایج است (Tallinnas = در تالین). با ضمیر بیشتر در: kindel olema (اطمینان داشتن به)، kahtlema (شک داشتن به)، asi on … (مشکل از … است).",
+   "ex": [
     [
-     "Ma ei kahtle sinus.",
-     "به تو شک ندارم."
-    ]
-   ]
-  },
-  {
-   "code": "el",
-   "name_et": "seestütlev",
-   "mean_fa": "از / دربارهٔ …",
-   "tpl": "از / دربارهٔ {}",
-   "q_fa": "از / دربارهٔ چه کسی؟",
-   "use_fa": "حرف زدن یا فکر کردن دربارهٔ کسی.",
-   "examples": [
-    [
-     "Ta räägib minust.",
-     "او دربارهٔ من حرف می‌زند."
+     [
+      "Viga on minus.",
+      "اشکال از من است."
+     ],
+     [
+      "Kas sa kahtled minus?",
+      "به من شک داری؟"
+     ]
     ],
     [
-     "Mis sa minust arvad?",
-     "دربارهٔ من چه فکری می‌کنی؟"
-    ]
-   ]
-  },
-  {
-   "code": "all",
-   "name_et": "alaleütlev",
-   "mean_fa": "به …",
-   "tpl": "به {}",
-   "q_fa": "به چه کسی؟",
-   "important": true,
-   "use_fa": "دادن، گفتن، زنگ زدن «به کسی». «دوست داشتن» هم با همین ساخته می‌شود: Mulle meeldib … (کلمه‌به‌کلمه: «به من خوش می‌آید …»).",
-   "examples": [
-    [
-     "Anna mulle vett, palun!",
-     "لطفاً به من آب بده!"
+     [
+      "Ma näen sinus head sõpra.",
+      "در تو یک دوستِ خوب می‌بینم."
+     ],
+     [
+      "Kelles ta on kindel? — Sinus.",
+      "او به چه کسی اطمینان دارد؟ — به تو."
+     ]
     ],
     [
-     "Helista mulle!",
-     "به من زنگ بزن!"
+     [
+      "Ma ei kahtle temas.",
+      "به او شک ندارم."
+     ],
+     [
+      "Kelles sa pettusid? — Temas.",
+      "از چه کسی ناامید شدی؟ — از او."
+     ]
     ],
     [
-     "Mulle meeldib pitsa.",
-     "من پیتزا دوست دارم."
-    ]
-   ]
-  },
-  {
-   "code": "ad",
-   "name_et": "alalütlev",
-   "mean_fa": "پیشِ … / … دارم",
-   "tpl": "پیشِ {}",
-   "q_fa": "پیشِ چه کسی؟",
-   "important": true,
-   "use_fa": "«داشتن» در استونیایی با این حالت ساخته می‌شود: Mul on … = «پیشِ من هست …» = من … دارم.",
-   "examples": [
-    [
-     "Mul on kass.",
-     "من گربه دارم."
+     [
+      "Kas te kahtlete meis?",
+      "به ما شک دارید؟"
+     ],
+     [
+      "Ta on meis kindel.",
+      "او به ما اطمینان دارد."
+     ]
     ],
     [
-     "Kas teil on vaba laud?",
-     "میز خالی دارید؟"
+     [
+      "Asi ei ole teis.",
+      "مشکل از شما نیست."
+     ],
+     [
+      "Kelles ta kahtleb? — Teis.",
+      "او به چه کسی شک دارد؟ — به شما."
+     ]
     ],
     [
-     "Mul on külm.",
-     "سردم است."
+     [
+      "Ma pettusin neis.",
+      "از آن‌ها ناامید شدم."
+     ],
+     [
+      "Kas sa oled nendes kindel?",
+      "به آن‌ها اطمینان داری؟"
+     ]
     ]
    ]
   },
   {
-   "code": "abl",
-   "name_et": "alaltütlev",
-   "mean_fa": "از … (گرفتن، پرسیدن)",
-   "tpl": "از {}",
-   "q_fa": "از چه کسی؟",
-   "use_fa": "گرفتن یا پرسیدن «از کسی».",
-   "examples": [
-    [
-     "Küsi minult!",
-     "از من بپرس!"
-    ],
-    [
-     "Ma küsin temalt.",
-     "از او می‌پرسم."
-    ]
-   ]
-  },
-  {
-   "code": "tr",
-   "name_et": "saav",
-   "mean_fa": "(تبدیل شدن) به …",
-   "tpl": "(تبدیل) به {}",
-   "q_fa": "به چه کسی (تبدیل)؟",
-   "rare": true,
-   "use_fa": "«چیزی شدن». با ضمیر خیلی کم؛ با اسم زیاد (مثالِ زیر با اسم است، نه ضمیر).",
-   "examples": [
-    [
-     "Ta saab arstiks.",
-     "او پزشک می‌شود."
-    ]
-   ]
-  },
-  {
-   "code": "ter",
-   "name_et": "rajav",
-   "mean_fa": "تا …",
-   "tpl": "تا {}",
-   "q_fa": "تا چه کسی؟",
-   "use_fa": "«تا کسی رسیدن».",
-   "examples": [
-    [
-     "Uudis jõuab minuni.",
-     "خبر به من می‌رسد."
-    ]
-   ]
-  },
-  {
-   "code": "es",
-   "name_et": "olev",
-   "mean_fa": "به‌عنوانِ … / جای …",
-   "tpl": "به‌عنوانِ {}",
-   "q_fa": "به‌عنوانِ چه کسی؟",
-   "use_fa": "بیشتر در جملهٔ «اگر جای تو بودم …».",
-   "examples": [
-    [
-     "Sinuna ma seda ei teeks.",
-     "اگر جای تو بودم، این کار را نمی‌کردم."
-    ]
-   ]
-  },
-  {
-   "code": "ab",
-   "name_et": "ilmaütlev",
-   "mean_fa": "بدونِ …",
-   "tpl": "بدونِ {}",
-   "q_fa": "بدونِ چه کسی؟",
-   "use_fa": "«بدونِ کسی».",
-   "examples": [
-    [
-     "Ära mine minuta!",
-     "بدونِ من نرو!"
-    ],
-    [
-     "Ma ei saa sinuta elada.",
-     "بدونِ تو نمی‌توانم زندگی کنم."
-    ]
-   ]
-  },
-  {
-   "code": "kom",
-   "name_et": "kaasaütlev",
-   "mean_fa": "با …",
-   "tpl": "با {}",
-   "q_fa": "با چه کسی؟",
-   "use_fa": "«با کسی» بودن، آمدن، حرف زدن.",
-   "examples": [
-    [
-     "Tule minuga!",
-     "با من بیا!"
-    ],
-    [
-     "Ma räägin temaga.",
-     "با او حرف می‌زنم."
-    ]
-   ]
-  }
- ],
- "outro": [
-  {
-   "title_fa": "شکلِ کوتاه فقط در پنج حالت",
-   "kind": "text",
-   "lines": [
-    "من، تو، او: شکلِ کوتاه فقط در حالت‌های ۱، ۲، ۷، ۸، ۹ هست:",
-    "ma · mu · mulle · mul · mult",
-    "sa · su · sulle · sul · sult",
-    "ta · ta · talle · tal · talt",
-    "ما و شما: فقط در حالت‌های ۱ و ۲ (me، te).",
-    "آن‌ها: شکلِ کوتاه در حالت‌های ۱ و ۴ تا ۹ هم هست: nad، neisse، neis، neist، neile، neil، neilt.",
-    "در بقیهٔ حالت‌ها شکلِ بلند را بگو (minuga، sinuta، …)."
-   ],
-   "examples": []
-  },
-  {
-   "title_fa": "«برای من» و کلمه‌های بعد از minu",
    "kind": "post",
+   "kk": [
+    [
+     "4.1.30",
+     "I am next to the hotel."
+    ]
+   ],
+   "title_fa": "«برای من» و کلمه‌های بعد از minu",
    "lines": [
-    "«برای من» حالتِ جدا ندارد: شکلِ «مالِ …» (حالتِ ۲) + یک کلمهٔ بعدی.",
+    "«برای من» حالتِ جدا ندارد: شکلِ «مالِ …» (omastav) + یک کلمهٔ بعدی.",
     "همین الگو با همهٔ ضمیرها: sinu jaoks، tema jaoks، meie jaoks، teie jaoks، nende jaoks."
    ],
    "rows": [
@@ -458,6 +436,10 @@
     [
      "minu juures",
      "پیشِ من / خانهٔ من (بودن)"
+    ],
+    [
+     "minu kõrval",
+     "کنارِ من"
     ],
     [
      "minu kohta",
@@ -478,8 +460,8 @@
      "بیا پیشِ من!"
     ],
     [
-     "Ta on minu juures.",
-     "او پیشِ من است."
+     "Ta istub minu kõrval.",
+     "او کنارِ من می‌نشیند."
     ],
     [
      "Mida sa tema kohta tead?",
@@ -492,8 +474,799 @@
    ]
   },
   {
-   "title_fa": "oma = خودِ … / مالِ خود",
+   "kind": "case",
+   "code": "all",
+   "kk": [
+    [
+     "4.2.17",
+     "These flowers are for you."
+    ],
+    [
+     "7.1.23",
+     "I like chocolate."
+    ]
+   ],
+   "name_et": "alaleütlev",
+   "mean_fa": "به …",
+   "tpl": "به {}",
+   "q_fa": "به چه کسی؟",
+   "important": true,
+   "use_fa": "دادن، گفتن، زنگ زدن، نوشتن «به کسی». «دوست داشتن» هم با همین ساخته می‌شود: Mulle meeldib … (کلمه‌به‌کلمه: «به من خوش می‌آید …»).",
+   "ex": [
+    [
+     [
+      "Mulle meeldib kohv.",
+      "من قهوه دوست دارم."
+     ],
+     [
+      "Kellele see kingitus on? — Minule!",
+      "این هدیه برای کیست؟ — برای من!"
+     ]
+    ],
+    [
+     [
+      "Ma saadan sulle sõnumi.",
+      "برایت پیام می‌فرستم."
+     ],
+     [
+      "Kellele ta kirjutab? — Sinule.",
+      "او به چه کسی نامه می‌نویسد؟ — به تو."
+     ]
+    ],
+    [
+     [
+      "Ütle talle tere!",
+      "به او سلام برسان!"
+     ],
+     [
+      "Kellele sa raamatu annad? — Temale.",
+      "کتاب را به چه کسی می‌دهی؟ — به او."
+     ]
+    ],
+    [
+     [
+      "Näita meile pilte!",
+      "عکس‌ها را به ما نشان بده!"
+     ],
+     [
+      "Kellele see pakk on? — Meile.",
+      "این بسته برای کیست؟ — برای ما."
+     ]
+    ],
+    [
+     [
+      "Kas teile Tallinn meeldib?",
+      "تالین را دوست دارید؟"
+     ],
+     [
+      "Ma toon teile kohe menüü.",
+      "همین الان منو را برایتان می‌آورم."
+     ]
+    ],
+    [
+     [
+      "Ma helistan neile homme.",
+      "فردا به آن‌ها زنگ می‌زنم."
+     ],
+     [
+      "Kellele sa kingituse ostad? — Neile.",
+      "برای چه کسی هدیه می‌خری؟ — برای آن‌ها."
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "case",
+   "code": "p",
+   "kk": [
+    [
+     "4.3.21",
+     "I love you."
+    ]
+   ],
+   "name_et": "osastav",
+   "mean_fa": "مفعول",
+   "tpl": "{} را",
+   "q_fa": "چه کسی را؟",
+   "use_fa": "وقتی کاری روی کسی انجام می‌شود: دیدن، منتظر بودن، کمک کردن، دوست داشتن، شناختن، دعوت کردن.",
+   "ex": [
+    [
+     [
+      "Aita mind, palun!",
+      "لطفاً کمکم کن!"
+     ],
+     [
+      "Keda ta armastab? — Mind!",
+      "او چه کسی را دوست دارد؟ — من را!"
+     ]
+    ],
+    [
+     [
+      "Ma armastan sind.",
+      "دوستت دارم."
+     ],
+     [
+      "Keda sa ootad? — Sind.",
+      "منتظرِ کی هستی؟ — منتظرِ تو."
+     ]
+    ],
+    [
+     [
+      "Kas sa mäletad teda?",
+      "او را یادت هست؟"
+     ],
+     [
+      "Ma näen teda iga päev.",
+      "هر روز او را می‌بینم."
+     ]
+    ],
+    [
+     [
+      "Kas sa näed meid?",
+      "ما را می‌بینی؟"
+     ],
+     [
+      "Keda ta kutsub? — Meid.",
+      "او چه کسانی را دعوت می‌کند؟ — ما را."
+     ]
+    ],
+    [
+     [
+      "Ma kutsun teid külla.",
+      "شما را به خانه‌ام دعوت می‌کنم."
+     ],
+     [
+      "Kas ma võin teid aidata?",
+      "می‌توانم کمکتان کنم؟"
+     ]
+    ],
+    [
+     [
+      "Ma ei tunne neid.",
+      "آن‌ها را نمی‌شناسم."
+     ],
+     [
+      "Keda sa jaamas ootad? — Neid.",
+      "در ایستگاه منتظرِ کی هستی؟ — منتظرِ آن‌ها."
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "case",
+   "code": "kom",
+   "kk": [
+    [
+     "4.4.15",
+     "Tea with lemon and no sugar."
+    ]
+   ],
+   "name_et": "kaasaütlev",
+   "mean_fa": "با …",
+   "tpl": "با {}",
+   "q_fa": "با چه کسی؟",
+   "use_fa": "«با کسی» بودن، آمدن، رفتن، حرف زدن، بازی کردن.",
+   "ex": [
+    [
+     [
+      "Tule minuga kinno!",
+      "با من بیا سینما!"
+     ],
+     [
+      "Kellega ta tantsib? — Minuga.",
+      "او با چه کسی می‌رقصد؟ — با من."
+     ]
+    ],
+    [
+     [
+      "Kas ma võin sinuga rääkida?",
+      "می‌توانم با تو حرف بزنم؟"
+     ],
+     [
+      "Kellega Mari kinno läheb? — Sinuga.",
+      "ماری با چه کسی سینما می‌رود؟ — با تو."
+     ]
+    ],
+    [
+     [
+      "Ma lähen temaga poodi.",
+      "با او به فروشگاه می‌روم."
+     ],
+     [
+      "Mis temaga on?",
+      "او را چه شده؟"
+     ]
+    ],
+    [
+     [
+      "Tule meiega!",
+      "با ما بیا!"
+     ],
+     [
+      "Kellega lapsed mängivad? — Meiega.",
+      "بچه‌ها با چه کسی بازی می‌کنند؟ — با ما."
+     ]
+    ],
+    [
+     [
+      "Ma tahan teiega rääkida.",
+      "می‌خواهم با شما حرف بزنم."
+     ],
+     [
+      "Kas ma võin teiega tulla?",
+      "می‌توانم با شما بیایم؟"
+     ]
+    ],
+    [
+     [
+      "Me mängime nendega jalgpalli.",
+      "با آن‌ها فوتبال بازی می‌کنیم."
+     ],
+     [
+      "Kellega sa koos elad? — Nendega.",
+      "با چه کسی زندگی می‌کنی؟ — با آن‌ها."
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "case",
+   "code": "ab",
+   "kk": [
+    [
+     "4.4.15",
+     "Tea with lemon and no sugar."
+    ]
+   ],
+   "name_et": "ilmaütlev",
+   "mean_fa": "بدونِ …",
+   "tpl": "بدونِ {}",
+   "q_fa": "بدونِ چه کسی؟",
+   "use_fa": "«بدونِ کسی». گاهی ilma هم قبلش می‌آید: ilma sinuta = بدونِ تو.",
+   "ex": [
+    [
+     [
+      "Ära mine ilma minuta!",
+      "بدونِ من نرو!"
+     ],
+     [
+      "Kas te lähete ilma minuta?",
+      "بدونِ من می‌روید؟"
+     ]
+    ],
+    [
+     [
+      "Ma ei saa sinuta elada.",
+      "بدونِ تو نمی‌توانم زندگی کنم."
+     ],
+     [
+      "Me alustame ilma sinuta.",
+      "بدونِ تو شروع می‌کنیم."
+     ]
+    ],
+    [
+     [
+      "Me ei lähe temata.",
+      "بدونِ او نمی‌رویم."
+     ],
+     [
+      "Ilma temata on igav.",
+      "بدونِ او حوصله‌مان سر می‌رود."
+     ]
+    ],
+    [
+     [
+      "Ärge minge meieta!",
+      "بدونِ ما نروید!"
+     ],
+     [
+      "Pidu ei alga meieta.",
+      "مهمانی بدونِ ما شروع نمی‌شود."
+     ]
+    ],
+    [
+     [
+      "Me ei saa teieta hakkama.",
+      "بدونِ شما از پسش برنمی‌آییم."
+     ],
+     [
+      "Ilma teieta pole pidu.",
+      "بدونِ شما مهمانی، مهمانی نیست."
+     ]
+    ],
+    [
+     [
+      "Kodus on nendeta vaikne.",
+      "بدونِ آن‌ها خانه ساکت است."
+     ],
+     [
+      "Me sööme täna nendeta.",
+      "امروز بدونِ آن‌ها غذا می‌خوریم."
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "case",
+   "code": "ad",
+   "kk": [
+    [
+     "5.1.35",
+     "I have three friends."
+    ]
+   ],
+   "name_et": "alalütlev",
+   "mean_fa": "پیشِ … / … دارم",
+   "tpl": "پیشِ {}",
+   "q_fa": "پیشِ چه کسی؟ (چه کسی دارد؟)",
+   "important": true,
+   "use_fa": "«داشتن» در استونیایی با این حالت ساخته می‌شود: Mul on … = «پیشِ من هست …» = من … دارم. «حالت چطور است؟» هم با همین است.",
+   "ex": [
+    [
+     [
+      "Mul on kaks last.",
+      "من دو بچه دارم."
+     ],
+     [
+      "Kellel on küsimus? — Minul!",
+      "چه کسی سؤال دارد؟ — من!"
+     ]
+    ],
+    [
+     [
+      "Kuidas sul läheb?",
+      "حالت چطور است؟"
+     ],
+     [
+      "Kas sul on aega?",
+      "وقت داری؟"
+     ]
+    ],
+    [
+     [
+      "Tal on uus töö.",
+      "او کارِ تازه‌ای دارد."
+     ],
+     [
+      "Kellel on võti? — Temal.",
+      "کلید دستِ کیست؟ — دستِ او."
+     ]
+    ],
+    [
+     [
+      "Meil on kodus koer.",
+      "ما در خانه سگ داریم."
+     ],
+     [
+      "Meil on täna külalised.",
+      "امروز مهمان داریم."
+     ]
+    ],
+    [
+     [
+      "Kas teil on vaba tuba?",
+      "اتاقِ خالی دارید؟"
+     ],
+     [
+      "Teil on ilus kodu.",
+      "خانهٔ قشنگی دارید."
+     ]
+    ],
+    [
+     [
+      "Neil on palju tööd.",
+      "آن‌ها کارِ زیادی دارند."
+     ],
+     [
+      "Kellel on auto? — Neil.",
+      "چه کسی ماشین دارد؟ — آن‌ها."
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "case",
+   "code": "el",
+   "kk": [
+    [
+     "5.2.28",
+     "Where are you from?"
+    ],
+    [
+     "5.3.9",
+     "She is younger than me."
+    ]
+   ],
+   "name_et": "seestütlev",
+   "mean_fa": "از / دربارهٔ …",
+   "tpl": "از / دربارهٔ {}",
+   "q_fa": "از / دربارهٔ چه کسی؟",
+   "use_fa": "حرف زدن یا فکر کردن دربارهٔ کسی؛ مقایسه («از من بزرگ‌تر»)؛ «یکی از …، کدام‌یک از …».",
+   "ex": [
+    [
+     [
+      "Mis sa minust arvad?",
+      "دربارهٔ من چه فکر می‌کنی؟"
+     ],
+     [
+      "Kellest te räägite? — Minust?",
+      "دربارهٔ چه کسی حرف می‌زنید؟ — دربارهٔ من؟"
+     ]
+    ],
+    [
+     [
+      "Ma mõtlen sinust.",
+      "به تو فکر می‌کنم."
+     ],
+     [
+      "Ma olen sinust pikem.",
+      "من از تو قدبلندترم."
+     ]
+    ],
+    [
+     [
+      "Ma olen temast vanem.",
+      "من از او بزرگ‌ترم."
+     ],
+     [
+      "Kellest see raamat räägib? — Temast.",
+      "این کتاب دربارهٔ کیست؟ — دربارهٔ او."
+     ]
+    ],
+    [
+     [
+      "Kes meist läheb poodi?",
+      "کدام‌یک از ما به فروشگاه می‌رود؟"
+     ],
+     [
+      "Ära räägi meist halba!",
+      "دربارهٔ ما بد نگو!"
+     ]
+    ],
+    [
+     [
+      "Kes teist on Mari?",
+      "کدام‌یک از شما ماری است؟"
+     ],
+     [
+      "Me räägime teist palju.",
+      "ما خیلی دربارهٔ شما حرف می‌زنیم."
+     ]
+    ],
+    [
+     [
+      "Üks neist on minu sõber.",
+      "یکی از آن‌ها دوستِ من است."
+     ],
+     [
+      "Kellest sa mõtled? — Nendest.",
+      "به چه کسی فکر می‌کنی؟ — به آن‌ها."
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "case",
+   "code": "ill",
+   "kk": [
+    [
+     "6.3.37",
+     "I'm going to the exhibition and to the coffee-shop."
+    ]
+   ],
+   "name_et": "sisseütlev",
+   "mean_fa": "به درونِ …",
+   "tpl": "به {}",
+   "q_fa": "به (درونِ) چه کسی؟",
+   "rare": true,
+   "use_fa": "با اسم خیلی رایج است (kohvikusse = به کافه). با ضمیر بیشتر در: uskuma (ایمان داشتن به)، armuma (عاشقِ … شدن)، puutuma (مربوط بودن به)، suhtuma (رفتار/نگرش داشتن با).",
+   "ex": [
+    [
+     [
+      "Kas sa usud minusse?",
+      "به من ایمان داری؟"
+     ],
+     [
+      "Ta armus minusse.",
+      "او عاشقِ من شد."
+     ]
+    ],
+    [
+     [
+      "Ma usun sinusse.",
+      "به تو ایمان دارم."
+     ],
+     [
+      "See ei puutu sinusse!",
+      "به تو ربطی ندارد!"
+     ]
+    ],
+    [
+     [
+      "Mari armus temasse.",
+      "ماری عاشقِ او شد."
+     ],
+     [
+      "Kellesse sa armusid? — Temasse.",
+      "عاشقِ چه کسی شدی؟ — عاشقِ او."
+     ]
+    ],
+    [
+     [
+      "Ta usub meisse.",
+      "او به ما ایمان دارد."
+     ],
+     [
+      "Ta suhtub meisse hästi.",
+      "او با ما خوب رفتار می‌کند."
+     ]
+    ],
+    [
+     [
+      "Me usume teisse.",
+      "ما به شما ایمان داریم."
+     ],
+     [
+      "Lapsed usuvad teisse.",
+      "بچه‌ها به شما ایمان دارند."
+     ]
+    ],
+    [
+     [
+      "Ma ei usu neisse.",
+      "به آن‌ها اعتماد ندارم."
+     ],
+     [
+      "See ei puutu nendesse.",
+      "این به آن‌ها مربوط نیست."
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "case",
+   "code": "tr",
+   "kk": [
+    [
+     "8.4.22",
+     "Ready by Monday morning."
+    ],
+    [
+     "10.3.36",
+     "I want to become a sportsman."
+    ]
+   ],
+   "name_et": "saav",
+   "mean_fa": "(تبدیل شدن) به …",
+   "tpl": "(تبدیل) به {}",
+   "q_fa": "چه کسی شدن؟",
+   "rare": true,
+   "use_fa": "«چیزی شدن» و «تا (زمانی)». با ضمیر تقریباً به کار نمی‌رود؛ برای همین جملهٔ ضمیری نساختم (جملهٔ ساختگی و غیرطبیعی می‌شد). با اسم خیلی رایج است:",
+   "noun_ex": [
+    [
+     "Ma tahan saada arstiks.",
+     "می‌خواهم پزشک بشوم."
+    ],
+    [
+     "Ilm läheb soojaks.",
+     "هوا گرم می‌شود."
+    ],
+    [
+     "Kas kleit on esmaspäevaks valmis?",
+     "پیراهن تا دوشنبه آماده است؟"
+    ],
+    [
+     "Kelleks sa tahad saada? — Õpetajaks.",
+     "می‌خواهی چه‌کاره شوی؟ — معلم."
+    ]
+   ]
+  },
+  {
+   "kind": "case",
+   "code": "abl",
+   "kk": [
+    [
+     "10.5.11",
+     "To the wall, by the wall, from the wall."
+    ],
+    [
+     "16.1.45",
+     "I got flowers from Peeter. I give flowers to Pilleriin."
+    ]
+   ],
+   "name_et": "alaltütlev",
+   "mean_fa": "از … (گرفتن، پرسیدن)",
+   "tpl": "از {}",
+   "q_fa": "از چه کسی؟",
+   "use_fa": "گرفتن، خریدن، پرسیدن، یاد گرفتن، شنیدن «از کسی».",
+   "ex": [
+    [
+     [
+      "Kas sa tahad mult midagi?",
+      "از من چیزی می‌خواهی؟"
+     ],
+     [
+      "Kellelt see kiri on? — Minult.",
+      "این نامه از کیست؟ — از من."
+     ]
+    ],
+    [
+     [
+      "Kas ma võin sinult midagi küsida?",
+      "می‌توانم از تو چیزی بپرسم؟"
+     ],
+     [
+      "Kas ma saan sult pliiatsi laenata?",
+      "می‌توانم یک مداد از تو قرض بگیرم؟"
+     ]
+    ],
+    [
+     [
+      "Küsi temalt!",
+      "از او بپرس!"
+     ],
+     [
+      "Kellelt sa eesti keelt õpid? — Temalt.",
+      "از چه کسی استونیایی یاد می‌گیری؟ — از او."
+     ]
+    ],
+    [
+     [
+      "Ta ostab meilt leiba.",
+      "او از ما نان می‌خرد."
+     ],
+     [
+      "Mida te meilt tahate?",
+      "از ما چه می‌خواهید؟"
+     ]
+    ],
+    [
+     [
+      "Ma ostan teilt kaks piletit.",
+      "از شما دو بلیت می‌خرم."
+     ],
+     [
+      "Me saame teilt palju abi.",
+      "از شما خیلی کمک می‌گیریم."
+     ]
+    ],
+    [
+     [
+      "Ma saan neilt iga päev sõnumeid.",
+      "هر روز از آن‌ها پیام می‌گیرم."
+     ],
+     [
+      "Kellelt sa seda kuulsid? — Neilt.",
+      "این را از چه کسی شنیدی؟ — از آن‌ها."
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "case",
+   "code": "ter",
+   "kk": [
+    [
+     "15.2.49",
+     "Go up to that blue house."
+    ]
+   ],
+   "name_et": "rajav",
+   "mean_fa": "تا …",
+   "tpl": "تا {}",
+   "q_fa": "تا چه کسی؟",
+   "use_fa": "«تا جایی / تا کسی». با ضمیر بیشتر با فعلِ jõudma (رسیدن): «به دستِ کسی رسیدن». در Keeleklikk 1 هم در خداحافظی‌ها بود: Homseni! (تا فردا!)",
+   "ex": [
+    [
+     [
+      "Uudis jõuab minuni.",
+      "خبر به من می‌رسد."
+     ],
+     [
+      "Sinu kiri jõudis minuni.",
+      "نامه‌ات به دستم رسید."
+     ]
+    ],
+    [
+     [
+      "Pakk jõuab sinuni homme.",
+      "بسته فردا به دستت می‌رسد."
+     ],
+     [
+      "Kuidas ma sinuni jõuan?",
+      "چطور به تو (خانه‌ات) برسم؟"
+     ]
+    ],
+    [
+     [
+      "Ma ei jõua temani.",
+      "نمی‌توانم با او تماس بگیرم."
+     ],
+     [
+      "Kas sõnum jõudis temani?",
+      "پیام به او رسید؟"
+     ]
+    ],
+    [
+     [
+      "See uudis jõudis meieni eile.",
+      "این خبر دیروز به ما رسید."
+     ],
+     [
+      "Kuidas te meieni jõudsite?",
+      "چطور ما را پیدا کردید؟"
+     ]
+    ],
+    [
+     [
+      "Kaup jõuab teieni esmaspäeval.",
+      "کالا دوشنبه به دستتان می‌رسد."
+     ],
+     [
+      "Kuidas see info teieni jõudis?",
+      "این خبر چطور به شما رسید؟"
+     ]
+    ],
+    [
+     [
+      "Kiri ei jõudnud nendeni.",
+      "نامه به دستِ آن‌ها نرسید."
+     ],
+     [
+      "Info ei jõua nendeni.",
+      "خبر به آن‌ها نمی‌رسد."
+     ]
+    ]
+   ]
+  },
+  {
+   "kind": "case",
+   "code": "es",
+   "kk": [],
+   "name_et": "olev",
+   "mean_fa": "به‌عنوانِ … / جای …",
+   "tpl": "به‌عنوانِ {}",
+   "q_fa": "به‌عنوانِ چه کسی؟",
+   "rare": true,
+   "use_fa": "«به‌عنوانِ …»: شغل، نقش، سن. با ضمیر تقریباً به کار نمی‌رود؛ برای همین جملهٔ ضمیری نساختم. «اگر جای تو بودم» را با sinu asemel (به‌جای تو) می‌گویند. با اسم رایج است:",
+   "noun_ex": [
+    [
+     "Sinu asemel ma seda ei teeks.",
+     "اگر جای تو بودم، این کار را نمی‌کردم."
+    ],
+    [
+     "Ma töötan õpetajana.",
+     "من به‌عنوانِ معلم کار می‌کنم."
+    ],
+    [
+     "Lapsena elasin ma Tartus.",
+     "در بچگی در تارتو زندگی می‌کردم."
+    ],
+    [
+     "Kellena sa töötad? — Kokana.",
+     "چه‌کاره‌ای (به‌عنوانِ چه کار می‌کنی)؟ — آشپز."
+    ]
+   ]
+  },
+  {
    "kind": "text",
+   "kk": [],
+   "title_fa": "خلاصه: شکلِ کوتاه کجا هست؟",
+   "lines": [
+    "من، تو، او: شکلِ کوتاه فقط در فاعل، مالِ …، به …، پیشِ …، از … هست:",
+    "ma · mu · mulle · mul · mult",
+    "sa · su · sulle · sul · sult",
+    "ta · ta · talle · tal · talt",
+    "ما و شما: فقط در فاعل و مالِ … (me، te).",
+    "آن‌ها: nad، neisse، neis، neist، neile، neil، neilt (کنارِ شکل‌های بلندی که با nende شروع می‌شوند).",
+    "در بقیه شکلِ بلند را بگو (minuga، sinuta، …)."
+   ],
+   "examples": []
+  },
+  {
+   "kind": "text",
+   "kk": [],
+   "title_fa": "oma = خودِ … / مالِ خود",
    "lines": [
     "وقتی چیزی مالِ خودِ فاعل است، به‌جای minu، sinu، … معمولاً oma می‌گویند.",
     "minu oma = مالِ من (بدونِ اسم بعدش)."
@@ -504,14 +1277,19 @@
      "مادرِ خودم را دوست دارم."
     ],
     [
+     "Ta otsib oma võtmeid.",
+     "او دنبالِ کلیدهای خودش می‌گردد."
+    ],
+    [
      "See raamat on minu oma.",
      "این کتاب مالِ من است."
     ]
    ]
   },
   {
-   "title_fa": "ise = خود",
    "kind": "ise",
+   "kk": [],
+   "title_fa": "ise = خود",
    "lines": [
     "ise یعنی «خودم، خودت، خودش …». مثلِ ضمیرها صرف می‌شود:"
    ],
@@ -519,12 +1297,17 @@
     [
      "Ma teen seda ise.",
      "خودم این کار را می‌کنم."
+    ],
+    [
+     "Ta ostab endale uue telefoni.",
+     "او برای خودش یک گوشیِ نو می‌خرد."
     ]
    ]
   },
   {
-   "title_fa": "see / need = این، آن / این‌ها، آن‌ها",
    "kind": "text",
+   "kk": [],
+   "title_fa": "see / need = این، آن / این‌ها، آن‌ها",
    "lines": [
     "برای چیزها: see (مفرد)، need (جمع)."
    ],
@@ -544,15 +1327,37 @@
    ]
   },
   {
-   "title_fa": "این جزوه چقدر مطمئن است؟",
+   "kind": "overview",
+   "kk": [],
+   "title_fa": "جدولِ کامل: من، تو، او",
+   "persons": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "kind": "overview",
+   "kk": [],
+   "title_fa": "جدولِ کامل: ما، شما، آن‌ها",
+   "persons": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
    "kind": "text",
+   "kk": [],
+   "title_fa": "این جزوه چقدر مطمئن است؟",
    "lines": [
-    "همهٔ شکل‌های جدول‌ها را برنامهٔ دستورِ زبانِ استونیایی Vabamorf ساخته است (نه حدس).",
-    "املای همهٔ جمله‌های مثال را Vabamorf تأیید کرده است.",
-    "جمله‌های مثال و ترجمهٔ فارسی را Claude نوشته؛ بررسی‌کنندهٔ دستوریِ دانشگاهِ تارتو هنگامِ ساختِ این جزوه از کار افتاده بود.",
-    "«کم پیش می‌آید» نظرِ Claude است، نه خروجیِ یک منبع."
+    "همهٔ شکل‌ها را برنامهٔ دستورِ زبانِ استونیایی Vabamorf ساخته است (نه حدس).",
+    "املای همهٔ جمله‌ها را Vabamorf و دستورشان را تصحیح‌گرِ دانشگاهِ تارتو بررسی کرده است.",
+    "جمله‌ها و ترجمهٔ فارسی را Claude نوشته؛ تصحیح‌گرِ تارتو خوب است ولی بی‌خطا نیست.",
+    "ترتیب از روی عنوانِ درس‌های دستوریِ Keeleklikk است (متنِ آن درس‌ها بدونِ ورود به حساب دیده نمی‌شود)."
    ],
    "examples": []
   }
- ]
+ ],
+ "overview_note_fa": "جایی که دو شکل هست: اولی بلند، دومی کوتاه."
 }

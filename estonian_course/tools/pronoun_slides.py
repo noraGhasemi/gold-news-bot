@@ -49,80 +49,88 @@ def examples(ex, label):
     return f'<h3>{E(label)}</h3>{rows}'
 
 
+def badge(D, item):
+    if item["kk"]:
+        refs = " · ".join(D["kk_label"].format(r) for r, _ in item["kk"])
+        return f'<div class="kk"><bdi class="et">{E(refs)}</bdi></div>'
+    return f'<div class="kk fa">{E(D["nokk_label"])}</div>'
+
+
+def person_block(p, fs, pair):
+    head = f'<div class="pb"><span class="fa pn">{E(p["fa"])}</span> {" / ".join(et(f) for f in fs)}</div>'
+    return head + "".join(f'<div class="ex">{et(a)}<div class="fa">{E(b)}</div></div>' for a, b in pair)
+
+
 def main():
     D = json.load(open(sys.argv[1], encoding="utf-8"))
-    P, C, L = D["persons"], D["cases"], D["case_labels"]
-    slides = []  # (title_fa, body_html)
-
-    for s in D["intro"]:
-        body = "".join(f'<p class="fa">{mixed(x)}</p>' for x in s.get("lines", []))
-        if s["kind"] == "basic":
+    P, L = D["persons"], D["case_labels"]
+    C = [x for x in D["sequence"] if x["kind"] == "case"]
+    slides = []  # (title_fa, body_html, toc: bool, anchor)
+    cn = 0
+    for s in D["sequence"]:
+        k = s["kind"]
+        if k == "case":
+            cn += 1
+            c = s
+            q = sorted(set(synthesize("kes", f"sg {c['code']}", "P")), key=lambda f: (-len(f), f))[0]
+            star = '<span class="imp">★</span>' if c.get("important") else ""
+            info = (f'{badge(D, c)}<div class="case">{star}<div class="cn">{cn}</div>{et(c["name_et"])}'
+                    f'<div class="fa cm">{E(c["mean_fa"])}</div></div>'
+                    f'<p class="fa"><b>{E(L["question"])}:</b> {et(q[0].upper() + q[1:] + "?")} = {E(c["q_fa"])}</p>'
+                    f'<p class="fa"><b>{E(L["use"])}:</b> {mixed(c["use_fa"])}</p>')
+            if c.get("rare"):
+                info += f'<p class="fa rare">{E(L["rare"])}</p>'
+            title = f'{cn}. {c["name_et"]} = {c["mean_fa"]}'
+            if "ex" in c:
+                for part, idx in enumerate([(0, 1, 2), (3, 4, 5)]):
+                    body = info if part == 0 else ""
+                    body += f'<h3>{E(L["examples"])} {E(D["part_fa"][part])}</h3>'
+                    for i in idx:
+                        body += person_block(P[i], forms(P[i]["lemma"], P[i]["num"], c["code"], P[i]["short_ok"]), c["ex"][i])
+                    slides.append((title + " " + D["part_fa"][part], body, title if part == 0 else "", f"c{cn}" if part == 0 else ""))
+            else:
+                rows = "".join(
+                    f'<tr><td class="fa">{E(p["fa"])}</td><td>{" / ".join(et(f) for f in forms(p["lemma"], p["num"], c["code"], p["short_ok"]))}</td>'
+                    f'<td class="fa">{E(c["tpl"].format(p["fa"]))}</td></tr>' for p in P)
+                body = info + f'<h3>{E(L["forms"])}</h3><table class="big">{rows}</table>' + examples(c["noun_ex"], c.get("noun_ex_label", L["noun_ex"]))
+                slides.append((title, body, title, f"c{cn}"))
+            continue
+        body = badge(D, s) + "".join(f'<p class="fa">{mixed(x)}</p>' for x in s.get("lines", []))
+        if k == "basic":
             rows = ""
             for p in P:
                 f = forms(p["lemma"], p["num"], "n", ["n"])
                 rows += f'<tr><td class="fa">{E(p["fa"])}</td><td>{et(f[0])}</td><td>{et(f[1])}</td></tr>'
             h = "".join(f"<th>{E(x)}</th>" for x in s["head"])
-            body += f'<table class="big"><tr>{h}</tr>{rows}</table>'
-            body += f'<p class="fa">{E(s["notes"][0])}</p>'
-            body += examples([s["notes"][1]], L["examples"])
-        if s["kind"] == "olema":
-            for r in s["rows"]:
-                VM.analyze(r[0].split())
+            body = badge(D, s) + f'<table class="big"><tr>{h}</tr>{rows}</table>' + "".join(f'<p class="fa">{mixed(x)}</p>' for x in s["lines"])
+        if k in ("olema", "post"):
             body += '<table class="big">' + "".join(f'<tr><td>{et(a)}</td><td class="fa">{E(b)}</td></tr>' for a, b in s["rows"]) + "</table>"
-        body += examples(s.get("examples", []), L["examples"])
-        slides.append((s["title_fa"], body))
-
-    for o in D["overview"]:
-        head = "<th>#</th>" + "".join(f'<th>{E(P[i]["fa"])}</th>' for i in o["persons"])
-        rows = ""
-        for n, c in enumerate(C, 1):
-            cells = "".join(
-                "<td>" + " / ".join(et(f) for f in forms(P[i]["lemma"], P[i]["num"], c["code"], P[i]["short_ok"])) + "</td>"
-                for i in o["persons"])
-            rows += f'<tr><td class="n"><a href="#c{n}">{n}</a><div class="fa sm">{E(c["mean_fa"])}</div></td>{cells}</tr>'
-        body = f'<p class="fa sm">{E(D["overview_note_fa"])}</p><table class="ov"><tr>{head}</tr>{rows}</table>'
-        slides.append((o["title_fa"], body))
-
-    for n, c in enumerate(C, 1):
-        q = "/".join(sorted(set(synthesize("kes", f"sg {c['code']}", "P")), key=lambda f: (-len(f), f)))
-        rows = ""
-        for p in P:
-            fs = forms(p["lemma"], p["num"], c["code"], p["short_ok"])
-            rows += (f'<tr><td class="fa">{E(p["fa"])}</td><td>{" / ".join(et(f) for f in fs)}</td>'
-                     f'<td class="fa">{E(c["tpl"].format(p["fa"]))}</td></tr>')
-        badge = '<span class="imp">★</span>' if c.get("important") else ""
-        body = (f'<div class="case">{badge}<div class="cn">{n}</div>{et(c["name_et"])}'
-                f'<div class="fa cm">{E(c["mean_fa"])}</div></div>'
-                f'<p class="fa"><b>{E(L["question"])}:</b> {et(q.split("/")[0] + "?")} = {E(c["q_fa"])}</p>'
-                f'<p class="fa"><b>{E(L["use"])}:</b> {mixed(c["use_fa"])}</p>')
-        if c.get("rare"):
-            body += f'<p class="fa rare">{E(L["rare"])}</p>'
-        body += f'<h3>{E(L["forms"])}</h3><table class="big">{rows}</table>'
-        body += examples(c["examples"], L["examples"])
-        slides.append((f'{n}. {c["name_et"]} = {c["mean_fa"]}', body))
-
-    for s in D["outro"]:
-        body = "".join(f'<p class="fa">{mixed(x)}</p>' for x in s.get("lines", []))
-        if s["kind"] == "post":
-            body += '<table class="big">' + "".join(f'<tr><td>{et(a)}</td><td class="fa">{E(b)}</td></tr>' for a, b in s["rows"]) + "</table>"
-        if s["kind"] == "ise":
+        if k == "ise":
             rows = ""
             for n, c in enumerate(C, 1):
                 fs = [f for f in sorted(set(synthesize("ise", f"sg {c['code']}", "P")), key=lambda f: (-len(f), f)) if not f.startswith("enese")]
                 rows += f'<tr><td class="n">{n}</td><td>{" / ".join(et(f) for f in fs)}</td><td class="fa sm">{E(c["mean_fa"])}</td></tr>'
             body += f'<table class="ov">{rows}</table>'
+        if k == "overview":
+            head = "<th>#</th>" + "".join(f'<th>{E(P[i]["fa"])}</th>' for i in s["persons"])
+            rows = ""
+            for n, c in enumerate(C, 1):
+                cells = "".join(
+                    "<td>" + " / ".join(et(f) for f in forms(P[i]["lemma"], P[i]["num"], c["code"], P[i]["short_ok"])) + "</td>"
+                    for i in s["persons"])
+                rows += f'<tr><td class="n"><a href="#c{n}">{n}</a><div class="fa sm">{E(c["mean_fa"])}</div></td>{cells}</tr>'
+            body = f'<p class="fa sm">{E(D["overview_note_fa"])}</p><table class="ov"><tr>{head}</tr>{rows}</table>'
         body += examples(s.get("examples", []), L["examples"])
-        slides.append((s["title_fa"], body))
+        slides.append((s["title_fa"], body, s["title_fa"], ""))
 
-    toc = "".join(f'<li><a href="#s{i}">{mixed(t)}</a></li>' for i, (t, _) in enumerate(slides, 1))
+    toc = "".join(f'<li value="{i + 1}"><a href="#s{i}">{mixed(show)}</a></li>' for i, (t, _, show, _) in enumerate(slides, 1) if show)
     first = (f'<section class="s" id="toc"><div class="cover"><div class="et t">{E(D["title_et"])}</div>'
-             f'<div class="fa tt">{E(D["title_fa"])}</div><div class="fa st">{E(D["subtitle_fa"])}</div></div>'
-             f'<h3>{E(D["toc_fa"])}</h3><ol class="toc fa" start="2">{toc}</ol></section>')
-    case_no = {f"{n}. {c['name_et']} = {c['mean_fa']}": n for n, c in enumerate(C, 1)}
+             f'<div class="fa tt">{E(D["title_fa"])}</div><div class="fa st">{mixed(D["subtitle_fa"])}</div></div>'
+             f'<h3>{E(D["toc_fa"])}</h3><ol class="toc fa">{toc}</ol></section>')
     secs = []
-    for i, (t, b) in enumerate(slides, 1):
-        anchor = f' id="c{case_no[t]}"' if t in case_no else ""
-        secs.append(f'<section class="s" id="s{i}"><div{anchor}></div><header><span class="pg">{i + 1}</span>'
+    for i, (t, b, _, anchor) in enumerate(slides, 1):
+        a = f' id="{anchor}"' if anchor else ""
+        secs.append(f'<section class="s" id="s{i}"><div{a}></div><header><span class="pg">{i + 1}</span>'
                     f'<h2 class="fa">{mixed(t)}</h2><a class="back fa" href="#toc">{E(D["back_fa"])}</a></header>{b}</section>')
     font = lambda f: (FONTS / f).as_uri()
     css = f"""
@@ -140,9 +148,9 @@ header{{display:flex;align-items:center;gap:14px;border-bottom:4px solid #2b6cb0
 header h2{{flex:1;margin:0;font-size:30px;line-height:1.35}}
 .pg{{background:#2b6cb0;color:#fff;border-radius:50%;min-width:44px;height:44px;display:flex;align-items:center;justify-content:center;font:700 20px EtSans}}
 .back{{font-size:18px;color:#2b6cb0;text-decoration:none;white-space:nowrap}}
-p{{font-size:22px;line-height:1.7;margin:8px 0}}
+p{{font-size:21px;line-height:1.6;margin:6px 0}}
 p .et{{font-size:22px}}
-h3{{font-size:22px;color:#2b6cb0;margin:22px 0 8px}}
+h3{{font-size:22px;color:#2b6cb0;margin:14px 0 4px}}
 table{{width:100%;border-collapse:collapse;margin:8px 0}}
 td,th{{border-bottom:1px solid #d9e2ec;padding:9px 10px;text-align:right;vertical-align:middle}}
 th{{background:#eef4fb;font-size:20px}}
@@ -152,13 +160,18 @@ td.n{{width:120px;font:700 20px EtSans;color:#2b6cb0}} td.n a{{color:#2b6cb0;tex
 .sm{{font-size:15px!important;font-weight:400;color:#556}}
 .ex{{background:#f5f9f5;border-right:5px solid #1b6e2a;padding:10px 14px;margin:8px 0;border-radius:6px}}
 .ex .et{{font-size:25px}} .ex .fa{{font-size:21px;color:#334}}
-.case{{background:#eef4fb;border-radius:14px;padding:18px;text-align:center;margin-bottom:14px;position:relative}}
-.case .et{{font-size:40px}} .cn{{font:700 22px EtSans;color:#2b6cb0}} .cm{{text-align:center;font-size:28px;font-weight:700}}
+.case{{background:#eef4fb;border-radius:14px;padding:10px 18px;margin-bottom:8px;position:relative;display:flex;align-items:center;gap:16px}}
+.case .et{{font-size:34px}} .cn{{font:700 22px EtSans;color:#2b6cb0}} .cm{{font-size:26px;font-weight:700}}
 .imp{{position:absolute;left:16px;top:10px;font-size:30px;color:#d69e2e}}
 .rare{{background:#fff7e6;border-radius:8px;padding:6px 12px;font-size:19px}}
 .cover{{text-align:center;padding:30px 0 10px}} .cover .t{{font-size:44px;text-align:center}}
 .cover .tt{{font-size:32px;font-weight:700;text-align:center}} .cover .st{{font-size:22px;color:#556;text-align:center}}
-ol.toc{{font-size:19px;line-height:1.55;margin:0;padding-right:30px;columns:1}}
+.kk{{display:inline-block;background:#fdf3d8;color:#7a5b00;border-radius:6px;padding:2px 10px;font-size:16px;margin-bottom:10px}}
+.kk .et{{color:#7a5b00;font-weight:400}}
+.pb{{margin:10px 0 2px;font-size:22px;border-bottom:2px solid #d9e2ec;padding-bottom:4px}} .pb .et{{font-size:24px}}
+.pn{{font-weight:700;margin-left:10px}}
+.ex{{padding:6px 12px!important;margin:5px 0!important}} .ex .et{{font-size:22px!important}} .ex .fa{{font-size:18px!important}}
+ol.toc{{font-size:17px;line-height:1.5;margin:0;padding-right:30px;columns:1}}
 ol.toc a{{color:#1d2433;text-decoration:none}} ol.toc li::marker{{color:#2b6cb0;font-weight:700}}
 """
     Path(sys.argv[2]).write_text(f'<!DOCTYPE html><html lang="fa"><head><meta charset="utf-8"><title>{E(D["title_et"])}</title>'
