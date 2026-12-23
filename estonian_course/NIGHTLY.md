@@ -270,4 +270,6 @@ request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present
 - Persian meanings of Keeleklikk words are checked against the Keeleklikk dictionary's English
   (scratchpad keeleklikk/order.json); reisisaatja was corrected to Keeleklikk's "conductor".
 - forms.json "lemma_fix" lists Vabamorf lemma errors found by reading the notes (tomatikaste, taignas).
+- Learner (2026-12-23): "always give the finished file after your explanations". Every message that delivers a
+  file: write the explanation first, then call SendUserFile as the LAST step of the turn (no text after it).
 
