@@ -23,6 +23,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(5vw,16px,env(safe-area-inset-right,0px)) 8px max(5vw,16px,env(safe-area-inset-left,0px));padding-top:calc(10px + env(safe-area-inset-top,0px));border-bottom:1px solid var(--line)}
 .top h1{font-size:16px;margin:0;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .top .meta{display:flex;gap:10px;align-items:center;color:var(--pr);font-size:14px;white-space:nowrap}
+.top h1{min-width:0;flex:0 1 auto}.top .meta{min-width:0;flex:0 1 auto}.top .meta #count{flex:none;direction:ltr;unicode-bidi:isolate}
+.top .meta .tag{min-width:0;overflow:hidden;text-overflow:ellipsis;unicode-bidi:isolate}
 .tag{font-family:Vazirmatn,sans-serif}
 .bar{height:3px;background:var(--line)}
 .bar i{display:block;height:100%;width:0;background:var(--blue);transition:width .2s}

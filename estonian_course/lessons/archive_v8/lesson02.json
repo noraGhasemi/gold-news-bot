@@ -440,7 +440,7 @@
   {
    "et": "Vabandamine",
    "en": "Sorry, and \"it's OK\"",
-   "fa": "عذرخواهی و «اشکالی ندارد»",
+   "fa": "1.4 · عذرخواهی و «اشکالی ندارد»",
    "pages": [
     [
      "vabandage",
@@ -450,16 +450,49 @@
      "viga",
      "hullu"
     ]
-   ]
+   ],
+   "chapter": "1.4"
   },
   {
    "et": "Inimesed",
    "en": "People",
-   "fa": "آدم‌ها",
+   "fa": "1.4 · آدم‌ها",
    "pages": [
     [
      "klient",
-     "juuksur",
+     "juuksur"
+    ]
+   ],
+   "chapter": "1.4"
+  },
+  {
+   "et": "Hüüatused",
+   "en": "Exclamations",
+   "fa": "1.4 · صداهای تعجب",
+   "pages": [
+    [
+     "ai"
+    ]
+   ],
+   "chapter": "1.4"
+  },
+  {
+   "et": "Tänamine",
+   "en": "Thanks",
+   "fa": "1.4 · تشکر",
+   "pages": [
+    [
+     "suur-suur"
+    ]
+   ],
+   "chapter": "1.4"
+  },
+  {
+   "et": "Inimesed",
+   "en": "People",
+   "fa": "1.5 · آدم‌ها",
+   "pages": [
+    [
      "noormees",
      "neiu",
      "reisija",
@@ -467,52 +500,34 @@
      "Piret",
      "Ülle"
     ]
-   ]
-  },
-  {
-   "et": "Hüüatused",
-   "en": "Exclamations",
-   "fa": "صداهای تعجب",
-   "pages": [
-    [
-     "ai",
-     "appi"
-    ]
-   ]
-  },
-  {
-   "et": "Tänamine",
-   "en": "Thanks",
-   "fa": "تشکر",
-   "pages": [
-    [
-     "suur-suur",
-     "tänan"
-    ]
-   ]
+   ],
+   "chapter": "1.5"
   },
   {
    "et": "Mis kell on?",
    "en": "What time is it?",
-   "fa": "ساعت چند است؟",
+   "fa": "1.5 · ساعت چند است؟",
    "pages": [
     [
      "mis",
      "kell",
      "on",
      "kui",
-     "palju",
+     "palju"
+    ],
+    [
      "vähe",
      "juba",
      "hetk",
      "vaatan"
     ]
-   ]
+   ],
+   "chapter": "1.5"
   },
   {
    "et": "Numbrid 1–12",
    "en": "Numbers 1–12",
-   "fa": "عددها",
+   "fa": "1.5 · عددها",
    "pages": [
     [
      "üks",
@@ -520,29 +535,53 @@
      "kolm",
      "neli",
      "viis",
-     "kuus"
+     "kuus",
+     "seitse",
+     "kaheksa"
     ],
     [
-     "seitse",
-     "kaheksa",
      "üheksa",
      "kümme",
      "üksteist",
      "kaksteist"
     ]
-   ]
+   ],
+   "chapter": "1.5"
   },
   {
    "et": "Pool ja veerand",
    "en": "Half and quarter",
-   "fa": "نیم و ربع",
+   "fa": "1.5 · نیم و ربع",
    "pages": [
     [
      "pool",
      "veerand",
      "kolmveerand"
     ]
-   ]
+   ],
+   "chapter": "1.5"
+  },
+  {
+   "et": "Hüüatused",
+   "en": "Exclamations",
+   "fa": "1.5 · صداهای تعجب",
+   "pages": [
+    [
+     "appi"
+    ]
+   ],
+   "chapter": "1.5"
+  },
+  {
+   "et": "Tänamine",
+   "en": "Thanks",
+   "fa": "1.5 · تشکر",
+   "pages": [
+    [
+     "tänan"
+    ]
+   ],
+   "chapter": "1.5"
   }
  ]
 }
