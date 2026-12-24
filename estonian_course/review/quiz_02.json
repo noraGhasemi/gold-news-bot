@@ -1,0 +1,313 @@
+{
+ "lesson": 2,
+ "series": "pizza",
+ "asked_at": "2026-12-24T20:05+02:00",
+ "answered": false,
+ "hints_fa": {
+  "I": "گوش کنید و جواب درست را انتخاب کنید. هر صدا دو بار پخش می‌شود.",
+  "II": "متن را بخوانید و جواب درست را انتخاب کنید. بعد جاهای خالی را با کلمه‌های بانک پر کنید (دو کلمه اضافه است).",
+  "III": "کلمه‌ها را مرتب کنید / جمله را منفی کنید / جمله را سؤالی کنید (با kas) / جواب درست را انتخاب کنید.",
+  "IV": "۳ تا ۵ جمله بنویسید: شما در آشپزخانهٔ پیتزافروشی هستید و پیتزا درست می‌کنید. چه کار می‌کنید و هر چیز کجاست؟",
+  "V": "اول بلند جواب بدهید، بعد جواب را تایپ کنید."
+ },
+ "instructions": {
+  "I": "Kuulake ja valige õige vastus.",
+  "II": "Lugege teksti ja valige õige vastus.",
+  "II_gaps": "Täitke lüngad. Kasutage sõnu kastist.",
+  "III_order": "Pange sõnad õigesse järjekorda.",
+  "III_negative": "Muutke lause eitavaks.",
+  "III_question": "Muutke lause küsimuseks.",
+  "III_choice": "Valige õige vastus.",
+  "IV": "Kirjutage.",
+  "V": "Vastake küsimustele."
+ },
+ "listening": [
+  {
+   "n": "I.1",
+   "audio": [
+    "Kas juust on laual?",
+    "Ei, juust on külmkapis."
+   ],
+   "q": "Juust on …",
+   "options": {
+    "a": "laual",
+    "b": "külmkapis",
+    "c": "sahtlis"
+   },
+   "key": "b"
+  },
+  {
+   "n": "I.2",
+   "audio": [
+    "Ma vajan kaussi ja lusikat."
+   ],
+   "q": "Mida on vaja?",
+   "options": {
+    "a": "🥣 🥄",
+    "b": "🍳 🔪",
+    "c": "☕ 🍴"
+   },
+   "key": "a"
+  },
+  {
+   "n": "I.3",
+   "audio": [
+    "Ettevaatust!",
+    "Pott on kuum."
+   ],
+   "q": "Mis on kuum?",
+   "options": {
+    "a": "pann",
+    "b": "pott",
+    "c": "pliit"
+   },
+   "key": "b"
+  },
+  {
+   "n": "I.4",
+   "audio": [
+    "Ma võtan sada grammi juustu."
+   ],
+   "q": "… grammi juustu",
+   "options": {
+    "a": "100",
+    "b": "200",
+    "c": "12"
+   },
+   "key": "a"
+  },
+  {
+   "n": "I.5",
+   "audio": [
+    "Pudel on tühi.",
+    "Palun veel vett!"
+   ],
+   "q": "Pudel on …",
+   "options": {
+    "a": "täis",
+    "b": "tühi",
+    "c": "märg"
+   },
+   "key": "b"
+  }
+ ],
+ "reading": {
+  "text": [
+   "Hommikul on köök puhas.",
+   "Taldrikud on kapis ja noad on sahtlis.",
+   "Ma sõtkun tainast ja panen taigna külmkappi.",
+   "Siis hakin ma sibulat ja riivin juustu.",
+   "Ahjus on kakssada kraadi.",
+   "Pitsa on ahjus kaksteist minutit.",
+   "Õhtul on nõud määrdunud ja prügikast on täis.",
+   "Ma pesen nõusid ja pühin põrandat."
+  ],
+  "questions": [
+   {
+    "n": "II.1",
+    "q": "Hommikul on köök …",
+    "options": {
+     "a": "määrdunud",
+     "b": "puhas",
+     "c": "tühi"
+    },
+    "key": "b"
+   },
+   {
+    "n": "II.2",
+    "q": "Noad on …",
+    "options": {
+     "a": "kapis",
+     "b": "sahtlis",
+     "c": "külmkapis"
+    },
+    "key": "b"
+   },
+   {
+    "n": "II.3",
+    "q": "Tainas on …",
+    "options": {
+     "a": "ahjus",
+     "b": "külmkapis",
+     "c": "kausis"
+    },
+    "key": "b"
+   },
+   {
+    "n": "II.4",
+    "q": "Ahjus on … kraadi.",
+    "options": {
+     "a": "sada",
+     "b": "kakssada",
+     "c": "kaksteist"
+    },
+    "key": "b"
+   },
+   {
+    "n": "II.5",
+    "q": "Õhtul on prügikast …",
+    "options": {
+     "a": "täis",
+     "b": "tühi",
+     "c": "puhas"
+    },
+    "key": "a"
+   }
+  ],
+  "bank": [
+   "kahvliga",
+   "kaas",
+   "klaas",
+   "natuke",
+   "liiga",
+   "kraan"
+  ],
+  "gaps": [
+   {
+    "n": "II.6",
+    "s": "Ma söön salatit ___.",
+    "key": "kahvliga"
+   },
+   {
+    "n": "II.7",
+    "s": "Potil on ___.",
+    "key": "kaas"
+   },
+   {
+    "n": "II.8",
+    "s": "Palun üks ___ vett!",
+    "key": "klaas"
+   },
+   {
+    "n": "II.9",
+    "s": "Pane ___ soola!",
+    "key": "natuke"
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "n": "III.1",
+   "type": "order",
+   "words": [
+    "kartuleid",
+    "koorin",
+    "ma",
+    "ja",
+    "pesen"
+   ],
+   "key": [
+    "Ma koorin ja pesen kartuleid.",
+    "Ma pesen ja koorin kartuleid."
+   ]
+  },
+  {
+   "n": "III.2",
+   "type": "order",
+   "words": [
+    "kraadi",
+    "on",
+    "ahjus",
+    "sada"
+   ],
+   "key": [
+    "Ahjus on sada kraadi."
+   ]
+  },
+  {
+   "n": "III.3",
+   "type": "negative",
+   "s": "Ma vajan nuga.",
+   "key": [
+    "Ma ei vaja nuga."
+   ]
+  },
+  {
+   "n": "III.4",
+   "type": "negative",
+   "s": "Pott on raske.",
+   "key": [
+    "Pott ei ole raske.",
+    "Pott pole raske."
+   ]
+  },
+  {
+   "n": "III.5",
+   "type": "question",
+   "s": "Pudel on tühi.",
+   "key": [
+    "Kas pudel on tühi?"
+   ]
+  },
+  {
+   "n": "III.6",
+   "type": "question",
+   "s": "Prügikast on täis.",
+   "key": [
+    "Kas prügikast on täis?"
+   ]
+  },
+  {
+   "n": "III.7",
+   "type": "choice",
+   "q": "puhas ↔ …",
+   "options": {
+    "a": "märg",
+    "b": "määrdunud",
+    "c": "kuiv"
+   },
+   "key": "b"
+  },
+  {
+   "n": "III.8",
+   "type": "choice",
+   "q": "täis ↔ …",
+   "options": {
+    "a": "tühi",
+    "b": "kerge",
+    "c": "pehme"
+   },
+   "key": "a"
+  },
+  {
+   "n": "III.9",
+   "type": "choice",
+   "q": "Ma söön … (🍴)",
+   "options": {
+    "a": "kahvel",
+    "b": "kahvliga",
+    "c": "kahvlit"
+   },
+   "key": "b"
+  },
+  {
+   "n": "III.10",
+   "type": "choice",
+   "q": "Kaks … vett, palun.",
+   "options": {
+    "a": "liiter",
+    "b": "liitrit",
+    "c": "liitri"
+   },
+   "key": "b"
+  }
+ ],
+ "writing": {
+  "n": "IV",
+  "task": "Kirjutage 3–5 lauset: te olete pitsabaari köögis ja teete pitsat. Mida te teete? Kus on asjad? Kasutage: Ma sõtkun / hakin / riivin / panen … ; … on kapis / külmkapis / laual."
+ },
+ "speaking": [
+  {
+   "n": "V.1",
+   "q": "Kas te pesete nõusid?"
+  },
+  {
+   "n": "V.2",
+   "q": "Mis on teie külmkapis?"
+  },
+  {
+   "n": "V.3",
+   "q": "Kas teie köök on suur või väike?"
+  }
+ ]
+}

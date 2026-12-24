@@ -1,6 +1,7 @@
 {
- "asked_for_lesson": 1,
- "asked_at": "2026-12-23T20:05+02:00",
+ "asked_for_lesson": 2,
+ "asked_at": "2026-12-24T20:05+02:00",
  "answered": false,
- "note": "pizza lesson 1 quiz sent 2026-12-23 after api.tartunlp.ai came back (GEC checked, audio made); pizza lesson 2 not built yet"
+ "also_unanswered": [1],
+ "note": "pizza lesson 2 quiz sent 2026-12-24; the lesson 1 quiz (sent 2026-12-23) is still unanswered: grade both when the learner replies"
 }
