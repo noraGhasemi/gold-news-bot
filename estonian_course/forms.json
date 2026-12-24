@@ -231,6 +231,174 @@
    "imp": "ببخش",
    "imp_neg": "نبخش",
    "note": "Vabanda! / Vabandage! = ببخش! / ببخشید!"
+  },
+  "pesema": {
+   "fa": "شستن",
+   "pres": "می‌شوی",
+   "neg": "نمی‌شوی",
+   "imp": "بشوی",
+   "imp_neg": "نشوی"
+  },
+  "pühkima": {
+   "fa": "دستمال کشیدن، پاک کردن",
+   "pres": "دستمال می‌کش",
+   "neg": "دستمال نمی‌کش",
+   "imp": "دستمال بکش",
+   "imp_neg": "دستمال نکش"
+  },
+  "puhastama": {
+   "fa": "تمیز کردن",
+   "pres": "تمیز می‌کن",
+   "neg": "تمیز نمی‌کن",
+   "imp": "تمیز کن",
+   "imp_neg": "تمیز نکن"
+  },
+  "kuivatama": {
+   "fa": "خشک کردن",
+   "pres": "خشک می‌کن",
+   "neg": "خشک نمی‌کن",
+   "imp": "خشک کن",
+   "imp_neg": "خشک نکن"
+  },
+  "keetma": {
+   "fa": "جوشاندن، آب‌پز کردن",
+   "pres": "می‌جوشان",
+   "neg": "نمی‌جوشان",
+   "imp": "بجوشان",
+   "imp_neg": "نجوشان"
+  },
+  "praadima": {
+   "fa": "سرخ کردن",
+   "pres": "سرخ می‌کن",
+   "neg": "سرخ نمی‌کن",
+   "imp": "سرخ کن",
+   "imp_neg": "سرخ نکن"
+  },
+  "kuumutama": {
+   "fa": "داغ کردن",
+   "pres": "داغ می‌کن",
+   "neg": "داغ نمی‌کن",
+   "imp": "داغ کن",
+   "imp_neg": "داغ نکن"
+  },
+  "soojendama": {
+   "fa": "گرم کردن",
+   "pres": "گرم می‌کن",
+   "neg": "گرم نمی‌کن",
+   "imp": "گرم کن",
+   "imp_neg": "گرم نکن"
+  },
+  "jahutama": {
+   "fa": "خنک کردن",
+   "pres": "خنک می‌کن",
+   "neg": "خنک نمی‌کن",
+   "imp": "خنک کن",
+   "imp_neg": "خنک نکن"
+  },
+  "segama": {
+   "fa": "هم زدن، مخلوط کردن",
+   "pres": "هم می‌زن",
+   "neg": "هم نمی‌زن",
+   "imp": "هم بزن",
+   "imp_neg": "هم نزن"
+  },
+  "hakkima": {
+   "fa": "ریز خرد کردن",
+   "pres": "ریز خرد می‌کن",
+   "neg": "ریز خرد نمی‌کن",
+   "imp": "ریز خرد کن",
+   "imp_neg": "ریز خرد نکن"
+  },
+  "valama": {
+   "fa": "ریختن (مایع)",
+   "pres": "می‌ریز",
+   "neg": "نمی‌ریز",
+   "imp": "بریز",
+   "imp_neg": "نریز"
+  },
+  "koorima": {
+   "fa": "پوست کندن",
+   "pres": "پوست می‌کن",
+   "neg": "پوست نمی‌کن",
+   "imp": "پوست بکن",
+   "imp_neg": "پوست نکن"
+  },
+  "riivima": {
+   "fa": "رنده کردن",
+   "pres": "رنده می‌کن",
+   "neg": "رنده نمی‌کن",
+   "imp": "رنده کن",
+   "imp_neg": "رنده نکن"
+  },
+  "sõtkuma": {
+   "fa": "ورز دادن",
+   "pres": "ورز می‌ده",
+   "neg": "ورز نمی‌ده",
+   "imp": "ورز بده",
+   "imp_neg": "ورز نده"
+  },
+  "rullima": {
+   "fa": "(با وردنه) پهن کردن",
+   "pres": "پهن می‌کن",
+   "neg": "پهن نمی‌کن",
+   "imp": "پهن کن",
+   "imp_neg": "پهن نکن"
+  },
+  "lisama": {
+   "fa": "اضافه کردن",
+   "pres": "اضافه می‌کن",
+   "neg": "اضافه نمی‌کن",
+   "imp": "اضافه کن",
+   "imp_neg": "اضافه نکن"
+  },
+  "maitsma": {
+   "fa": "مزه کردن، چشیدن",
+   "pres": "مزه می‌کن",
+   "neg": "مزه نمی‌کن",
+   "imp": "مزه کن",
+   "imp_neg": "مزه نکن"
+  },
+  "kaaluma": {
+   "fa": "وزن کردن",
+   "pres": "وزن می‌کن",
+   "neg": "وزن نمی‌کن",
+   "imp": "وزن کن",
+   "imp_neg": "وزن نکن"
+  },
+  "avama": {
+   "fa": "باز کردن",
+   "pres": "باز می‌کن",
+   "neg": "باز نمی‌کن",
+   "imp": "باز کن",
+   "imp_neg": "باز نکن"
+  },
+  "sulgema": {
+   "fa": "بستن",
+   "pres": "می‌بند",
+   "neg": "نمی‌بند",
+   "imp": "ببند",
+   "imp_neg": "نبند"
+  },
+  "kasutama": {
+   "fa": "استفاده کردن",
+   "pres": "استفاده می‌کن",
+   "neg": "استفاده نمی‌کن",
+   "imp": "استفاده کن",
+   "imp_neg": "استفاده نکن"
+  },
+  "vajama": {
+   "fa": "لازم داشتن",
+   "pres": "لازم دار",
+   "neg": "لازم ندار",
+   "imp": "لازم داشته باش",
+   "imp_neg": "لازم نداشته باش"
+  },
+  "tooma": {
+   "fa": "آوردن",
+   "pres": "می‌آور",
+   "neg": "نمی‌آور",
+   "imp": "بیاور",
+   "imp_neg": "نیاور"
   }
  },
  "pronouns": {
@@ -471,7 +639,23 @@
    "natuke",
    "pisut",
    "viil",
-   "tükk"
+   "tükk",
+   "tass",
+   "klaas",
+   "kruus",
+   "kilo",
+   "gramm",
+   "grammi",
+   "liiter",
+   "liitrit",
+   "pakk",
+   "pakki",
+   "teelusikas",
+   "supilusikas",
+   "piisavalt",
+   "vähem",
+   "sada",
+   "kakssada"
   ],
   "negation": [
    "ei",
@@ -490,12 +674,36 @@
    "lõikama",
    "panema",
    "vaatama",
-   "armastama"
+   "armastama",
+   "pesema",
+   "pühkima",
+   "puhastama",
+   "kuivatama",
+   "keetma",
+   "praadima",
+   "kuumutama",
+   "soojendama",
+   "jahutama",
+   "segama",
+   "hakkima",
+   "valama",
+   "koorima",
+   "riivima",
+   "sõtkuma",
+   "rullima",
+   "maitsma",
+   "kaaluma",
+   "kasutama",
+   "vajama",
+   "lisama"
   ],
   "total_verbs": [
    "võtma",
    "tellima",
-   "ostma"
+   "ostma",
+   "avama",
+   "sulgema",
+   "tooma"
   ],
   "motion_verbs": [
    "tulema",
@@ -512,7 +720,9 @@
    "kõike"
   ]
  },
- "case_overrides": {},
+ "case_overrides": {
+  "Pane prügi prügikasti!||prügikasti": "adt"
+ },
  "fixed_forms": {
   "hommikust": {
    "base": "hommik",

@@ -117,7 +117,7 @@ class Breakdown:
                 why = F["why"]["req"]
         forced = F["case_overrides"].get(f"{sentence}||{t}")
         if forced:
-            return forced, why
+            return forced, (why if forced.endswith(" p") else "")
         if k in F["token_case"]:
             case, w = F["token_case"][k]
             return case, F["why"][w]

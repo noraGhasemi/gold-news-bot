@@ -7,513 +7,1302 @@
  "items": [
   {
    "kind": "word",
-   "et": "viga",
-   "fa": "اشتباه، ایراد؛ «Pole viga!» = اشکالی ندارد! | EN: mistake, fault",
-   "en": "defect"
+   "et": "nõud",
+   "fa": "ظرف‌ها | EN: dishes",
+   "en": "demands"
   },
   {
    "kind": "sentence",
-   "et": "Klient: Pole viga!",
-   "fa": "مشتری: اشکالی ندارد! | EN: Customer: It's OK!",
-   "en": "Client: No problem!",
+   "et": "Nõud on köögis.",
+   "fa": "ظرف‌ها توی آشپزخانه‌اند. | EN: The dishes are in the kitchen.",
+   "en": "The dishes are in the kitchen.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "klient",
-   "fa": "مشتری | EN: client, customer",
-   "en": "the customer"
-  },
-  {
-   "kind": "word",
-   "et": "ai",
-   "fa": "آخ! | EN: ouch!",
-   "en": "in the garden"
+   "et": "taldrik",
+   "fa": "بشقاب | EN: plate",
+   "en": "platter"
   },
   {
    "kind": "sentence",
-   "et": "Klient: Ai!",
-   "fa": "مشتری: آخ! | EN: Customer: Ouch!",
-   "en": "Client: Ai!",
+   "et": "Pitsa on taldrikul.",
+   "fa": "پیتزا توی بشقاب است. | EN: The pizza is on the plate.",
+   "en": "The pizza is on the plate.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "juuksur",
-   "fa": "آرایشگر | EN: hairdresser",
-   "en": "hairdresser"
+   "et": "kauss",
+   "fa": "کاسه | EN: bowl",
+   "en": "glass"
   },
   {
    "kind": "sentence",
-   "et": "Juuksur: Vabandust!",
-   "fa": "آرایشگر: ببخشید! | EN: Hairdresser: Sorry!",
-   "en": "Hairdresser: Excuse me!",
+   "et": "Salat on kausis.",
+   "fa": "سالاد توی کاسه است. | EN: The salad is in the bowl.",
+   "en": "The salad is in the bowl.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "anna",
-   "fa": "بده! (به یک نفر)؛ در «Anna andeks!» = ببخش! | EN: give! (to one person)",
-   "en": "to give"
+   "et": "tass",
+   "fa": "فنجان | EN: cup",
+   "en": "cups"
   },
   {
    "kind": "sentence",
-   "et": "Naine: Anna andeks!",
-   "fa": "زن: ببخش! | EN: Woman: Forgive me!",
-   "en": "Woman: Forgive me!",
+   "et": "Üks tass kohvi, palun!",
+   "fa": "یک فنجان قهوه، لطفاً! | EN: A cup of coffee, please!",
+   "en": "One cup of coffee, please!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "andeks",
-   "fa": "بخشش؛ فقط در «anna andeks / andke andeks» = ببخش، ببخشید | EN: forgiveness (in \"anna andeks\": forgive me)",
-   "en": "forgive me"
+   "et": "kruus",
+   "fa": "ماگ | EN: mug",
+   "en": "cruse"
   },
   {
    "kind": "sentence",
-   "et": "Anna andeks, ema!",
-   "fa": "ببخش، مامان! | EN: Forgive me, Mom!",
-   "en": "I'm sorry, Mom!",
+   "et": "Ma joon kohvi kruusist.",
+   "fa": "قهوه را با ماگ می‌خورم. | EN: I drink coffee from a mug.",
+   "en": "I am drinking coffee from a mug.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "hullu",
-   "fa": "در «Pole hullu!» = مهم نیست، اشکالی ندارد | EN: (in \"Pole hullu!\") it's not bad",
-   "en": "madness"
+   "et": "klaas",
+   "fa": "لیوان | EN: glass",
+   "en": "glass"
   },
   {
    "kind": "sentence",
-   "et": "Mees: Pole hullu!",
-   "fa": "مرد: مهم نیست! | EN: Man: It's OK, no big deal!",
-   "en": "Man: No worries!",
+   "et": "Palun üks klaas vett!",
+   "fa": "لطفاً یک لیوان آب! | EN: A glass of water, please!",
+   "en": "One glass of water, please!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "suur-suur",
-   "fa": "خیلی خیلی (بزرگ بزرگ) | EN: very very (lit. big-big)",
-   "en": "very big"
+   "et": "kann",
+   "fa": "پارچ | EN: jug",
+   "en": "cane"
   },
   {
    "kind": "sentence",
-   "et": "Suur-suur aitäh!",
-   "fa": "خیلی خیلی ممنون! | EN: Thank you very, very much!",
-   "en": "Thank you very, very much!",
+   "et": "Vesi on kannus.",
+   "fa": "آب توی پارچ است. | EN: The water is in the jug.",
+   "en": "The water is in the trough.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "vabandage",
-   "fa": "ببخشید (رسمی، یا به چند نفر) | EN: excuse me, sorry (formal / to several people)",
-   "en": "Excuse me."
+   "et": "pudel",
+   "fa": "بطری | EN: bottle",
+   "en": "the bottle"
   },
   {
    "kind": "sentence",
-   "et": "Vabandage!",
-   "fa": "ببخشید! | EN: Excuse me!",
-   "en": "Excuse me!",
+   "et": "Ketšup on pudelis.",
+   "fa": "سس کچاپ توی بطری است. | EN: The ketchup is in the bottle.",
+   "en": "The ketchup is in the bottle.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "andke",
-   "fa": "بدهید! (رسمی، یا به چند نفر)؛ در «Andke andeks!» = ببخشید! | EN: give! (formal / to several people)",
-   "en": "give"
+   "et": "purk",
+   "fa": "شیشه، ظرف دردار | EN: jar",
+   "en": "cans"
   },
   {
    "kind": "sentence",
-   "et": "Andke andeks!",
-   "fa": "ببخشید! (مرا ببخشید) | EN: Forgive me!",
-   "en": "I'm sorry!",
+   "et": "Oliivid on purgis.",
+   "fa": "زیتون‌ها توی شیشه‌اند. | EN: The olives are in the jar.",
+   "en": "The olives are in the jar.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "mis",
-   "fa": "چه، چی | EN: what",
-   "en": "what"
+   "et": "kaas",
+   "fa": "در (ظرف) | EN: lid",
+   "en": "together with"
   },
   {
    "kind": "sentence",
-   "et": "Noormees: Mis kell on?",
-   "fa": "مرد جوان: ساعت چند است؟ | EN: Young man: What time is it?",
-   "en": "Boy: What time is it?",
+   "et": "Purgil on kaas.",
+   "fa": "شیشه در دارد. | EN: The jar has a lid.",
+   "en": "Purgil has a lid on it.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kell",
-   "fa": "ساعت | EN: clock; o'clock, time",
-   "en": "at what time"
+   "et": "kandik",
+   "fa": "سینی | EN: tray",
+   "en": "saucer"
   },
   {
    "kind": "sentence",
-   "et": "Kell on üks.",
-   "fa": "ساعت یک است. | EN: It's one o'clock.",
-   "en": "It is one o'clock.",
+   "et": "Tassid on kandikul.",
+   "fa": "فنجان‌ها روی سینی‌اند. | EN: The cups are on the tray.",
+   "en": "The cups are on the tray.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "on",
-   "fa": "است، هست | EN: is",
-   "en": "is on"
-  },
-  {
-   "kind": "word",
-   "et": "noormees",
-   "fa": "مرد جوان، آقای جوان | EN: young man",
-   "en": "the young man"
+   "et": "nuga",
+   "fa": "چاقو | EN: knife",
+   "en": "a knife"
   },
   {
    "kind": "sentence",
-   "et": "Tere, noormees!",
-   "fa": "سلام، آقای جوان! | EN: Hello, young man!",
-   "en": "Hello, young man!",
+   "et": "Palun üks nuga!",
+   "fa": "لطفاً یک چاقو! | EN: A knife, please!",
+   "en": "One knife, please!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "üks",
-   "fa": "یک | EN: one",
-   "en": "a one"
-  },
-  {
-   "kind": "word",
-   "et": "juba",
-   "fa": "دیگر، همین حالا (زودتر از انتظار) | EN: already",
-   "en": "already"
+   "et": "kahvel",
+   "fa": "چنگال | EN: fork",
+   "en": "pitchfork"
   },
   {
    "kind": "sentence",
-   "et": "Appi, juba kaksteist!",
-   "fa": "وای، ساعت دوازده شد! | EN: Oh dear, it's already twelve!",
-   "en": "Come on, it's already twelve!",
+   "et": "Ma söön kahvliga.",
+   "fa": "با چنگال می‌خورم. | EN: I eat with a fork.",
+   "en": "- I eat with a fork.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "seitse",
-   "fa": "هفت | EN: seven",
-   "en": "seventh"
+   "et": "lusikas",
+   "fa": "قاشق | EN: spoon",
+   "en": "a spoon"
   },
   {
    "kind": "sentence",
-   "et": "Kell on juba seitse.",
-   "fa": "ساعت دیگر هفت است. | EN: It's already seven o'clock.",
-   "en": "It's already seven o'clock.",
+   "et": "Laps sööb lusikaga.",
+   "fa": "بچه با قاشق می‌خورد. | EN: The child eats with a spoon.",
+   "en": "The child is eating with a spoon.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "pool",
-   "fa": "نیم؛ «pool seitse» = نیم ساعت مانده به هفت = شش و نیم | EN: half (\"pool seitse\" = half to seven = 6:30)",
-   "en": "half"
+   "et": "teelusikas",
+   "fa": "قاشق چای‌خوری | EN: teaspoon",
+   "en": "soup spoon"
   },
   {
    "kind": "sentence",
-   "et": "Kell on pool seitse.",
-   "fa": "ساعت شش و نیم است. | EN: It's half past six.",
-   "en": "It's half past seven.",
+   "et": "Teelusikas on tassis.",
+   "fa": "قاشق چای‌خوری توی فنجان است. | EN: The teaspoon is in the cup.",
+   "en": "The teaspoon is in the bowl.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kui",
-   "fa": "چقدر (در «kui palju») | EN: how (in \"kui palju\": how much)",
-   "en": "if so"
-  },
-  {
-   "kind": "word",
-   "et": "palju",
-   "fa": "زیاد، خیلی | EN: much, a lot",
-   "en": "a lot of"
+   "et": "supilusikas",
+   "fa": "قاشق غذاخوری | EN: tablespoon",
+   "en": "tablespoonful"
   },
   {
    "kind": "sentence",
-   "et": "Kohvi on palju.",
-   "fa": "قهوه زیاد است. | EN: There is a lot of coffee.",
-   "en": "There's a lot of coffee.",
+   "et": "Supilusikas on suur.",
+   "fa": "قاشق غذاخوری بزرگ است. | EN: The tablespoon is big.",
+   "en": "The tablespoon is big.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "veerand",
-   "fa": "ربع؛ «veerand kolm» = یک ربع از راهِ سه = دو و ربع | EN: quarter (\"veerand kolm\" = 2:15)",
-   "en": "one quarter"
+   "et": "kapp",
+   "fa": "کابینت، کمد | EN: cupboard",
+   "en": "closet"
   },
   {
    "kind": "sentence",
-   "et": "Kell on veerand kolm.",
-   "fa": "ساعت دو و ربع است. | EN: It's quarter past two.",
-   "en": "It's a quarter to three.",
+   "et": "Tassid on kapis.",
+   "fa": "فنجان‌ها توی کابینت‌اند. | EN: The cups are in the cupboard.",
+   "en": "The cups are in the cupboard.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kolm",
-   "fa": "سه | EN: three",
-   "en": "three"
+   "et": "sahtel",
+   "fa": "کشو | EN: drawer",
+   "en": "dresser"
   },
   {
    "kind": "sentence",
-   "et": "Kell on kolm.",
-   "fa": "ساعت سه است. | EN: It's three o'clock.",
-   "en": "It's three o'clock.",
+   "et": "Noad on sahtlis.",
+   "fa": "چاقوها توی کشو‌اند. | EN: The knives are in the drawer.",
+   "en": "- The knives are in the drawer.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "reisija",
-   "fa": "مسافر | EN: passenger, traveller",
-   "en": "the passenger"
+   "et": "riiul",
+   "fa": "قفسه | EN: shelf",
+   "en": "shelves"
   },
   {
    "kind": "sentence",
-   "et": "Reisija: Kui palju kell on?",
-   "fa": "مسافر: ساعت چند است؟ | EN: Passenger: What time is it?",
-   "en": "Passenger: What time is it, please?",
+   "et": "Purgid on riiulil.",
+   "fa": "شیشه‌ها روی قفسه‌اند. | EN: The jars are on the shelf.",
+   "en": "The purgers are on the shelf.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "reisisaatja",
-   "fa": "مهماندار (هواپیما، قطار) | EN: flight attendant",
-   "en": "travelling companion"
-  },
-  {
-   "kind": "word",
-   "et": "hetk",
-   "fa": "لحظه | EN: moment",
-   "en": "a moment"
+   "et": "kraan",
+   "fa": "شیر آب | EN: tap",
+   "en": "taps"
   },
   {
    "kind": "sentence",
-   "et": "Üks hetk, ma kohe vaatan.",
-   "fa": "یک لحظه، الان نگاه می‌کنم. | EN: Just a moment, I'll have a look.",
-   "en": "One moment, I'll check.",
-   "gec": "Üks hetk, ma vaatan kohe."
-  },
-  {
-   "kind": "word",
-   "et": "vaatan",
-   "fa": "نگاه می‌کنم | EN: I look",
-   "en": "i look"
-  },
-  {
-   "kind": "sentence",
-   "et": "Kohe vaatan.",
-   "fa": "الان نگاه می‌کنم. | EN: I'll have a look right away.",
-   "en": "I'll check right away.",
+   "et": "Kraan on lahti!",
+   "fa": "شیر آب باز است! | EN: The tap is on!",
+   "en": "The tap is open!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kolmveerand",
-   "fa": "سه ربع؛ «kolmveerand kaksteist» = یک ربع به دوازده | EN: three quarters (\"kolmveerand kaksteist\" = 11:45)",
-   "en": "three-quarters"
+   "et": "kraanikauss",
+   "fa": "سینک ظرفشویی | EN: sink",
+   "en": "sink basin"
   },
   {
    "kind": "sentence",
-   "et": "Kell on kolmveerand kaksteist.",
-   "fa": "ساعت یک ربع به دوازده است. | EN: It's quarter to twelve.",
-   "en": "It's a quarter to twelve.",
+   "et": "Nõud on kraanikausis.",
+   "fa": "ظرف‌ها توی سینک‌اند. | EN: The dishes are in the sink.",
+   "en": "The dishes are in the sink.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kaksteist",
-   "fa": "دوازده | EN: twelve",
-   "en": "twelveth"
+   "et": "põrand",
+   "fa": "کف اتاق، زمین | EN: floor",
+   "en": "floors"
   },
   {
    "kind": "sentence",
-   "et": "Kell on kaksteist.",
-   "fa": "ساعت دوازده است. | EN: It's twelve o'clock.",
-   "en": "It's twelve o'clock.",
+   "et": "Jahu on põrandal!",
+   "fa": "آرد روی زمین است! | EN: There is flour on the floor!",
+   "en": "There's flour on the floor!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Piret",
-   "fa": "پیرت (اسم زنانه) | EN: Piret (a woman's name)",
-   "en": "Piret"
+   "et": "prügi",
+   "fa": "آشغال، زباله | EN: rubbish, trash",
+   "en": "rubbish"
   },
   {
    "kind": "sentence",
-   "et": "Nägemist, Piret!",
-   "fa": "خداحافظ، پیرت! | EN: Goodbye, Piret!",
-   "en": "See you later, Piret!",
+   "et": "Prügi on palju.",
+   "fa": "آشغال زیاد است. | EN: There is a lot of rubbish.",
+   "en": "There is a lot of garbage.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Ülle",
-   "fa": "اوله (اسم زنانه) | EN: Ülle (a woman's name)",
-   "en": "Ulle"
+   "et": "prügikast",
+   "fa": "سطل آشغال | EN: bin",
+   "en": "trash can"
   },
   {
    "kind": "sentence",
-   "et": "Tere, Ülle!",
-   "fa": "سلام، اوله! | EN: Hello, Ülle!",
-   "en": "Hello, Ülle!",
+   "et": "Pane prügi prügikasti!",
+   "fa": "آشغال را توی سطل آشغال بینداز! | EN: Put the rubbish in the bin!",
+   "en": "Put the rubbish in the bin!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "appi",
-   "fa": "کمک!؛ وای! | EN: help!; oh dear!",
-   "en": "help"
+   "et": "pliit",
+   "fa": "اجاق (گاز یا برقی) | EN: stove, cooker",
+   "en": "oven"
   },
   {
    "kind": "sentence",
-   "et": "Ülle: Appi!",
-   "fa": "اوله: وای! | EN: Ülle: Oh dear!",
-   "en": "Ülle: Help!",
+   "et": "Pliit on kuum!",
+   "fa": "اجاق داغ است! | EN: The stove is hot!",
+   "en": "The oven is hot!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kaks",
-   "fa": "دو | EN: two",
-   "en": "twos"
+   "et": "külmkapp",
+   "fa": "یخچال | EN: fridge",
+   "en": "refrigerator"
   },
   {
    "kind": "sentence",
-   "et": "Kell on kaks.",
-   "fa": "ساعت دو است. | EN: It's two o'clock.",
-   "en": "It's two o'clock.",
+   "et": "Juust on külmkapis.",
+   "fa": "پنیر توی یخچال است. | EN: The cheese is in the fridge.",
+   "en": "The cheese is in the refrigerator.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "neli",
-   "fa": "چهار | EN: four",
-   "en": "number four"
+   "et": "sügavkülmik",
+   "fa": "فریزر | EN: freezer",
+   "en": "deep freezer"
   },
   {
    "kind": "sentence",
-   "et": "Kell on neli.",
-   "fa": "ساعت چهار است. | EN: It's four o'clock.",
-   "en": "It's four o'clock.",
+   "et": "Liha on sügavkülmikus.",
+   "fa": "گوشت توی فریزر است. | EN: The meat is in the freezer.",
+   "en": "The meat is in the freezer.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "viis",
-   "fa": "پنج | EN: five",
-   "en": "visa"
+   "et": "mikrolaineahi",
+   "fa": "مایکروویو | EN: microwave",
+   "en": "microwave oven"
   },
   {
    "kind": "sentence",
-   "et": "Kell on viis.",
-   "fa": "ساعت پنج است. | EN: It's five o'clock.",
-   "en": "It's five o'clock.",
+   "et": "Mikrolaineahi on väike.",
+   "fa": "مایکروویو کوچک است. | EN: The microwave is small.",
+   "en": "The microwave oven is small.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kuus",
-   "fa": "شش | EN: six",
-   "en": "six months"
+   "et": "veekeetja",
+   "fa": "کتری برقی | EN: kettle",
+   "en": "water boiler"
   },
   {
    "kind": "sentence",
-   "et": "Kell on kuus.",
-   "fa": "ساعت شش است. | EN: It's six o'clock.",
-   "en": "It's six o'clock.",
+   "et": "Vesi on veekeetjas.",
+   "fa": "آب توی کتری است. | EN: The water is in the kettle.",
+   "en": "The water is boiling in the kettle.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kaheksa",
-   "fa": "هشت | EN: eight",
-   "en": "eight"
+   "et": "nõudepesumasin",
+   "fa": "ماشین ظرفشویی | EN: dishwasher",
+   "en": "dishwasher machine"
   },
   {
    "kind": "sentence",
-   "et": "Kell on kaheksa.",
-   "fa": "ساعت هشت است. | EN: It's eight o'clock.",
-   "en": "It's eight o'clock.",
+   "et": "Taldrikud on nõudepesumasinas.",
+   "fa": "بشقاب‌ها توی ماشین ظرفشویی‌اند. | EN: The plates are in the dishwasher.",
+   "en": "The plates are dishwasher safe.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "üheksa",
-   "fa": "نه | EN: nine",
-   "en": "ninety"
+   "et": "mikser",
+   "fa": "همزن برقی، مخلوط‌کن | EN: mixer, blender",
+   "en": "mixer"
   },
   {
    "kind": "sentence",
-   "et": "Kell on üheksa.",
-   "fa": "ساعت نه است. | EN: It's nine o'clock.",
-   "en": "It's nine o'clock.",
+   "et": "Mikser on riiulil.",
+   "fa": "همزن روی قفسه است. | EN: The mixer is on the shelf.",
+   "en": "The mixer is on the shelf.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kümme",
-   "fa": "ده | EN: ten",
-   "en": "tens"
+   "et": "kaal",
+   "fa": "ترازو | EN: scales",
+   "en": "weight"
   },
   {
    "kind": "sentence",
-   "et": "Kell on kümme.",
-   "fa": "ساعت ده است. | EN: It's ten o'clock.",
-   "en": "It's ten o'clock.",
+   "et": "Kaal on vana.",
+   "fa": "ترازو کهنه است. | EN: The scales are old.",
+   "en": "The scale is old.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "üksteist",
-   "fa": "یازده | EN: eleven",
-   "en": "to each other"
+   "et": "pann",
+   "fa": "ماهیتابه | EN: frying pan",
+   "en": "fry pan"
   },
   {
    "kind": "sentence",
-   "et": "Kell on üksteist.",
-   "fa": "ساعت یازده است. | EN: It's eleven o'clock.",
-   "en": "It's eleven o'clock.",
+   "et": "Õli on pannil.",
+   "fa": "روغن توی ماهیتابه است. | EN: The oil is in the pan.",
+   "en": "The oil is in the pan.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "tänan",
-   "fa": "ممنونم، تشکر می‌کنم | EN: thank you (lit. I thank)",
-   "en": "Thank you."
+   "et": "pott",
+   "fa": "قابلمه | EN: pot",
+   "en": "pots"
   },
   {
    "kind": "sentence",
-   "et": "Tänan, ema!",
-   "fa": "ممنونم، مامان! | EN: Thank you, Mom!",
-   "en": "Thank you, Mom!",
+   "et": "Pott on pliidil.",
+   "fa": "قابلمه روی اجاق است. | EN: The pot is on the stove.",
+   "en": "The pot is on the stove.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "neiu",
-   "fa": "دختر جوان، خانم جوان | EN: young woman, miss",
-   "en": "the girl"
+   "et": "lõikelaud",
+   "fa": "تختهٔ برش | EN: cutting board",
+   "en": "chopping board"
   },
   {
    "kind": "sentence",
-   "et": "Tere, neiu!",
-   "fa": "سلام، خانم جوان! | EN: Hello, miss!",
-   "en": "Hello, girl!",
+   "et": "Sibul on lõikelaual.",
+   "fa": "پیاز روی تختهٔ برش است. | EN: The onion is on the cutting board.",
+   "en": "The onion is on the cutting board.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "vähe",
-   "fa": "کم | EN: little, not much",
-   "en": "a little"
+   "et": "kulp",
+   "fa": "ملاقه | EN: ladle",
+   "en": "crooked"
   },
   {
    "kind": "sentence",
-   "et": "Kohvi on vähe.",
-   "fa": "قهوه کم است. | EN: There is little coffee.",
-   "en": "There's not much coffee.",
+   "et": "Anna mulle kulp, palun!",
+   "fa": "ملاقه را بده به من، لطفاً! | EN: Give me the ladle, please!",
+   "en": "Give me the cup, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pitsalabidas",
+   "fa": "پاروی پیتزا | EN: pizza peel",
+   "en": "seal stamp"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsalabidas on suur.",
+   "fa": "پاروی پیتزا بزرگ است. | EN: The pizza peel is big.",
+   "en": "Pitsalabidas has a large one.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "riiv",
+   "fa": "رنده | EN: grater",
+   "en": "grater"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma võtan riivi.",
+   "fa": "رنده را برمی‌دارم. | EN: I'll take the grater.",
+   "en": "I'll take the grater.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sõel",
+   "fa": "الک، صافی | EN: sieve",
+   "en": "siegel"
+  },
+  {
+   "kind": "sentence",
+   "et": "Sõel on kapis.",
+   "fa": "الک توی کابینت است. | EN: The sieve is in the cupboard.",
+   "en": "The sieve is in the cupboard.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pitsalõikur",
+   "fa": "کاتر پیتزا | EN: pizza cutter",
+   "en": "sealing cutter"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma lõikan pitsa pitsalõikuriga.",
+   "fa": "پیتزا را با کاتر پیتزا می‌بُرم. | EN: I cut the pizza with the pizza cutter.",
+   "en": "I will cut the pizza with a pizza cutter.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "taignarull",
+   "fa": "وردنه | EN: rolling pin",
+   "en": "pastry roller"
+  },
+  {
+   "kind": "sentence",
+   "et": "Taignarull on laual.",
+   "fa": "وردنه روی میز است. | EN: The rolling pin is on the table.",
+   "en": "The dough roll is on the table.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "puhas",
+   "fa": "تمیز | EN: clean",
+   "en": "clear"
+  },
+  {
+   "kind": "sentence",
+   "et": "Köök on puhas.",
+   "fa": "آشپزخانه تمیز است. | EN: The kitchen is clean.",
+   "en": "- The kitchen is clean.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "määrdunud",
+   "fa": "کثیف | EN: dirty",
+   "en": "dirty"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nõud on määrdunud.",
+   "fa": "ظرف‌ها کثیف‌اند. | EN: The dishes are dirty.",
+   "en": "The plates are dirty.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kuiv",
+   "fa": "خشک | EN: dry",
+   "en": "dryness"
+  },
+  {
+   "kind": "sentence",
+   "et": "Lõikelaud on kuiv.",
+   "fa": "تختهٔ برش خشک است. | EN: The cutting board is dry.",
+   "en": "The chopping board is dry.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "märg",
+   "fa": "خیس | EN: wet",
+   "en": "significant"
+  },
+  {
+   "kind": "sentence",
+   "et": "Põrand on märg!",
+   "fa": "زمین خیس است! | EN: The floor is wet!",
+   "en": "The floor is wet!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "täis",
+   "fa": "پر | EN: full",
+   "en": "completely"
+  },
+  {
+   "kind": "sentence",
+   "et": "Prügikast on täis.",
+   "fa": "سطل آشغال پر است. | EN: The bin is full.",
+   "en": "The trash can is full.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tühi",
+   "fa": "خالی | EN: empty",
+   "en": "nothing"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pudel on tühi.",
+   "fa": "بطری خالی است. | EN: The bottle is empty.",
+   "en": "- The bottle is empty.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "raske",
+   "fa": "سنگین | EN: heavy",
+   "en": "hard"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pott on raske.",
+   "fa": "قابلمه سنگین است. | EN: The pot is heavy.",
+   "en": "- The pot is heavy.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kerge",
+   "fa": "سبک | EN: light (not heavy)",
+   "en": "lightweight"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kauss on kerge.",
+   "fa": "کاسه سبک است. | EN: The bowl is light.",
+   "en": "The glass is light.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pehme",
+   "fa": "نرم | EN: soft",
+   "en": "softer"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tainas on pehme.",
+   "fa": "خمیر نرم است. | EN: The dough is soft.",
+   "en": "- The dough is soft.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kõva",
+   "fa": "سفت | EN: hard",
+   "en": "firm"
+  },
+  {
+   "kind": "sentence",
+   "et": "Juust on kõva.",
+   "fa": "پنیر سفت است. | EN: The cheese is hard.",
+   "en": "The cheese is hard.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "toores",
+   "fa": "خام | EN: raw",
+   "en": "crude"
+  },
+  {
+   "kind": "sentence",
+   "et": "Liha on veel toores.",
+   "fa": "گوشت هنوز خام است. | EN: The meat is still raw.",
+   "en": "The meat is still raw.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "käsn",
+   "fa": "اسفنج ظرفشویی | EN: sponge",
+   "en": "sponges"
+  },
+  {
+   "kind": "sentence",
+   "et": "Käsn on kraanikausis.",
+   "fa": "اسفنج توی سینک است. | EN: The sponge is in the sink.",
+   "en": "The sponge is in the sink.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "rätik",
+   "fa": "حوله، دستمال | EN: towel, cloth",
+   "en": "hand towel"
+  },
+  {
+   "kind": "sentence",
+   "et": "Rätik on märg.",
+   "fa": "حوله خیس است. | EN: The towel is wet.",
+   "en": "The towel is wet.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "salvrätik",
+   "fa": "دستمال سفره | EN: napkin",
+   "en": "handkerchief"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun veel salvrätikuid!",
+   "fa": "لطفاً باز هم دستمال سفره! | EN: More napkins, please!",
+   "en": "Please more napkins!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "põll",
+   "fa": "پیش‌بند | EN: apron",
+   "en": "farmland"
+  },
+  {
+   "kind": "sentence",
+   "et": "Põll on määrdunud.",
+   "fa": "پیش‌بند کثیف است. | EN: The apron is dirty.",
+   "en": "The field is dirty.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kindad",
+   "fa": "دستکش‌ها | EN: gloves",
+   "en": "hand gloves"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kindad on kuivad.",
+   "fa": "دستکش‌ها خشک‌اند. | EN: The gloves are dry.",
+   "en": "- The gloves are dry.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "seep",
+   "fa": "صابون | EN: soap",
+   "en": "soap"
+  },
+  {
+   "kind": "sentence",
+   "et": "Seepi on vähe.",
+   "fa": "صابون کم است. | EN: There is not much soap.",
+   "en": "There is not much soap.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pesen",
+   "fa": "می‌شویم | EN: I wash",
+   "en": "wash"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma pesen nõusid.",
+   "fa": "ظرف می‌شویم. | EN: I'm washing the dishes.",
+   "en": "I'm going to wash the dishes.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pühin",
+   "fa": "دستمال می‌کشم، پاک می‌کنم | EN: I wipe",
+   "en": "to wipe"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma pühin lauda.",
+   "fa": "میز را دستمال می‌کشم. | EN: I'm wiping the table.",
+   "en": "I'm going to clean the table.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "puhastan",
+   "fa": "تمیز می‌کنم | EN: I clean",
+   "en": "I will clean"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma puhastan pliiti.",
+   "fa": "اجاق را تمیز می‌کنم. | EN: I'm cleaning the stove.",
+   "en": "I am cleaning the stove.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kuivatan",
+   "fa": "خشک می‌کنم | EN: I dry",
+   "en": "dry"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma kuivatan taldrikuid.",
+   "fa": "بشقاب‌ها را خشک می‌کنم. | EN: I'm drying the plates.",
+   "en": "I'm drying the dishes.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "keedan",
+   "fa": "می‌جوشانم، آب‌پز می‌کنم | EN: I boil",
+   "en": "I cook"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma keedan vett.",
+   "fa": "آب می‌جوشانم. | EN: I'm boiling water.",
+   "en": "I am boiling water.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "praen",
+   "fa": "سرخ می‌کنم | EN: I fry",
+   "en": "praen"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma praen sibulat.",
+   "fa": "پیاز سرخ می‌کنم. | EN: I'm frying onion.",
+   "en": "I'm frying onions.",
+   "gec": "Ma prae sibulat."
+  },
+  {
+   "kind": "word",
+   "et": "kuumutan",
+   "fa": "داغ می‌کنم | EN: I heat",
+   "en": "I heat"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma kuumutan pannil õli.",
+   "fa": "روغن را توی ماهیتابه داغ می‌کنم. | EN: I'm heating oil in the pan.",
+   "en": "I'm heating up the oil in the pan.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "soojendan",
+   "fa": "گرم می‌کنم | EN: I warm up",
+   "en": "to warm up"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma soojendan pitsat.",
+   "fa": "پیتزا را گرم می‌کنم. | EN: I'm warming up the pizza.",
+   "en": "I'm going to warm the seal.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "jahutan",
+   "fa": "خنک می‌کنم | EN: I cool",
+   "en": "to cool"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma jahutan jooki.",
+   "fa": "نوشیدنی را خنک می‌کنم. | EN: I'm cooling the drink.",
+   "en": "I'll cool the drink.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "segan",
+   "fa": "هم می‌زنم، مخلوط می‌کنم | EN: I mix, I stir",
+   "en": "mixed up"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma segan jahu ja vett.",
+   "fa": "آرد و آب را مخلوط می‌کنم. | EN: I'm mixing flour and water.",
+   "en": "I mix the flour and water.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "hakin",
+   "fa": "ریز خرد می‌کنم | EN: I chop",
+   "en": "I'm starting"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma hakin küüslauku.",
+   "fa": "سیر را ریز خرد می‌کنم. | EN: I'm chopping garlic.",
+   "en": "I'm going to mince the garlic.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "valan",
+   "fa": "می‌ریزم (مایع) | EN: I pour",
+   "en": "I'll pour"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma valan õli pannile.",
+   "fa": "روغن را توی ماهیتابه می‌ریزم. | EN: I pour oil into the pan.",
+   "en": "I'm going to pour some oil in the pan.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "koorin",
+   "fa": "پوست می‌کنم | EN: I peel",
+   "en": "chorale"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma koorin kartuleid.",
+   "fa": "سیب‌زمینی پوست می‌کنم. | EN: I'm peeling potatoes.",
+   "en": "I'm peeling potatoes.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "riivin",
+   "fa": "رنده می‌کنم | EN: I grate",
+   "en": "grater"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma riivin juustu.",
+   "fa": "پنیر رنده می‌کنم. | EN: I'm grating cheese.",
+   "en": "I'm grating cheese.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sõtkun",
+   "fa": "ورز می‌دهم | EN: I knead",
+   "en": "I mix"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma sõtkun tainast.",
+   "fa": "خمیر را ورز می‌دهم. | EN: I'm kneading the dough.",
+   "en": "I am kneading the dough.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "rullin",
+   "fa": "با وردنه پهن می‌کنم | EN: I roll out",
+   "en": "rolling"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma rullin tainast taignarulliga.",
+   "fa": "خمیر را با وردنه پهن می‌کنم. | EN: I roll out the dough with the rolling pin.",
+   "en": "I am rolling out the dough with a rolling pin.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lisan",
+   "fa": "اضافه می‌کنم | EN: I add",
+   "en": "I will add"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma lisan soola.",
+   "fa": "نمک اضافه می‌کنم. | EN: I add salt.",
+   "en": "I'll add some salt.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "maitsen",
+   "fa": "مزه می‌کنم، می‌چشم | EN: I taste",
+   "en": "to taste"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma maitsen kastet lusikaga.",
+   "fa": "سس را با قاشق مزه می‌کنم. | EN: I taste the sauce with a spoon.",
+   "en": "I taste the sauce with a spoon.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kaalun",
+   "fa": "وزن می‌کنم | EN: I weigh",
+   "en": "I weigh"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma kaalun kartuleid.",
+   "fa": "سیب‌زمینی‌ها را وزن می‌کنم. | EN: I'm weighing potatoes.",
+   "en": "I'm weighing potatoes.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "avan",
+   "fa": "باز می‌کنم | EN: I open",
+   "en": "open"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma avan pudeli.",
+   "fa": "بطری را باز می‌کنم. | EN: I open the bottle.",
+   "en": "I'll open the bottle.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sulgen",
+   "fa": "می‌بندم | EN: I close",
+   "en": "I close"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma sulgen purgi.",
+   "fa": "در شیشه را می‌بندم. | EN: I close the jar.",
+   "en": "I'm going to close the jar.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kasutan",
+   "fa": "استفاده می‌کنم | EN: I use",
+   "en": "I use"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma kasutan kindaid.",
+   "fa": "از دستکش استفاده می‌کنم. | EN: I use gloves.",
+   "en": "I'm wearing gloves.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "vajan",
+   "fa": "لازم دارم | EN: I need",
+   "en": "i need to"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma vajan kaussi.",
+   "fa": "یک کاسه لازم دارم. | EN: I need a bowl.",
+   "en": "- I need a bowl.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "toon",
+   "fa": "می‌آورم | EN: I bring",
+   "en": "tone"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma toon taldrikud.",
+   "fa": "بشقاب‌ها را می‌آورم. | EN: I'll bring the plates.",
+   "en": "I'll bring the plates.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sada",
+   "fa": "صد | EN: hundred",
+   "en": "one hundred"
+  },
+  {
+   "kind": "sentence",
+   "et": "Sada eurot on palju.",
+   "fa": "صد یورو زیاد است. | EN: A hundred euros is a lot.",
+   "en": "One hundred euros is a lot of money.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kraad",
+   "fa": "درجه | EN: degree",
+   "en": "degrees"
+  },
+  {
+   "kind": "sentence",
+   "et": "Külmkapis on viis kraadi.",
+   "fa": "توی یخچال پنج درجه است. | EN: It is five degrees in the fridge.",
+   "en": "There are five degrees in the fridge.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kakssada",
+   "fa": "دویست | EN: two hundred",
+   "en": "two-hundredth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ahjus on kakssada kraadi.",
+   "fa": "توی فر دویست درجه است. | EN: It is two hundred degrees in the oven.",
+   "en": "The oven is at two hundred degrees.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "gramm",
+   "fa": "گرم | EN: gram",
+   "en": "grammar"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kakssada grammi juustu, palun.",
+   "fa": "دویست گرم پنیر، لطفاً. | EN: Two hundred grams of cheese, please.",
+   "en": "- Two hundred grams of cheese, please.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kilo",
+   "fa": "کیلو | EN: kilo",
+   "en": "kilogramme"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pool kilo kartuleid, palun.",
+   "fa": "نیم کیلو سیب‌زمینی، لطفاً. | EN: Half a kilo of potatoes, please.",
+   "en": "Half a kilo of potatoes, please.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "liiter",
+   "fa": "لیتر | EN: litre",
+   "en": "litres"
+  },
+  {
+   "kind": "sentence",
+   "et": "Potis on kaks liitrit vett.",
+   "fa": "توی قابلمه دو لیتر آب است. | EN: There are two litres of water in the pot.",
+   "en": "There are two litres of water in the pot.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pakk",
+   "fa": "بسته | EN: pack, packet",
+   "en": "packet"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma võtan kaks pakki jahu.",
+   "fa": "دو بسته آرد برمی‌دارم. | EN: I'll take two packs of flour.",
+   "en": "I'll take two bags of flour.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "natuke",
+   "fa": "کمی، یک‌کم | EN: a little",
+   "en": "a little bit"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pane natuke pipart!",
+   "fa": "کمی فلفل بریز! | EN: Put in a little pepper!",
+   "en": "Put some pepper on it!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "vähem",
+   "fa": "کمتر | EN: less",
+   "en": "less than"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma tahan vähem suhkrut.",
+   "fa": "شکر کمتر می‌خواهم. | EN: I want less sugar.",
+   "en": "I'd like less sugar.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "liiga",
+   "fa": "زیادی، بیش از حد | EN: too (much)",
+   "en": "excessively"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kaste on liiga soolane.",
+   "fa": "سس زیادی شور است. | EN: The sauce is too salty.",
+   "en": "The sauce is too salty.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "piisavalt",
+   "fa": "به اندازهٔ کافی | EN: enough",
+   "en": "enough to"
+  },
+  {
+   "kind": "sentence",
+   "et": "Juustu on piisavalt.",
+   "fa": "پنیر به اندازهٔ کافی هست. | EN: There is enough cheese.",
+   "en": "There's enough cheese.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "minut",
+   "fa": "دقیقه | EN: minute",
+   "en": "a minute"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsa on ahjus kümme minutit.",
+   "fa": "پیتزا ده دقیقه توی فر است. | EN: The pizza is in the oven for ten minutes.",
+   "en": "The pizza is in the oven for ten minutes.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "retsept",
+   "fa": "دستور پخت | EN: recipe",
+   "en": "receipt"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema retsept on parem.",
+   "fa": "دستور پخت مادر بهتر است. | EN: Mum's recipe is better.",
+   "en": "Mom's recipe is better.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "jää",
+   "fa": "یخ | EN: ice",
+   "en": "ice"
+  },
+  {
+   "kind": "sentence",
+   "et": "Vesi jääga, palun.",
+   "fa": "آب با یخ، لطفاً. | EN: Water with ice, please.",
+   "en": "Water with ice, please.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kiiresti",
+   "fa": "سریع، زود | EN: quickly",
+   "en": "rapidly"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tule kiiresti!",
+   "fa": "زود بیا! | EN: Come quickly!",
+   "en": "Come on, quickly!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "aeglaselt",
+   "fa": "آهسته | EN: slowly",
+   "en": "slowly"
+  },
+  {
+   "kind": "sentence",
+   "et": "Sega aeglaselt!",
+   "fa": "آهسته هم بزن! | EN: Stir slowly!",
+   "en": "Stir slowly!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ettevaatust",
+   "fa": "مواظب باش! | EN: careful!",
+   "en": "be careful"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ettevaatust, pann on kuum!",
+   "fa": "مواظب باش، ماهیتابه داغ است! | EN: Careful, the pan is hot!",
+   "en": "Be careful, the pan is hot!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tööpind",
+   "fa": "سطح کار کابینت | EN: worktop, counter",
+   "en": "working surface"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tainas on tööpinnal.",
+   "fa": "خمیر روی سطح کار است. | EN: The dough is on the worktop.",
+   "en": "The dough is on the working surface.",
    "gec": "ok"
   }
  ]

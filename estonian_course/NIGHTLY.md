@@ -273,3 +273,8 @@ request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present
 - Learner (2026-12-23): "always give the finished file after your explanations". Every message that delivers a
   file: write the explanation first, then call SendUserFile as the LAST step of the turn (no text after it).
 
+- Lesson 2 (2026-12-24, built at 07:45 because the 02:00 run did not happen): TartuNLP GEC rewrites every
+  "praen" to "prae" (imperative); Vabamorf synthesize('praadima','n') = 'praen', so "Ma praen sibulat." is kept
+  (recorded in the lesson's gec_note). "pitsalabidas" was dropped: no use of the word could be found; replaced by
+  "pajakindad" (a shop category name on an Estonian kitchenware site). breakdown.py: a forced non-partitive case
+  in case_overrides no longer carries the partitive "why" text.

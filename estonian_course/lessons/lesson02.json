@@ -1,0 +1,1393 @@
+{
+ "num": 2,
+ "format": 9,
+ "series": "pizza",
+ "theme": "Köögis: nõud, köögimasinad, köögitarbed, toiduvalmistamine, kogused",
+ "known_base": [
+  "lessons/archive_v8/lesson01.json",
+  "lessons/archive_v8/lesson02.json"
+ ],
+ "words": [
+  [
+   "🍽️",
+   "nõud",
+   "ظرف‌ها",
+   "Nõud on köögis.",
+   "ظرف‌ها توی آشپزخانه‌اند.",
+   "dishes",
+   "The dishes are in the kitchen.",
+   ""
+  ],
+  [
+   "🍽️",
+   "taldrik",
+   "بشقاب",
+   "Pitsa on taldrikul.",
+   "پیتزا توی بشقاب است.",
+   "plate",
+   "The pizza is on the plate.",
+   ""
+  ],
+  [
+   "🥣",
+   "kauss",
+   "کاسه",
+   "Salat on kausis.",
+   "سالاد توی کاسه است.",
+   "bowl",
+   "The salad is in the bowl.",
+   ""
+  ],
+  [
+   "☕",
+   "tass",
+   "فنجان",
+   "Üks tass kohvi, palun!",
+   "یک فنجان قهوه، لطفاً!",
+   "cup",
+   "A cup of coffee, please!",
+   ""
+  ],
+  [
+   "☕",
+   "kruus",
+   "ماگ",
+   "Ma joon kohvi kruusist.",
+   "قهوه را با ماگ می‌خورم.",
+   "mug",
+   "I drink coffee from a mug.",
+   ""
+  ],
+  [
+   "🥛",
+   "klaas",
+   "لیوان",
+   "Palun üks klaas vett!",
+   "لطفاً یک لیوان آب!",
+   "glass",
+   "A glass of water, please!",
+   ""
+  ],
+  [
+   "🫖",
+   "kann",
+   "پارچ",
+   "Vesi on kannus.",
+   "آب توی پارچ است.",
+   "jug",
+   "The water is in the jug.",
+   ""
+  ],
+  [
+   "🍾",
+   "pudel",
+   "بطری",
+   "Ketšup on pudelis.",
+   "سس کچاپ توی بطری است.",
+   "bottle",
+   "The ketchup is in the bottle.",
+   ""
+  ],
+  [
+   "🫙",
+   "purk",
+   "شیشه، ظرف دردار",
+   "Oliivid on purgis.",
+   "زیتون‌ها توی شیشه‌اند.",
+   "jar",
+   "The olives are in the jar.",
+   ""
+  ],
+  [
+   "🔘",
+   "kaas",
+   "در (ظرف)",
+   "Purgil on kaas.",
+   "شیشه در دارد.",
+   "lid",
+   "The jar has a lid.",
+   ""
+  ],
+  [
+   "🍱",
+   "kandik",
+   "سینی",
+   "Tassid on kandikul.",
+   "فنجان‌ها روی سینی‌اند.",
+   "tray",
+   "The cups are on the tray.",
+   ""
+  ],
+  [
+   "🔪",
+   "nuga",
+   "چاقو",
+   "Palun üks nuga!",
+   "لطفاً یک چاقو!",
+   "knife",
+   "A knife, please!",
+   ""
+  ],
+  [
+   "🍴",
+   "kahvel",
+   "چنگال",
+   "Ma söön kahvliga.",
+   "با چنگال می‌خورم.",
+   "fork",
+   "I eat with a fork.",
+   ""
+  ],
+  [
+   "🥄",
+   "lusikas",
+   "قاشق",
+   "Laps sööb lusikaga.",
+   "بچه با قاشق می‌خورد.",
+   "spoon",
+   "The child eats with a spoon.",
+   ""
+  ],
+  [
+   "🥄",
+   "teelusikas",
+   "قاشق چای‌خوری",
+   "Teelusikas on tassis.",
+   "قاشق چای‌خوری توی فنجان است.",
+   "teaspoon",
+   "The teaspoon is in the cup.",
+   ""
+  ],
+  [
+   "🥄",
+   "supilusikas",
+   "قاشق غذاخوری",
+   "Supilusikas on suur.",
+   "قاشق غذاخوری بزرگ است.",
+   "tablespoon",
+   "The tablespoon is big.",
+   ""
+  ],
+  [
+   "🗄️",
+   "kapp",
+   "کابینت، کمد",
+   "Tassid on kapis.",
+   "فنجان‌ها توی کابینت‌اند.",
+   "cupboard",
+   "The cups are in the cupboard.",
+   ""
+  ],
+  [
+   "🗃️",
+   "sahtel",
+   "کشو",
+   "Noad on sahtlis.",
+   "چاقوها توی کشو‌اند.",
+   "drawer",
+   "The knives are in the drawer.",
+   ""
+  ],
+  [
+   "📦",
+   "riiul",
+   "قفسه",
+   "Purgid on riiulil.",
+   "شیشه‌ها روی قفسه‌اند.",
+   "shelf",
+   "The jars are on the shelf.",
+   ""
+  ],
+  [
+   "🚰",
+   "kraan",
+   "شیر آب",
+   "Kraan on lahti!",
+   "شیر آب باز است!",
+   "tap",
+   "The tap is on!",
+   ""
+  ],
+  [
+   "🚰",
+   "kraanikauss",
+   "سینک ظرفشویی",
+   "Nõud on kraanikausis.",
+   "ظرف‌ها توی سینک‌اند.",
+   "sink",
+   "The dishes are in the sink.",
+   ""
+  ],
+  [
+   "🟫",
+   "põrand",
+   "کف اتاق، زمین",
+   "Jahu on põrandal!",
+   "آرد روی زمین است!",
+   "floor",
+   "There is flour on the floor!",
+   ""
+  ],
+  [
+   "🗑️",
+   "prügi",
+   "آشغال، زباله",
+   "Prügi on palju.",
+   "آشغال زیاد است.",
+   "rubbish, trash",
+   "There is a lot of rubbish.",
+   ""
+  ],
+  [
+   "🗑️",
+   "prügikast",
+   "سطل آشغال",
+   "Pane prügi prügikasti!",
+   "آشغال را توی سطل آشغال بینداز!",
+   "bin",
+   "Put the rubbish in the bin!",
+   ""
+  ],
+  [
+   "🔥",
+   "pliit",
+   "اجاق (گاز یا برقی)",
+   "Pliit on kuum!",
+   "اجاق داغ است!",
+   "stove, cooker",
+   "The stove is hot!",
+   ""
+  ],
+  [
+   "🧊",
+   "külmkapp",
+   "یخچال",
+   "Juust on külmkapis.",
+   "پنیر توی یخچال است.",
+   "fridge",
+   "The cheese is in the fridge.",
+   ""
+  ],
+  [
+   "🧊",
+   "sügavkülmik",
+   "فریزر",
+   "Liha on sügavkülmikus.",
+   "گوشت توی فریزر است.",
+   "freezer",
+   "The meat is in the freezer.",
+   ""
+  ],
+  [
+   "📟",
+   "mikrolaineahi",
+   "مایکروویو",
+   "Mikrolaineahi on väike.",
+   "مایکروویو کوچک است.",
+   "microwave",
+   "The microwave is small.",
+   ""
+  ],
+  [
+   "♨️",
+   "veekeetja",
+   "کتری برقی",
+   "Vesi on veekeetjas.",
+   "آب توی کتری است.",
+   "kettle",
+   "The water is in the kettle.",
+   ""
+  ],
+  [
+   "🫧",
+   "nõudepesumasin",
+   "ماشین ظرفشویی",
+   "Taldrikud on nõudepesumasinas.",
+   "بشقاب‌ها توی ماشین ظرفشویی‌اند.",
+   "dishwasher",
+   "The plates are in the dishwasher.",
+   ""
+  ],
+  [
+   "🌀",
+   "mikser",
+   "همزن برقی، مخلوط‌کن",
+   "Mikser on riiulil.",
+   "همزن روی قفسه است.",
+   "mixer, blender",
+   "The mixer is on the shelf.",
+   ""
+  ],
+  [
+   "⚖️",
+   "kaal",
+   "ترازو",
+   "Kaal on vana.",
+   "ترازو کهنه است.",
+   "scales",
+   "The scales are old.",
+   ""
+  ],
+  [
+   "🍳",
+   "pann",
+   "ماهیتابه",
+   "Õli on pannil.",
+   "روغن توی ماهیتابه است.",
+   "frying pan",
+   "The oil is in the pan.",
+   ""
+  ],
+  [
+   "🍲",
+   "pott",
+   "قابلمه",
+   "Pott on pliidil.",
+   "قابلمه روی اجاق است.",
+   "pot",
+   "The pot is on the stove.",
+   ""
+  ],
+  [
+   "🪵",
+   "lõikelaud",
+   "تختهٔ برش",
+   "Sibul on lõikelaual.",
+   "پیاز روی تختهٔ برش است.",
+   "cutting board",
+   "The onion is on the cutting board.",
+   ""
+  ],
+  [
+   "🥄",
+   "kulp",
+   "ملاقه",
+   "Anna mulle kulp, palun!",
+   "ملاقه را بده به من، لطفاً!",
+   "ladle",
+   "Give me the ladle, please!",
+   ""
+  ],
+  [
+   "🧤",
+   "pajakindad",
+   "دستکش فر",
+   "Pajakindad on sahtlis.",
+   "دستکش‌های فر توی کشو‌اند.",
+   "oven gloves",
+   "The oven gloves are in the drawer.",
+   ""
+  ],
+  [
+   "🧀",
+   "riiv",
+   "رنده",
+   "Ma võtan riivi.",
+   "رنده را برمی‌دارم.",
+   "grater",
+   "I'll take the grater.",
+   ""
+  ],
+  [
+   "🕳️",
+   "sõel",
+   "الک، صافی",
+   "Sõel on kapis.",
+   "الک توی کابینت است.",
+   "sieve",
+   "The sieve is in the cupboard.",
+   ""
+  ],
+  [
+   "🍕",
+   "pitsalõikur",
+   "کاتر پیتزا",
+   "Ma lõikan pitsa pitsalõikuriga.",
+   "پیتزا را با کاتر پیتزا می‌بُرم.",
+   "pizza cutter",
+   "I cut the pizza with the pizza cutter.",
+   ""
+  ],
+  [
+   "🪵",
+   "taignarull",
+   "وردنه",
+   "Taignarull on laual.",
+   "وردنه روی میز است.",
+   "rolling pin",
+   "The rolling pin is on the table.",
+   ""
+  ],
+  [
+   "✨",
+   "puhas",
+   "تمیز",
+   "Köök on puhas.",
+   "آشپزخانه تمیز است.",
+   "clean",
+   "The kitchen is clean.",
+   ""
+  ],
+  [
+   "🦠",
+   "määrdunud",
+   "کثیف",
+   "Nõud on määrdunud.",
+   "ظرف‌ها کثیف‌اند.",
+   "dirty",
+   "The dishes are dirty.",
+   ""
+  ],
+  [
+   "🏜️",
+   "kuiv",
+   "خشک",
+   "Lõikelaud on kuiv.",
+   "تختهٔ برش خشک است.",
+   "dry",
+   "The cutting board is dry.",
+   ""
+  ],
+  [
+   "💧",
+   "märg",
+   "خیس",
+   "Põrand on märg!",
+   "زمین خیس است!",
+   "wet",
+   "The floor is wet!",
+   ""
+  ],
+  [
+   "🈵",
+   "täis",
+   "پر",
+   "Prügikast on täis.",
+   "سطل آشغال پر است.",
+   "full",
+   "The bin is full.",
+   ""
+  ],
+  [
+   "🈳",
+   "tühi",
+   "خالی",
+   "Pudel on tühi.",
+   "بطری خالی است.",
+   "empty",
+   "The bottle is empty.",
+   ""
+  ],
+  [
+   "🏋️",
+   "raske",
+   "سنگین",
+   "Pott on raske.",
+   "قابلمه سنگین است.",
+   "heavy",
+   "The pot is heavy.",
+   ""
+  ],
+  [
+   "🪶",
+   "kerge",
+   "سبک",
+   "Kauss on kerge.",
+   "کاسه سبک است.",
+   "light (not heavy)",
+   "The bowl is light.",
+   ""
+  ],
+  [
+   "☁️",
+   "pehme",
+   "نرم",
+   "Tainas on pehme.",
+   "خمیر نرم است.",
+   "soft",
+   "The dough is soft.",
+   ""
+  ],
+  [
+   "🪨",
+   "kõva",
+   "سفت",
+   "Juust on kõva.",
+   "پنیر سفت است.",
+   "hard",
+   "The cheese is hard.",
+   ""
+  ],
+  [
+   "🥩",
+   "toores",
+   "خام",
+   "Liha on veel toores.",
+   "گوشت هنوز خام است.",
+   "raw",
+   "The meat is still raw.",
+   ""
+  ],
+  [
+   "🧽",
+   "käsn",
+   "اسفنج ظرفشویی",
+   "Käsn on kraanikausis.",
+   "اسفنج توی سینک است.",
+   "sponge",
+   "The sponge is in the sink.",
+   ""
+  ],
+  [
+   "🧺",
+   "rätik",
+   "حوله، دستمال",
+   "Rätik on märg.",
+   "حوله خیس است.",
+   "towel, cloth",
+   "The towel is wet.",
+   ""
+  ],
+  [
+   "🧻",
+   "salvrätik",
+   "دستمال سفره",
+   "Palun veel salvrätikuid!",
+   "لطفاً باز هم دستمال سفره!",
+   "napkin",
+   "More napkins, please!",
+   ""
+  ],
+  [
+   "👨‍🍳",
+   "põll",
+   "پیش‌بند",
+   "Põll on määrdunud.",
+   "پیش‌بند کثیف است.",
+   "apron",
+   "The apron is dirty.",
+   ""
+  ],
+  [
+   "🧤",
+   "kindad",
+   "دستکش‌ها",
+   "Kindad on kuivad.",
+   "دستکش‌ها خشک‌اند.",
+   "gloves",
+   "The gloves are dry.",
+   ""
+  ],
+  [
+   "🧼",
+   "seep",
+   "صابون",
+   "Seepi on vähe.",
+   "صابون کم است.",
+   "soap",
+   "There is not much soap.",
+   ""
+  ],
+  [
+   "🫧",
+   "pesen",
+   "می‌شویم",
+   "Ma pesen nõusid.",
+   "ظرف می‌شویم.",
+   "I wash",
+   "I'm washing the dishes.",
+   ""
+  ],
+  [
+   "🧽",
+   "pühin",
+   "دستمال می‌کشم، پاک می‌کنم",
+   "Ma pühin lauda.",
+   "میز را دستمال می‌کشم.",
+   "I wipe",
+   "I'm wiping the table.",
+   ""
+  ],
+  [
+   "✨",
+   "puhastan",
+   "تمیز می‌کنم",
+   "Ma puhastan pliiti.",
+   "اجاق را تمیز می‌کنم.",
+   "I clean",
+   "I'm cleaning the stove.",
+   ""
+  ],
+  [
+   "🧺",
+   "kuivatan",
+   "خشک می‌کنم",
+   "Ma kuivatan taldrikuid.",
+   "بشقاب‌ها را خشک می‌کنم.",
+   "I dry",
+   "I'm drying the plates.",
+   ""
+  ],
+  [
+   "♨️",
+   "keedan",
+   "می‌جوشانم، آب‌پز می‌کنم",
+   "Ma keedan vett.",
+   "آب می‌جوشانم.",
+   "I boil",
+   "I'm boiling water.",
+   ""
+  ],
+  [
+   "🍳",
+   "praen",
+   "سرخ می‌کنم",
+   "Ma praen sibulat.",
+   "پیاز سرخ می‌کنم.",
+   "I fry",
+   "I'm frying onion.",
+   ""
+  ],
+  [
+   "🔥",
+   "kuumutan",
+   "داغ می‌کنم",
+   "Ma kuumutan pannil õli.",
+   "روغن را توی ماهیتابه داغ می‌کنم.",
+   "I heat",
+   "I'm heating oil in the pan.",
+   ""
+  ],
+  [
+   "🌡️",
+   "soojendan",
+   "گرم می‌کنم",
+   "Ma soojendan toitu.",
+   "غذا را گرم می‌کنم.",
+   "I warm up",
+   "I'm warming up the food.",
+   ""
+  ],
+  [
+   "❄️",
+   "jahutan",
+   "خنک می‌کنم",
+   "Ma jahutan jooki.",
+   "نوشیدنی را خنک می‌کنم.",
+   "I cool",
+   "I'm cooling the drink.",
+   ""
+  ],
+  [
+   "🥄",
+   "segan",
+   "هم می‌زنم، مخلوط می‌کنم",
+   "Ma segan jahu ja vett.",
+   "آرد و آب را مخلوط می‌کنم.",
+   "I mix, I stir",
+   "I'm mixing flour and water.",
+   ""
+  ],
+  [
+   "🔪",
+   "hakin",
+   "ریز خرد می‌کنم",
+   "Ma hakin küüslauku.",
+   "سیر را ریز خرد می‌کنم.",
+   "I chop",
+   "I'm chopping garlic.",
+   ""
+  ],
+  [
+   "🫗",
+   "valan",
+   "می‌ریزم (مایع)",
+   "Ma valan õli pannile.",
+   "روغن را توی ماهیتابه می‌ریزم.",
+   "I pour",
+   "I pour oil into the pan.",
+   ""
+  ],
+  [
+   "🥔",
+   "koorin",
+   "پوست می‌کنم",
+   "Ma koorin kartuleid.",
+   "سیب‌زمینی پوست می‌کنم.",
+   "I peel",
+   "I'm peeling potatoes.",
+   ""
+  ],
+  [
+   "🧀",
+   "riivin",
+   "رنده می‌کنم",
+   "Ma riivin juustu.",
+   "پنیر رنده می‌کنم.",
+   "I grate",
+   "I'm grating cheese.",
+   ""
+  ],
+  [
+   "👐",
+   "sõtkun",
+   "ورز می‌دهم",
+   "Ma sõtkun tainast.",
+   "خمیر را ورز می‌دهم.",
+   "I knead",
+   "I'm kneading the dough.",
+   ""
+  ],
+  [
+   "🪵",
+   "rullin",
+   "با وردنه پهن می‌کنم",
+   "Ma rullin tainast taignarulliga.",
+   "خمیر را با وردنه پهن می‌کنم.",
+   "I roll out",
+   "I roll out the dough with the rolling pin.",
+   ""
+  ],
+  [
+   "➕",
+   "lisan",
+   "اضافه می‌کنم",
+   "Ma lisan soola.",
+   "نمک اضافه می‌کنم.",
+   "I add",
+   "I add salt.",
+   ""
+  ],
+  [
+   "👅",
+   "maitsen",
+   "مزه می‌کنم، می‌چشم",
+   "Ma maitsen kastet lusikaga.",
+   "سس را با قاشق مزه می‌کنم.",
+   "I taste",
+   "I taste the sauce with a spoon.",
+   ""
+  ],
+  [
+   "⚖️",
+   "kaalun",
+   "وزن می‌کنم",
+   "Ma kaalun kartuleid.",
+   "سیب‌زمینی‌ها را وزن می‌کنم.",
+   "I weigh",
+   "I'm weighing potatoes.",
+   ""
+  ],
+  [
+   "🔓",
+   "avan",
+   "باز می‌کنم",
+   "Ma avan pudeli.",
+   "بطری را باز می‌کنم.",
+   "I open",
+   "I open the bottle.",
+   ""
+  ],
+  [
+   "🔒",
+   "sulgen",
+   "می‌بندم",
+   "Ma sulgen purgi.",
+   "در شیشه را می‌بندم.",
+   "I close",
+   "I close the jar.",
+   ""
+  ],
+  [
+   "🧤",
+   "kasutan",
+   "استفاده می‌کنم",
+   "Ma kasutan kindaid.",
+   "از دستکش استفاده می‌کنم.",
+   "I use",
+   "I use gloves.",
+   ""
+  ],
+  [
+   "❗",
+   "vajan",
+   "لازم دارم",
+   "Ma vajan kaussi.",
+   "یک کاسه لازم دارم.",
+   "I need",
+   "I need a bowl.",
+   ""
+  ],
+  [
+   "🤲",
+   "toon",
+   "می‌آورم",
+   "Ma toon taldrikud.",
+   "بشقاب‌ها را می‌آورم.",
+   "I bring",
+   "I'll bring the plates.",
+   ""
+  ],
+  [
+   "💯",
+   "sada",
+   "صد",
+   "Sada eurot on palju.",
+   "صد یورو زیاد است.",
+   "hundred",
+   "A hundred euros is a lot.",
+   ""
+  ],
+  [
+   "🌡️",
+   "kraad",
+   "درجه",
+   "Külmkapis on viis kraadi.",
+   "توی یخچال پنج درجه است.",
+   "degree",
+   "It is five degrees in the fridge.",
+   ""
+  ],
+  [
+   "🔥",
+   "kakssada",
+   "دویست",
+   "Ahjus on kakssada kraadi.",
+   "توی فر دویست درجه است.",
+   "two hundred",
+   "It is two hundred degrees in the oven.",
+   ""
+  ],
+  [
+   "⚖️",
+   "gramm",
+   "گرم",
+   "Kakssada grammi juustu, palun.",
+   "دویست گرم پنیر، لطفاً.",
+   "gram",
+   "Two hundred grams of cheese, please.",
+   ""
+  ],
+  [
+   "⚖️",
+   "kilo",
+   "کیلو",
+   "Pool kilo kartuleid, palun.",
+   "نیم کیلو سیب‌زمینی، لطفاً.",
+   "kilo",
+   "Half a kilo of potatoes, please.",
+   ""
+  ],
+  [
+   "🫗",
+   "liiter",
+   "لیتر",
+   "Potis on kaks liitrit vett.",
+   "توی قابلمه دو لیتر آب است.",
+   "litre",
+   "There are two litres of water in the pot.",
+   ""
+  ],
+  [
+   "📦",
+   "pakk",
+   "بسته",
+   "Ma võtan kaks pakki jahu.",
+   "دو بسته آرد برمی‌دارم.",
+   "pack, packet",
+   "I'll take two packs of flour.",
+   ""
+  ],
+  [
+   "🤏",
+   "natuke",
+   "کمی، یک‌کم",
+   "Pane natuke pipart!",
+   "کمی فلفل بریز!",
+   "a little",
+   "Put in a little pepper!",
+   ""
+  ],
+  [
+   "➖",
+   "vähem",
+   "کمتر",
+   "Ma tahan vähem suhkrut.",
+   "شکر کمتر می‌خواهم.",
+   "less",
+   "I want less sugar.",
+   ""
+  ],
+  [
+   "⚠️",
+   "liiga",
+   "زیادی، بیش از حد",
+   "Kaste on liiga soolane.",
+   "سس زیادی شور است.",
+   "too (much)",
+   "The sauce is too salty.",
+   ""
+  ],
+  [
+   "👌",
+   "piisavalt",
+   "به اندازهٔ کافی",
+   "Juustu on piisavalt.",
+   "پنیر به اندازهٔ کافی هست.",
+   "enough",
+   "There is enough cheese.",
+   ""
+  ],
+  [
+   "⏱️",
+   "minut",
+   "دقیقه",
+   "Pitsa on ahjus kümme minutit.",
+   "پیتزا ده دقیقه توی فر است.",
+   "minute",
+   "The pizza is in the oven for ten minutes.",
+   ""
+  ],
+  [
+   "📜",
+   "retsept",
+   "دستور پخت",
+   "Ema retsept on parem.",
+   "دستور پخت مادر بهتر است.",
+   "recipe",
+   "Mum's recipe is better.",
+   ""
+  ],
+  [
+   "🧊",
+   "jää",
+   "یخ",
+   "Vesi jääga, palun.",
+   "آب با یخ، لطفاً.",
+   "ice",
+   "Water with ice, please.",
+   ""
+  ],
+  [
+   "⚡",
+   "kiiresti",
+   "سریع، زود",
+   "Tule kiiresti!",
+   "زود بیا!",
+   "quickly",
+   "Come quickly!",
+   ""
+  ],
+  [
+   "🐢",
+   "aeglaselt",
+   "آهسته",
+   "Sega aeglaselt!",
+   "آهسته هم بزن!",
+   "slowly",
+   "Stir slowly!",
+   ""
+  ],
+  [
+   "⚠️",
+   "ettevaatust",
+   "مواظب باش!",
+   "Ettevaatust, pann on kuum!",
+   "مواظب باش، ماهیتابه داغ است!",
+   "careful!",
+   "Careful, the pan is hot!",
+   ""
+  ],
+  [
+   "🧑‍🍳",
+   "tööpind",
+   "سطح کار کابینت",
+   "Tainas on tööpinnal.",
+   "خمیر روی سطح کار است.",
+   "worktop, counter",
+   "The dough is on the worktop.",
+   ""
+  ]
+ ],
+ "extra": [],
+ "review": [
+  [
+   "🍕",
+   "pitsabaar",
+   "پیتزافروشی",
+   "Kas pitsabaar on lahti?",
+   "آیا پیتزافروشی باز است؟",
+   "pizzeria",
+   "Is the pizzeria open?",
+   ""
+  ],
+  [
+   "🍕",
+   "pitsa",
+   "پیتزا",
+   "Pitsa on juba karbis.",
+   "پیتزا دیگر توی جعبه است.",
+   "pizza",
+   "The pizza is already in the box.",
+   ""
+  ],
+  [
+   "🍽️",
+   "restoran",
+   "رستوران",
+   "Restoran on homme lahti.",
+   "رستوران فردا باز است.",
+   "restaurant",
+   "The restaurant is open tomorrow.",
+   ""
+  ],
+  [
+   "🍲",
+   "toit",
+   "غذا",
+   "Toit on veel kuum.",
+   "غذا هنوز داغ است.",
+   "food",
+   "The food is still hot.",
+   ""
+  ],
+  [
+   "🥤",
+   "jook",
+   "نوشیدنی",
+   "Jook on külm.",
+   "نوشیدنی سرد است.",
+   "drink",
+   "The drink is cold.",
+   ""
+  ],
+  [
+   "🧑‍🍳",
+   "köök",
+   "آشپزخانه",
+   "Köök on väike.",
+   "آشپزخانه کوچک است.",
+   "kitchen",
+   "The kitchen is small.",
+   ""
+  ],
+  [
+   "👨‍🍳",
+   "kokk",
+   "آشپز",
+   "Kokk on köögis.",
+   "آشپز توی آشپزخانه است.",
+   "cook, chef",
+   "The cook is in the kitchen.",
+   ""
+  ],
+  [
+   "👨‍🍳",
+   "pitsakokk",
+   "پیتزاپز، آشپزِ پیتزا",
+   "Pitsakokk, veel üks pitsa, palun!",
+   "پیتزاپز، لطفاً یک پیتزای دیگر!",
+   "pizza chef",
+   "Pizza chef, one more pizza, please!",
+   ""
+  ],
+  [
+   "🤵",
+   "ettekandja",
+   "گارسون، پیش‌خدمت",
+   "Ettekandja, arve palun!",
+   "گارسون، صورت‌حساب لطفاً!",
+   "waiter, waitress",
+   "Waiter, the bill please!",
+   ""
+  ],
+  [
+   "📋",
+   "menüü",
+   "منو، فهرست غذا",
+   "Kas menüü on laual?",
+   "آیا منو روی میز است؟",
+   "menu",
+   "Is the menu on the table?",
+   ""
+  ],
+  [
+   "💳",
+   "kassa",
+   "صندوق (جای پرداخت)",
+   "Kassa on kinni.",
+   "صندوق بسته است.",
+   "till, checkout",
+   "The till is closed.",
+   ""
+  ],
+  [
+   "🛵",
+   "kuller",
+   "پیک (تحویل‌دهندهٔ سفارش)",
+   "Ma helistan kullerile.",
+   "به پیک زنگ می‌زنم.",
+   "courier, delivery driver",
+   "I'm calling the courier.",
+   ""
+  ]
+ ],
+ "gloss": {
+  "sööb": "می‌خورد (← söön)",
+  "pane": "بگذار، بریز (← panen)",
+  "sega": "هم بزن (← segan)",
+  "ja": "و"
+ },
+ "gloss_en": {
+  "sööb": "eats (← söön)",
+  "pane": "put! (← panen)",
+  "sega": "stir! (← segan)",
+  "ja": "and"
+ },
+ "opposites": {
+  "puhas": "määrdunud",
+  "kuiv": "märg",
+  "täis": "tühi",
+  "raske": "kerge",
+  "pehme": "kõva",
+  "soojendan": "jahutan",
+  "avan": "sulgen",
+  "kiiresti": "aeglaselt"
+ },
+ "family_ok": [],
+ "groups": [
+  {
+   "et": "Kordamine",
+   "en": "Review",
+   "fa": "مرور",
+   "pages": [
+    [
+     "pitsabaar",
+     "pitsa",
+     "restoran",
+     "toit",
+     "jook",
+     "köök"
+    ],
+    [
+     "kokk",
+     "pitsakokk",
+     "ettekandja",
+     "menüü",
+     "kassa",
+     "kuller"
+    ]
+   ]
+  },
+  {
+   "et": "Nõud",
+   "en": "Dishes",
+   "fa": "ظرف‌ها",
+   "pages": [
+    [
+     "nõud",
+     "taldrik",
+     "kauss",
+     "tass",
+     "kruus",
+     "klaas"
+    ],
+    [
+     "kann",
+     "pudel",
+     "purk",
+     "kaas",
+     "kandik"
+    ]
+   ]
+  },
+  {
+   "et": "Söögiriistad",
+   "en": "Cutlery",
+   "fa": "قاشق، چنگال، چاقو",
+   "pages": [
+    [
+     "nuga",
+     "kahvel",
+     "lusikas",
+     "teelusikas",
+     "supilusikas"
+    ]
+   ]
+  },
+  {
+   "et": "Köögimööbel",
+   "en": "Kitchen furniture",
+   "fa": "کابینت، سینک و سطل آشغال",
+   "pages": [
+    [
+     "kapp",
+     "sahtel",
+     "riiul",
+     "kraan",
+     "kraanikauss",
+     "põrand",
+     "prügi",
+     "prügikast"
+    ]
+   ]
+  },
+  {
+   "et": "Köögimasinad",
+   "en": "Kitchen appliances",
+   "fa": "دستگاه‌های آشپزخانه",
+   "pages": [
+    [
+     "pliit",
+     "külmkapp",
+     "sügavkülmik",
+     "mikrolaineahi",
+     "veekeetja",
+     "nõudepesumasin",
+     "mikser",
+     "kaal"
+    ]
+   ]
+  },
+  {
+   "et": "Köögitarbed",
+   "en": "Cooking tools",
+   "fa": "ابزار آشپزی",
+   "pages": [
+    [
+     "pann",
+     "pott",
+     "lõikelaud",
+     "kulp",
+     "pajakindad",
+     "riiv",
+     "sõel",
+     "pitsalõikur",
+     "taignarull"
+    ]
+   ]
+  },
+  {
+   "et": "Omadused",
+   "en": "Describing things",
+   "fa": "ویژگی‌ها (تمیز، خیس، پر، سنگین…)",
+   "pages": [
+    [
+     "puhas",
+     "määrdunud",
+     "kuiv",
+     "märg",
+     "täis",
+     "tühi"
+    ],
+    [
+     "raske",
+     "kerge",
+     "pehme",
+     "kõva",
+     "toores"
+    ]
+   ]
+  },
+  {
+   "et": "Puhtus",
+   "en": "Keeping clean",
+   "fa": "تمیزی",
+   "pages": [
+    [
+     "käsn",
+     "rätik",
+     "salvrätik",
+     "põll",
+     "kindad",
+     "seep"
+    ]
+   ]
+  },
+  {
+   "et": "Koristamine",
+   "en": "Cleaning up",
+   "fa": "تمیز کردن",
+   "pages": [
+    [
+     "pesen",
+     "pühin",
+     "puhastan",
+     "kuivatan"
+    ]
+   ]
+  },
+  {
+   "et": "Toiduvalmistamine",
+   "en": "Cooking",
+   "fa": "آشپزی کردن",
+   "pages": [
+    [
+     "keedan",
+     "praen",
+     "kuumutan",
+     "soojendan",
+     "jahutan",
+     "segan",
+     "hakin",
+     "valan",
+     "koorin",
+     "riivin"
+    ],
+    [
+     "sõtkun",
+     "rullin",
+     "lisan",
+     "maitsen",
+     "kaalun",
+     "avan",
+     "sulgen",
+     "kasutan",
+     "vajan",
+     "toon"
+    ]
+   ]
+  },
+  {
+   "et": "Kogused",
+   "en": "Amounts",
+   "fa": "مقدار و اندازه",
+   "pages": [
+    [
+     "sada",
+     "kraad",
+     "kakssada",
+     "gramm",
+     "kilo",
+     "liiter",
+     "pakk"
+    ],
+    [
+     "natuke",
+     "vähem",
+     "liiga",
+     "piisavalt",
+     "minut"
+    ]
+   ]
+  },
+  {
+   "et": "Veel köögis",
+   "en": "More in the kitchen",
+   "fa": "باز هم در آشپزخانه",
+   "pages": [
+    [
+     "retsept",
+     "jää",
+     "kiiresti",
+     "aeglaselt",
+     "ettevaatust",
+     "tööpind"
+    ]
+   ]
+  }
+ ],
+ "gec_note": {
+  "Ma praen sibulat.": "TartuNLP GEC rewrites every 'praen' to 'prae' (the imperative). Vabamorf synthesize('praadima','n') = 'praen'; kept."
+ }
+}
