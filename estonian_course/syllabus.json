@@ -16,24 +16,10 @@
   "lessons": [
     {
       "num": 1,
-      "title_et": "Pitsabaaris",
-      "title_fa": "در پیتزافروشی: پیتزا، مواد غذایی، سفارش و پرداخت",
+      "title_et": "Tere!",
+      "title_fa": "سلام! — همهٔ کلمه‌های فصل 1 کیلکلیک",
       "grammar_fa": "",
-      "keeleklikk": ""
-    },
-    {
-      "num": 2,
-      "title_et": "Köögis",
-      "title_fa": "در آشپزخانه: ظرف‌ها، دستگاه‌ها، ابزار، فعل‌های آشپزی، مقدار",
-      "grammar_fa": "",
-      "keeleklikk": ""
-    },
-    {
-      "num": 3,
-      "title_et": "Joogid ja hommikusöök",
-      "title_fa": "نوشیدنی‌ها، صبحانه، میوه و دسر",
-      "grammar_fa": "",
-      "keeleklikk": ""
+      "keeleklikk": "unit 1"
     }
   ],
   "grammar_plan": {
@@ -91,5 +77,28 @@
       }
     ]
   },
-  "course_version": "pizza series (format 9) from 2026-12-22"
+  "course_version": "pizza series (format 9) from 2026-12-22",
+  "archive_v9_pizza_lessons": [
+    {
+      "num": 1,
+      "title_et": "Pitsabaaris",
+      "title_fa": "در پیتزافروشی: پیتزا، مواد غذایی، سفارش و پرداخت",
+      "grammar_fa": "",
+      "keeleklikk": ""
+    },
+    {
+      "num": 2,
+      "title_et": "Köögis",
+      "title_fa": "در آشپزخانه: ظرف‌ها، دستگاه‌ها، ابزار، فعل‌های آشپزی، مقدار",
+      "grammar_fa": "",
+      "keeleklikk": ""
+    },
+    {
+      "num": 3,
+      "title_et": "Joogid ja hommikusöök",
+      "title_fa": "نوشیدنی‌ها، صبحانه، میوه و دسر",
+      "grammar_fa": "",
+      "keeleklikk": ""
+    }
+  ]
 }

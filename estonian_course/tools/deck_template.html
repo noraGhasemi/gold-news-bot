@@ -142,6 +142,19 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 .qin.ok{border-color:var(--et)}
 .qin.bad{border-color:#c0392b}
 .keys{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;direction:ltr}
+.kb{display:flex;flex-direction:column;gap:6px;width:100%;direction:ltr;user-select:none;-webkit-user-select:none}
+.kb .kr{display:flex;gap:4px;justify-content:center}
+.kb button{flex:1 1 0;min-width:0;max-width:52px;height:46px;padding:0;font:600 19px "Noto Sans",sans-serif;border-radius:9px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer;touch-action:manipulation}
+.kb button.sp{max-width:none;flex:5 1 0}
+.kb button.wide{max-width:72px;flex:1.5 1 0;font-size:17px}
+.kb button.et{color:var(--et);font-weight:800}
+.kb button.on{background:var(--blue);color:#fff}
+.kb button:active{background:var(--line)}
+.qtools{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.qtools button{font:600 15px "Noto Sans",sans-serif;min-height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
+.qtools button.live{background:#c0392b;color:#fff}
+.alts{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;direction:ltr}
+.alts button{font:600 15px "Noto Sans",sans-serif;padding:4px 10px;border-radius:8px;border:1px dashed var(--line);background:none;color:var(--et);cursor:pointer}
 .keys button,.qb button{font:700 20px "Noto Sans",sans-serif;min-width:48px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
 .qb{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .qb button{font:700 17px Vazirmatn,sans-serif;padding:0 18px}
@@ -349,11 +362,19 @@ if (QP && qbox) {
     }
     return a.map((c, i) => keep[i] || !/\p{L}/u.test(c) ? esc(c) : `<mark>${esc(c)}</mark>`).join('');
   }
-  let order = [], at = 0, right = 0, wrong = [], answered = false;
+  let order = [], at = 0, right = 0, wrong = [], answered = false, rec = null;
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const touch = matchMedia('(pointer: coarse)').matches;
+  let ownKbd = false;
+  try { ownKbd = localStorage.getItem('quiz-own-kbd') === '1'; } catch (e) {}
+  const KB = [['q', 'w', 'e', 'r', 't', 'y', 'u', 'i', 'o', 'p', 'ü', 'õ'], ['a', 's', 'd', 'f', 'g', 'h', 'j', 'k', 'l', 'ö', 'ä'],
+    ['⇧', 'z', 'x', 'c', 'v', 'b', 'n', 'm', 'š', 'ž', '⌫'], ['-', ' ', '✓']];
+  // every question once: one item per Estonian form and per meaning
+  const ITEMS = QP.items.filter((q, i, a) => a.findIndex(x => norm(x.et) === norm(q.et) || x.fa === q.fa) === i);
   function intro() {
     qbox.innerHTML = `<div class="gt fa">${esc(U.quiz_title)}</div><p class="lp fa">${esc(U.quiz_intro)}</p>
-      <p class="note fa">${esc(U.quiz_note)}</p><div class="qb"><button class="main" id="qgo">${esc(U.quiz_start)} (${QP.items.length})</button></div>`;
-    document.getElementById('qgo').onclick = () => begin(QP.items);
+      <p class="note fa">${esc(U.quiz_note)}</p><div class="qb"><button class="main" id="qgo">${esc(U.quiz_start)} (${ITEMS.length})</button></div>`;
+    document.getElementById('qgo').onclick = () => begin(ITEMS);
   }
   const top = () => { qbox.parentElement.scrollTop = 0; };
   function begin(list) { order = shuffle(list); at = 0; right = 0; wrong = []; ask(); }
@@ -363,18 +384,73 @@ if (QP && qbox) {
     qbox.innerHTML = `<div class="qn">${at + 1} / ${order.length}</div><div class="emo">${esc(q.emoji)}</div>
       <div class="qfa fa">${esc(q.fa)}</div>${q.en ? `<div class="qen en">${esc(q.en)}</div>` : ''}
       <input class="qin" id="qin" type="text" dir="ltr" lang="et" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="${esc(U.quiz_placeholder)}">
-      <div class="keys">${['õ', 'ä', 'ö', 'ü', 'š', 'ž'].map(k => `<button type="button" data-k="${k}">${k}</button>`).join('')}</div>
+      <div class="qtools"><button type="button" id="qmic">${esc(U.quiz_mic)}</button><button type="button" id="qkbd"></button></div>
+      <div class="alts" id="qalts"></div>
+      <div class="kb" id="qkb">${KB.map(r => `<div class="kr">${r.map(k => `<button type="button" data-k="${k}"${k === ' ' ? ' class="sp"' : k.length > 1 ? ' class="wide"' : 'õäöüšž'.includes(k) ? ' class="et"' : ''}>${k === ' ' ? 'space' : k}</button>`).join('')}</div>`).join('')}</div>
       <div class="fb fa" id="qfb" aria-live="polite"></div>
       <div class="qb"><button class="main" id="qok">${esc(U.quiz_check)}</button>${q.audio ? `<button id="qlisten">${esc(U.quiz_listen)}</button>` : ''}<button id="qskip">${esc(U.quiz_skip)}</button></div>`;
     const inp = document.getElementById('qin');
-    qbox.querySelectorAll('.keys button').forEach(b => {
+    let shift = false;
+    const setShift = v => { shift = v; qbox.querySelectorAll('#qkb button').forEach(b => {
+      const k = b.dataset.k; if (k.length === 1 && k !== ' ') b.textContent = v ? k.toUpperCase() : k;
+      if (k === '⇧') b.classList.toggle('on', v); }); };
+    const put = t => {
+      if (inp.readOnly) return;
+      const s = inp.selectionStart ?? inp.value.length, e2 = inp.selectionEnd ?? inp.value.length;
+      inp.value = inp.value.slice(0, s) + t + inp.value.slice(e2);
+      inp.setSelectionRange(s + t.length, s + t.length);
+    };
+    qbox.querySelectorAll('#qkb button').forEach(b => {
       b.onmousedown = e => e.preventDefault();
       b.onclick = () => {
-        const s = inp.selectionStart ?? inp.value.length, e2 = inp.selectionEnd ?? inp.value.length;
-        inp.value = inp.value.slice(0, s) + b.dataset.k + inp.value.slice(e2);
-        inp.focus(); inp.setSelectionRange(s + 1, s + 1);
+        const k = b.dataset.k;
+        if (k === '⇧') return setShift(!shift);
+        if (k === '⌫') {
+          if (inp.readOnly) return;
+          const s = inp.selectionStart ?? inp.value.length, e2 = inp.selectionEnd ?? inp.value.length;
+          const a = s === e2 ? Math.max(0, s - 1) : s;
+          inp.value = inp.value.slice(0, a) + inp.value.slice(e2); inp.setSelectionRange(a, a); return;
+        }
+        if (k === '✓') return answered ? next() : check(false);
+        put(shift ? k.toUpperCase() : k); if (shift) setShift(false);
       };
     });
+    // the phone's own keyboard is hidden while the on-screen Estonian keyboard is in use
+    const kbdBtn = document.getElementById('qkbd'), kbBox = document.getElementById('qkb');
+    const useOwn = () => { inp.inputMode = ownKbd ? 'text' : 'none'; kbBox.hidden = ownKbd;
+      kbdBtn.textContent = ownKbd ? U.quiz_kbd_et : U.quiz_kbd_phone; };
+    kbdBtn.onclick = () => { ownKbd = !ownKbd; try { localStorage.setItem('quiz-own-kbd', ownKbd ? '1' : ''); } catch (e) {}
+      useOwn(); inp.blur(); inp.focus(); };
+    if (!touch) kbdBtn.hidden = true;
+    useOwn();
+    // voice: the browser's speech recognition in Estonian fills the box; the learner still presses check
+    const mic = document.getElementById('qmic'), alts = document.getElementById('qalts');
+    mic.onclick = () => {
+      const fb = document.getElementById('qfb');
+      if (inp.readOnly) return;
+      if (!SR) { fb.innerHTML = `<span class="bad">${esc(U.quiz_mic_none)}</span>`; return; }
+      if (rec) { try { rec.abort(); } catch (e) {} rec = null; mic.classList.remove('live'); mic.textContent = U.quiz_mic; return; }
+      stop();
+      const r = rec = new SR();
+      r.lang = 'et-EE'; r.interimResults = false; r.maxAlternatives = 5; r.continuous = false;
+      mic.classList.add('live'); mic.textContent = U.quiz_mic_on; fb.innerHTML = ''; alts.innerHTML = '';
+      const clean = t => t.trim().replace(/[.!?,;:]+$/, '');
+      r.onresult = e => {
+        const list = [...new Set([...e.results[0]].map(a => clean(a.transcript)).filter(Boolean))];
+        if (!list.length) { fb.innerHTML = `<span class="bad">${esc(U.quiz_mic_nothing)}</span>`; return; }
+        inp.value = list[0];
+        fb.innerHTML = `<span>${esc(U.quiz_mic_heard)} <bdi class="yours">${esc(list[0])}</bdi></span>`;
+        alts.innerHTML = list.slice(1).map(t => `<button type="button">${esc(t)}</button>`).join('');
+        alts.querySelectorAll('button').forEach(b => { b.onclick = () => { if (!inp.readOnly) inp.value = b.textContent; }; });
+      };
+      r.onerror = e => {
+        const m = /not-allowed|service-not-allowed|audio-capture/.test(e.error) ? U.quiz_mic_denied
+          : e.error === 'language-not-supported' ? U.quiz_mic_none : U.quiz_mic_nothing;
+        fb.innerHTML = `<span class="bad">${esc(m)}</span>`;
+      };
+      r.onend = () => { if (rec === r) rec = null; mic.classList.remove('live'); mic.textContent = U.quiz_mic; };
+      try { r.start(); } catch (e) { r.onerror({error: 'not-allowed'}); r.onend(); }
+    };
     document.getElementById('qok').onclick = () => answered ? next() : check(false);
     document.getElementById('qskip').onclick = () => answered ? next() : check(true);
     const l = document.getElementById('qlisten');
@@ -410,7 +486,7 @@ if (QP && qbox) {
     document.getElementById('qskip').hidden = true;
     if (q.audio) { stop(); qa.src = q.audio; qa.currentTime = 0; qa.play().catch(() => {}); }
   }
-  function next() { at++; ask(); }
+  function next() { if (rec) { try { rec.abort(); } catch (e) {} rec = null; } at++; ask(); }
   function done() {
     top();
     qbox.innerHTML = `<div class="gt fa">${esc(U.quiz_done)}</div>
@@ -419,7 +495,7 @@ if (QP && qbox) {
       <div class="qb">${wrong.length ? `<button class="main" id="qre">${esc(U.quiz_retry)} (${wrong.length})</button>` : ''}<button id="qall">${esc(U.quiz_restart)}</button></div>`;
     const w = wrong.slice();
     if (w.length) document.getElementById('qre').onclick = () => begin(w);
-    document.getElementById('qall').onclick = () => begin(QP.items);
+    document.getElementById('qall').onclick = () => begin(ITEMS);
   }
   intro();
 }

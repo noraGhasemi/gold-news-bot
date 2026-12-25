@@ -1,0 +1,1309 @@
+{
+ "status": {
+  "gec": "ok",
+  "mt": "ok"
+ },
+ "gec_flagged": 0,
+ "items": [
+  {
+   "kind": "word",
+   "et": "pitsabaar",
+   "fa": "پیتزافروشی | EN: pizzeria",
+   "en": "pizzabar"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsabaar on suur.",
+   "fa": "پیتزافروشی بزرگ است. | EN: The pizzeria is big.",
+   "en": "Pitsabaar is big.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pitsa",
+   "fa": "پیتزا | EN: pizza",
+   "en": "the pizza"
+  },
+  {
+   "kind": "sentence",
+   "et": "Üks pitsa, palun!",
+   "fa": "یک پیتزا، لطفاً! | EN: One pizza, please!",
+   "en": "One pizza, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "restoran",
+   "fa": "رستوران | EN: restaurant",
+   "en": "the restaurant"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma tulen homme restorani.",
+   "fa": "فردا به رستوران می‌آیم. | EN: I'll come to the restaurant tomorrow.",
+   "en": "I'll come to the restaurant tomorrow.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "toit",
+   "fa": "غذا | EN: food",
+   "en": "diet"
+  },
+  {
+   "kind": "sentence",
+   "et": "Toit tuleb kohe.",
+   "fa": "غذا الان می‌آید. | EN: The food is coming right away.",
+   "en": "The food is coming right away.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "jook",
+   "fa": "نوشیدنی | EN: drink",
+   "en": "drink"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis jook on hea?",
+   "fa": "چه نوشیدنی‌ای خوب است؟ | EN: Which drink is good?",
+   "en": "What is a good drink?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "köök",
+   "fa": "آشپزخانه | EN: kitchen",
+   "en": "the kitchen"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ära tule kööki!",
+   "fa": "به آشپزخانه نیا! | EN: Don't come into the kitchen!",
+   "en": "Don't come into the kitchen!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kokk",
+   "fa": "آشپز | EN: cook, chef",
+   "en": "chef"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kokk, palun tule siia!",
+   "fa": "آشپز، لطفاً بیا این‌جا! | EN: Chef, please come here!",
+   "en": "Chef, please come here!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pitsakokk",
+   "fa": "پیتزاپز، آشپزِ پیتزا | EN: pizza chef",
+   "en": "pizza chef"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsakokk teeb pitsat.",
+   "fa": "پیتزاپز پیتزا درست می‌کند. | EN: The pizza chef is making pizza.",
+   "en": "The Pitsakokk makes a pit.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ettekandja",
+   "fa": "گارسون، پیش‌خدمت | EN: waiter, waitress",
+   "en": "the presenter"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ettekandja, menüü palun!",
+   "fa": "گارسون، منو لطفاً! | EN: Waiter, the menu please!",
+   "en": "Waiter, the menu please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "menüü",
+   "fa": "منو، فهرست غذا | EN: menu",
+   "en": "the menu"
+  },
+  {
+   "kind": "sentence",
+   "et": "Menüü on suur.",
+   "fa": "منو بزرگ است. | EN: The menu is big.",
+   "en": "The menu is large.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kassa",
+   "fa": "صندوق (جای پرداخت) | EN: till, checkout",
+   "en": "cash desk"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun tule kassasse!",
+   "fa": "لطفاً بیا سرِ صندوق! | EN: Please come to the checkout!",
+   "en": "Please come to the cashier!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kuller",
+   "fa": "پیک (تحویل‌دهندهٔ سفارش) | EN: courier, delivery driver",
+   "en": "delivery person"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuller helistab mulle.",
+   "fa": "پیک به من زنگ می‌زند. | EN: The courier is calling me.",
+   "en": "Kuller is calling me.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "laud",
+   "fa": "میز | EN: table",
+   "en": "the table"
+  },
+  {
+   "kind": "sentence",
+   "et": "Laud on väike.",
+   "fa": "میز کوچک است. | EN: The table is small.",
+   "en": "The bed is small.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tool",
+   "fa": "صندلی | EN: chair",
+   "en": "stool"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tool on vana.",
+   "fa": "صندلی کهنه است. | EN: The chair is old.",
+   "en": "This tool is old.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "vaba",
+   "fa": "آزاد، خالی | EN: free, vacant",
+   "en": "freedom"
+  },
+  {
+   "kind": "sentence",
+   "et": "Laud on vaba.",
+   "fa": "میز خالی است. | EN: The table is free.",
+   "en": "The room is free.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kinni",
+   "fa": "بسته؛ اشغال | EN: closed; occupied",
+   "en": "locked up"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsabaar on homme kinni.",
+   "fa": "پیتزافروشی فردا بسته است. | EN: The pizzeria is closed tomorrow.",
+   "en": "The pizzeria is closed tomorrow.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lahti",
+   "fa": "باز | EN: open",
+   "en": "unlocked"
+  },
+  {
+   "kind": "sentence",
+   "et": "Köök on juba lahti.",
+   "fa": "آشپزخانه دیگر باز است. | EN: The kitchen is already open.",
+   "en": "The kitchen is already open.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tainas",
+   "fa": "خمیر | EN: dough",
+   "en": "the dough"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma teen tainast.",
+   "fa": "من خمیر درست می‌کنم. | EN: I'm making dough.",
+   "en": "I'm making the dough.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "põhi",
+   "fa": "کفِ پیتزا، پایه | EN: base (of a pizza)",
+   "en": "basics"
+  },
+  {
+   "kind": "sentence",
+   "et": "Põhi on juba ahjus.",
+   "fa": "کفِ پیتزا دیگر توی فر است. | EN: The base is already in the oven.",
+   "en": "The foundation is already in the oven.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kaste",
+   "fa": "سس | EN: sauce",
+   "en": "dressing"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun veel kastet!",
+   "fa": "لطفاً باز هم سس! | EN: More sauce, please!",
+   "en": "Please give me some more sauce!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tomatikaste",
+   "fa": "سس گوجه | EN: tomato sauce",
+   "en": "tomato paste"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma tahan tomatikastet.",
+   "fa": "سس گوجه می‌خواهم. | EN: I want tomato sauce.",
+   "en": "I want some tomato sauce.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "juust",
+   "fa": "پنیر | EN: cheese",
+   "en": "cheeses"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun rohkem juustu!",
+   "fa": "لطفاً پنیر بیشتر! | EN: More cheese, please!",
+   "en": "More cheese, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lisand",
+   "fa": "مادهٔ اضافه (روی پیتزا) | EN: extra topping",
+   "en": "additional"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma ei taha lisandit.",
+   "fa": "مادهٔ اضافه نمی‌خواهم. | EN: I don't want an extra topping.",
+   "en": "I don't want any extra.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "viil",
+   "fa": "برش | EN: slice",
+   "en": "slice"
+  },
+  {
+   "kind": "sentence",
+   "et": "Üks viil pitsat, palun!",
+   "fa": "یک برش پیتزا، لطفاً! | EN: One slice of pizza, please!",
+   "en": "One slice of pizza, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tükk",
+   "fa": "تکه | EN: piece",
+   "en": "a piece"
+  },
+  {
+   "kind": "sentence",
+   "et": "Söö veel üks tükk!",
+   "fa": "یک تکهٔ دیگر هم بخور! | EN: Eat one more piece!",
+   "en": "Eat another piece!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ahi",
+   "fa": "فر، تنور | EN: oven",
+   "en": "stove"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsa on ahjus.",
+   "fa": "پیتزا توی فر است. | EN: The pizza is in the oven.",
+   "en": "The pizza is in the oven.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "karp",
+   "fa": "جعبه | EN: box",
+   "en": "cardboard box"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsa on karbis.",
+   "fa": "پیتزا توی جعبه است. | EN: The pizza is in the box.",
+   "en": "The pizza is in the box.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "liha",
+   "fa": "گوشت | EN: meat",
+   "en": "the meat"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma ei söö liha.",
+   "fa": "من گوشت نمی‌خورم. | EN: I don't eat meat.",
+   "en": "- I don't eat meat.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sink",
+   "fa": "ژامبون | EN: ham",
+   "en": "zink"
+  },
+  {
+   "kind": "sentence",
+   "et": "Üks pitsa singiga, palun!",
+   "fa": "یک پیتزا با ژامبون، لطفاً! | EN: One pizza with ham, please!",
+   "en": "One pizza with sausage, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "salaami",
+   "fa": "سالامی | EN: salami",
+   "en": "salami"
+  },
+  {
+   "kind": "sentence",
+   "et": "Salaamit on vähe.",
+   "fa": "سالامی کم است. | EN: There's not much salami.",
+   "en": "There are few salaams.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "peekon",
+   "fa": "بیکن | EN: bacon",
+   "en": "bacon"
+  },
+  {
+   "kind": "sentence",
+   "et": "Peekonit on palju.",
+   "fa": "بیکن زیاد است. | EN: There's a lot of bacon.",
+   "en": "There's a lot of bacon.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kana",
+   "fa": "مرغ | EN: chicken",
+   "en": "chicken"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kana on parem.",
+   "fa": "مرغ بهتر است. | EN: Chicken is better.",
+   "en": "Chicken is better.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "veiseliha",
+   "fa": "گوشت گاو | EN: beef",
+   "en": "beef"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma söön veiseliha.",
+   "fa": "من گوشت گاو می‌خورم. | EN: I eat beef.",
+   "en": "I am eating beef.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "hakkliha",
+   "fa": "گوشت چرخ‌کرده | EN: minced meat",
+   "en": "ground meat"
+  },
+  {
+   "kind": "sentence",
+   "et": "Hakkliha on köögis.",
+   "fa": "گوشت چرخ‌کرده توی آشپزخانه است. | EN: The minced meat is in the kitchen.",
+   "en": "The ground meat is in the kitchen.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kala",
+   "fa": "ماهی | EN: fish",
+   "en": "fishes"
+  },
+  {
+   "kind": "sentence",
+   "et": "Isa ei söö kala.",
+   "fa": "بابا ماهی نمی‌خورد. | EN: Dad doesn't eat fish.",
+   "en": "Dad doesn't eat fish.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tuunikala",
+   "fa": "ماهی تُن | EN: tuna",
+   "en": "tuna fish"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tuunikala on karbis.",
+   "fa": "ماهی تن توی جعبه است. | EN: The tuna is in the box.",
+   "en": "The tuna is in the box.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "krevett",
+   "fa": "میگو | EN: shrimp, prawn",
+   "en": "crayfish"
+  },
+  {
+   "kind": "sentence",
+   "et": "Krevette on vähe.",
+   "fa": "میگو کم است. | EN: There are few prawns.",
+   "en": "There are few shrimps.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tomat",
+   "fa": "گوجه‌فرنگی | EN: tomato",
+   "en": "tomatoes"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tomatid on köögis.",
+   "fa": "گوجه‌ها توی آشپزخانه‌اند. | EN: The tomatoes are in the kitchen.",
+   "en": "The tomatoes are in the kitchen.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sibul",
+   "fa": "پیاز | EN: onion",
+   "en": "onion"
+  },
+  {
+   "kind": "sentence",
+   "et": "Sibul on laual.",
+   "fa": "پیاز روی میز است. | EN: The onion is on the table.",
+   "en": "The onion is on the table.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "küüslauk",
+   "fa": "سیر | EN: garlic",
+   "en": "garlick"
+  },
+  {
+   "kind": "sentence",
+   "et": "Küüslauk on hea.",
+   "fa": "سیر خوب است. | EN: Garlic is good.",
+   "en": "- Garlic is good.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "seen",
+   "fa": "قارچ | EN: mushroom",
+   "en": "fungus"
+  },
+  {
+   "kind": "sentence",
+   "et": "Seened on köögis.",
+   "fa": "قارچ‌ها توی آشپزخانه‌اند. | EN: The mushrooms are in the kitchen.",
+   "en": "The mushrooms are in the kitchen.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "paprika",
+   "fa": "فلفل دلمه‌ای | EN: bell pepper",
+   "en": "bell pepper"
+  },
+  {
+   "kind": "sentence",
+   "et": "Söö paprikat!",
+   "fa": "فلفل دلمه‌ای بخور! | EN: Eat some pepper!",
+   "en": "Eat some paprika!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oliiv",
+   "fa": "زیتون | EN: olive",
+   "en": "olives"
+  },
+  {
+   "kind": "sentence",
+   "et": "Oliivid on karbis.",
+   "fa": "زیتون‌ها توی جعبه‌اند. | EN: The olives are in the box.",
+   "en": "The olives are in the box.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ananass",
+   "fa": "آناناس | EN: pineapple",
+   "en": "pineapples"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsal on ananass.",
+   "fa": "روی پیتزا آناناس است. | EN: There's pineapple on the pizza.",
+   "en": "There's a pineapple on Pitsa.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mais",
+   "fa": "ذرت | EN: corn",
+   "en": "in May"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema tahab maisi.",
+   "fa": "مامان ذرت می‌خواهد. | EN: Mom wants corn.",
+   "en": "Mom wants corn.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "spinat",
+   "fa": "اسفناج | EN: spinach",
+   "en": "spinach"
+  },
+  {
+   "kind": "sentence",
+   "et": "Laps ei taha spinatit.",
+   "fa": "بچه اسفناج نمی‌خواهد. | EN: The child doesn't want spinach.",
+   "en": "The child does not want spinach.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "rukola",
+   "fa": "روکولا (نوعی سبزی برگی) | EN: rocket, arugula",
+   "en": "arugula"
+  },
+  {
+   "kind": "sentence",
+   "et": "Rukolat on palju.",
+   "fa": "روکولا زیاد است. | EN: There's a lot of rocket.",
+   "en": "There's a lot of rucola.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kurk",
+   "fa": "خیار | EN: cucumber",
+   "en": "gourd"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kurk on salatis.",
+   "fa": "خیار توی سالاد است. | EN: The cucumber is in the salad.",
+   "en": "The cucumber is in the salad.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "salat",
+   "fa": "سالاد؛ کاهو | EN: salad; lettuce",
+   "en": "salad"
+  },
+  {
+   "kind": "sentence",
+   "et": "Naine sööb salatit.",
+   "fa": "زن سالاد می‌خورد. | EN: The woman is eating salad.",
+   "en": "The woman is eating a salad.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kartul",
+   "fa": "سیب‌زمینی | EN: potato",
+   "en": "potatoes"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kartulid on ahjus.",
+   "fa": "سیب‌زمینی‌ها توی فرند. | EN: The potatoes are in the oven.",
+   "en": "The potatoes are in the oven.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "friikartulid",
+   "fa": "سیب‌زمینی سرخ‌کرده | EN: French fries",
+   "en": "french fries"
+  },
+  {
+   "kind": "sentence",
+   "et": "Laps tahab friikartuleid.",
+   "fa": "بچه سیب‌زمینی سرخ‌کرده می‌خواهد. | EN: The child wants fries.",
+   "en": "The child wants french fries.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sool",
+   "fa": "نمک | EN: salt",
+   "en": "salty"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun soola!",
+   "fa": "لطفاً نمک! | EN: Salt, please!",
+   "en": "Please pass the salt!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pipar",
+   "fa": "فلفل سیاه | EN: pepper",
+   "en": "peppery"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma tahan pipart.",
+   "fa": "فلفل می‌خواهم. | EN: I want pepper.",
+   "en": "I would like some pepper.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pune",
+   "fa": "پونهٔ کوهی (اورگانو) | EN: oregano",
+   "en": "to put"
+  },
+  {
+   "kind": "sentence",
+   "et": "Punet on vähe.",
+   "fa": "پونه کم است. | EN: There's not much oregano.",
+   "en": "Punet is little.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "basiilik",
+   "fa": "ریحان | EN: basil",
+   "en": "basilica"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun basiilikut!",
+   "fa": "لطفاً ریحان! | EN: Basil, please!",
+   "en": "Please basil!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "õli",
+   "fa": "روغن | EN: oil",
+   "en": "the oil"
+  },
+  {
+   "kind": "sentence",
+   "et": "Õli on vähe.",
+   "fa": "روغن کم است. | EN: There's little oil.",
+   "en": "There is not much oil.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oliiviõli",
+   "fa": "روغن زیتون | EN: olive oil",
+   "en": "olive oil"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun oliiviõli pitsale!",
+   "fa": "لطفاً روی پیتزا روغن زیتون! | EN: Olive oil on the pizza, please!",
+   "en": "Please put some olive oil on the pizza!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "jahu",
+   "fa": "آرد | EN: flour",
+   "en": "flour"
+  },
+  {
+   "kind": "sentence",
+   "et": "Jahu on palju.",
+   "fa": "آرد زیاد است. | EN: There's a lot of flour.",
+   "en": "There is plenty of flour.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pärm",
+   "fa": "مخمر | EN: yeast",
+   "en": "yeast"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pärm on taignas.",
+   "fa": "مخمر توی خمیر است. | EN: The yeast is in the dough.",
+   "en": "Yeast is in the dough.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "vesi",
+   "fa": "آب | EN: water",
+   "en": "the water"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun vett!",
+   "fa": "لطفاً آب! | EN: Water, please!",
+   "en": "Please give me some water!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "suhkur",
+   "fa": "شکر | EN: sugar",
+   "en": "sugars"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma joon kohvi suhkruga.",
+   "fa": "قهوه را با شکر می‌نوشم. | EN: I drink coffee with sugar.",
+   "en": "I drink my coffee with sugar.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ketšup",
+   "fa": "سس کچاپ | EN: ketchup",
+   "en": "tomato ketchup"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun ketšupit!",
+   "fa": "لطفاً کچاپ! | EN: Ketchup, please!",
+   "en": "May I have some ketchup, please?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "majonees",
+   "fa": "سس مایونز | EN: mayonnaise",
+   "en": "mayonnaise"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma ei taha majoneesi.",
+   "fa": "مایونز نمی‌خواهم. | EN: I don't want mayonnaise.",
+   "en": "I don't want mayonnaise.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "keskmine",
+   "fa": "متوسط | EN: medium",
+   "en": "the average"
+  },
+  {
+   "kind": "sentence",
+   "et": "Üks keskmine pitsa, palun!",
+   "fa": "یک پیتزای متوسط، لطفاً! | EN: One medium pizza, please!",
+   "en": "One average pizza, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kuum",
+   "fa": "داغ | EN: hot",
+   "en": "hot"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ahi on kuum!",
+   "fa": "فر داغ است! | EN: The oven is hot!",
+   "en": "The fire is hot!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "külm",
+   "fa": "سرد | EN: cold",
+   "en": "chilly"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsa on külm.",
+   "fa": "پیتزا سرد است. | EN: The pizza is cold.",
+   "en": "The pizza is cold.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "soe",
+   "fa": "گرم (نه داغ) | EN: warm",
+   "en": "warmth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsa on veel soe.",
+   "fa": "پیتزا هنوز گرم است. | EN: The pizza is still warm.",
+   "en": "The pizza is still warm.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "maitsev",
+   "fa": "خوشمزه | EN: tasty, delicious",
+   "en": "tasteful"
+  },
+  {
+   "kind": "sentence",
+   "et": "Toit on maitsev!",
+   "fa": "غذا خوشمزه است! | EN: The food is delicious!",
+   "en": "The food is delicious!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "terav",
+   "fa": "تند | EN: spicy, hot",
+   "en": "sharpen"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pipar on terav.",
+   "fa": "فلفل تند است. | EN: Pepper is hot.",
+   "en": "Pepper is hot.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "värske",
+   "fa": "تازه | EN: fresh",
+   "en": "freshness"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tomatid on värsked.",
+   "fa": "گوجه‌ها تازه‌اند. | EN: The tomatoes are fresh.",
+   "en": "- The tomatoes are fresh.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "soolane",
+   "fa": "شور | EN: salty",
+   "en": "salt"
+  },
+  {
+   "kind": "sentence",
+   "et": "Juust on soolane.",
+   "fa": "پنیر شور است. | EN: The cheese is salty.",
+   "en": "- The cheese is salty.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "magus",
+   "fa": "شیرین | EN: sweet",
+   "en": "sweets"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ananass on magus.",
+   "fa": "آناناس شیرین است. | EN: The pineapple is sweet.",
+   "en": "The pineapple is sweet.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "hapu",
+   "fa": "ترش | EN: sour",
+   "en": "acidic"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tomatikaste on hapu.",
+   "fa": "سس گوجه ترش است. | EN: The tomato sauce is sour.",
+   "en": "The tomato sauce is sour.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kas",
+   "fa": "آیا (کلمهٔ سؤالی اول جمله) | EN: question word (yes/no question)",
+   "en": "is it"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas laud on vaba?",
+   "fa": "آیا میز خالی است؟ | EN: Is the table free?",
+   "en": "Is the table available?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mida",
+   "fa": "چه چیزی، چه (در سؤال) | EN: what (object form of \"mis\")",
+   "en": "what?"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mida laps tahab?",
+   "fa": "بچه چه می‌خواهد؟ | EN: What does the child want?",
+   "en": "What does the child want?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "te",
+   "fa": "شما (رسمی، یا جمع) | EN: you (formal / plural)",
+   "en": "you all"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te tulete homme?",
+   "fa": "آیا شما فردا می‌آیید؟ | EN: Are you coming tomorrow?",
+   "en": "Will you be coming tomorrow?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "soovite",
+   "fa": "می‌خواهید، میل دارید (شما، مؤدبانه) | EN: you would like (formal)",
+   "en": "do you want"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mida te soovite?",
+   "fa": "چه میل دارید؟ | EN: What would you like?",
+   "en": "- What do you want?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "soovin",
+   "fa": "می‌خواهم، میل دارم (مؤدبانه) | EN: I would like",
+   "en": "I would like to"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma soovin pitsat.",
+   "fa": "پیتزا میل دارم. | EN: I would like a pizza.",
+   "en": "I would like a stamp.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tellin",
+   "fa": "سفارش می‌دهم | EN: I order",
+   "en": "order"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma tellin kohe.",
+   "fa": "الان سفارش می‌دهم. | EN: I'll order right away.",
+   "en": "I'll order it right away.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tellimus",
+   "fa": "سفارش | EN: order",
+   "en": "the order"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tellimus on juba köögis.",
+   "fa": "سفارش دیگر توی آشپزخانه است. | EN: The order is already in the kitchen.",
+   "en": "The order is already in the kitchen.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "võtan",
+   "fa": "برمی‌دارم، می‌گیرم (انتخاب می‌کنم) | EN: I take, I'll have",
+   "en": "I will take"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma võtan salati.",
+   "fa": "سالاد را برمی‌دارم. | EN: I'll have the salad.",
+   "en": "I'll have the salad.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kaasa",
+   "fa": "(برای) بیرون‌بر، با خود | EN: to take away, with me",
+   "en": "along with"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsa kaasa, palun!",
+   "fa": "پیتزا بیرون‌بر، لطفاً! | EN: A pizza to take away, please!",
+   "en": "Pizza to go, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kohapeal",
+   "fa": "همین‌جا (در رستوران) | EN: here, on the spot (eat in)",
+   "en": "on-site"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma söön kohapeal.",
+   "fa": "همین‌جا می‌خورم. | EN: I'll eat here.",
+   "en": "I'll eat on the premises.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "hind",
+   "fa": "قیمت | EN: price",
+   "en": "estimate"
+  },
+  {
+   "kind": "sentence",
+   "et": "Hind on hea.",
+   "fa": "قیمت خوب است. | EN: The price is good.",
+   "en": "The price is good.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "maksab",
+   "fa": "قیمتش … است، می‌ارزد | EN: costs",
+   "en": "it pays"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsa maksab kümme eurot.",
+   "fa": "پیتزا ده یورو است. | EN: The pizza costs ten euros.",
+   "en": "The pizza costs ten euros.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "euro",
+   "fa": "یورو | EN: euro",
+   "en": "euros"
+  },
+  {
+   "kind": "sentence",
+   "et": "Vesi maksab üks euro.",
+   "fa": "آب یک یورو است. | EN: The water costs one euro.",
+   "en": "Water costs one euro.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "eurot",
+   "fa": "یورو (بعد از عدد ۲ به بالا) | EN: euros (after a number from 2 up)",
+   "en": "of euros"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kaks eurot, palun.",
+   "fa": "دو یورو، لطفاً. | EN: Two euros, please.",
+   "en": "- Two euros, please.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "arve",
+   "fa": "صورت‌حساب | EN: bill",
+   "en": "invoices"
+  },
+  {
+   "kind": "sentence",
+   "et": "Arve, palun!",
+   "fa": "صورت‌حساب، لطفاً! | EN: The bill, please!",
+   "en": "Arve, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tšekk",
+   "fa": "رسید، فیش | EN: receipt",
+   "en": "a cheque"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te soovite tšekki?",
+   "fa": "رسید می‌خواهید؟ | EN: Would you like a receipt?",
+   "en": "Would you like a receipt?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "maksan",
+   "fa": "پرداخت می‌کنم، حساب می‌کنم | EN: I pay",
+   "en": "I will pay"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma maksan kohe.",
+   "fa": "الان حساب می‌کنم. | EN: I'll pay right away.",
+   "en": "I'll pay right now.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "raha",
+   "fa": "پول | EN: money",
+   "en": "the money"
+  },
+  {
+   "kind": "sentence",
+   "et": "Raha on vähe.",
+   "fa": "پول کم است. | EN: There's little money.",
+   "en": "There's not enough money.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sularaha",
+   "fa": "پول نقد | EN: cash",
+   "en": "cash money"
+  },
+  {
+   "kind": "sentence",
+   "et": "Sularaha on kassas.",
+   "fa": "پول نقد توی صندوق است. | EN: The cash is in the till.",
+   "en": "Cash is in the cash register.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kaart",
+   "fa": "کارت (بانکی) | EN: card",
+   "en": "cards"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kaart on laual.",
+   "fa": "کارت روی میز است. | EN: The card is on the table.",
+   "en": "The card is on the table.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kaardiga",
+   "fa": "با کارت | EN: by card",
+   "en": "with the card"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma maksan kaardiga.",
+   "fa": "با کارت حساب می‌کنم. | EN: I'll pay by card.",
+   "en": "I'll pay by card.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "küpsetan",
+   "fa": "می‌پزم (در فر) | EN: I bake",
+   "en": "bake"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma küpsetan pitsat.",
+   "fa": "پیتزا می‌پزم. | EN: I'm baking pizza.",
+   "en": "I'm baking a pizza.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "panen",
+   "fa": "می‌گذارم، می‌ریزم | EN: I put",
+   "en": "I will put"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma panen juustu pitsale.",
+   "fa": "پنیر را روی پیتزا می‌گذارم. | EN: I put cheese on the pizza.",
+   "en": "I'm putting cheese on the pizza.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lõikan",
+   "fa": "می‌بُرم | EN: I cut",
+   "en": "I will cut"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma lõikan sibulat.",
+   "fa": "پیاز خرد می‌کنم. | EN: I'm cutting onion.",
+   "en": "I'll cut the onions.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "valmis",
+   "fa": "آماده | EN: ready",
+   "en": "prepared"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsa on valmis!",
+   "fa": "پیتزا آماده است! | EN: The pizza is ready!",
+   "en": "The pizza is ready!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ootan",
+   "fa": "منتظرم، صبر می‌کنم | EN: I wait",
+   "en": "I'm waiting."
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma ootan kullerit.",
+   "fa": "منتظر پیک هستم. | EN: I'm waiting for the courier.",
+   "en": "I'm waiting for the courier.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oodake",
+   "fa": "صبر کنید! (رسمی، یا جمع) | EN: wait! (formal / plural)",
+   "en": "Please wait"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun oodake üks hetk!",
+   "fa": "لطفاً یک لحظه صبر کنید! | EN: Please wait a moment!",
+   "en": "Please wait a moment!",
+   "gec": "ok"
+  }
+ ]
+}

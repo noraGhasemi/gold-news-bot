@@ -2,6 +2,8 @@
  "asked_for_lesson": 2,
  "asked_at": "2026-12-24T20:05+02:00",
  "answered": false,
- "also_unanswered": [1],
- "note": "pizza lesson 2 quiz sent 2026-12-24; the lesson 1 quiz (sent 2026-12-23) is still unanswered: grade both when the learner replies"
+ "also_unanswered": [
+  1
+ ],
+ "note": "pizza lesson 2 quiz sent 2026-12-24; the lesson 1 quiz (sent 2026-12-23) is still unanswered: grade both when the learner replies; 2026-12-25: pizza series archived, these quizzes moved to review/archive_v9"
 }

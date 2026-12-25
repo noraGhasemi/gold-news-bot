@@ -61,7 +61,9 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
 ## 02:00 — build
 
 1. N = `progress.json` → `next_lesson`. If N's date is later than today, stop.
-2. If `lessons/lessonNN.json` is missing or not `"format": 9`, write it (format 9 rules below).
+2. Current series (from 2026-12-25): lesson N = Keeleklikk unit N (rules: "Keeleklikk units" below). If
+   `lessons/lessonNN.json` is missing, write it. Unit N >= 2 needs the Keeleklikk login (KEELEKLIKK_EMAIL /
+   KEELEKLIKK_PASSWORD in the environment settings); without it, stop and report at 07:45 (never invent words).
 3. `python3 tools/check_lesson.py lessons/lessonNN.json` → 0 problems (format 9: 100 new words, none taught before, every word with a new sentence, sentences only with known words or noted forms, review rows from earlier lessons).
    Then `python3 tools/verify_lesson.py N` (TartuNLP grammar correction + Estonian→English translation):
    - any sentence the grammar service would change must be fixed or justified;
@@ -90,12 +92,34 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
    `deck/offline/tundNN.html` with SendUserFile (display "render") together with the MP4 and the deck link.
 7. `next_lesson` = N+1. Commit video, timeline, lessons, review, PDF, progress; push.
 8. No message or notification at night.
-9. Buffer: make sure lessons N+1 … N+3 exist in format 9; write/upgrade missing ones, check, commit, push.
+9. Buffer: only when the next units' Keeleklikk pages are available (login); never guess a unit's words.
 
 ## 07:45 — delivery
 
 Find today's lesson; send its deck link from `deck/links.json` here (Persian, with number and title), then
 PushNotification. If it is missing: build it now (02:00 steps); if that fails, explain in Persian and notify.
+
+## Keeleklikk units (current series, learner 2026-12-25)
+
+The learner studies Keeleklikk at the same pace: "lesson 1 = all of chapter 1 (Tere!), lesson 2 = chapter 2 (Let's
+get acquainted), lesson 3 = chapter 3, lesson 4 = chapter 4 …; Keeleklikk has 16 units for A2, so 16 lessons".
+- `lessons/lessonNN.json`, `"format": 8`, `"series": "keeleklikk"`, `"unit": N`, `kk_words` = the WHOLE unit list
+  (`keeleklikk/unitNN_words.json`, from 0 to its last index): every word form of the unit in Keeleklikk order, in
+  one lesson, however many there are. Never a word of a later unit as a card or extra.
+- Videos: dialogue and grammar videos are YouTube embeds with no transcript on the page. Words said only in a
+  video must be added too (the learner: months, weekdays). Check the video subtitles when www.youtube.com is
+  reachable; otherwise say plainly which videos were not checked.
+- No person names (learner): not as cards, not in sentences, even where Keeleklikk says them; list them in
+  `names_skipped` (check_lesson removes them from the expected order and rejects names in sentences). Replace a
+  Keeleklikk line with a name by another Keeleklikk line without one, or a made sentence.
+- No word twice; no sentence twice; extras allowed and wanted (synonyms, opposites, family forms, pizzeria words)
+  as long as they are not from a later unit and not already a card of this series.
+- Keep the word-by-word notes and the verb tables (ma/sa/ta/me/te/nad, negative, imperative): the learner likes them.
+- Quiz: every word once (the deck drops a second item with the same form or the same meaning); full on-screen
+  Estonian keyboard (q…ü õ / a…ö ä / z…m š ž, shift, backspace, hyphen, space); a 🎤 button uses the browser's
+  speech recognition in Estonian (et-EE) where the browser offers it, otherwise the keyboard is used.
+- The pizza series (format 9, 3 lessons) is archived in lessons/archive_v9, deck/archive_v9, review/archive_v9;
+  its words count as known.
 
 ## Writing a lesson (format 9 — pizzeria and kitchen words, from 2026-12-22)
 

@@ -3,1306 +3,1716 @@
   "gec": "ok",
   "mt": "ok"
  },
- "gec_flagged": 0,
+ "gec_flagged": 3,
  "items": [
   {
    "kind": "word",
-   "et": "pitsabaar",
-   "fa": "پیتزافروشی | EN: pizzeria",
-   "en": "pizzabar"
+   "et": "tere",
+   "fa": "سلام | EN: hello",
+   "en": "hello"
   },
   {
    "kind": "sentence",
-   "et": "Pitsabaar on suur.",
-   "fa": "پیتزافروشی بزرگ است. | EN: The pizzeria is big.",
-   "en": "Pitsabaar is big.",
+   "et": "Oi, tere!",
+   "fa": "اوه، سلام! | EN: Oh, hello!",
+   "en": "Oh, hello!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "pitsa",
-   "fa": "پیتزا | EN: pizza",
-   "en": "the pizza"
+   "et": "hommikust",
+   "fa": "صبح (در «صبح بخیر») | EN: morning (in greetings)",
+   "en": "from the morning"
   },
   {
    "kind": "sentence",
-   "et": "Üks pitsa, palun!",
-   "fa": "یک پیتزا، لطفاً! | EN: One pizza, please!",
-   "en": "One pizza, please!",
+   "et": "Tere hommikust!",
+   "fa": "صبح بخیر! | EN: Good morning!",
+   "en": "- Good morning!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "restoran",
-   "fa": "رستوران | EN: restaurant",
-   "en": "the restaurant"
+   "et": "ema",
+   "fa": "مادر، مامان | EN: mother, mom",
+   "en": "mom"
   },
   {
    "kind": "sentence",
-   "et": "Ma tulen homme restorani.",
-   "fa": "فردا به رستوران می‌آیم. | EN: I'll come to the restaurant tomorrow.",
-   "en": "I'll come to the restaurant tomorrow.",
+   "et": "Tere, ema!",
+   "fa": "سلام مامان! | EN: Hello, Mom!",
+   "en": "Hello, Mom!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "toit",
-   "fa": "غذا | EN: food",
-   "en": "diet"
+   "et": "laps",
+   "fa": "بچه | EN: child",
+   "en": "the child"
   },
   {
    "kind": "sentence",
-   "et": "Toit tuleb kohe.",
-   "fa": "غذا الان می‌آید. | EN: The food is coming right away.",
-   "en": "The food is coming right away.",
+   "et": "Hommikust, laps!",
+   "fa": "صبح بخیر، بچه! | EN: Good morning, child!",
+   "en": "Good morning, kid!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "jook",
-   "fa": "نوشیدنی | EN: drink",
-   "en": "drink"
+   "et": "kullake",
+   "fa": "عزیزم | EN: sweetheart, darling",
+   "en": "sweetheart"
   },
   {
    "kind": "sentence",
-   "et": "Mis jook on hea?",
-   "fa": "چه نوشیدنی‌ای خوب است؟ | EN: Which drink is good?",
-   "en": "What is a good drink?",
+   "et": "Hommikust, kullake!",
+   "fa": "صبح بخیر، عزیزم! | EN: Good morning, sweetheart!",
+   "en": "Good morning, darling!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "köök",
-   "fa": "آشپزخانه | EN: kitchen",
-   "en": "the kitchen"
+   "et": "mees",
+   "fa": "مرد؛ شوهر | EN: man; husband",
+   "en": "man"
   },
   {
    "kind": "sentence",
-   "et": "Ära tule kööki!",
-   "fa": "به آشپزخانه نیا! | EN: Don't come into the kitchen!",
-   "en": "Don't come into the kitchen!",
+   "et": "Mees: Tere!",
+   "fa": "مرد: سلام! | EN: Man: Hello!",
+   "en": "Man: Hello!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kokk",
-   "fa": "آشپز | EN: cook, chef",
-   "en": "chef"
+   "et": "naine",
+   "fa": "زن؛ همسر | EN: woman; wife",
+   "en": "a woman"
   },
   {
    "kind": "sentence",
-   "et": "Kokk, palun tule siia!",
-   "fa": "آشپز، لطفاً بیا این‌جا! | EN: Chef, please come here!",
-   "en": "Chef, please come here!",
+   "et": "Naine: Head õhtut!",
+   "fa": "زن: عصر خوبی داشته باشی! | EN: Woman: Have a good evening!",
+   "en": "Woman: Good evening!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "pitsakokk",
-   "fa": "پیتزاپز، آشپزِ پیتزا | EN: pizza chef",
-   "en": "pizza chef"
+   "et": "oi",
+   "fa": "اوه!، وای! | EN: oh!",
+   "en": "Oh."
   },
   {
    "kind": "sentence",
-   "et": "Pitsakokk teeb pitsat.",
-   "fa": "پیتزاپز پیتزا درست می‌کند. | EN: The pizza chef is making pizza.",
-   "en": "The Pitsakokk makes a pit.",
+   "et": "Oi, ema!",
+   "fa": "اوه، مامان! | EN: Oh, Mom!",
+   "en": "Oh, Mom!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "ettekandja",
-   "fa": "گارسون، پیش‌خدمت | EN: waiter, waitress",
-   "en": "the presenter"
+   "et": "päevast",
+   "fa": "روز (در «روز بخیر») | EN: day (in greetings)",
+   "en": "from day to day"
   },
   {
    "kind": "sentence",
-   "et": "Ettekandja, menüü palun!",
-   "fa": "گارسون، منو لطفاً! | EN: Waiter, the menu please!",
-   "en": "Waiter, the menu please!",
+   "et": "Tere päevast!",
+   "fa": "روز بخیر! | EN: Good afternoon!",
+   "en": "Good day to you!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "menüü",
-   "fa": "منو، فهرست غذا | EN: menu",
-   "en": "the menu"
+   "et": "isa",
+   "fa": "پدر، بابا | EN: father, dad",
+   "en": "daddy"
   },
   {
    "kind": "sentence",
-   "et": "Menüü on suur.",
-   "fa": "منو بزرگ است. | EN: The menu is big.",
-   "en": "The menu is large.",
+   "et": "Tere-tere, isa!",
+   "fa": "سلام سلام، بابا! | EN: Hello there, Dad!",
+   "en": "Hello, hello, father!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kassa",
-   "fa": "صندوق (جای پرداخت) | EN: till, checkout",
-   "en": "cash desk"
+   "et": "tere-tere",
+   "fa": "سلام سلام! (گرم و خودمانی) | EN: hello there!",
+   "en": "hello-hello"
   },
   {
    "kind": "sentence",
-   "et": "Palun tule kassasse!",
-   "fa": "لطفاً بیا سرِ صندوق! | EN: Please come to the checkout!",
-   "en": "Please come to the cashier!",
+   "et": "Isa: Tere-tere!",
+   "fa": "بابا: سلام سلام! | EN: Dad: Hello there!",
+   "en": "Dad: Hello, hello!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kuller",
-   "fa": "پیک (تحویل‌دهندهٔ سفارش) | EN: courier, delivery driver",
-   "en": "delivery person"
+   "et": "õhtust",
+   "fa": "عصر (در «عصر بخیر») | EN: evening (in greetings)",
+   "en": "in the evening"
   },
   {
    "kind": "sentence",
-   "et": "Kuller helistab mulle.",
-   "fa": "پیک به من زنگ می‌زند. | EN: The courier is calling me.",
-   "en": "Kuller is calling me.",
+   "et": "Tere õhtust!",
+   "fa": "عصر بخیر! | EN: Good evening!",
+   "en": "- Good evening!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "laud",
-   "fa": "میز | EN: table",
-   "en": "the table"
+   "et": "hommik",
+   "fa": "صبح | EN: morning",
+   "en": "in the morning"
   },
   {
+   "kind": "word",
+   "et": "päev",
+   "fa": "روز | EN: day",
+   "en": "the day"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis päev on?",
+   "fa": "چه روزی است؟ | EN: What day is it?",
+   "en": "What day is it today?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "õhtu",
+   "fa": "عصر، سرِ شب | EN: evening",
+   "en": "in the evening"
+  },
+  {
+   "kind": "word",
+   "et": "öö",
+   "fa": "شب | EN: night",
+   "en": "the night"
+  },
+  {
+   "kind": "word",
+   "et": "head",
+   "fa": "خوب (در آرزوها: «… بخیر») | EN: good (in wishes)",
+   "en": "good"
+  },
+  {
+   "kind": "word",
+   "et": "ööd",
+   "fa": "شب (در «شب بخیر») | EN: night (in \"good night\")",
+   "en": "the nights"
+  },
+  {
+   "kind": "sentence",
+   "et": "Head ööd!",
+   "fa": "شب بخیر! | EN: Good night!",
+   "en": "- Good night!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "aega",
+   "fa": "وقت (در «خداحافظ») | EN: time (in \"goodbye\")",
+   "en": "of time"
+  },
+  {
+   "kind": "sentence",
+   "et": "Head aega!",
+   "fa": "خداحافظ! | EN: Goodbye!",
+   "en": "Have a good day!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tšau",
+   "fa": "خداحافظ!؛ سلام! (خودمانی) | EN: bye!; hi! (informal)",
+   "en": "bye-bye"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tüdruk: Tšau!",
+   "fa": "دختر: خداحافظ! | EN: Girl: Bye!",
+   "en": "Girl: Hi!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "poiss",
+   "fa": "پسر | EN: boy",
+   "en": "the boy"
+  },
+  {
+   "kind": "sentence",
+   "et": "Poiss: Noh, nägemiseni siis!",
+   "fa": "پسر: خب، پس به امید دیدار! | EN: Boy: Well, see you then!",
+   "en": "Boy: Well, see you later then!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "noh",
+   "fa": "خب | EN: well, so",
+   "en": "well"
+  },
+  {
+   "kind": "sentence",
+   "et": "Noh, head aega!",
+   "fa": "خب، خداحافظ! | EN: Well, goodbye!",
+   "en": "Well, have a good time!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "nägemiseni",
+   "fa": "به امید دیدار | EN: until we see each other again, see you",
+   "en": "see you later"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nägemiseni, ema!",
+   "fa": "به امید دیدار، مامان! | EN: See you, Mom!",
+   "en": "See you later, Mom!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "siis",
+   "fa": "پس؛ بعد | EN: then",
+   "en": "so then"
+  },
+  {
+   "kind": "sentence",
+   "et": "Helista siis mulle, palun!",
+   "fa": "پس لطفاً به من زنگ بزن! | EN: Please call me then!",
+   "en": "Then call me, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tüdruk",
+   "fa": "دختر | EN: girl",
+   "en": "girl"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere, tüdruk!",
+   "fa": "سلام، دختر! | EN: Hello, girl!",
+   "en": "Hello, girl!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "nägemist",
+   "fa": "خداحافظ، به امید دیدار | EN: goodbye (lit. \"of seeing\")",
+   "en": "seeing"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nägemist, isa!",
+   "fa": "خداحافظ، بابا! | EN: See you, Dad!",
+   "en": "See you later, Dad!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "proua",
+   "fa": "خانم | EN: madam, Mrs",
+   "en": "Mrs."
+  },
+  {
+   "kind": "sentence",
+   "et": "Proua: Nägemist!",
+   "fa": "خانم: خداحافظ! | EN: Madam: See you!",
+   "en": "Goodbye, madam!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "teller",
+   "fa": "تحویلدارِ بانک | EN: (bank) teller",
+   "en": "waiter"
+  },
+  {
    "kind": "sentence",
-   "et": "Laud on väike.",
-   "fa": "میز کوچک است. | EN: The table is small.",
-   "en": "The bed is small.",
+   "et": "Teller: Kõike head!",
+   "fa": "تحویلدار: موفق باشید! | EN: Teller: All the best!",
+   "en": "Teller: All the best!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "tool",
-   "fa": "صندلی | EN: chair",
-   "en": "stool"
+   "et": "kõike",
+   "fa": "همه‌چیز (در «موفق باشی») | EN: everything (in \"all the best\")",
+   "en": "of everything"
   },
   {
    "kind": "sentence",
-   "et": "Tool on vana.",
-   "fa": "صندلی کهنه است. | EN: The chair is old.",
-   "en": "This tool is old.",
+   "et": "Kõike head, ema!",
+   "fa": "همه چیز خوب باشد، مامان! (موفق باشی، مامان!) | EN: All the best, Mum!",
+   "en": "All the best, Mom!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "vaba",
-   "fa": "آزاد، خالی | EN: free, vacant",
-   "en": "freedom"
+   "et": "homseni",
+   "fa": "تا فردا | EN: till tomorrow",
+   "en": "until tomorrow"
   },
   {
    "kind": "sentence",
-   "et": "Laud on vaba.",
-   "fa": "میز خالی است. | EN: The table is free.",
-   "en": "The room is free.",
+   "et": "Homseni, isa!",
+   "fa": "تا فردا، بابا! | EN: Till tomorrow, Dad!",
+   "en": "Homseni, father!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kinni",
-   "fa": "بسته؛ اشغال | EN: closed; occupied",
-   "en": "locked up"
+   "et": "kuulmiseni",
+   "fa": "تا بعد (بیشتر پشت تلفن) | EN: talk to you later",
+   "en": "see you later"
   },
   {
    "kind": "sentence",
-   "et": "Pitsabaar on homme kinni.",
-   "fa": "پیتزافروشی فردا بسته است. | EN: The pizzeria is closed tomorrow.",
-   "en": "The pizzeria is closed tomorrow.",
+   "et": "Kuulmiseni, isa!",
+   "fa": "تا بعد (پشت تلفن)، بابا! | EN: Talk to you later, Dad!",
+   "en": "See you later, Dad!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "lahti",
-   "fa": "باز | EN: open",
-   "en": "unlocked"
+   "et": "jah",
+   "fa": "بله، آره | EN: yes, right",
+   "en": "Yes."
   },
   {
    "kind": "sentence",
-   "et": "Köök on juba lahti.",
-   "fa": "آشپزخانه دیگر باز است. | EN: The kitchen is already open.",
-   "en": "The kitchen is already open.",
+   "et": "Jah, nägemiseni!",
+   "fa": "آره، به امید دیدار! | EN: Yes, see you!",
+   "en": "Yeah, see you later!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "tainas",
-   "fa": "خمیر | EN: dough",
-   "en": "the dough"
+   "et": "õhtut",
+   "fa": "عصر (در «عصر خوبی داشته باشی») | EN: evening (in wishes)",
+   "en": "in the evening"
   },
   {
    "kind": "sentence",
-   "et": "Ma teen tainast.",
-   "fa": "من خمیر درست می‌کنم. | EN: I'm making dough.",
-   "en": "I'm making the dough.",
+   "et": "Head õhtut!",
+   "fa": "عصر خوبی داشته باشی! | EN: Have a good evening!",
+   "en": "Good evening!",
    "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "esmaspäev",
+   "fa": "دوشنبه | EN: Monday",
+   "en": "on Monday"
+  },
+  {
+   "kind": "word",
+   "et": "teisipäev",
+   "fa": "سه‌شنبه | EN: Tuesday",
+   "en": "Tuesdays"
+  },
+  {
+   "kind": "word",
+   "et": "kolmapäev",
+   "fa": "چهارشنبه | EN: Wednesday",
+   "en": "on Wednesday"
+  },
+  {
+   "kind": "word",
+   "et": "neljapäev",
+   "fa": "پنجشنبه | EN: Thursday",
+   "en": "on Thursday"
+  },
+  {
+   "kind": "word",
+   "et": "reede",
+   "fa": "جمعه | EN: Friday",
+   "en": "on Friday"
   },
   {
    "kind": "word",
-   "et": "põhi",
-   "fa": "کفِ پیتزا، پایه | EN: base (of a pizza)",
-   "en": "basics"
+   "et": "laupäev",
+   "fa": "شنبه | EN: Saturday",
+   "en": "on Saturday"
   },
   {
+   "kind": "word",
+   "et": "pühapäev",
+   "fa": "یکشنبه | EN: Sunday",
+   "en": "Sunday"
+  },
+  {
+   "kind": "word",
+   "et": "jaanuar",
+   "fa": "ژانویه | EN: January",
+   "en": "January"
+  },
+  {
+   "kind": "word",
+   "et": "veebruar",
+   "fa": "فوریه | EN: February",
+   "en": "of February"
+  },
+  {
+   "kind": "word",
+   "et": "märts",
+   "fa": "مارس | EN: March",
+   "en": "in March"
+  },
+  {
+   "kind": "word",
+   "et": "aprill",
+   "fa": "آوریل | EN: April",
+   "en": "in April"
+  },
+  {
+   "kind": "word",
+   "et": "mai",
+   "fa": "مه | EN: May",
+   "en": "May"
+  },
+  {
+   "kind": "word",
+   "et": "juuni",
+   "fa": "ژوئن | EN: June",
+   "en": "june"
+  },
+  {
+   "kind": "word",
+   "et": "juuli",
+   "fa": "ژوئیه | EN: July",
+   "en": "in July"
+  },
+  {
+   "kind": "word",
+   "et": "august",
+   "fa": "اوت | EN: August",
+   "en": "in August"
+  },
+  {
+   "kind": "word",
+   "et": "september",
+   "fa": "سپتامبر | EN: September",
+   "en": "September"
+  },
+  {
+   "kind": "word",
+   "et": "oktoober",
+   "fa": "اکتبر | EN: October",
+   "en": "in October"
+  },
+  {
+   "kind": "word",
+   "et": "november",
+   "fa": "نوامبر | EN: November",
+   "en": "in November"
+  },
+  {
+   "kind": "word",
+   "et": "detsember",
+   "fa": "دسامبر | EN: December",
+   "en": "in December"
+  },
+  {
+   "kind": "word",
+   "et": "ülehomseni",
+   "fa": "تا پس‌فردا | EN: till the day after tomorrow",
+   "en": "until tomorrow morning"
+  },
+  {
    "kind": "sentence",
-   "et": "Põhi on juba ahjus.",
-   "fa": "کفِ پیتزا دیگر توی فر است. | EN: The base is already in the oven.",
-   "en": "The foundation is already in the oven.",
+   "et": "Ülehomseni, proua!",
+   "fa": "تا پس‌فردا، خانم! | EN: See you the day after tomorrow, madam!",
+   "en": "Until tomorrow, madam!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kaste",
-   "fa": "سس | EN: sauce",
-   "en": "dressing"
+   "et": "esmaspäevani",
+   "fa": "تا دوشنبه | EN: till Monday",
+   "en": "until Monday"
   },
   {
    "kind": "sentence",
-   "et": "Palun veel kastet!",
-   "fa": "لطفاً باز هم سس! | EN: More sauce, please!",
-   "en": "Please give me some more sauce!",
+   "et": "Head aega, esmaspäevani!",
+   "fa": "خداحافظ، تا دوشنبه! | EN: Goodbye, till Monday!",
+   "en": "Have a good time, until Monday!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "tomatikaste",
-   "fa": "سس گوجه | EN: tomato sauce",
-   "en": "tomato paste"
+   "et": "tule",
+   "fa": "بیا! | EN: come! (to one person)",
+   "en": "to come"
   },
   {
    "kind": "sentence",
-   "et": "Ma tahan tomatikastet.",
-   "fa": "سس گوجه می‌خواهم. | EN: I want tomato sauce.",
-   "en": "I want some tomato sauce.",
+   "et": "Tule siia!",
+   "fa": "بیا این‌جا! | EN: Come here!",
+   "en": "Come here! Come here!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "juust",
-   "fa": "پنیر | EN: cheese",
-   "en": "cheeses"
+   "et": "siia",
+   "fa": "این‌جا (به این‌جا) | EN: here (to this place)",
+   "en": "to here"
   },
   {
    "kind": "sentence",
-   "et": "Palun rohkem juustu!",
-   "fa": "لطفاً پنیر بیشتر! | EN: More cheese, please!",
-   "en": "More cheese, please!",
+   "et": "Tule palun siia!",
+   "fa": "لطفاً بیا این‌جا! | EN: Please come here!",
+   "en": "Come here, please!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "lisand",
-   "fa": "مادهٔ اضافه (روی پیتزا) | EN: extra topping",
-   "en": "additional"
+   "et": "kohe",
+   "fa": "الان، فوراً | EN: right away",
+   "en": "right now"
   },
   {
    "kind": "sentence",
-   "et": "Ma ei taha lisandit.",
-   "fa": "مادهٔ اضافه نمی‌خواهم. | EN: I don't want an extra topping.",
-   "en": "I don't want any extra.",
+   "et": "Kohe tulen!",
+   "fa": "الان می‌آیم! | EN: I'll be right there!",
+   "en": "I'll be right there!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "viil",
-   "fa": "برش | EN: slice",
-   "en": "slice"
+   "et": "tulen",
+   "fa": "می‌آیم | EN: I come, I'm coming",
+   "en": "I will come"
   },
   {
    "kind": "sentence",
-   "et": "Üks viil pitsat, palun!",
-   "fa": "یک برش پیتزا، لطفاً! | EN: One slice of pizza, please!",
-   "en": "One slice of pizza, please!",
+   "et": "Jah, tulen kohe!",
+   "fa": "آره، الان می‌آیم! | EN: Yes, I'm coming right away!",
+   "en": "Yeah, I'll be right there!",
    "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "istu",
+   "fa": "بنشین! | EN: sit! (to one person)",
+   "en": "sit down"
   },
   {
+   "kind": "sentence",
+   "et": "Istu, palun!",
+   "fa": "لطفاً بنشین! | EN: Please take a seat!",
+   "en": "Sit down, please!",
+   "gec": "Istuge palun!"
+  },
+  {
    "kind": "word",
-   "et": "tükk",
-   "fa": "تکه | EN: piece",
-   "en": "a piece"
+   "et": "palun",
+   "fa": "لطفاً؛ خواهش می‌کنم | EN: please",
+   "en": "please"
   },
   {
    "kind": "sentence",
-   "et": "Söö veel üks tükk!",
-   "fa": "یک تکهٔ دیگر هم بخور! | EN: Eat one more piece!",
-   "en": "Eat another piece!",
+   "et": "Tule siia, palun!",
+   "fa": "لطفاً بیا این‌جا! | EN: Come here, please!",
+   "en": "Come here, please!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "ahi",
-   "fa": "فر، تنور | EN: oven",
-   "en": "stove"
+   "et": "kuhu",
+   "fa": "کجا؟ (به کجا) | EN: where (to)?",
+   "en": "where"
   },
   {
    "kind": "sentence",
-   "et": "Pitsa on ahjus.",
-   "fa": "پیتزا توی فر است. | EN: The pizza is in the oven.",
-   "en": "The pizza is in the oven.",
+   "et": "Kuhu ma istun?",
+   "fa": "کجا بنشینم؟ | EN: Where should I sit?",
+   "en": "Where should I sit?",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "karp",
-   "fa": "جعبه | EN: box",
-   "en": "cardboard box"
+   "et": "ma",
+   "fa": "من | EN: I",
+   "en": "I am"
   },
   {
    "kind": "sentence",
-   "et": "Pitsa on karbis.",
-   "fa": "پیتزا توی جعبه است. | EN: The pizza is in the box.",
-   "en": "The pizza is in the box.",
+   "et": "Jah, ma tulen!",
+   "fa": "آره، من می‌آیم! | EN: Yes, I'm coming!",
+   "en": "Yeah, I'll come!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "liha",
-   "fa": "گوشت | EN: meat",
-   "en": "the meat"
+   "et": "istun",
+   "fa": "می‌نشینم | EN: I sit",
+   "en": "I am sitting"
   },
   {
    "kind": "sentence",
-   "et": "Ma ei söö liha.",
-   "fa": "من گوشت نمی‌خورم. | EN: I don't eat meat.",
-   "en": "- I don't eat meat.",
+   "et": "Kuhu ma siis istun?",
+   "fa": "پس کجا بنشینم؟ | EN: Where should I sit then?",
+   "en": "Where am I supposed to sit?",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "sink",
-   "fa": "ژامبون | EN: ham",
-   "en": "zink"
+   "et": "helista",
+   "fa": "زنگ بزن! | EN: call! (to one person)",
+   "en": "call me"
   },
   {
    "kind": "sentence",
-   "et": "Üks pitsa singiga, palun!",
-   "fa": "یک پیتزا با ژامبون، لطفاً! | EN: One pizza with ham, please!",
-   "en": "One pizza with sausage, please!",
+   "et": "Helista mulle, palun!",
+   "fa": "لطفاً به من زنگ بزن! | EN: Please call me!",
+   "en": "Call me, please!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "salaami",
-   "fa": "سالامی | EN: salami",
-   "en": "salami"
+   "et": "mulle",
+   "fa": "به من | EN: to me",
+   "en": "to me"
   },
   {
    "kind": "sentence",
-   "et": "Salaamit on vähe.",
-   "fa": "سالامی کم است. | EN: There's not much salami.",
-   "en": "There are few salaams.",
+   "et": "Ära helista mulle!",
+   "fa": "به من زنگ نزن! | EN: Don't call me!",
+   "en": "Don't call me!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "peekon",
-   "fa": "بیکن | EN: bacon",
-   "en": "bacon"
+   "et": "olgu",
+   "fa": "باشه | EN: OK",
+   "en": "okay"
   },
   {
    "kind": "sentence",
-   "et": "Peekonit on palju.",
-   "fa": "بیکن زیاد است. | EN: There's a lot of bacon.",
-   "en": "There's a lot of bacon.",
+   "et": "Olgu, helistan!",
+   "fa": "باشه، زنگ می‌زنم! | EN: OK, I'll call!",
+   "en": "All right, I'll call!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kana",
-   "fa": "مرغ | EN: chicken",
-   "en": "chicken"
+   "et": "helistan",
+   "fa": "زنگ می‌زنم | EN: I call",
+   "en": "I'll call you"
   },
   {
    "kind": "sentence",
-   "et": "Kana on parem.",
-   "fa": "مرغ بهتر است. | EN: Chicken is better.",
-   "en": "Chicken is better.",
+   "et": "Jah, helistan!",
+   "fa": "آره، زنگ می‌زنم! | EN: Yes, I'll call!",
+   "en": "Yes, I'll call!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "veiseliha",
-   "fa": "گوشت گاو | EN: beef",
-   "en": "beef"
+   "et": "joo",
+   "fa": "بنوش! | EN: drink! (to one person)",
+   "en": "to drink"
   },
   {
    "kind": "sentence",
-   "et": "Ma söön veiseliha.",
-   "fa": "من گوشت گاو می‌خورم. | EN: I eat beef.",
-   "en": "I am eating beef.",
+   "et": "Joo veel kohvi!",
+   "fa": "باز هم قهوه بنوش! | EN: Drink more coffee!",
+   "en": "Drink some more coffee!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "hakkliha",
-   "fa": "گوشت چرخ‌کرده | EN: minced meat",
-   "en": "ground meat"
+   "et": "veel",
+   "fa": "باز هم، بیشتر؛ هنوز | EN: more; still",
+   "en": "even more"
   },
   {
    "kind": "sentence",
-   "et": "Hakkliha on köögis.",
-   "fa": "گوشت چرخ‌کرده توی آشپزخانه است. | EN: The minced meat is in the kitchen.",
-   "en": "The ground meat is in the kitchen.",
+   "et": "Söö veel šokolaadi!",
+   "fa": "باز هم شکلات بخور! | EN: Eat more chocolate!",
+   "en": "Eat some more chocolate!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kala",
-   "fa": "ماهی | EN: fish",
-   "en": "fishes"
+   "et": "kohvi",
+   "fa": "قهوه (شکلِ مفعولی) | EN: coffee (object form)",
+   "en": "the coffee"
   },
   {
    "kind": "sentence",
-   "et": "Isa ei söö kala.",
-   "fa": "بابا ماهی نمی‌خورد. | EN: Dad doesn't eat fish.",
-   "en": "Dad doesn't eat fish.",
+   "et": "Ära joo kohvi, joo limonaadi!",
+   "fa": "قهوه ننوش، لیموناد بنوش! | EN: Don't drink coffee, drink lemonade!",
+   "en": "Don't drink coffee, drink lemonade!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "tuunikala",
-   "fa": "ماهی تُن | EN: tuna",
-   "en": "tuna fish"
+   "et": "noor",
+   "fa": "جوان | EN: young",
+   "en": "youngster"
   },
   {
+   "kind": "word",
+   "et": "vana",
+   "fa": "پیر؛ کهنه | EN: old",
+   "en": "the old"
+  },
+  {
    "kind": "sentence",
-   "et": "Tuunikala on karbis.",
-   "fa": "ماهی تن توی جعبه است. | EN: The tuna is in the box.",
-   "en": "The tuna is in the box.",
+   "et": "Vana naine: Ei, aitäh.",
+   "fa": "زنِ پیر: نه، ممنون. | EN: Old woman: No, thanks.",
+   "en": "Old woman: No, thank you.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "krevett",
-   "fa": "میگو | EN: shrimp, prawn",
-   "en": "crayfish"
+   "et": "ei",
+   "fa": "نه؛ نـ (منفی) | EN: no; not",
+   "en": "not"
   },
   {
    "kind": "sentence",
-   "et": "Krevette on vähe.",
-   "fa": "میگو کم است. | EN: There are few prawns.",
-   "en": "There are few shrimps.",
+   "et": "Ma ei joo kohvi.",
+   "fa": "من قهوه نمی‌نوشم. | EN: I don't drink coffee.",
+   "en": "- I don't drink coffee.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "tomat",
-   "fa": "گوجه‌فرنگی | EN: tomato",
-   "en": "tomatoes"
+   "et": "aitäh",
+   "fa": "ممنون | EN: thanks, thank you",
+   "en": "Thank you."
   },
   {
    "kind": "sentence",
-   "et": "Tomatid on köögis.",
-   "fa": "گوجه‌ها توی آشپزخانه‌اند. | EN: The tomatoes are in the kitchen.",
-   "en": "The tomatoes are in the kitchen.",
+   "et": "Aitäh, ema!",
+   "fa": "ممنون، مامان! | EN: Thanks, Mom!",
+   "en": "Thank you, Mom!",
    "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "rohkem",
+   "fa": "بیشتر | EN: more",
+   "en": "more than"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma rohkem ei taha.",
+   "fa": "دیگر نمی‌خواهم. | EN: I don't want any more.",
+   "en": "I don't want anymore.",
+   "gec": "Ma ei taha enam."
   },
   {
    "kind": "word",
-   "et": "sibul",
-   "fa": "پیاز | EN: onion",
-   "en": "onion"
+   "et": "taha",
+   "fa": "خواستن (بعد از ei) | EN: want (after ei)",
+   "en": "I want to"
   },
   {
    "kind": "sentence",
-   "et": "Sibul on laual.",
-   "fa": "پیاز روی میز است. | EN: The onion is on the table.",
-   "en": "The onion is on the table.",
+   "et": "Ma ei taha!",
+   "fa": "نمی‌خواهم! | EN: I don't want to!",
+   "en": "I don't want to!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "küüslauk",
-   "fa": "سیر | EN: garlic",
-   "en": "garlick"
+   "et": "ära",
+   "fa": "نـ… (برای دستورِ منفی) | EN: don't (in commands)",
+   "en": "do not"
   },
   {
    "kind": "sentence",
-   "et": "Küüslauk on hea.",
-   "fa": "سیر خوب است. | EN: Garlic is good.",
-   "en": "- Garlic is good.",
+   "et": "Ära tule siia!",
+   "fa": "این‌جا نیا! | EN: Don't come here!",
+   "en": "Don't come here!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "seen",
-   "fa": "قارچ | EN: mushroom",
-   "en": "fungus"
+   "et": "tee",
+   "fa": "بکن!؛ (بعد از ei) کردن | EN: do!; do (after ei)",
+   "en": "make"
   },
   {
    "kind": "sentence",
-   "et": "Seened on köögis.",
-   "fa": "قارچ‌ها توی آشپزخانه‌اند. | EN: The mushrooms are in the kitchen.",
-   "en": "The mushrooms are in the kitchen.",
+   "et": "Ära tee niimoodi, laps!",
+   "fa": "این‌طوری نکن، بچه! | EN: Don't do that, child!",
+   "en": "Don't do that, kid!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "paprika",
-   "fa": "فلفل دلمه‌ای | EN: bell pepper",
-   "en": "bell pepper"
+   "et": "niimoodi",
+   "fa": "این‌طوری | EN: like that, this way",
+   "en": "like that"
   },
   {
    "kind": "sentence",
-   "et": "Söö paprikat!",
-   "fa": "فلفل دلمه‌ای بخور! | EN: Eat some pepper!",
-   "en": "Eat some paprika!",
+   "et": "Palun ära tee niimoodi!",
+   "fa": "لطفاً این‌طوری نکن! | EN: Please don't do that!",
+   "en": "Please don't do that!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "oliiv",
-   "fa": "زیتون | EN: olive",
-   "en": "olives"
+   "et": "vabandust",
+   "fa": "ببخشید | EN: sorry; excuse me",
+   "en": "I'm sorry."
   },
   {
    "kind": "sentence",
-   "et": "Oliivid on karbis.",
-   "fa": "زیتون‌ها توی جعبه‌اند. | EN: The olives are in the box.",
-   "en": "The olives are in the box.",
+   "et": "Palun vabandust!",
+   "fa": "خیلی ببخشید! | EN: I'm so sorry!",
+   "en": "I'm sorry!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "ananass",
-   "fa": "آناناس | EN: pineapple",
-   "en": "pineapples"
+   "et": "enam",
+   "fa": "دیگر (در جملهٔ منفی) | EN: (not) anymore",
+   "en": "no more"
   },
   {
    "kind": "sentence",
-   "et": "Pitsal on ananass.",
-   "fa": "روی پیتزا آناناس است. | EN: There's pineapple on the pizza.",
-   "en": "There's a pineapple on Pitsa.",
+   "et": "Vabandust! Ma enam ei tee.",
+   "fa": "ببخشید! دیگر نمی‌کنم. | EN: Sorry! I won't do that anymore.",
+   "en": "I'm sorry! I won't do it anymore.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "mais",
-   "fa": "ذرت | EN: corn",
-   "en": "in May"
+   "et": "söö",
+   "fa": "بخور! | EN: eat! (to one person)",
+   "en": "to feed"
   },
   {
    "kind": "sentence",
-   "et": "Ema tahab maisi.",
-   "fa": "مامان ذرت می‌خواهد. | EN: Mom wants corn.",
-   "en": "Mom wants corn.",
+   "et": "Ära söö šokolaadi!",
+   "fa": "شکلات نخور! | EN: Don't eat chocolate!",
+   "en": "Don't eat the chocolate!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "spinat",
-   "fa": "اسفناج | EN: spinach",
-   "en": "spinach"
+   "et": "šokolaadi",
+   "fa": "شکلات (شکلِ مفعولی) | EN: chocolate (object form)",
+   "en": "chocolates"
   },
   {
    "kind": "sentence",
-   "et": "Laps ei taha spinatit.",
-   "fa": "بچه اسفناج نمی‌خواهد. | EN: The child doesn't want spinach.",
-   "en": "The child does not want spinach.",
+   "et": "Ära söö šokolaadi, joo parem kohvi!",
+   "fa": "شکلات نخور، به‌جایش قهوه بنوش! | EN: Don't eat chocolate, drink coffee instead!",
+   "en": "Don't eat chocolate, drink coffee instead!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "rukola",
-   "fa": "روکولا (نوعی سبزی برگی) | EN: rocket, arugula",
-   "en": "arugula"
+   "et": "parem",
+   "fa": "بهتر؛ به‌جایش | EN: better; rather, instead",
+   "en": "the better"
   },
   {
    "kind": "sentence",
-   "et": "Rukolat on palju.",
-   "fa": "روکولا زیاد است. | EN: There's a lot of rocket.",
-   "en": "There's a lot of rucola.",
+   "et": "Ära söö šokolaadi, söö parem banaani!",
+   "fa": "شکلات نخور، به‌جایش موز بخور! | EN: Don't eat chocolate, eat a banana instead!",
+   "en": "Don't eat chocolate, eat a banana instead!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kurk",
-   "fa": "خیار | EN: cucumber",
-   "en": "gourd"
+   "et": "banaani",
+   "fa": "موز (شکلِ مفعولی) | EN: banana (object form)",
+   "en": "a banana"
   },
   {
    "kind": "sentence",
-   "et": "Kurk on salatis.",
-   "fa": "خیار توی سالاد است. | EN: The cucumber is in the salad.",
-   "en": "The cucumber is in the salad.",
+   "et": "Ära söö banaani!",
+   "fa": "موز نخور! | EN: Don't eat a banana!",
+   "en": "Don't eat the banana!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "salat",
-   "fa": "سالاد؛ کاهو | EN: salad; lettuce",
-   "en": "salad"
+   "et": "joon",
+   "fa": "می‌نوشم | EN: I drink",
+   "en": "string"
   },
   {
    "kind": "sentence",
-   "et": "Naine sööb salatit.",
-   "fa": "زن سالاد می‌خورد. | EN: The woman is eating salad.",
-   "en": "The woman is eating a salad.",
+   "et": "Jah, ma joon.",
+   "fa": "آره، می‌نوشم. | EN: Yes, I'm drinking.",
+   "en": "Yeah, I drink.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kartul",
-   "fa": "سیب‌زمینی | EN: potato",
-   "en": "potatoes"
+   "et": "sulle",
+   "fa": "به تو | EN: to you",
+   "en": "you"
   },
   {
    "kind": "sentence",
-   "et": "Kartulid on ahjus.",
-   "fa": "سیب‌زمینی‌ها توی فرند. | EN: The potatoes are in the oven.",
-   "en": "The potatoes are in the oven.",
+   "et": "Helistan sulle!",
+   "fa": "به تو زنگ می‌زنم! | EN: I'll call you!",
+   "en": "I'll call you!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "friikartulid",
-   "fa": "سیب‌زمینی سرخ‌کرده | EN: French fries",
-   "en": "french fries"
+   "et": "homme",
+   "fa": "فردا | EN: tomorrow",
+   "en": "tomorrow?"
   },
   {
    "kind": "sentence",
-   "et": "Laps tahab friikartuleid.",
-   "fa": "بچه سیب‌زمینی سرخ‌کرده می‌خواهد. | EN: The child wants fries.",
-   "en": "The child wants french fries.",
+   "et": "Helista mulle homme, palun!",
+   "fa": "لطفاً فردا به من زنگ بزن! | EN: Please call me tomorrow!",
+   "en": "Call me tomorrow, please!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "sool",
-   "fa": "نمک | EN: salt",
-   "en": "salty"
+   "et": "aga",
+   "fa": "اما، ولی | EN: but",
+   "en": "but"
   },
   {
    "kind": "sentence",
-   "et": "Palun soola!",
-   "fa": "لطفاً نمک! | EN: Salt, please!",
-   "en": "Please pass the salt!",
+   "et": "Olgu, aga homme!",
+   "fa": "باشه، ولی فردا! | EN: OK, but tomorrow!",
+   "en": "All right, but tomorrow!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "pipar",
-   "fa": "فلفل سیاه | EN: pepper",
-   "en": "peppery"
+   "et": "tahan",
+   "fa": "می‌خواهم | EN: I want",
+   "en": "I want to"
   },
   {
    "kind": "sentence",
-   "et": "Ma tahan pipart.",
-   "fa": "فلفل می‌خواهم. | EN: I want pepper.",
-   "en": "I would like some pepper.",
+   "et": "Ma tahan veel.",
+   "fa": "باز هم می‌خواهم. | EN: I want more.",
+   "en": "I want more.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "pune",
-   "fa": "پونهٔ کوهی (اورگانو) | EN: oregano",
-   "en": "to put"
+   "et": "limonaadi",
+   "fa": "لیموناد (شکلِ مفعولی) | EN: lemonade (object form)",
+   "en": "limonade"
   },
   {
    "kind": "sentence",
-   "et": "Punet on vähe.",
-   "fa": "پونه کم است. | EN: There's not much oregano.",
-   "en": "Punet is little.",
+   "et": "Ma joon limonaadi.",
+   "fa": "من لیموناد می‌نوشم. | EN: I drink lemonade.",
+   "en": "I am drinking lemonade.",
    "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "böö",
+   "fa": "پخ! (برای ترساندن) | EN: boo!",
+   "en": "beer"
   },
   {
    "kind": "word",
-   "et": "basiilik",
-   "fa": "ریحان | EN: basil",
-   "en": "basilica"
+   "et": "suur",
+   "fa": "بزرگ؛ (در تشکر) خیلی | EN: big; (in thanks) very much",
+   "en": "great"
   },
   {
    "kind": "sentence",
-   "et": "Palun basiilikut!",
-   "fa": "لطفاً ریحان! | EN: Basil, please!",
-   "en": "Please basil!",
+   "et": "Suur aitäh!",
+   "fa": "خیلی ممنون! | EN: Thank you very much!",
+   "en": "Thank you very much!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "õli",
-   "fa": "روغن | EN: oil",
-   "en": "the oil"
+   "et": "tänu",
+   "fa": "تشکر | EN: thanks, gratitude",
+   "en": "thank you"
   },
   {
    "kind": "sentence",
-   "et": "Õli on vähe.",
-   "fa": "روغن کم است. | EN: There's little oil.",
-   "en": "There is not much oil.",
+   "et": "Oi, suur tänu!",
+   "fa": "وای، خیلی ممنون! | EN: Oh, thank you very much!",
+   "en": "Oh, thank you very much!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "oliiviõli",
-   "fa": "روغن زیتون | EN: olive oil",
-   "en": "olive oil"
+   "et": "pole",
+   "fa": "نیست | EN: is not, there is no",
+   "en": "there is no"
   },
   {
    "kind": "sentence",
-   "et": "Palun oliiviõli pitsale!",
-   "fa": "لطفاً روی پیتزا روغن زیتون! | EN: Olive oil on the pizza, please!",
-   "en": "Please put some olive oil on the pizza!",
+   "et": "Pole midagi!",
+   "fa": "چیزی نیست! اشکالی ندارد! | EN: It's nothing!",
+   "en": "It's nothing!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "jahu",
-   "fa": "آرد | EN: flour",
-   "en": "flour"
+   "et": "väärt",
+   "fa": "ارزش (دارد) | EN: worth",
+   "en": "worthy"
   },
   {
    "kind": "sentence",
-   "et": "Jahu on palju.",
-   "fa": "آرد زیاد است. | EN: There's a lot of flour.",
-   "en": "There is plenty of flour.",
+   "et": "Pole tänu väärt!",
+   "fa": "قابلی ندارد! | EN: Don't mention it!",
+   "en": "Not worthy of thanks!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "pärm",
-   "fa": "مخمر | EN: yeast",
-   "en": "yeast"
+   "et": "palun-palun",
+   "fa": "خواهش می‌کنم (در جوابِ تشکر) | EN: you're welcome",
+   "en": "please, please"
   },
   {
    "kind": "sentence",
-   "et": "Pärm on taignas.",
-   "fa": "مخمر توی خمیر است. | EN: The yeast is in the dough.",
-   "en": "Yeast is in the dough.",
+   "et": "Palun-palun, kullake!",
+   "fa": "خواهش می‌کنم، عزیزم! | EN: You're welcome, sweetheart!",
+   "en": "Please, please, sweetheart!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "vesi",
-   "fa": "آب | EN: water",
-   "en": "the water"
+   "et": "midagi",
+   "fa": "چیزی | EN: something, anything",
+   "en": "something"
   },
   {
    "kind": "sentence",
-   "et": "Palun vett!",
-   "fa": "لطفاً آب! | EN: Water, please!",
-   "en": "Please give me some water!",
+   "et": "Ma ei taha midagi.",
+   "fa": "من چیزی نمی‌خواهم. | EN: I don't want anything.",
+   "en": "No, I don't want anything.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "suhkur",
-   "fa": "شکر | EN: sugar",
-   "en": "sugars"
+   "et": "viga",
+   "fa": "اشتباه، ایراد؛ «Pole viga!» = اشکالی ندارد! | EN: mistake, fault",
+   "en": "defect"
   },
   {
    "kind": "sentence",
-   "et": "Ma joon kohvi suhkruga.",
-   "fa": "قهوه را با شکر می‌نوشم. | EN: I drink coffee with sugar.",
-   "en": "I drink my coffee with sugar.",
+   "et": "Klient: Pole viga!",
+   "fa": "مشتری: اشکالی ندارد! | EN: Customer: It's OK!",
+   "en": "Client: No problem!",
    "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "klient",
+   "fa": "مشتری | EN: client, customer",
+   "en": "the customer"
   },
   {
    "kind": "word",
-   "et": "ketšup",
-   "fa": "سس کچاپ | EN: ketchup",
-   "en": "tomato ketchup"
+   "et": "ai",
+   "fa": "آخ! | EN: ouch!",
+   "en": "in the garden"
   },
   {
    "kind": "sentence",
-   "et": "Palun ketšupit!",
-   "fa": "لطفاً کچاپ! | EN: Ketchup, please!",
-   "en": "May I have some ketchup, please?",
+   "et": "Klient: Ai!",
+   "fa": "مشتری: آخ! | EN: Customer: Ouch!",
+   "en": "Client: Ai!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "majonees",
-   "fa": "سس مایونز | EN: mayonnaise",
-   "en": "mayonnaise"
+   "et": "juuksur",
+   "fa": "آرایشگر | EN: hairdresser",
+   "en": "hairdresser"
   },
   {
    "kind": "sentence",
-   "et": "Ma ei taha majoneesi.",
-   "fa": "مایونز نمی‌خواهم. | EN: I don't want mayonnaise.",
-   "en": "I don't want mayonnaise.",
+   "et": "Juuksur: Vabandust!",
+   "fa": "آرایشگر: ببخشید! | EN: Hairdresser: Sorry!",
+   "en": "Hairdresser: Excuse me!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "keskmine",
-   "fa": "متوسط | EN: medium",
-   "en": "the average"
+   "et": "anna",
+   "fa": "بده! (به یک نفر)؛ در «Anna andeks!» = ببخش! | EN: give! (to one person)",
+   "en": "to give"
   },
   {
    "kind": "sentence",
-   "et": "Üks keskmine pitsa, palun!",
-   "fa": "یک پیتزای متوسط، لطفاً! | EN: One medium pizza, please!",
-   "en": "One average pizza, please!",
+   "et": "Naine: Anna andeks!",
+   "fa": "زن: ببخش! | EN: Woman: Forgive me!",
+   "en": "Woman: Forgive me!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kuum",
-   "fa": "داغ | EN: hot",
-   "en": "hot"
+   "et": "andeks",
+   "fa": "بخشش؛ فقط در «anna andeks / andke andeks» = ببخش، ببخشید | EN: forgiveness (in \"anna andeks\": forgive me)",
+   "en": "forgive me"
   },
   {
    "kind": "sentence",
-   "et": "Ahi on kuum!",
-   "fa": "فر داغ است! | EN: The oven is hot!",
-   "en": "The fire is hot!",
+   "et": "Anna andeks, ema!",
+   "fa": "ببخش، مامان! | EN: Forgive me, Mom!",
+   "en": "I'm sorry, Mom!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "külm",
-   "fa": "سرد | EN: cold",
-   "en": "chilly"
+   "et": "hullu",
+   "fa": "در «Pole hullu!» = مهم نیست، اشکالی ندارد | EN: (in \"Pole hullu!\") it's not bad",
+   "en": "madness"
   },
   {
    "kind": "sentence",
-   "et": "Pitsa on külm.",
-   "fa": "پیتزا سرد است. | EN: The pizza is cold.",
-   "en": "The pizza is cold.",
+   "et": "Mees: Pole hullu!",
+   "fa": "مرد: مهم نیست! | EN: Man: It's OK, no big deal!",
+   "en": "Man: No worries!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "soe",
-   "fa": "گرم (نه داغ) | EN: warm",
-   "en": "warmth"
+   "et": "suur-suur",
+   "fa": "خیلی خیلی (بزرگ بزرگ) | EN: very very (lit. big-big)",
+   "en": "very big"
   },
   {
    "kind": "sentence",
-   "et": "Pitsa on veel soe.",
-   "fa": "پیتزا هنوز گرم است. | EN: The pizza is still warm.",
-   "en": "The pizza is still warm.",
+   "et": "Suur-suur aitäh!",
+   "fa": "خیلی خیلی ممنون! | EN: Thank you very, very much!",
+   "en": "Thank you very, very much!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "maitsev",
-   "fa": "خوشمزه | EN: tasty, delicious",
-   "en": "tasteful"
+   "et": "vabandage",
+   "fa": "ببخشید (رسمی، یا به چند نفر) | EN: excuse me, sorry (formal / to several people)",
+   "en": "Excuse me."
   },
   {
    "kind": "sentence",
-   "et": "Toit on maitsev!",
-   "fa": "غذا خوشمزه است! | EN: The food is delicious!",
-   "en": "The food is delicious!",
+   "et": "Vabandage!",
+   "fa": "ببخشید! | EN: Excuse me!",
+   "en": "Excuse me!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "terav",
-   "fa": "تند | EN: spicy, hot",
-   "en": "sharpen"
+   "et": "andke",
+   "fa": "بدهید! (رسمی، یا به چند نفر)؛ در «Andke andeks!» = ببخشید! | EN: give! (formal / to several people)",
+   "en": "give"
   },
   {
    "kind": "sentence",
-   "et": "Pipar on terav.",
-   "fa": "فلفل تند است. | EN: Pepper is hot.",
-   "en": "Pepper is hot.",
+   "et": "Andke andeks!",
+   "fa": "ببخشید! (مرا ببخشید) | EN: Forgive me!",
+   "en": "I'm sorry!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "värske",
-   "fa": "تازه | EN: fresh",
-   "en": "freshness"
+   "et": "mis",
+   "fa": "چه، چی | EN: what",
+   "en": "what"
   },
   {
    "kind": "sentence",
-   "et": "Tomatid on värsked.",
-   "fa": "گوجه‌ها تازه‌اند. | EN: The tomatoes are fresh.",
-   "en": "- The tomatoes are fresh.",
+   "et": "Noormees: Mis kell on?",
+   "fa": "مرد جوان: ساعت چند است؟ | EN: Young man: What time is it?",
+   "en": "The young man: What time is it?",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "soolane",
-   "fa": "شور | EN: salty",
-   "en": "salt"
+   "et": "kell",
+   "fa": "ساعت | EN: clock; o'clock, time",
+   "en": "at what time"
   },
   {
    "kind": "sentence",
-   "et": "Juust on soolane.",
-   "fa": "پنیر شور است. | EN: The cheese is salty.",
-   "en": "- The cheese is salty.",
+   "et": "Kell on üks.",
+   "fa": "ساعت یک است. | EN: It's one o'clock.",
+   "en": "It is one o'clock.",
    "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "on",
+   "fa": "است، هست | EN: is",
+   "en": "is on"
   },
   {
    "kind": "word",
-   "et": "magus",
-   "fa": "شیرین | EN: sweet",
-   "en": "sweets"
+   "et": "noormees",
+   "fa": "مرد جوان، آقای جوان | EN: young man",
+   "en": "the young man"
   },
   {
    "kind": "sentence",
-   "et": "Ananass on magus.",
-   "fa": "آناناس شیرین است. | EN: The pineapple is sweet.",
-   "en": "The pineapple is sweet.",
+   "et": "Tere, noormees!",
+   "fa": "سلام، آقای جوان! | EN: Hello, young man!",
+   "en": "Hello, young man!",
    "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "üks",
+   "fa": "یک | EN: one",
+   "en": "a one"
   },
   {
    "kind": "word",
-   "et": "hapu",
-   "fa": "ترش | EN: sour",
-   "en": "acidic"
+   "et": "juba",
+   "fa": "دیگر، همین حالا (زودتر از انتظار) | EN: already",
+   "en": "already"
   },
   {
    "kind": "sentence",
-   "et": "Tomatikaste on hapu.",
-   "fa": "سس گوجه ترش است. | EN: The tomato sauce is sour.",
-   "en": "The tomato sauce is sour.",
+   "et": "Appi, juba kaksteist!",
+   "fa": "وای، ساعت دوازده شد! | EN: Oh dear, it's already twelve!",
+   "en": "Come on, it's already twelve!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kas",
-   "fa": "آیا (کلمهٔ سؤالی اول جمله) | EN: question word (yes/no question)",
-   "en": "is it"
+   "et": "seitse",
+   "fa": "هفت | EN: seven",
+   "en": "seventh"
   },
   {
    "kind": "sentence",
-   "et": "Kas laud on vaba?",
-   "fa": "آیا میز خالی است؟ | EN: Is the table free?",
-   "en": "Is the table available?",
+   "et": "Kell on juba seitse.",
+   "fa": "ساعت دیگر هفت است. | EN: It's already seven o'clock.",
+   "en": "It's already seven o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "mida",
-   "fa": "چه چیزی، چه (در سؤال) | EN: what (object form of \"mis\")",
-   "en": "what?"
+   "et": "pool",
+   "fa": "نیم؛ «pool seitse» = نیم ساعت مانده به هفت = شش و نیم | EN: half (\"pool seitse\" = half to seven = 6:30)",
+   "en": "half"
   },
   {
    "kind": "sentence",
-   "et": "Mida laps tahab?",
-   "fa": "بچه چه می‌خواهد؟ | EN: What does the child want?",
-   "en": "What does the child want?",
+   "et": "Kell on pool seitse.",
+   "fa": "ساعت شش و نیم است. | EN: It's half past six.",
+   "en": "It's half past seven.",
    "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kui",
+   "fa": "چقدر (در «kui palju») | EN: how (in \"kui palju\": how much)",
+   "en": "if so"
   },
   {
    "kind": "word",
-   "et": "te",
-   "fa": "شما (رسمی، یا جمع) | EN: you (formal / plural)",
-   "en": "you all"
+   "et": "palju",
+   "fa": "زیاد، خیلی | EN: much, a lot",
+   "en": "a lot of"
   },
   {
    "kind": "sentence",
-   "et": "Kas te tulete homme?",
-   "fa": "آیا شما فردا می‌آیید؟ | EN: Are you coming tomorrow?",
-   "en": "Will you be coming tomorrow?",
+   "et": "Kohvi on palju.",
+   "fa": "قهوه زیاد است. | EN: There is a lot of coffee.",
+   "en": "There's a lot of coffee.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "soovite",
-   "fa": "می‌خواهید، میل دارید (شما، مؤدبانه) | EN: you would like (formal)",
-   "en": "do you want"
+   "et": "veerand",
+   "fa": "ربع؛ «veerand kolm» = یک ربع از راهِ سه = دو و ربع | EN: quarter (\"veerand kolm\" = 2:15)",
+   "en": "one quarter"
   },
   {
    "kind": "sentence",
-   "et": "Mida te soovite?",
-   "fa": "چه میل دارید؟ | EN: What would you like?",
-   "en": "- What do you want?",
+   "et": "Kell on veerand kolm.",
+   "fa": "ساعت دو و ربع است. | EN: It's quarter past two.",
+   "en": "It's a quarter to three.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "soovin",
-   "fa": "می‌خواهم، میل دارم (مؤدبانه) | EN: I would like",
-   "en": "I would like to"
+   "et": "kolm",
+   "fa": "سه | EN: three",
+   "en": "three"
   },
   {
    "kind": "sentence",
-   "et": "Ma soovin pitsat.",
-   "fa": "پیتزا میل دارم. | EN: I would like a pizza.",
-   "en": "I would like a stamp.",
+   "et": "Kell on kolm.",
+   "fa": "ساعت سه است. | EN: It's three o'clock.",
+   "en": "It's three o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "tellin",
-   "fa": "سفارش می‌دهم | EN: I order",
-   "en": "order"
+   "et": "reisija",
+   "fa": "مسافر | EN: passenger, traveller",
+   "en": "the passenger"
   },
   {
    "kind": "sentence",
-   "et": "Ma tellin kohe.",
-   "fa": "الان سفارش می‌دهم. | EN: I'll order right away.",
-   "en": "I'll order it right away.",
+   "et": "Reisija: Kui palju kell on?",
+   "fa": "مسافر: ساعت چند است؟ | EN: Passenger: What time is it?",
+   "en": "Passenger: What time is it, please?",
    "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "reisisaatja",
+   "fa": "مأمورِ همراهِ مسافران در سفر (Keeleklikk: conductor) | EN: conductor",
+   "en": "travelling companion"
+  },
+  {
+   "kind": "word",
+   "et": "hetk",
+   "fa": "لحظه | EN: moment",
+   "en": "a moment"
   },
   {
+   "kind": "sentence",
+   "et": "Üks hetk, ma kohe vaatan.",
+   "fa": "یک لحظه، الان نگاه می‌کنم. | EN: Just a moment, I'll have a look.",
+   "en": "One moment, I'll check.",
+   "gec": "Üks hetk, ma vaatan kohe."
+  },
+  {
    "kind": "word",
-   "et": "tellimus",
-   "fa": "سفارش | EN: order",
-   "en": "the order"
+   "et": "vaatan",
+   "fa": "نگاه می‌کنم | EN: I look",
+   "en": "I look"
   },
   {
    "kind": "sentence",
-   "et": "Tellimus on juba köögis.",
-   "fa": "سفارش دیگر توی آشپزخانه است. | EN: The order is already in the kitchen.",
-   "en": "The order is already in the kitchen.",
+   "et": "Kohe vaatan.",
+   "fa": "الان نگاه می‌کنم. | EN: I'll have a look right away.",
+   "en": "I'll check right away.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "võtan",
-   "fa": "برمی‌دارم، می‌گیرم (انتخاب می‌کنم) | EN: I take, I'll have",
-   "en": "I will take"
+   "et": "kolmveerand",
+   "fa": "سه ربع؛ «kolmveerand kaksteist» = یک ربع به دوازده | EN: three quarters (\"kolmveerand kaksteist\" = 11:45)",
+   "en": "three-quarters"
   },
   {
    "kind": "sentence",
-   "et": "Ma võtan salati.",
-   "fa": "سالاد را برمی‌دارم. | EN: I'll have the salad.",
-   "en": "I'll have the salad.",
+   "et": "Kell on kolmveerand kaksteist.",
+   "fa": "ساعت یک ربع به دوازده است. | EN: It's quarter to twelve.",
+   "en": "It's a quarter to twelve.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kaasa",
-   "fa": "(برای) بیرون‌بر، با خود | EN: to take away, with me",
-   "en": "along with"
+   "et": "kaksteist",
+   "fa": "دوازده | EN: twelve",
+   "en": "twelveth"
   },
   {
    "kind": "sentence",
-   "et": "Pitsa kaasa, palun!",
-   "fa": "پیتزا بیرون‌بر، لطفاً! | EN: A pizza to take away, please!",
-   "en": "Pizza to go, please!",
+   "et": "Kell on kaksteist.",
+   "fa": "ساعت دوازده است. | EN: It's twelve o'clock.",
+   "en": "It's twelve o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kohapeal",
-   "fa": "همین‌جا (در رستوران) | EN: here, on the spot (eat in)",
-   "en": "on-site"
+   "et": "appi",
+   "fa": "کمک!؛ وای! | EN: help!; oh dear!",
+   "en": "help"
   },
   {
    "kind": "sentence",
-   "et": "Ma söön kohapeal.",
-   "fa": "همین‌جا می‌خورم. | EN: I'll eat here.",
-   "en": "I'll eat on the premises.",
+   "et": "Appi! Kell on juba üksteist!",
+   "fa": "وای! ساعت دیگر یازده است! | EN: Oh no! It is already eleven!",
+   "en": "Help me! It's already eleven o'clock!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "hind",
-   "fa": "قیمت | EN: price",
-   "en": "estimate"
+   "et": "kaks",
+   "fa": "دو | EN: two",
+   "en": "twos"
   },
   {
    "kind": "sentence",
-   "et": "Hind on hea.",
-   "fa": "قیمت خوب است. | EN: The price is good.",
-   "en": "The price is good.",
+   "et": "Kell on kaks.",
+   "fa": "ساعت دو است. | EN: It's two o'clock.",
+   "en": "It's two o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "maksab",
-   "fa": "قیمتش … است، می‌ارزد | EN: costs",
-   "en": "it pays"
+   "et": "neli",
+   "fa": "چهار | EN: four",
+   "en": "number four"
   },
   {
    "kind": "sentence",
-   "et": "Pitsa maksab kümme eurot.",
-   "fa": "پیتزا ده یورو است. | EN: The pizza costs ten euros.",
-   "en": "The pizza costs ten euros.",
+   "et": "Kell on neli.",
+   "fa": "ساعت چهار است. | EN: It's four o'clock.",
+   "en": "It's four o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "euro",
-   "fa": "یورو | EN: euro",
-   "en": "euros"
+   "et": "viis",
+   "fa": "پنج | EN: five",
+   "en": "visa"
   },
   {
    "kind": "sentence",
-   "et": "Vesi maksab üks euro.",
-   "fa": "آب یک یورو است. | EN: The water costs one euro.",
-   "en": "Water costs one euro.",
+   "et": "Kell on viis.",
+   "fa": "ساعت پنج است. | EN: It's five o'clock.",
+   "en": "It's five o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "eurot",
-   "fa": "یورو (بعد از عدد ۲ به بالا) | EN: euros (after a number from 2 up)",
-   "en": "of euros"
+   "et": "kuus",
+   "fa": "شش | EN: six",
+   "en": "six months"
   },
   {
    "kind": "sentence",
-   "et": "Kaks eurot, palun.",
-   "fa": "دو یورو، لطفاً. | EN: Two euros, please.",
-   "en": "- Two euros, please.",
+   "et": "Kell on kuus.",
+   "fa": "ساعت شش است. | EN: It's six o'clock.",
+   "en": "It's six o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "arve",
-   "fa": "صورت‌حساب | EN: bill",
-   "en": "invoices"
+   "et": "kaheksa",
+   "fa": "هشت | EN: eight",
+   "en": "eight"
   },
   {
    "kind": "sentence",
-   "et": "Arve, palun!",
-   "fa": "صورت‌حساب، لطفاً! | EN: The bill, please!",
-   "en": "Arve, please!",
+   "et": "Kell on kaheksa.",
+   "fa": "ساعت هشت است. | EN: It's eight o'clock.",
+   "en": "It's eight o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "tšekk",
-   "fa": "رسید، فیش | EN: receipt",
-   "en": "a cheque"
+   "et": "üheksa",
+   "fa": "نه | EN: nine",
+   "en": "ninety"
   },
   {
    "kind": "sentence",
-   "et": "Kas te soovite tšekki?",
-   "fa": "رسید می‌خواهید؟ | EN: Would you like a receipt?",
-   "en": "Would you like a receipt?",
+   "et": "Kell on üheksa.",
+   "fa": "ساعت نه است. | EN: It's nine o'clock.",
+   "en": "It's nine o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "maksan",
-   "fa": "پرداخت می‌کنم، حساب می‌کنم | EN: I pay",
-   "en": "I will pay"
+   "et": "kümme",
+   "fa": "ده | EN: ten",
+   "en": "tens"
   },
   {
    "kind": "sentence",
-   "et": "Ma maksan kohe.",
-   "fa": "الان حساب می‌کنم. | EN: I'll pay right away.",
-   "en": "I'll pay right now.",
+   "et": "Kell on kümme.",
+   "fa": "ساعت ده است. | EN: It's ten o'clock.",
+   "en": "It's ten o'clock.",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "raha",
-   "fa": "پول | EN: money",
-   "en": "the money"
+   "et": "üksteist",
+   "fa": "یازده | EN: eleven",
+   "en": "to each other"
   },
   {
    "kind": "sentence",
-   "et": "Raha on vähe.",
-   "fa": "پول کم است. | EN: There's little money.",
-   "en": "There's not enough money.",
+   "et": "Kell on üksteist.",
+   "fa": "ساعت یازده است. | EN: It's eleven o'clock.",
+   "en": "It's eleven o'clock.",
    "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tervist",
+   "fa": "سلام (کمی رسمی‌تر؛ یعنی «سلامتی») | EN: hello (lit. health)",
+   "en": "good health"
   },
   {
    "kind": "word",
-   "et": "sularaha",
-   "fa": "پول نقد | EN: cash",
-   "en": "cash money"
+   "et": "tänan",
+   "fa": "ممنونم، تشکر می‌کنم | EN: thank you (lit. I thank)",
+   "en": "Thank you."
   },
   {
    "kind": "sentence",
-   "et": "Sularaha on kassas.",
-   "fa": "پول نقد توی صندوق است. | EN: The cash is in the till.",
-   "en": "Cash is in the cash register.",
+   "et": "Tänan, ema!",
+   "fa": "ممنونم، مامان! | EN: Thank you, Mom!",
+   "en": "Thank you, Mom!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kaart",
-   "fa": "کارت (بانکی) | EN: card",
-   "en": "cards"
+   "et": "kohtumiseni",
+   "fa": "تا دیدارِ بعدی | EN: till we meet again",
+   "en": "until we meet again"
   },
   {
    "kind": "sentence",
-   "et": "Kaart on laual.",
-   "fa": "کارت روی میز است. | EN: The card is on the table.",
-   "en": "The card is on the table.",
+   "et": "Kohtumiseni, proua!",
+   "fa": "تا دیدار بعدی، خانم! | EN: See you, madam!",
+   "en": "Until we meet again, madam!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kaardiga",
-   "fa": "با کارت | EN: by card",
-   "en": "with the card"
+   "et": "söön",
+   "fa": "می‌خورم | EN: I eat",
+   "en": "eat"
   },
   {
    "kind": "sentence",
-   "et": "Ma maksan kaardiga.",
-   "fa": "با کارت حساب می‌کنم. | EN: I'll pay by card.",
-   "en": "I'll pay by card.",
+   "et": "Ma söön!",
+   "fa": "من می‌خورم! | EN: I'm eating!",
+   "en": "I will eat!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "küpsetan",
-   "fa": "می‌پزم (در فر) | EN: I bake",
-   "en": "bake"
+   "et": "hommikut",
+   "fa": "صبح (در «صبح خوبی داشته باشی») | EN: morning (in \"Head hommikut!\")",
+   "en": "in the morning"
   },
   {
    "kind": "sentence",
-   "et": "Ma küpsetan pitsat.",
-   "fa": "پیتزا می‌پزم. | EN: I'm baking pizza.",
-   "en": "I'm baking a pizza.",
+   "et": "Head hommikut!",
+   "fa": "صبح بخیر! (صبح خوبی داشته باشی) | EN: Good morning! (have a good morning)",
+   "en": "- Good morning!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "panen",
-   "fa": "می‌گذارم، می‌ریزم | EN: I put",
-   "en": "I will put"
+   "et": "päeva",
+   "fa": "روز (در «روز خوبی داشته باشی») | EN: day (in \"Head päeva!\")",
+   "en": "of the day"
   },
   {
    "kind": "sentence",
-   "et": "Ma panen juustu pitsale.",
-   "fa": "پنیر را روی پیتزا می‌گذارم. | EN: I put cheese on the pizza.",
-   "en": "I'm putting cheese on the pizza.",
+   "et": "Head päeva!",
+   "fa": "روز خوبی داشته باشی! | EN: Have a nice day!",
+   "en": "Have a good day!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "lõikan",
-   "fa": "می‌بُرم | EN: I cut",
-   "en": "I will cut"
+   "et": "härra",
+   "fa": "آقا | EN: Mr, sir",
+   "en": "Mr."
   },
   {
    "kind": "sentence",
-   "et": "Ma lõikan sibulat.",
-   "fa": "پیاز خرد می‌کنم. | EN: I'm cutting onion.",
-   "en": "I'll cut the onions.",
+   "et": "Tere päevast, härra!",
+   "fa": "روز بخیر، آقا! | EN: Good afternoon, sir!",
+   "en": "Good afternoon, sir!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "valmis",
-   "fa": "آماده | EN: ready",
-   "en": "prepared"
+   "et": "ülehomme",
+   "fa": "پس‌فردا | EN: the day after tomorrow",
+   "en": "the day after tomorrow"
   },
   {
+   "kind": "word",
+   "et": "mine",
+   "fa": "برو! | EN: go! (to one person)",
+   "en": "let's go"
+  },
+  {
+   "kind": "word",
+   "et": "teen",
+   "fa": "انجام می‌دهم، می‌کنم | EN: I do",
+   "en": "teenager"
+  },
+  {
    "kind": "sentence",
-   "et": "Pitsa on valmis!",
-   "fa": "پیتزا آماده است! | EN: The pizza is ready!",
-   "en": "The pizza is ready!",
+   "et": "Ma teen kohe.",
+   "fa": "الان انجامش می‌دهم. | EN: I'll do it right away.",
+   "en": "I'll do it right now.",
    "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "väike",
+   "fa": "کوچک | EN: small",
+   "en": "a little"
+  },
+  {
+   "kind": "word",
+   "et": "kohv",
+   "fa": "قهوه | EN: coffee",
+   "en": "the coffee"
+  },
+  {
+   "kind": "word",
+   "et": "šokolaad",
+   "fa": "شکلات | EN: chocolate",
+   "en": "chocolates"
+  },
+  {
+   "kind": "word",
+   "et": "banaan",
+   "fa": "موز | EN: banana",
+   "en": "a banana"
+  },
+  {
+   "kind": "word",
+   "et": "limonaad",
+   "fa": "لیموناد | EN: lemonade",
+   "en": "limonade"
   },
   {
    "kind": "word",
-   "et": "ootan",
-   "fa": "منتظرم، صبر می‌کنم | EN: I wait",
-   "en": "I'm waiting."
+   "et": "neiu",
+   "fa": "دختر جوان، خانم جوان | EN: young woman, miss",
+   "en": "girlie"
   },
   {
    "kind": "sentence",
-   "et": "Ma ootan kullerit.",
-   "fa": "منتظر پیک هستم. | EN: I'm waiting for the courier.",
-   "en": "I'm waiting for the courier.",
+   "et": "Tere, neiu!",
+   "fa": "سلام، خانم جوان! | EN: Hello, miss!",
+   "en": "Hello, girl!",
    "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "oodake",
-   "fa": "صبر کنید! (رسمی، یا جمع) | EN: wait! (formal / plural)",
-   "en": "Please wait"
+   "et": "vähe",
+   "fa": "کم | EN: little, not much",
+   "en": "a little"
   },
   {
    "kind": "sentence",
-   "et": "Palun oodake üks hetk!",
-   "fa": "لطفاً یک لحظه صبر کنید! | EN: Please wait a moment!",
-   "en": "Please wait a moment!",
+   "et": "Kohvi on vähe.",
+   "fa": "قهوه کم است. | EN: There is little coffee.",
+   "en": "There is not much coffee.",
    "gec": "ok"
   }
  ]

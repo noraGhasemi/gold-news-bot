@@ -288,34 +288,14 @@
    "kk"
   ],
   [
-   "👩",
-   "Piret",
-   "پیرت (اسم زنانه)",
-   "Nägemist, Piret!",
-   "خداحافظ، پیرت!",
-   "Piret (a woman's name)",
-   "Goodbye, Piret!",
-   "own"
-  ],
-  [
-   "👩‍🦰",
-   "Ülle",
-   "اوله (اسم زنانه)",
-   "Tere, Ülle!",
-   "سلام، اوله!",
-   "Ülle (a woman's name)",
-   "Hello, Ülle!",
-   "own"
-  ],
-  [
    "🆘",
    "appi",
    "کمک!؛ وای!",
-   "Ülle: Appi!",
-   "اوله: وای!",
+   "Appi! Kell on juba üksteist!",
+   "وای! ساعت دیگر یازده است!",
    "help!; oh dear!",
-   "Ülle: Oh dear!",
-   "kk"
+   "Oh no! It is already eleven!",
+   "own"
   ],
   [
    "2️⃣",
@@ -496,9 +476,7 @@
      "noormees",
      "neiu",
      "reisija",
-     "reisisaatja",
-     "Piret",
-     "Ülle"
+     "reisisaatja"
     ]
    ],
    "chapter": "1.5"
@@ -583,5 +561,9 @@
    ],
    "chapter": "1.5"
   }
+ ],
+ "names_skipped": [
+  "Piret",
+  "Ülle"
  ]
 }

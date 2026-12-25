@@ -127,6 +127,24 @@ def format7(path, lesson):
     return problems
 
 
+# Learner (2026-12-25): no person names in new lessons, not as cards and not in sentences, even where
+# Keeleklikk says them. Lessons list the names they leave out in "names_skipped".
+PERSON_NAMES = {n.lower() for n in ALLOWED - {"Anna", "Pizza", "Tallinn", "Mere", "Tamm", "Kask"}}  # anna = give! | {"jaan", "ants", "piret", "ülle"}
+
+
+def no_names(path, lesson):
+    names = set(PERSON_NAMES)
+    for other in Path(path).parent.glob("lesson*.json"):
+        names.update(n.lower() for n in json.load(open(other, encoding="utf-8")).get("names_skipped", []))
+    names.update(n.lower() for n in lesson.get("names_skipped", []))
+    bad = []
+    for w in lesson["words"] + lesson.get("extra", []) + lesson.get("review", []):
+        hits = [t for t in et_tokens(w[1]) + (et_tokens(w[3]) if len(w) > 3 else []) if t.lower() in names and t[:1].isupper()]
+        if hits:
+            bad.append(f"{w[1]}: {hits}")
+    return [f"person names are not taught or used (learner, 2026-12-25): {bad}"] if bad else []
+
+
 def format8(path, lesson):
     """Every Keeleklikk word form in course order; sentences never repeat; made sentences use only taught words."""
     problems = []
@@ -144,7 +162,9 @@ def format8(path, lesson):
         problems.append(f"word range must start at {start}, starts at {lesson['kk_words']['from']}")
     # forms an earlier lesson already taught as an extra family word are not cards again
     taught_extra = {w[1].lower() for num, o in lessons.items() if num < lesson["num"] for w in o.get("extra", [])}
-    want = [f for f in order[lesson["kk_words"]["from"]:lesson["kk_words"]["to"] + 1] if f.lower() not in taught_extra]
+    skipped = {n.lower() for n in lesson.get("names_skipped", [])}
+    want = [f for f in order[lesson["kk_words"]["from"]:lesson["kk_words"]["to"] + 1]
+            if f.lower() not in taught_extra and f.lower() not in skipped]
     cards = [w[1].lower() for w in lesson["words"]]
     if cards != want:
         problems.append(f"cards are not the Keeleklikk word forms in order: first difference at "
@@ -194,8 +214,8 @@ def format8(path, lesson):
         here = seen_before.get(w[1], known | set(cards[:i + 1]))
         if w[3]:
             sents.append(w[3])
-            if not (w[4].strip() and w[6].strip() and w[7] in ("kk", "own")):
-                problems.append(f"word row {i + 1}: sentence needs fa, en and source kk/own")
+            if not (w[4].strip() and w[6].strip() and w[7] in ("kk", "kk_opt", "own")):
+                problems.append(f"word row {i + 1}: sentence needs fa, en and source kk/kk_opt/own")
             new = [t for t in et_tokens(w[3]) if t.lower() not in here]
             if w[7] == "own" and new:
                 problems.append(f"made sentence for {w[1]!r} uses words not taught yet: {new}")
@@ -424,6 +444,8 @@ def check(path):
         problems += format7(path, lesson)
     if fmt == 8:
         problems += format8(path, lesson)
+    if fmt in (8, 9) and (fmt == 9 or lesson.get("names_skipped") is not None):
+        problems += no_names(path, lesson)
     if fmt == 9:
         problems += format9(path, lesson)
     if fmt == 6:
