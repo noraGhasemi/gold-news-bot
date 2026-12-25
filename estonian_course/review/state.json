@@ -1,9 +1,11 @@
 {
- "asked_for_lesson": 2,
- "asked_at": "2026-12-24T20:05+02:00",
+ "asked_for_lesson": 1,
+ "series": "keeleklikk",
+ "asked_at": "2026-12-25T20:05+02:00",
  "answered": false,
  "also_unanswered": [
-  1
+  "review/archive_v9/quiz_01.json",
+  "review/archive_v9/quiz_02.json"
  ],
- "note": "pizza lesson 2 quiz sent 2026-12-24; the lesson 1 quiz (sent 2026-12-23) is still unanswered: grade both when the learner replies; 2026-12-25: pizza series archived, these quizzes moved to review/archive_v9"
+ "note": "Keeleklikk lesson 1 (whole unit 1) quiz sent 2026-12-25; the two pizza quizzes (archived) are still unanswered: grade any that the learner answers"
 }

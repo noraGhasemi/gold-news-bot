@@ -1,0 +1,334 @@
+{
+ "lesson": 1,
+ "series": "keeleklikk",
+ "asked_at": "2026-12-25T20:05+02:00",
+ "answered": false,
+ "hints_fa": {
+  "I": "گوش کنید و جواب درست را انتخاب کنید. هر صدا دو بار پخش می‌شود.",
+  "II": "متن را بخوانید و جواب درست را انتخاب کنید. بعد جاهای خالی را با کلمه‌های بانک پر کنید (دو کلمه اضافه است).",
+  "III": "کلمه‌ها را مرتب کنید / جمله را منفی کنید / جواب درست را انتخاب کنید.",
+  "IV": "صبح پیش آرایشگر هستید: سلام کنید، بپرسید ساعت چند است، تشکر کنید و تا دوشنبه خداحافظی کنید. ۴ یا ۵ جملهٔ کوتاه.",
+  "V": "اول بلند جواب بدهید، بعد جواب را تایپ کنید."
+ },
+ "instructions": {
+  "I": "Kuulake ja valige õige vastus.",
+  "II": "Lugege teksti ja valige õige vastus.",
+  "II_gaps": "Täitke lüngad. Kasutage sõnu kastist.",
+  "III_order": "Pange sõnad õigesse järjekorda.",
+  "III_negative": "Muutke lause eitavaks.",
+  "III_choice": "Valige õige vastus.",
+  "IV": "Kirjutage.",
+  "V": "Vastake."
+ },
+ "listening": [
+  {
+   "n": "I.1",
+   "audio": [
+    "Tere õhtust, proua!",
+    "Tere õhtust!"
+   ],
+   "q": "Tere …!",
+   "options": {
+    "a": "hommikust",
+    "b": "päevast",
+    "c": "õhtust"
+   },
+   "key": "c"
+  },
+  {
+   "n": "I.2",
+   "audio": [
+    "Vabandage, mis kell on?",
+    "Kell on veerand kümme."
+   ],
+   "q": "Mis kell on?",
+   "options": {
+    "a": "9:15",
+    "b": "10:15",
+    "c": "9:45"
+   },
+   "key": "a"
+  },
+  {
+   "n": "I.3",
+   "audio": [
+    "Nägemist! Esmaspäevani!"
+   ],
+   "q": "Mis päev?",
+   "options": {
+    "a": "neljapäev",
+    "b": "esmaspäev",
+    "c": "pühapäev"
+   },
+   "key": "b"
+  },
+  {
+   "n": "I.4",
+   "audio": [
+    "Kohvi?",
+    "Ei, aitäh, ma ei joo enam kohvi. Ma tahan šokolaadi."
+   ],
+   "q": "Ma tahan …",
+   "options": {
+    "a": "☕",
+    "b": "🍫",
+    "c": "🍌"
+   },
+   "key": "b"
+  },
+  {
+   "n": "I.5",
+   "audio": [
+    "Helista mulle homme!",
+    "Olgu, ma helistan homme."
+   ],
+   "q": "Ma helistan …",
+   "options": {
+    "a": "kohe",
+    "b": "homme",
+    "c": "ülehomme"
+   },
+   "key": "b"
+  }
+ ],
+ "reading": {
+  "text": [
+   "Ema: Tere hommikust, kullake! Tule kohe siia!",
+   "Laps: Tere-tere! Kohe tulen.",
+   "Ema: Istu, palun. Kohvi?",
+   "Laps: Ei, aitäh, ma ei taha kohvi. Limonaadi, palun!",
+   "Ema: Limonaadi pole.",
+   "Laps: Pole hullu. Siis šokolaadi!",
+   "Ema: Ära söö šokolaadi! Söö banaani!",
+   "Laps: Olgu. Aitäh, ema!",
+   "Ema: Palun! Oi, kell on juba pool kaheksa!",
+   "Laps: Appi! Head aega, ema!"
+  ],
+  "questions": [
+   {
+    "n": "II.1",
+    "q": "Laps ei taha …",
+    "options": {
+     "a": "kohvi",
+     "b": "limonaadi",
+     "c": "banaani"
+    },
+    "key": "a"
+   },
+   {
+    "n": "II.2",
+    "q": "Limonaadi …",
+    "options": {
+     "a": "on palju",
+     "b": "pole",
+     "c": "on vähe"
+    },
+    "key": "b"
+   },
+   {
+    "n": "II.3",
+    "q": "Ema: «Söö …!»",
+    "options": {
+     "a": "šokolaadi",
+     "b": "banaani",
+     "c": "kohvi"
+    },
+    "key": "b"
+   },
+   {
+    "n": "II.4",
+    "q": "Mis kell on?",
+    "options": {
+     "a": "7:30",
+     "b": "8:30",
+     "c": "6:30"
+    },
+    "key": "a"
+   }
+  ],
+  "bank": [
+   "väärt",
+   "andeks",
+   "niimoodi",
+   "kuhu",
+   "homseni",
+   "jah"
+  ],
+  "gaps": [
+   {
+    "n": "II.5",
+    "s": "Andke ___, proua!",
+    "key": "andeks"
+   },
+   {
+    "n": "II.6",
+    "s": "Tänu pole ___.",
+    "key": "väärt"
+   },
+   {
+    "n": "II.7",
+    "s": "Ära tee ___!",
+    "key": "niimoodi"
+   },
+   {
+    "n": "II.8",
+    "s": "___ ma istun?",
+    "key": "kuhu"
+   }
+  ]
+ },
+ "grammar": [
+  {
+   "n": "III.1",
+   "type": "order",
+   "words": [
+    "siia",
+    "tule",
+    "kohe"
+   ],
+   "key": [
+    "Tule kohe siia!",
+    "Tule siia kohe!",
+    "Kohe tule siia!"
+   ]
+  },
+  {
+   "n": "III.2",
+   "type": "order",
+   "words": [
+    "mulle",
+    "homme",
+    "helista"
+   ],
+   "key": [
+    "Helista mulle homme!",
+    "Homme helista mulle!",
+    "Helista homme mulle!"
+   ]
+  },
+  {
+   "n": "III.3",
+   "type": "order",
+   "words": [
+    "ei",
+    "ma",
+    "enam",
+    "šokolaadi",
+    "taha"
+   ],
+   "key": [
+    "Ma ei taha enam šokolaadi.",
+    "Ma enam ei taha šokolaadi.",
+    "Šokolaadi ma enam ei taha.",
+    "Ma ei taha šokolaadi enam."
+   ]
+  },
+  {
+   "n": "III.4",
+   "type": "negative",
+   "s": "Söö banaani!",
+   "key": [
+    "Ära söö banaani!"
+   ]
+  },
+  {
+   "n": "III.5",
+   "type": "negative",
+   "s": "Ma tulen kohe.",
+   "key": [
+    "Ma ei tule kohe."
+   ]
+  },
+  {
+   "n": "III.6",
+   "type": "negative",
+   "s": "Ma helistan homme.",
+   "key": [
+    "Ma ei helista homme."
+   ]
+  },
+  {
+   "n": "III.7",
+   "type": "choice",
+   "q": "laupäev, …, esmaspäev",
+   "options": {
+    "a": "pühapäev",
+    "b": "reede",
+    "c": "teisipäev"
+   },
+   "key": "a"
+  },
+  {
+   "n": "III.8",
+   "type": "choice",
+   "q": "märts, …, mai",
+   "options": {
+    "a": "august",
+    "b": "aprill",
+    "c": "juuni"
+   },
+   "key": "b"
+  },
+  {
+   "n": "III.9",
+   "type": "choice",
+   "q": "— Joo kohvi! — Olgu, ma … kohvi.",
+   "options": {
+    "a": "joo",
+    "b": "joon",
+    "c": "ära joo"
+   },
+   "key": "b"
+  },
+  {
+   "n": "III.10",
+   "type": "choice",
+   "q": "noor ↔ …",
+   "options": {
+    "a": "suur",
+    "b": "väike",
+    "c": "vana"
+   },
+   "key": "c"
+  }
+ ],
+ "writing": {
+  "n": "IV",
+  "task": "Kirjutage 4–5 lauset. 🌅 Hommik. Juuksur, klient. 1) Tere! 2) Mis kell on? 3) Aitäh! 4) Head aega … esmaspäevani!",
+  "key": [
+   "Tere hommikust!",
+   "Vabandage, mis kell on?",
+   "Kell on pool üheksa.",
+   "Suur aitäh!",
+   "Head aega! Esmaspäevani!"
+  ]
+ },
+ "speaking": [
+  {
+   "n": "V.1",
+   "q": "Tere hommikust!",
+   "key": [
+    "Tere hommikust!",
+    "Tere!",
+    "Tere-tere!"
+   ]
+  },
+  {
+   "n": "V.2",
+   "q": "Kohvi?",
+   "key": [
+    "Jah, palun!",
+    "Ei, aitäh!"
+   ]
+  },
+  {
+   "n": "V.3",
+   "q": "Anna andeks!",
+   "key": [
+    "Pole viga!",
+    "Pole hullu!"
+   ]
+  }
+ ],
+ "gec_note": "TartuNLP GEC rewrites 'Istu, palun.' to 'Istuge palun.' (formal/plural); a mother to a child uses 'istu' (Keeleklikk's own 'Istu, palun!'), kept."
+}
