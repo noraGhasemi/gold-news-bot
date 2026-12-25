@@ -109,6 +109,11 @@ get acquainted), lesson 3 = chapter 3, lesson 4 = chapter 4 …; Keeleklikk has 
 - Videos: dialogue and grammar videos are YouTube embeds with no transcript on the page. Words said only in a
   video must be added too (the learner: months, weekdays). Check the video subtitles when www.youtube.com is
   reachable; otherwise say plainly which videos were not checked.
+  2026-12-25: www.youtube.com was allowed, but YouTube answers this cloud server with "Sign in to confirm you're
+  not a bot" (yt-dlp); of the first 4 unit-1 videos, 2 have only automatic captions and 2 have none. Not done:
+  needs the learner's own computer (Remote Control) or the transcripts. Never ask for YouTube/Google cookies.
+  Cross-check that does work: the Keeleklikk dictionary (scratchpad keeleklikk/order.json, refs N.x.y) — all
+  102 non-name unit-1 entries (every word of multi-word heads) are in lesson 1.
 - No person names (learner): not as cards, not in sentences, even where Keeleklikk says them; list them in
   `names_skipped` (check_lesson removes them from the expected order and rejects names in sentences). Replace a
   Keeleklikk line with a name by another Keeleklikk line without one, or a made sentence.
