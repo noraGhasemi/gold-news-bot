@@ -399,6 +399,91 @@
    "neg": "نمی‌آور",
    "imp": "بیاور",
    "imp_neg": "نیاور"
+  },
+  "meeldima": {
+   "fa": "خوش آمدن، پسندیده بودن",
+   "pres": "خوش می‌آی",
+   "neg": "خوش نمی‌آی",
+   "imp": "خوش بیا",
+   "imp_neg": "خوش نیا",
+   "note": "Mulle meeldib … = از … خوشم می‌آید (فاعل فارسی در استونیایی با mulle می‌آید)"
+  },
+  "eelistama": {
+   "fa": "ترجیح دادن",
+   "pres": "ترجیح می‌ده",
+   "neg": "ترجیح نمی‌ده",
+   "imp": "ترجیح بده",
+   "imp_neg": "ترجیح نده"
+  },
+  "proovima": {
+   "fa": "امتحان کردن، چشیدن",
+   "pres": "امتحان می‌کن",
+   "neg": "امتحان نمی‌کن",
+   "imp": "امتحان کن",
+   "imp_neg": "امتحان نکن"
+  },
+  "ostma": {
+   "fa": "خریدن",
+   "pres": "می‌خر",
+   "neg": "نمی‌خر",
+   "imp": "بخر",
+   "imp_neg": "نخر"
+  },
+  "valmistama": {
+   "fa": "آماده کردن، درست کردن",
+   "pres": "آماده می‌کن",
+   "neg": "آماده نمی‌کن",
+   "imp": "آماده کن",
+   "imp_neg": "آماده نکن"
+  },
+  "serveerima": {
+   "fa": "سرو کردن",
+   "pres": "سرو می‌کن",
+   "neg": "سرو نمی‌کن",
+   "imp": "سرو کن",
+   "imp_neg": "سرو نکن"
+  },
+  "jagama": {
+   "fa": "تقسیم کردن",
+   "pres": "تقسیم می‌کن",
+   "neg": "تقسیم نمی‌کن",
+   "imp": "تقسیم کن",
+   "imp_neg": "تقسیم نکن"
+  },
+  "määrima": {
+   "fa": "مالیدن (روی نان)",
+   "pres": "می‌مال",
+   "neg": "نمی‌مال",
+   "imp": "بمال",
+   "imp_neg": "نمال"
+  },
+  "vahustama": {
+   "fa": "زدن (خامه، تخم‌مرغ) تا پف کند",
+   "pres": "هم می‌زن",
+   "neg": "هم نمی‌زن",
+   "imp": "هم بزن",
+   "imp_neg": "هم نزن"
+  },
+  "sulatama": {
+   "fa": "آب کردن، ذوب کردن",
+   "pres": "آب می‌کن",
+   "neg": "آب نمی‌کن",
+   "imp": "آب کن",
+   "imp_neg": "آب نکن"
+  },
+  "pressima": {
+   "fa": "فشردن، آب گرفتن",
+   "pres": "می‌فشار",
+   "neg": "نمی‌فشار",
+   "imp": "بفشار",
+   "imp_neg": "نفشار"
+  },
+  "kaunistama": {
+   "fa": "تزئین کردن",
+   "pres": "تزئین می‌کن",
+   "neg": "تزئین نمی‌کن",
+   "imp": "تزئین کن",
+   "imp_neg": "تزئین نکن"
   }
  },
  "pronouns": {
@@ -655,7 +740,12 @@
    "piisavalt",
    "vähem",
    "sada",
-   "kakssada"
+   "kakssada",
+   "pudel",
+   "portsjon",
+   "teelusikatäis",
+   "supilusikatäis",
+   "näpuotsatäis"
   ],
   "negation": [
    "ei",
@@ -695,7 +785,17 @@
    "kaaluma",
    "kasutama",
    "vajama",
-   "lisama"
+   "lisama",
+   "eelistama",
+   "proovima",
+   "valmistama",
+   "serveerima",
+   "jagama",
+   "määrima",
+   "vahustama",
+   "sulatama",
+   "pressima",
+   "kaunistama"
   ],
   "total_verbs": [
    "võtma",
@@ -721,7 +821,8 @@
   ]
  },
  "case_overrides": {
-  "Pane prügi prügikasti!||prügikasti": "adt"
+  "Pane prügi prügikasti!||prügikasti": "adt",
+  "Ma ostan poest leiba.||leiba": "sg p"
  },
  "fixed_forms": {
   "hommikust": {

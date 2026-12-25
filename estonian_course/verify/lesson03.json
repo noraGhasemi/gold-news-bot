@@ -1,795 +1,1309 @@
 {
  "status": {
-  "gec": "unavailable: HTTP Error 500: Internal Server Error",
+  "gec": "ok",
   "mt": "ok"
  },
- "gec_flagged": 0,
+ "gec_flagged": 1,
  "items": [
   {
    "kind": "word",
-   "et": "mina",
-   "fa": "من | EN: I, me",
-   "en": "I"
+   "et": "piim",
+   "fa": "شیر | EN: milk",
+   "en": "milky"
   },
   {
    "kind": "sentence",
-   "et": "Mina olen Anna, sina oled Mart.",
-   "fa": "من آنا هستم، تو مارت هستی. | EN: I am Anna, you are Mart.",
-   "en": "I'm Anna, you're Mart."
+   "et": "Ma joon kohvi piimaga.",
+   "fa": "قهوه را با شیر می‌خورم. | EN: I drink coffee with milk.",
+   "en": "I have coffee with milk.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "sina",
-   "fa": "تو | EN: you",
-   "en": "you"
+   "et": "mahl",
+   "fa": "آبمیوه | EN: juice",
+   "en": "fruit juice"
   },
   {
    "kind": "sentence",
-   "et": "Sina oled minu sõber.",
-   "fa": "تو دوست من هستی. | EN: You are my friend.",
-   "en": "You're my friend."
+   "et": "Laps tahab mahla.",
+   "fa": "بچه آبمیوه می‌خواهد. | EN: The child wants juice.",
+   "en": "The child wants juice.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "tema",
-   "fa": "او | EN: he, she",
-   "en": "his"
+   "et": "apelsinimahl",
+   "fa": "آب پرتقال | EN: orange juice",
+   "en": "Orange juice"
   },
   {
    "kind": "sentence",
-   "et": "Tema on õpetaja.",
-   "fa": "او معلم است. | EN: She is a teacher.",
-   "en": "He's the teacher."
+   "et": "Üks klaas apelsinimahla, palun!",
+   "fa": "یک لیوان آب پرتقال، لطفاً! | EN: A glass of orange juice, please!",
+   "en": "One glass of orange juice, please!",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "meie",
-   "fa": "ما | EN: we",
-   "en": "our"
+   "et": "õunamahl",
+   "fa": "آب سیب | EN: apple juice",
+   "en": "apple juice"
   },
   {
    "kind": "sentence",
-   "et": "Meie oleme kodus.",
-   "fa": "ما در خانه هستیم. | EN: We are at home.",
-   "en": "We're at home."
+   "et": "Õunamahl on külmkapis.",
+   "fa": "آب سیب توی یخچال است. | EN: The apple juice is in the fridge.",
+   "en": "The apple juice is in the refrigerator.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "teie",
-   "fa": "شما | EN: you (plural, polite)",
-   "en": "your"
+   "et": "kakao",
+   "fa": "کاکائو (نوشیدنی) | EN: cocoa (drink)",
+   "en": "cocoa"
   },
   {
    "kind": "sentence",
-   "et": "Teie olete väga lahke.",
-   "fa": "شما خیلی مهربان هستید. | EN: You are very kind.",
-   "en": "You guys are very kind."
+   "et": "Kakao on kuum ja magus.",
+   "fa": "کاکائو داغ و شیرین است. | EN: The cocoa is hot and sweet.",
+   "en": "The cocoa is hot and sweet.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "nemad",
-   "fa": "آن‌ها | EN: they",
-   "en": "they"
+   "et": "mineraalvesi",
+   "fa": "آب معدنی | EN: mineral water",
+   "en": "Mineral water"
   },
   {
    "kind": "sentence",
-   "et": "Nemad on tööl.",
-   "fa": "آن‌ها سر کار هستند. | EN: They are at work.",
-   "en": "They're at work."
+   "et": "Üks pudel mineraalvett, palun.",
+   "fa": "یک بطری آب معدنی، لطفاً. | EN: A bottle of mineral water, please.",
+   "en": "- One bottle of mineral water, please.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "olema",
-   "fa": "بودن | EN: to be",
-   "en": "be"
+   "et": "mullivesi",
+   "fa": "آب گازدار | EN: sparkling water",
+   "en": "ground water"
   },
   {
    "kind": "sentence",
-   "et": "Ma tahan olla arst.",
-   "fa": "می‌خواهم پزشک باشم. | EN: I want to be a doctor.",
-   "en": "I want to be a doctor."
+   "et": "Ma ei joo mullivett.",
+   "fa": "آب گازدار نمی‌خورم. | EN: I don't drink sparkling water.",
+   "en": "I do not drink carbonated water.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "ma olen",
-   "fa": "من هستم | EN: I am",
-   "en": "I am"
+   "et": "õlu",
+   "fa": "آبجو | EN: beer",
+   "en": "beer"
   },
   {
    "kind": "sentence",
-   "et": "Ma olen väsinud.",
-   "fa": "من خسته‌ام. | EN: I am tired.",
-   "en": "I'm tired."
+   "et": "Õlu on külm.",
+   "fa": "آبجو سرد است. | EN: The beer is cold.",
+   "en": "The beer is cold.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "sa oled",
-   "fa": "تو هستی | EN: you are",
-   "en": "you are"
+   "et": "vein",
+   "fa": "شراب | EN: wine",
+   "en": "the wine"
   },
   {
    "kind": "sentence",
-   "et": "Sa oled täna rõõmus.",
-   "fa": "تو امروز شادی. | EN: You are happy today.",
-   "en": "You're glad today."
+   "et": "Klaas veini, palun.",
+   "fa": "یک لیوان شراب، لطفاً. | EN: A glass of wine, please.",
+   "en": "A glass of wine, please.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "ta on",
-   "fa": "او هست | EN: he/she is",
-   "en": "he is"
+   "et": "siider",
+   "fa": "سیدر (نوشیدنی سیب) | EN: cider",
+   "en": "apple cider"
   },
   {
    "kind": "sentence",
-   "et": "Ta on minu õde.",
-   "fa": "او خواهر من است. | EN: She is my sister.",
-   "en": "She's my sister."
+   "et": "Siider on magus.",
+   "fa": "سیدر شیرین است. | EN: The cider is sweet.",
+   "en": "- Cider is sweet.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "me oleme",
-   "fa": "ما هستیم | EN: we are",
-   "en": "we are"
+   "et": "koor",
+   "fa": "خامه | EN: cream",
+   "en": "chorale"
   },
   {
    "kind": "sentence",
-   "et": "Me oleme Eestis.",
-   "fa": "ما در استونی هستیم. | EN: We are in Estonia.",
-   "en": "We're in Estonia."
+   "et": "Palun kohvi koorega.",
+   "fa": "قهوه با خامه، لطفاً. | EN: Coffee with cream, please.",
+   "en": "I'd like a coffee with cream, please.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "te olete",
-   "fa": "شما هستید | EN: you are",
-   "en": "you are"
+   "et": "vahukoor",
+   "fa": "خامهٔ زده‌شده | EN: whipped cream",
+   "en": "whipping cream"
   },
   {
    "kind": "sentence",
-   "et": "Kas te olete õpetaja?",
-   "fa": "آیا شما معلم هستید؟ | EN: Are you a teacher?",
-   "en": "Are you a teacher?"
+   "et": "Vahukoor on pehme.",
+   "fa": "خامهٔ زده‌شده نرم است. | EN: The whipped cream is soft.",
+   "en": "The whipped cream is soft.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "nad on",
-   "fa": "آن‌ها هستند | EN: they are",
-   "en": "they are"
+   "et": "hapukoor",
+   "fa": "خامهٔ ترش | EN: sour cream",
+   "en": "sour cream"
   },
   {
    "kind": "sentence",
-   "et": "Nad on Tartus.",
-   "fa": "آن‌ها در تارتو هستند. | EN: They are in Tartu.",
-   "en": "They're in Tartu."
+   "et": "Pane natuke hapukoort!",
+   "fa": "کمی خامهٔ ترش بریز! | EN: Put in a little sour cream!",
+   "en": "Put some sour cream on it!",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "nimi",
-   "fa": "اسم | EN: name",
-   "en": "name"
+   "et": "jogurt",
+   "fa": "ماست | EN: yogurt",
+   "en": "yoghurt"
   },
   {
    "kind": "sentence",
-   "et": "Minu nimi on Mart.",
-   "fa": "اسم من مارت است. | EN: My name is Mart.",
-   "en": "My name is Mart."
+   "et": "Ma söön jogurtit.",
+   "fa": "ماست می‌خورم. | EN: I'm eating yogurt.",
+   "en": "I am eating yogurt.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Mis su nimi on?",
-   "fa": "اسمت چیست؟ | EN: What is your name?",
-   "en": "What's your name?"
+   "et": "kefiir",
+   "fa": "کفیر (نوشیدنی شیری ترش) | EN: kefir",
+   "en": "kefir"
   },
   {
    "kind": "sentence",
-   "et": "Vabandust, mis su nimi on?",
-   "fa": "ببخشید، اسمت چیست؟ | EN: Excuse me, what is your name?",
-   "en": "Sorry, what's your name?"
+   "et": "Kefiir on hapu.",
+   "fa": "کفیر ترش است. | EN: The kefir is sour.",
+   "en": "- Kefir is sour.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "pärit",
-   "fa": "اهلِ | EN: from (origin)",
-   "en": "from"
+   "et": "kohupiim",
+   "fa": "کشک تازه، پنیر کوارک | EN: curd cheese, quark",
+   "en": "curdled milk"
   },
   {
    "kind": "sentence",
-   "et": "Ma olen pärit Iraanist.",
-   "fa": "من اهل ایرانم. | EN: I am from Iran.",
-   "en": "I'm from Iran."
+   "et": "Kohupiim on värske.",
+   "fa": "کشک تازه است. | EN: The curd cheese is fresh.",
+   "en": "The cottage cheese is fresh.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Iraan",
-   "fa": "ایران | EN: Iran",
-   "en": "Iran"
+   "et": "kodujuust",
+   "fa": "پنیر کاتیج | EN: cottage cheese",
+   "en": "home cheese"
   },
   {
    "kind": "sentence",
-   "et": "Iraan on suur maa.",
-   "fa": "ایران کشور بزرگی است. | EN: Iran is a big country.",
-   "en": "Iran is a great land."
+   "et": "Ma võtan kodujuustu.",
+   "fa": "پنیر کاتیج برمی‌دارم. | EN: I'll take cottage cheese.",
+   "en": "I'll have the cottage cheese.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "eestlane",
-   "fa": "استونیایی (آدم) | EN: Estonian (person)",
-   "en": "the Estonian"
+   "et": "või",
+   "fa": "کره | EN: butter",
+   "en": "either"
   },
   {
    "kind": "sentence",
-   "et": "Mart on eestlane.",
-   "fa": "مارت استونیایی است. | EN: Mart is Estonian.",
-   "en": "Mart is an Estonian."
+   "et": "Ma panen võid pannile.",
+   "fa": "کره را توی ماهیتابه می‌گذارم. | EN: I put butter in the pan.",
+   "en": "I'm putting the butter in the pan.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "iraanlane",
-   "fa": "ایرانی (آدم) | EN: Iranian (person)",
-   "en": "the Iranian"
+   "et": "muna",
+   "fa": "تخم‌مرغ | EN: egg",
+   "en": "an egg"
   },
   {
    "kind": "sentence",
-   "et": "Ma olen iraanlane.",
-   "fa": "من ایرانی هستم. | EN: I am Iranian.",
-   "en": "I'm Iranian."
+   "et": "Ma tahan kaks muna.",
+   "fa": "دو تا تخم‌مرغ می‌خواهم. | EN: I want two eggs.",
+   "en": "I'd like two eggs.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "Tallinnas",
-   "fa": "در تالین | EN: in Tallinn",
-   "en": "Tallinn"
+   "et": "hommikusöök",
+   "fa": "صبحانه | EN: breakfast",
+   "en": "breakfast time"
   },
   {
    "kind": "sentence",
-   "et": "Ma elan Tallinnas.",
-   "fa": "من در تالین زندگی می‌کنم. | EN: I live in Tallinn.",
-   "en": "I live in Tallinn."
+   "et": "Hommikusöök on valmis!",
+   "fa": "صبحانه آماده است! | EN: Breakfast is ready!",
+   "en": "Breakfast is ready!",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kodus",
-   "fa": "در خانه | EN: at home",
-   "en": "home"
+   "et": "leib",
+   "fa": "نان سیاه (چاودار) | EN: rye bread",
+   "en": "bread"
   },
   {
    "kind": "sentence",
-   "et": "Isa on kodus.",
-   "fa": "پدر در خانه است. | EN: Dad is at home.",
-   "en": "Dad's home."
+   "et": "Leib on värske.",
+   "fa": "نان سیاه تازه است. | EN: The rye bread is fresh.",
+   "en": "- The bread is fresh.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "tööl",
-   "fa": "سر کار | EN: at work",
-   "en": "at work"
+   "et": "sai",
+   "fa": "نان سفید | EN: white bread",
+   "en": "I got it"
   },
   {
    "kind": "sentence",
-   "et": "Ema on tööl.",
-   "fa": "مادر سر کار است. | EN: Mom is at work.",
-   "en": "Mom's at work."
+   "et": "Ma söön saia võiga.",
+   "fa": "نان سفید را با کره می‌خورم. | EN: I eat white bread with butter.",
+   "en": "I'm going to eat bread with butter.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "õpilane",
-   "fa": "دانش‌آموز، زبان‌آموز | EN: student, learner",
-   "en": "student"
+   "et": "röstsai",
+   "fa": "نان تُست | EN: toast",
+   "en": "croissant"
   },
   {
    "kind": "sentence",
-   "et": "Ma olen eesti keele õpilane.",
-   "fa": "من زبان‌آموزِ زبان استونیایی هستم. | EN: I am a student of Estonian.",
-   "en": "I'm a student of Estonian."
+   "et": "Kaks röstsaia, palun.",
+   "fa": "دو تا نان تُست، لطفاً. | EN: Two pieces of toast, please.",
+   "en": "Two slices of toast, please.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "õpetaja",
-   "fa": "معلم | EN: teacher",
-   "en": "teacher"
+   "et": "võileib",
+   "fa": "ساندویچ (نان با کره و…) | EN: sandwich",
+   "en": "a sandwich"
   },
   {
    "kind": "sentence",
-   "et": "Õpetaja on klassis.",
-   "fa": "معلم در کلاس است. | EN: The teacher is in the classroom.",
-   "en": "The teacher is in class."
+   "et": "Ma teen kaks võileiba.",
+   "fa": "دو تا ساندویچ درست می‌کنم. | EN: I'm making two sandwiches.",
+   "en": "I'm gonna make two sandwiches.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "arst",
-   "fa": "پزشک | EN: doctor",
-   "en": "doctor"
+   "et": "vorst",
+   "fa": "سوسیس، کالباس | EN: sausage",
+   "en": "sausages"
   },
   {
    "kind": "sentence",
-   "et": "Arst on haiglas.",
-   "fa": "پزشک در بیمارستان است. | EN: The doctor is at the hospital.",
-   "en": "The doctor is in the hospital."
+   "et": "Võileib vorstiga, palun.",
+   "fa": "ساندویچ با کالباس، لطفاً. | EN: A sandwich with sausage, please.",
+   "en": "A sandwich with sausage, please.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "müüja",
-   "fa": "فروشنده | EN: shop assistant",
-   "en": "seller"
+   "et": "puder",
+   "fa": "فرنی، حلیم | EN: porridge",
+   "en": "porridge"
   },
   {
    "kind": "sentence",
-   "et": "Müüja on poes.",
-   "fa": "فروشنده در مغازه است. | EN: The shop assistant is in the shop.",
-   "en": "The seller is in the store."
+   "et": "Laps sööb putru.",
+   "fa": "بچه فرنی می‌خورد. | EN: The child is eating porridge.",
+   "en": "The child is eating porridge.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "insener",
-   "fa": "مهندس | EN: engineer",
-   "en": "engineer"
+   "et": "kaerahelbed",
+   "fa": "جو دوسر پرک | EN: oat flakes",
+   "en": "oat flakes"
   },
   {
    "kind": "sentence",
-   "et": "Minu isa on insener.",
-   "fa": "پدرم مهندس است. | EN: My father is an engineer.",
-   "en": "My father is an engineer."
+   "et": "Kaerahelbed on kapis.",
+   "fa": "جو دوسر توی کابینت است. | EN: The oat flakes are in the cupboard.",
+   "en": "Oatmeal is in the cupboard.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "väsinud",
-   "fa": "خسته | EN: tired",
-   "en": "tired"
+   "et": "müsli",
+   "fa": "موسلی | EN: muesli",
+   "en": "muesli"
   },
   {
    "kind": "sentence",
-   "et": "Õhtul olen ma väsinud.",
-   "fa": "عصرها خسته‌ام. | EN: In the evening I am tired.",
-   "en": "In the evening I'm tired."
+   "et": "Ma söön müslit jogurtiga.",
+   "fa": "موسلی را با ماست می‌خورم. | EN: I eat muesli with yogurt.",
+   "en": "I'm having cereal with yoghurt.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "rõõmus",
-   "fa": "شاد | EN: happy, glad",
-   "en": "joyful"
+   "et": "mesi",
+   "fa": "عسل | EN: honey",
+   "en": "the honey"
   },
   {
    "kind": "sentence",
-   "et": "Laps on rõõmus.",
-   "fa": "بچه شاد است. | EN: The child is happy.",
-   "en": "The child is delighted."
+   "et": "Mesi on magus.",
+   "fa": "عسل شیرین است. | EN: Honey is sweet.",
+   "en": "- Honey is sweet.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "kurb",
-   "fa": "غمگین | EN: sad",
-   "en": "sad"
+   "et": "moos",
+   "fa": "مربا | EN: jam",
+   "en": "jams"
   },
   {
    "kind": "sentence",
-   "et": "Miks sa oled kurb?",
-   "fa": "چرا غمگینی؟ | EN: Why are you sad?",
-   "en": "Why are you sad?"
+   "et": "Palun saia moosiga!",
+   "fa": "لطفاً نان سفید با مربا! | EN: White bread with jam, please!",
+   "en": "Please get me some jam!",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "haige",
-   "fa": "مریض | EN: ill, sick",
-   "en": "sick"
+   "et": "omlett",
+   "fa": "املت | EN: omelette",
+   "en": "omelette"
   },
   {
    "kind": "sentence",
-   "et": "Minu vend on haige.",
-   "fa": "برادرم مریض است. | EN: My brother is ill.",
-   "en": "My brother is sick."
+   "et": "Omlett on pannil.",
+   "fa": "املت توی ماهیتابه است. | EN: The omelette is in the pan.",
+   "en": "The omelette is on the pan.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "näljane",
-   "fa": "گرسنه | EN: hungry",
-   "en": "hungry"
+   "et": "praemuna",
+   "fa": "نیمرو | EN: fried egg",
+   "en": "premium egg"
   },
   {
    "kind": "sentence",
-   "et": "Ma olen näljane.",
-   "fa": "من گرسنه‌ام. | EN: I am hungry.",
-   "en": "I'm hungry."
+   "et": "Praemuna on soe.",
+   "fa": "نیمرو گرم است. | EN: The fried egg is warm.",
+   "en": "Praemuna is warm.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "janune",
-   "fa": "تشنه | EN: thirsty",
-   "en": "thirsty"
+   "et": "puuvili",
+   "fa": "میوه | EN: fruit",
+   "en": "fruits"
   },
   {
    "kind": "sentence",
-   "et": "Koer on janune.",
-   "fa": "سگ تشنه است. | EN: The dog is thirsty.",
-   "en": "The dog is thirsty."
+   "et": "Laps sööb palju puuvilju.",
+   "fa": "بچه میوهٔ زیادی می‌خورد. | EN: The child eats a lot of fruit.",
+   "en": "The child eats a lot of fruit.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "siin",
-   "fa": "این‌جا | EN: here",
-   "en": "here"
+   "et": "õun",
+   "fa": "سیب | EN: apple",
+   "en": "an apple"
   },
   {
    "kind": "sentence",
-   "et": "Minu kool on siin.",
-   "fa": "مدرسهٔ من این‌جاست. | EN: My school is here.",
-   "en": "My school is here."
+   "et": "Ma lõikan õuna.",
+   "fa": "سیب را می‌بُرم. | EN: I'm cutting the apple.",
+   "en": "I'm cutting the apple.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "seal",
-   "fa": "آن‌جا | EN: there",
-   "en": "there"
+   "et": "apelsin",
+   "fa": "پرتقال | EN: orange",
+   "en": "orange juice"
   },
   {
    "kind": "sentence",
-   "et": "Pank on seal.",
-   "fa": "بانک آن‌جاست. | EN: The bank is there.",
-   "en": "The bank is there."
+   "et": "Ma koorin apelsini.",
+   "fa": "پرتقال را پوست می‌کنم. | EN: I'm peeling the orange.",
+   "en": "I'm peeling an orange.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "ka",
-   "fa": "هم | EN: also, too",
-   "en": "also"
+   "et": "sidrun",
+   "fa": "لیمو | EN: lemon",
+   "en": "lemon juice"
   },
   {
    "kind": "sentence",
-   "et": "Mina olen ka iraanlane.",
-   "fa": "من هم ایرانی هستم. | EN: I am Iranian too.",
-   "en": "I'm Iranian, too."
+   "et": "Sidrun on hapu.",
+   "fa": "لیمو ترش است. | EN: The lemon is sour.",
+   "en": "The lemon is sour.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "lahke",
-   "fa": "مهربان | EN: kind",
-   "en": "kind"
+   "et": "pirn",
+   "fa": "گلابی | EN: pear",
+   "en": "light bulb"
   },
   {
    "kind": "sentence",
-   "et": "Minu naaber on lahke.",
-   "fa": "همسایه‌ام مهربان است. | EN: My neighbour is kind.",
-   "en": "My neighbor is kind."
+   "et": "Pirn on magus.",
+   "fa": "گلابی شیرین است. | EN: The pear is sweet.",
+   "en": "The pear is sweet.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "abielus",
-   "fa": "متأهل | EN: married",
-   "en": "married"
+   "et": "ploom",
+   "fa": "آلو | EN: plum",
+   "en": "plums"
   },
   {
    "kind": "sentence",
-   "et": "Ma olen abielus.",
-   "fa": "من متأهلم. | EN: I am married.",
-   "en": "I'm married."
+   "et": "Ploom on pehme.",
+   "fa": "آلو نرم است. | EN: The plum is soft.",
+   "en": "The Plum is soft.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "vallaline",
-   "fa": "مجرد | EN: single (unmarried)",
-   "en": "single"
+   "et": "maasikas",
+   "fa": "توت‌فرنگی | EN: strawberry",
+   "en": "strawberry"
   },
   {
    "kind": "sentence",
-   "et": "Mart on vallaline.",
-   "fa": "مارت مجرد است. | EN: Mart is single.",
-   "en": "Mart is single."
+   "et": "Maasikad on värsked.",
+   "fa": "توت‌فرنگی‌ها تازه‌اند. | EN: The strawberries are fresh.",
+   "en": "- The strawberries are fresh.",
+   "gec": "ok"
   },
   {
    "kind": "word",
-   "et": "keel",
-   "fa": "زبان | EN: language",
-   "en": "language"
+   "et": "vaarikas",
+   "fa": "تمشک | EN: raspberry",
+   "en": "raspberry"
   },
   {
    "kind": "sentence",
-   "et": "Eesti keel on ilus.",
-   "fa": "زبان استونیایی قشنگ است. | EN: The Estonian language is beautiful.",
-   "en": "Estonian is beautiful."
+   "et": "Ma tahan vaarikaid.",
+   "fa": "تمشک می‌خواهم. | EN: I want raspberries.",
+   "en": "I want some raspberries.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Täna on keelekursuse esimene päev.",
-   "fa": "امروز اولین روز کلاس زبان است. | EN: Today is the first day of the language course.",
-   "en": "Today is the first day of the language course."
+   "kind": "word",
+   "et": "mustikas",
+   "fa": "زغال‌اخته، بلوبری | EN: blueberry",
+   "en": "blueberry"
   },
   {
-   "kind": "text",
-   "et": "Klassis on kümme õpilast.",
-   "fa": "در کلاس ده زبان‌آموز هست. | EN: There are ten students in the class.",
-   "en": "There are ten students in the class."
+   "kind": "sentence",
+   "et": "Mustikad on kausis.",
+   "fa": "بلوبری‌ها توی کاسه‌اند. | EN: The blueberries are in the bowl.",
+   "en": "The blueberries are in the bowl.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Õpetaja ütleb: tere! Mina olen Liisa.",
-   "fa": "معلم می‌گوید: سلام! من لیزا هستم. | EN: The teacher says: hello! I am Liisa.",
-   "en": "The teacher says: hello! I'm Liisa."
+   "kind": "word",
+   "et": "kirss",
+   "fa": "گیلاس | EN: cherry",
+   "en": "the cherry"
   },
   {
-   "kind": "text",
-   "et": "Ma olen teie õpetaja.",
-   "fa": "من معلم شما هستم. | EN: I am your teacher.",
-   "en": "I'm your teacher."
+   "kind": "sentence",
+   "et": "Kirsse on palju.",
+   "fa": "گیلاس زیاد است. | EN: There are lots of cherries.",
+   "en": "There are a lot of cherries.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Ma olen eestlane ja ma elan Tallinnas.",
-   "fa": "من استونیایی هستم و در تالین زندگی می‌کنم. | EN: I am Estonian and I live in Tallinn.",
-   "en": "I'm Estonian and I live in Tallinn."
+   "kind": "word",
+   "et": "viinamari",
+   "fa": "انگور (یک دانه) | EN: grape",
+   "en": "grapes"
   },
   {
-   "kind": "text",
-   "et": "Siis küsib ta: mis su nimi on?",
-   "fa": "بعد می‌پرسد: اسمت چیست؟ | EN: Then she asks: what is your name?",
-   "en": "Then he asks: what's your name?"
+   "kind": "sentence",
+   "et": "Viinamarjad on magusad.",
+   "fa": "انگورها شیرین‌اند. | EN: The grapes are sweet.",
+   "en": "The grapes are sweet.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Minu nimi on Sara.",
-   "fa": "اسم من سارا است. | EN: My name is Sara.",
-   "en": "My name is Sara."
+   "kind": "word",
+   "et": "arbuus",
+   "fa": "هندوانه | EN: watermelon",
+   "en": "water melon"
   },
   {
-   "kind": "text",
-   "et": "Ma olen iraanlane, ma olen pärit Teheranist.",
-   "fa": "من ایرانی‌ام، اهل تهرانم. | EN: I am Iranian, I am from Tehran.",
-   "en": "I'm Iranian, I'm from Tehran."
+   "kind": "sentence",
+   "et": "Arbuus on suur ja raske.",
+   "fa": "هندوانه بزرگ و سنگین است. | EN: The watermelon is big and heavy.",
+   "en": "The watermelon is big and heavy.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Iraan on kaugel, aga Eesti on nüüd minu kodu.",
-   "fa": "ایران دور است، اما استونی حالا خانهٔ من است. | EN: Iran is far away, but Estonia is now my home.",
-   "en": "Iran is far away, but Estonia is my home now."
+   "kind": "word",
+   "et": "magustoit",
+   "fa": "دسر | EN: dessert",
+   "en": "desserts"
   },
   {
-   "kind": "text",
-   "et": "Kas sina oled ka iraanlane?",
-   "fa": "تو هم ایرانی هستی؟ | EN: Are you Iranian too?",
-   "en": "Are you an Iranian, too?"
+   "kind": "sentence",
+   "et": "Mis on magustoit?",
+   "fa": "دسر چیست؟ | EN: What is the dessert?",
+   "en": "What is dessert?",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Ei, mina olen pärit Ukrainast.",
-   "fa": "نه، من اهل اوکراین هستم. | EN: No, I am from Ukraine.",
-   "en": "No, I come from Ukraine."
+   "kind": "word",
+   "et": "kook",
+   "fa": "کیک | EN: cake",
+   "en": "cookie"
   },
   {
-   "kind": "text",
-   "et": "Tema nimi on Olga.",
-   "fa": "اسم او اولگا است. | EN: Her name is Olga.",
-   "en": "Her name is Olga."
+   "kind": "sentence",
+   "et": "Kook on maitsev!",
+   "fa": "کیک خوشمزه است! | EN: The cake is delicious!",
+   "en": "- The cake is delicious!",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Olga on arst.",
-   "fa": "اولگا پزشک است. | EN: Olga is a doctor.",
-   "en": "Olga is a doctor."
+   "kind": "word",
+   "et": "šokolaadikook",
+   "fa": "کیک شکلاتی | EN: chocolate cake",
+   "en": "a chocolate cake"
   },
   {
-   "kind": "text",
-   "et": "Ta on haiglas tööl, aga täna on ta siin.",
-   "fa": "او در بیمارستان کار می‌کند، اما امروز این‌جاست. | EN: She works at the hospital, but today she is here.",
-   "en": "He's at work in the hospital, but today he's here."
+   "kind": "sentence",
+   "et": "Üks tükk šokolaadikooki, palun.",
+   "fa": "یک تکه کیک شکلاتی، لطفاً. | EN: A piece of chocolate cake, please.",
+   "en": "One piece of chocolate cake, please.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Klassis on ka üks mees.",
-   "fa": "در کلاس یک مرد هم هست. | EN: There is also a man in the class.",
-   "en": "There's a guy in the class, too."
+   "kind": "word",
+   "et": "tort",
+   "fa": "کیک چندلایه (مثل کیک تولد) | EN: gateau, layer cake",
+   "en": "torte"
   },
   {
-   "kind": "text",
-   "et": "Ta on insener.",
-   "fa": "او مهندس است. | EN: He is an engineer.",
-   "en": "He's an engineer."
+   "kind": "sentence",
+   "et": "Tort on suur.",
+   "fa": "کیک بزرگ است. | EN: The cake is big.",
+   "en": "The cake is big.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Tema naine on müüja.",
-   "fa": "همسرش فروشنده است. | EN: His wife is a shop assistant.",
-   "en": "His wife is a seller."
+   "kind": "word",
+   "et": "küpsis",
+   "fa": "بیسکویت، کلوچه | EN: biscuit, cookie",
+   "en": "cookies"
   },
   {
-   "kind": "text",
-   "et": "Nad on abielus.",
-   "fa": "آن‌ها متأهل هستند. | EN: They are married.",
-   "en": "They're married."
+   "kind": "sentence",
+   "et": "Küpsised on karbis.",
+   "fa": "بیسکویت‌ها توی جعبه‌اند. | EN: The biscuits are in the box.",
+   "en": "The cookies are in the box.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Sara on vallaline.",
-   "fa": "سارا مجرد است. | EN: Sara is single.",
-   "en": "Sara's single."
+   "kind": "word",
+   "et": "jäätis",
+   "fa": "بستنی | EN: ice cream",
+   "en": "icecream"
   },
   {
-   "kind": "text",
-   "et": "Õpetaja küsib: kas te olete väsinud?",
-   "fa": "معلم می‌پرسد: خسته هستید؟ | EN: The teacher asks: are you tired?",
-   "en": "The teacher asks: are you tired?"
+   "kind": "sentence",
+   "et": "Jäätis on sügavkülmikus.",
+   "fa": "بستنی توی فریزر است. | EN: The ice cream is in the freezer.",
+   "en": "The ice cream is in the freezer.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Ei, me oleme rõõmsad!",
-   "fa": "نه، ما شادیم! | EN: No, we are happy!",
-   "en": "No, we're glad!"
+   "kind": "word",
+   "et": "pannkook",
+   "fa": "پنکیک | EN: pancake",
+   "en": "pancakes"
   },
   {
-   "kind": "text",
-   "et": "Olga on veidi kurb.",
-   "fa": "اولگا کمی غمگین است. | EN: Olga is a little sad.",
-   "en": "Olga is a little sad."
+   "kind": "sentence",
+   "et": "Ma teen pannkooke.",
+   "fa": "پنکیک درست می‌کنم. | EN: I'm making pancakes.",
+   "en": "I am making pancakes.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Tema laps on kodus haige.",
-   "fa": "بچه‌اش در خانه مریض است. | EN: Her child is ill at home.",
-   "en": "His child is sick at home."
+   "kind": "word",
+   "et": "vahvel",
+   "fa": "وافل | EN: waffle",
+   "en": "waffle"
   },
   {
-   "kind": "text",
-   "et": "Õpetaja on väga lahke.",
-   "fa": "معلم خیلی مهربان است. | EN: The teacher is very kind.",
-   "en": "The teacher is very kind."
+   "kind": "sentence",
+   "et": "Vahvel vahukoorega, palun.",
+   "fa": "وافل با خامهٔ زده‌شده، لطفاً. | EN: A waffle with whipped cream, please.",
+   "en": "Waffle with whipped cream, please.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Kell on üksteist ja me oleme näljased.",
-   "fa": "ساعت یازده است و ما گرسنه‌ایم. | EN: It is eleven o'clock and we are hungry.",
-   "en": "It's eleven o'clock and we're hungry."
+   "kind": "word",
+   "et": "saiake",
+   "fa": "نان شیرینی کوچک | EN: bun, pastry",
+   "en": "baked goods"
   },
   {
-   "kind": "text",
-   "et": "Sara on ka janune.",
-   "fa": "سارا هم تشنه است. | EN: Sara is thirsty too.",
-   "en": "Sara's thirsty too."
+   "kind": "sentence",
+   "et": "Saiakesed on värsked.",
+   "fa": "نان شیرینی‌ها تازه‌اند. | EN: The buns are fresh.",
+   "en": "- The pastries are fresh.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Kohvik on seal.",
-   "fa": "کافه آن‌جاست. | EN: The café is there.",
-   "en": "The cafeteria is there."
+   "kind": "word",
+   "et": "kringel",
+   "fa": "کرینگل (نان شیرینی بافته) | EN: kringle (braided sweet bread)",
+   "en": "kringel"
   },
   {
-   "kind": "text",
-   "et": "Nemad lähevad kohvikusse.",
-   "fa": "آن‌ها به کافه می‌روند. | EN: They go to the café.",
-   "en": "They're the ones going to the cafe."
+   "kind": "sentence",
+   "et": "Ema teeb kringlit.",
+   "fa": "مادر کرینگل درست می‌کند. | EN: Mum is making a kringle.",
+   "en": "Mum is making a cringle.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Meie jääme klassi.",
-   "fa": "ما در کلاس می‌مانیم. | EN: We stay in the classroom.",
-   "en": "We'll stay in class."
+   "kind": "word",
+   "et": "puding",
+   "fa": "پودینگ | EN: pudding",
+   "en": "puddings"
   },
   {
-   "kind": "text",
-   "et": "Õpetaja küsib: mis keel see on?",
-   "fa": "معلم می‌پرسد: این چه زبانی است؟ | EN: The teacher asks: what language is this?",
-   "en": "The teacher asks: what language is that?"
+   "kind": "sentence",
+   "et": "Ma tahan pudingit.",
+   "fa": "پودینگ می‌خواهم. | EN: I want pudding.",
+   "en": "I want some pudding.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "See on eesti keel.",
-   "fa": "این زبان استونیایی است. | EN: This is the Estonian language.",
-   "en": "It's Estonian."
+   "kind": "word",
+   "et": "küpsetuspulber",
+   "fa": "بکینگ پودر | EN: baking powder",
+   "en": "baking powder"
   },
   {
-   "kind": "text",
-   "et": "Eesti keel on raske, aga ilus.",
-   "fa": "زبان استونیایی سخت اما قشنگ است. | EN: Estonian is difficult but beautiful.",
-   "en": "Estonian is hard, but beautiful."
+   "kind": "sentence",
+   "et": "Küpsetuspulber on kapis.",
+   "fa": "بکینگ پودر توی کابینت است. | EN: The baking powder is in the cupboard.",
+   "en": "Baking powder is in the cupboard.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Olema on väga tähtis tegusõna.",
-   "fa": "«بودن» فعل خیلی مهمی است. | EN: \"To be\" is a very important verb.",
-   "en": "To be a very important verb."
+   "kind": "word",
+   "et": "nisujahu",
+   "fa": "آرد گندم | EN: wheat flour",
+   "en": "wheat flour"
   },
   {
-   "kind": "text",
-   "et": "Ma olen, sa oled, ta on.",
-   "fa": "من هستم، تو هستی، او هست. | EN: I am, you are, he/she is.",
-   "en": "I am, you are, he is."
+   "kind": "sentence",
+   "et": "Ma vajan nisujahu.",
+   "fa": "آرد گندم لازم دارم. | EN: I need wheat flour.",
+   "en": "I need some breast milk.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Me oleme, te olete, nad on.",
-   "fa": "ما هستیم، شما هستید، آن‌ها هستند. | EN: We are, you are, they are.",
-   "en": "We are, you are, they are."
+   "kind": "word",
+   "et": "tuhksuhkur",
+   "fa": "پودر قند | EN: icing sugar",
+   "en": "caster sugar"
   },
   {
-   "kind": "text",
-   "et": "Pärast tundi küsib Sara: kas sa oled homme siin?",
-   "fa": "بعد از کلاس سارا می‌پرسد: فردا این‌جا هستی؟ | EN: After class Sara asks: will you be here tomorrow?",
-   "en": "After class, Sara asks: are you here tomorrow?"
+   "kind": "sentence",
+   "et": "Ma panen tuhksuhkrut koogi peale.",
+   "fa": "روی کیک پودر قند می‌ریزم. | EN: I put icing sugar on top of the cake.",
+   "en": "I'm going to put powdered sugar on the cake.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Jah, olen. Ja sina?",
-   "fa": "بله، هستم. و تو؟ | EN: Yes, I will. And you?",
-   "en": "Yes, I am. And you?"
+   "kind": "word",
+   "et": "vanillisuhkur",
+   "fa": "شکر وانیلی | EN: vanilla sugar",
+   "en": "vanilla sugar"
   },
   {
-   "kind": "text",
-   "et": "Mina ka.",
-   "fa": "من هم. | EN: Me too.",
-   "en": "Me too."
+   "kind": "sentence",
+   "et": "Ma lisan vanillisuhkrut.",
+   "fa": "شکر وانیلی اضافه می‌کنم. | EN: I add vanilla sugar.",
+   "en": "I'm adding some vanilla sugar.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Head aega, õpetaja!",
-   "fa": "خداحافظ، معلم! | EN: Goodbye, teacher!",
-   "en": "Good bye, teacher!"
+   "kind": "word",
+   "et": "kakaopulber",
+   "fa": "پودر کاکائو | EN: cocoa powder",
+   "en": "cocoa powder"
   },
   {
-   "kind": "text",
-   "et": "Head aega, õpilased! Homseni!",
-   "fa": "خداحافظ، زبان‌آموزها! تا فردا! | EN: Goodbye, students! See you tomorrow!",
-   "en": "Good bye, students! Until tomorrow!"
+   "kind": "sentence",
+   "et": "Kakaopulber on purgis.",
+   "fa": "پودر کاکائو توی شیشه است. | EN: The cocoa powder is in the jar.",
+   "en": "Cocoa powder is in the jar.",
+   "gec": "ok"
   },
   {
-   "kind": "text",
-   "et": "Sara on väsinud, aga õnnelik.",
-   "fa": "سارا خسته است، اما خوشحال. | EN: Sara is tired but happy.",
-   "en": "Sara's tired, but happy."
+   "kind": "word",
+   "et": "kaneel",
+   "fa": "دارچین | EN: cinnamon",
+   "en": "cinnamon"
   },
   {
-   "kind": "grammar",
-   "et": "Ma olen õpetaja.",
-   "fa": "من معلم هستم.",
-   "en": "I'm a teacher."
+   "kind": "sentence",
+   "et": "Saiake kaneeliga, palun.",
+   "fa": "نان شیرینی با دارچین، لطفاً. | EN: A cinnamon bun, please.",
+   "en": "A cinnamon roll, please.",
+   "gec": "ok"
   },
   {
-   "kind": "grammar",
-   "et": "Sa oled minu õde.",
-   "fa": "تو خواهر من هستی.",
-   "en": "You're my sister."
+   "kind": "word",
+   "et": "rosin",
+   "fa": "کشمش | EN: raisin",
+   "en": "raisin"
   },
   {
-   "kind": "grammar",
-   "et": "Ta on pärit Eestist.",
-   "fa": "او اهل استونی است.",
-   "en": "He's from Estonia."
+   "kind": "sentence",
+   "et": "Ma ei taha rosinaid.",
+   "fa": "کشمش نمی‌خواهم. | EN: I don't want raisins.",
+   "en": "I don't want raisins.",
+   "gec": "ok"
   },
   {
-   "kind": "grammar",
-   "et": "Me oleme õpilased.",
-   "fa": "ما زبان‌آموز هستیم.",
-   "en": "We're students."
+   "kind": "word",
+   "et": "pähkel",
+   "fa": "گردو، مغز (آجیل) | EN: nut",
+   "en": "walnut"
   },
   {
-   "kind": "grammar",
-   "et": "Kas te olete arst?",
-   "fa": "آیا شما پزشک هستید؟",
-   "en": "Are you a doctor?"
+   "kind": "sentence",
+   "et": "Kas koogis on pähkleid?",
+   "fa": "آیا توی کیک گردو هست؟ | EN: Are there nuts in the cake?",
+   "en": "Are there nuts in the cake?",
+   "gec": "ok"
   },
   {
-   "kind": "grammar",
-   "et": "Nad on Tallinnas.",
-   "fa": "آن‌ها در تالین هستند.",
-   "en": "They're in Tallinn."
+   "kind": "word",
+   "et": "mandel",
+   "fa": "بادام | EN: almond",
+   "en": "almonds"
   },
   {
-   "kind": "grammar",
-   "et": "Ma ei ole väsinud.",
-   "fa": "من خسته نیستم.",
-   "en": "I'm not tired."
+   "kind": "sentence",
+   "et": "Mandlid on kõvad.",
+   "fa": "بادام‌ها سفت‌اند. | EN: The almonds are hard.",
+   "en": "The almonds are tough.",
+   "gec": "ok"
   },
   {
-   "kind": "grammar",
-   "et": "Nad ei ole kodus.",
-   "fa": "آن‌ها خانه نیستند.",
-   "en": "They're not home."
+   "kind": "word",
+   "et": "teelusikatäis",
+   "fa": "یک قاشق چای‌خوریِ پر | EN: a teaspoonful",
+   "en": "tablespoonful"
   },
   {
-   "kind": "grammar",
-   "et": "Sa ei ole haige.",
-   "fa": "تو مریض نیستی.",
-   "en": "You're not sick."
+   "kind": "sentence",
+   "et": "Üks teelusikatäis suhkrut, palun.",
+   "fa": "یک قاشق چای‌خوری شکر، لطفاً. | EN: One teaspoonful of sugar, please.",
+   "en": "One teaspoonful of sugar, please.",
+   "gec": "ok"
   },
   {
-   "kind": "grammar",
-   "et": "Ta on pärit Iraanist.",
-   "fa": "او اهل ایران است.",
-   "en": "He's from Iran."
+   "kind": "word",
+   "et": "supilusikatäis",
+   "fa": "یک قاشق غذاخوریِ پر | EN: a tablespoonful",
+   "en": "tablespoonful"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pane üks supilusikatäis mett!",
+   "fa": "یک قاشق غذاخوری عسل بریز! | EN: Put in one tablespoonful of honey!",
+   "en": "Put a tablespoon of honey!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "näpuotsatäis",
+   "fa": "یک ذره (به اندازهٔ نوک انگشت) | EN: a pinch",
+   "en": "a handful of"
+  },
+  {
+   "kind": "sentence",
+   "et": "Näpuotsatäis soola on piisavalt.",
+   "fa": "یک ذره نمک کافی است. | EN: A pinch of salt is enough.",
+   "en": "A pinch of salt will be enough.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "portsjon",
+   "fa": "پُرس | EN: portion",
+   "en": "serving"
+  },
+  {
+   "kind": "sentence",
+   "et": "Üks portsjon friikartuleid, palun.",
+   "fa": "یک پُرس سیب‌زمینی سرخ‌کرده، لطفاً. | EN: One portion of French fries, please.",
+   "en": "One portion of french fries, please.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lõunasöök",
+   "fa": "ناهار | EN: lunch",
+   "en": "luncheon"
+  },
+  {
+   "kind": "sentence",
+   "et": "Lõunasöök on kell kaksteist.",
+   "fa": "ناهار ساعت دوازده است. | EN: Lunch is at twelve.",
+   "en": "Lunch is at twelve o'clock.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "õhtusöök",
+   "fa": "شام | EN: dinner",
+   "en": "dinner"
+  },
+  {
+   "kind": "sentence",
+   "et": "Õhtusöök on kell seitse.",
+   "fa": "شام ساعت هفت است. | EN: Dinner is at seven.",
+   "en": "Dinner is at seven.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "eelroog",
+   "fa": "پیش‌غذا | EN: starter",
+   "en": "appetiser"
+  },
+  {
+   "kind": "sentence",
+   "et": "Eelroog on salat.",
+   "fa": "پیش‌غذا سالاد است. | EN: The starter is a salad.",
+   "en": "The starter is a salad.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pearoog",
+   "fa": "غذای اصلی | EN: main course",
+   "en": "the main course"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas pearoog on kala?",
+   "fa": "آیا غذای اصلی ماهی است؟ | EN: Is the main course fish?",
+   "en": "Is the main course fish?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kohvik",
+   "fa": "کافه | EN: café",
+   "en": "coffee shop"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas kohvik on lahti?",
+   "fa": "آیا کافه باز است؟ | EN: Is the café open?",
+   "en": "Is the coffee shop open?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "toidupood",
+   "fa": "سوپرمارکت، مغازهٔ مواد غذایی | EN: grocery shop",
+   "en": "food store"
+  },
+  {
+   "kind": "sentence",
+   "et": "Toidupood on homme kinni.",
+   "fa": "سوپرمارکت فردا بسته است. | EN: The grocery shop is closed tomorrow.",
+   "en": "The grocery store will be closed tomorrow.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pood",
+   "fa": "مغازه | EN: shop",
+   "en": "the shop"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pood on väike.",
+   "fa": "مغازه کوچک است. | EN: The shop is small.",
+   "en": "The shop is small.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "meeldib",
+   "fa": "خوشش می‌آید (Mulle meeldib = خوشم می‌آید) | EN: is liked (Mulle meeldib = I like)",
+   "en": "I like"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mulle meeldib jäätis.",
+   "fa": "از بستنی خوشم می‌آید. | EN: I like ice cream.",
+   "en": "I like ice-cream.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "maitseb",
+   "fa": "مزه می‌دهد (Mulle maitseb = به من مزه می‌دهد) | EN: tastes good (Mulle maitseb = I like the taste)",
+   "en": "tastes good"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mulle maitseb kohv piimaga.",
+   "fa": "قهوه با شیر به من مزه می‌دهد. | EN: I like coffee with milk.",
+   "en": "I like my coffee with milk in it.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "eelistan",
+   "fa": "ترجیح می‌دهم | EN: I prefer",
+   "en": "I prefer"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma eelistan mahla.",
+   "fa": "آبمیوه را ترجیح می‌دهم. | EN: I prefer juice.",
+   "en": "I prefer juice.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "proovin",
+   "fa": "امتحان می‌کنم، می‌چشم | EN: I try",
+   "en": "I am trying"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma proovin kooki.",
+   "fa": "کیک را امتحان می‌کنم. | EN: I'll try the cake.",
+   "en": "I'm going to try the cake.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ostan",
+   "fa": "می‌خرم | EN: I buy",
+   "en": "I will buy"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma ostan poest leiba.",
+   "fa": "از مغازه نان سیاه می‌خرم. | EN: I buy rye bread at the shop.",
+   "en": "I buy bread at the store.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "valmistan",
+   "fa": "آماده می‌کنم، درست می‌کنم | EN: I prepare",
+   "en": "I prepare"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma valmistan hommikusööki.",
+   "fa": "صبحانه آماده می‌کنم. | EN: I'm preparing breakfast.",
+   "en": "I am preparing breakfast.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "serveerin",
+   "fa": "سرو می‌کنم | EN: I serve",
+   "en": "serve"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma serveerin magustoitu.",
+   "fa": "دسر را سرو می‌کنم. | EN: I'm serving the dessert.",
+   "en": "I'll serve dessert.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "jagan",
+   "fa": "تقسیم می‌کنم | EN: I share, I divide",
+   "en": "I share"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma jagan kooki lastega.",
+   "fa": "کیک را با بچه‌ها تقسیم می‌کنم. | EN: I share the cake with the children.",
+   "en": "I'm going to share the cake with the kids.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "määrin",
+   "fa": "می‌مالم (روی نان) | EN: I spread",
+   "en": "I decree"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma määrin võid leivale.",
+   "fa": "روی نان کره می‌مالم. | EN: I spread butter on the bread.",
+   "en": "I spread butter on the bread.",
+   "gec": "Ma määri võid leivale."
+  },
+  {
+   "kind": "word",
+   "et": "vahustan",
+   "fa": "هم می‌زنم تا پف کند | EN: I whip",
+   "en": "to foam"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma vahustan koort.",
+   "fa": "خامه را هم می‌زنم تا پف کند. | EN: I'm whipping the cream.",
+   "en": "I'm whipping the cream.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sulatan",
+   "fa": "آب می‌کنم، ذوب می‌کنم | EN: I melt",
+   "en": "melted"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma sulatan šokolaadi.",
+   "fa": "شکلات را آب می‌کنم. | EN: I'm melting chocolate.",
+   "en": "I'll melt some chocolate.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pressin",
+   "fa": "می‌فشارم، آب می‌گیرم | EN: I squeeze",
+   "en": "I'm pressing"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma pressin apelsinimahla.",
+   "fa": "آب پرتقال می‌گیرم. | EN: I'm squeezing orange juice.",
+   "en": "I'm pressing orange juice.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kaunistan",
+   "fa": "تزئین می‌کنم | EN: I decorate",
+   "en": "I decorate"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma kaunistan torti maasikatega.",
+   "fa": "کیک را با توت‌فرنگی تزئین می‌کنم. | EN: I'm decorating the cake with strawberries.",
+   "en": "I am decorating the cake with strawberries.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kange",
+   "fa": "غلیظ، قوی (قهوه، چای) | EN: strong (coffee, tea)",
+   "en": "strong"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kohv on kange.",
+   "fa": "قهوه غلیظ است. | EN: The coffee is strong.",
+   "en": "The coffee is strong.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "nõrk",
+   "fa": "رقیق، ضعیف | EN: weak",
+   "en": "weak"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kohv on liiga nõrk.",
+   "fa": "قهوه زیادی رقیق است. | EN: The coffee is too weak.",
+   "en": "The coffee is too weak.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "paks",
+   "fa": "کلفت، ضخیم | EN: thick",
+   "en": "thickness"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pannkook on paks.",
+   "fa": "پنکیک کلفت است. | EN: The pancake is thick.",
+   "en": "The pancake is thick.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "õhuke",
+   "fa": "نازک | EN: thin",
+   "en": "skinny"
+  },
+  {
+   "kind": "sentence",
+   "et": "Põhi on õhuke.",
+   "fa": "کف پیتزا نازک است. | EN: The base is thin.",
+   "en": "The base is thin.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "rasvane",
+   "fa": "چرب | EN: fatty",
+   "en": "fatty"
+  },
+  {
+   "kind": "sentence",
+   "et": "Vorst on rasvane.",
+   "fa": "سوسیس چرب است. | EN: The sausage is fatty.",
+   "en": "Sausage is fatty.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lahja",
+   "fa": "کم‌چرب | EN: low-fat, lean",
+   "en": "skinny"
+  },
+  {
+   "kind": "sentence",
+   "et": "Piim on lahja.",
+   "fa": "شیر کم‌چرب است. | EN: The milk is low-fat.",
+   "en": "The milk is skimmed.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "krõbe",
+   "fa": "ترد | EN: crispy",
+   "en": "crispy"
+  },
+  {
+   "kind": "sentence",
+   "et": "Röstsai on soe ja krõbe.",
+   "fa": "نان تُست گرم و ترد است. | EN: The toast is warm and crispy.",
+   "en": "Rösti is warm and crispy.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mahlane",
+   "fa": "آبدار | EN: juicy",
+   "en": "succulent"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pirn on mahlane.",
+   "fa": "گلابی آبدار است. | EN: The pear is juicy.",
+   "en": "The pear is juicy.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mõru",
+   "fa": "تلخ | EN: bitter",
+   "en": "bitterness"
+  },
+  {
+   "kind": "sentence",
+   "et": "Šokolaad on mõru.",
+   "fa": "شکلات تلخ است. | EN: The chocolate is bitter.",
+   "en": "- Chocolate is bitter.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "küps",
+   "fa": "رسیده | EN: ripe",
+   "en": "ripe"
+  },
+  {
+   "kind": "sentence",
+   "et": "Banaan on küps.",
+   "fa": "موز رسیده است. | EN: The banana is ripe.",
+   "en": "The banana is ripe.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "gaseeritud",
+   "fa": "گازدار | EN: fizzy, carbonated",
+   "en": "gassed"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas vesi on gaseeritud?",
+   "fa": "آیا آب گازدار است؟ | EN: Is the water fizzy?",
+   "en": "Is the water carbonated?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "jahe",
+   "fa": "خنک | EN: cool",
+   "en": "chilly"
+  },
+  {
+   "kind": "sentence",
+   "et": "Õhtu on jahe.",
+   "fa": "عصر خنک است. | EN: The evening is cool.",
+   "en": "It's cool in the evening.",
+   "gec": "ok"
   }
  ]
 }

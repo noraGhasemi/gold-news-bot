@@ -1,0 +1,1391 @@
+{
+ "num": 3,
+ "format": 9,
+ "series": "pizza",
+ "theme": "Joogid, hommikusöök, puuviljad ja magustoidud",
+ "known_base": [
+  "lessons/archive_v8/lesson01.json",
+  "lessons/archive_v8/lesson02.json"
+ ],
+ "words": [
+  [
+   "🥛",
+   "piim",
+   "شیر",
+   "Ma joon kohvi piimaga.",
+   "قهوه را با شیر می‌خورم.",
+   "milk",
+   "I drink coffee with milk.",
+   ""
+  ],
+  [
+   "🧃",
+   "mahl",
+   "آبمیوه",
+   "Laps tahab mahla.",
+   "بچه آبمیوه می‌خواهد.",
+   "juice",
+   "The child wants juice.",
+   ""
+  ],
+  [
+   "🍊",
+   "apelsinimahl",
+   "آب پرتقال",
+   "Üks klaas apelsinimahla, palun!",
+   "یک لیوان آب پرتقال، لطفاً!",
+   "orange juice",
+   "A glass of orange juice, please!",
+   ""
+  ],
+  [
+   "🍎",
+   "õunamahl",
+   "آب سیب",
+   "Õunamahl on külmkapis.",
+   "آب سیب توی یخچال است.",
+   "apple juice",
+   "The apple juice is in the fridge.",
+   ""
+  ],
+  [
+   "☕",
+   "kakao",
+   "کاکائو (نوشیدنی)",
+   "Kakao on kuum ja magus.",
+   "کاکائو داغ و شیرین است.",
+   "cocoa (drink)",
+   "The cocoa is hot and sweet.",
+   ""
+  ],
+  [
+   "💧",
+   "mineraalvesi",
+   "آب معدنی",
+   "Üks pudel mineraalvett, palun.",
+   "یک بطری آب معدنی، لطفاً.",
+   "mineral water",
+   "A bottle of mineral water, please.",
+   ""
+  ],
+  [
+   "🫧",
+   "mullivesi",
+   "آب گازدار",
+   "Ma ei joo mullivett.",
+   "آب گازدار نمی‌خورم.",
+   "sparkling water",
+   "I don't drink sparkling water.",
+   ""
+  ],
+  [
+   "🍺",
+   "õlu",
+   "آبجو",
+   "Õlu on külm.",
+   "آبجو سرد است.",
+   "beer",
+   "The beer is cold.",
+   ""
+  ],
+  [
+   "🍷",
+   "vein",
+   "شراب",
+   "Klaas veini, palun.",
+   "یک لیوان شراب، لطفاً.",
+   "wine",
+   "A glass of wine, please.",
+   ""
+  ],
+  [
+   "🍏",
+   "siider",
+   "سیدر (نوشیدنی سیب)",
+   "Siider on magus.",
+   "سیدر شیرین است.",
+   "cider",
+   "The cider is sweet.",
+   ""
+  ],
+  [
+   "🥛",
+   "koor",
+   "خامه",
+   "Palun kohvi koorega.",
+   "قهوه با خامه، لطفاً.",
+   "cream",
+   "Coffee with cream, please.",
+   ""
+  ],
+  [
+   "🍦",
+   "vahukoor",
+   "خامهٔ زده‌شده",
+   "Vahukoor on pehme.",
+   "خامهٔ زده‌شده نرم است.",
+   "whipped cream",
+   "The whipped cream is soft.",
+   ""
+  ],
+  [
+   "🥣",
+   "hapukoor",
+   "خامهٔ ترش",
+   "Pane natuke hapukoort!",
+   "کمی خامهٔ ترش بریز!",
+   "sour cream",
+   "Put in a little sour cream!",
+   ""
+  ],
+  [
+   "🥣",
+   "jogurt",
+   "ماست",
+   "Ma söön jogurtit.",
+   "ماست می‌خورم.",
+   "yogurt",
+   "I'm eating yogurt.",
+   ""
+  ],
+  [
+   "🥛",
+   "kefiir",
+   "کفیر (نوشیدنی شیری ترش)",
+   "Kefiir on hapu.",
+   "کفیر ترش است.",
+   "kefir",
+   "The kefir is sour.",
+   ""
+  ],
+  [
+   "🧀",
+   "kohupiim",
+   "کشک تازه، پنیر کوارک",
+   "Kohupiim on värske.",
+   "کشک تازه است.",
+   "curd cheese, quark",
+   "The curd cheese is fresh.",
+   ""
+  ],
+  [
+   "🧀",
+   "kodujuust",
+   "پنیر کاتیج",
+   "Ma võtan kodujuustu.",
+   "پنیر کاتیج برمی‌دارم.",
+   "cottage cheese",
+   "I'll take cottage cheese.",
+   ""
+  ],
+  [
+   "🧈",
+   "või",
+   "کره",
+   "Ma panen võid pannile.",
+   "کره را توی ماهیتابه می‌گذارم.",
+   "butter",
+   "I put butter in the pan.",
+   ""
+  ],
+  [
+   "🥚",
+   "muna",
+   "تخم‌مرغ",
+   "Ma tahan kaks muna.",
+   "دو تا تخم‌مرغ می‌خواهم.",
+   "egg",
+   "I want two eggs.",
+   ""
+  ],
+  [
+   "🍳",
+   "hommikusöök",
+   "صبحانه",
+   "Hommikusöök on valmis!",
+   "صبحانه آماده است!",
+   "breakfast",
+   "Breakfast is ready!",
+   ""
+  ],
+  [
+   "🍞",
+   "leib",
+   "نان سیاه (چاودار)",
+   "Leib on värske.",
+   "نان سیاه تازه است.",
+   "rye bread",
+   "The rye bread is fresh.",
+   ""
+  ],
+  [
+   "🥖",
+   "sai",
+   "نان سفید",
+   "Ma söön saia võiga.",
+   "نان سفید را با کره می‌خورم.",
+   "white bread",
+   "I eat white bread with butter.",
+   ""
+  ],
+  [
+   "🍞",
+   "röstsai",
+   "نان تُست",
+   "Kaks röstsaia, palun.",
+   "دو تا نان تُست، لطفاً.",
+   "toast",
+   "Two pieces of toast, please.",
+   ""
+  ],
+  [
+   "🥪",
+   "võileib",
+   "ساندویچ (نان با کره و…)",
+   "Ma teen kaks võileiba.",
+   "دو تا ساندویچ درست می‌کنم.",
+   "sandwich",
+   "I'm making two sandwiches.",
+   ""
+  ],
+  [
+   "🌭",
+   "vorst",
+   "سوسیس، کالباس",
+   "Võileib vorstiga, palun.",
+   "ساندویچ با کالباس، لطفاً.",
+   "sausage",
+   "A sandwich with sausage, please.",
+   ""
+  ],
+  [
+   "🥣",
+   "puder",
+   "فرنی، حلیم",
+   "Laps sööb putru.",
+   "بچه فرنی می‌خورد.",
+   "porridge",
+   "The child is eating porridge.",
+   ""
+  ],
+  [
+   "🌾",
+   "kaerahelbed",
+   "جو دوسر پرک",
+   "Kaerahelbed on kapis.",
+   "جو دوسر توی کابینت است.",
+   "oat flakes",
+   "The oat flakes are in the cupboard.",
+   ""
+  ],
+  [
+   "🥣",
+   "müsli",
+   "موسلی",
+   "Ma söön müslit jogurtiga.",
+   "موسلی را با ماست می‌خورم.",
+   "muesli",
+   "I eat muesli with yogurt.",
+   ""
+  ],
+  [
+   "🍯",
+   "mesi",
+   "عسل",
+   "Mesi on magus.",
+   "عسل شیرین است.",
+   "honey",
+   "Honey is sweet.",
+   ""
+  ],
+  [
+   "🍓",
+   "moos",
+   "مربا",
+   "Palun saia moosiga!",
+   "لطفاً نان سفید با مربا!",
+   "jam",
+   "White bread with jam, please!",
+   ""
+  ],
+  [
+   "🍳",
+   "omlett",
+   "املت",
+   "Omlett on pannil.",
+   "املت توی ماهیتابه است.",
+   "omelette",
+   "The omelette is in the pan.",
+   ""
+  ],
+  [
+   "🍳",
+   "praemuna",
+   "نیمرو",
+   "Praemuna on soe.",
+   "نیمرو گرم است.",
+   "fried egg",
+   "The fried egg is warm.",
+   ""
+  ],
+  [
+   "🍎",
+   "puuvili",
+   "میوه",
+   "Laps sööb palju puuvilju.",
+   "بچه میوهٔ زیادی می‌خورد.",
+   "fruit",
+   "The child eats a lot of fruit.",
+   ""
+  ],
+  [
+   "🍎",
+   "õun",
+   "سیب",
+   "Ma lõikan õuna.",
+   "سیب را می‌بُرم.",
+   "apple",
+   "I'm cutting the apple.",
+   ""
+  ],
+  [
+   "🍊",
+   "apelsin",
+   "پرتقال",
+   "Ma koorin apelsini.",
+   "پرتقال را پوست می‌کنم.",
+   "orange",
+   "I'm peeling the orange.",
+   ""
+  ],
+  [
+   "🍋",
+   "sidrun",
+   "لیمو",
+   "Sidrun on hapu.",
+   "لیمو ترش است.",
+   "lemon",
+   "The lemon is sour.",
+   ""
+  ],
+  [
+   "🍐",
+   "pirn",
+   "گلابی",
+   "Pirn on magus.",
+   "گلابی شیرین است.",
+   "pear",
+   "The pear is sweet.",
+   ""
+  ],
+  [
+   "🟣",
+   "ploom",
+   "آلو",
+   "Ploom on pehme.",
+   "آلو نرم است.",
+   "plum",
+   "The plum is soft.",
+   ""
+  ],
+  [
+   "🍓",
+   "maasikas",
+   "توت‌فرنگی",
+   "Maasikad on värsked.",
+   "توت‌فرنگی‌ها تازه‌اند.",
+   "strawberry",
+   "The strawberries are fresh.",
+   ""
+  ],
+  [
+   "🍇",
+   "vaarikas",
+   "تمشک",
+   "Ma tahan vaarikaid.",
+   "تمشک می‌خواهم.",
+   "raspberry",
+   "I want raspberries.",
+   ""
+  ],
+  [
+   "🫐",
+   "mustikas",
+   "زغال‌اخته، بلوبری",
+   "Mustikad on kausis.",
+   "بلوبری‌ها توی کاسه‌اند.",
+   "blueberry",
+   "The blueberries are in the bowl.",
+   ""
+  ],
+  [
+   "🍒",
+   "kirss",
+   "گیلاس",
+   "Kirsse on palju.",
+   "گیلاس زیاد است.",
+   "cherry",
+   "There are lots of cherries.",
+   ""
+  ],
+  [
+   "🍇",
+   "viinamari",
+   "انگور (یک دانه)",
+   "Viinamarjad on magusad.",
+   "انگورها شیرین‌اند.",
+   "grape",
+   "The grapes are sweet.",
+   ""
+  ],
+  [
+   "🍉",
+   "arbuus",
+   "هندوانه",
+   "Arbuus on suur ja raske.",
+   "هندوانه بزرگ و سنگین است.",
+   "watermelon",
+   "The watermelon is big and heavy.",
+   ""
+  ],
+  [
+   "🍮",
+   "magustoit",
+   "دسر",
+   "Mis on magustoit?",
+   "دسر چیست؟",
+   "dessert",
+   "What is the dessert?",
+   ""
+  ],
+  [
+   "🍰",
+   "kook",
+   "کیک",
+   "Kook on maitsev!",
+   "کیک خوشمزه است!",
+   "cake",
+   "The cake is delicious!",
+   ""
+  ],
+  [
+   "🍫",
+   "šokolaadikook",
+   "کیک شکلاتی",
+   "Üks tükk šokolaadikooki, palun.",
+   "یک تکه کیک شکلاتی، لطفاً.",
+   "chocolate cake",
+   "A piece of chocolate cake, please.",
+   ""
+  ],
+  [
+   "🎂",
+   "tort",
+   "کیک چندلایه (مثل کیک تولد)",
+   "Tort on suur.",
+   "کیک بزرگ است.",
+   "gateau, layer cake",
+   "The cake is big.",
+   ""
+  ],
+  [
+   "🍪",
+   "küpsis",
+   "بیسکویت، کلوچه",
+   "Küpsised on karbis.",
+   "بیسکویت‌ها توی جعبه‌اند.",
+   "biscuit, cookie",
+   "The biscuits are in the box.",
+   ""
+  ],
+  [
+   "🍨",
+   "jäätis",
+   "بستنی",
+   "Jäätis on sügavkülmikus.",
+   "بستنی توی فریزر است.",
+   "ice cream",
+   "The ice cream is in the freezer.",
+   ""
+  ],
+  [
+   "🥞",
+   "pannkook",
+   "پنکیک",
+   "Ma teen pannkooke.",
+   "پنکیک درست می‌کنم.",
+   "pancake",
+   "I'm making pancakes.",
+   ""
+  ],
+  [
+   "🧇",
+   "vahvel",
+   "وافل",
+   "Vahvel vahukoorega, palun.",
+   "وافل با خامهٔ زده‌شده، لطفاً.",
+   "waffle",
+   "A waffle with whipped cream, please.",
+   ""
+  ],
+  [
+   "🥐",
+   "saiake",
+   "نان شیرینی کوچک",
+   "Saiakesed on värsked.",
+   "نان شیرینی‌ها تازه‌اند.",
+   "bun, pastry",
+   "The buns are fresh.",
+   ""
+  ],
+  [
+   "🥨",
+   "kringel",
+   "کرینگل (نان شیرینی بافته)",
+   "Ema teeb kringlit.",
+   "مادر کرینگل درست می‌کند.",
+   "kringle (braided sweet bread)",
+   "Mum is making a kringle.",
+   ""
+  ],
+  [
+   "🍮",
+   "puding",
+   "پودینگ",
+   "Ma tahan pudingit.",
+   "پودینگ می‌خواهم.",
+   "pudding",
+   "I want pudding.",
+   ""
+  ],
+  [
+   "🧂",
+   "küpsetuspulber",
+   "بکینگ پودر",
+   "Küpsetuspulber on kapis.",
+   "بکینگ پودر توی کابینت است.",
+   "baking powder",
+   "The baking powder is in the cupboard.",
+   ""
+  ],
+  [
+   "🌾",
+   "nisujahu",
+   "آرد گندم",
+   "Ma vajan nisujahu.",
+   "آرد گندم لازم دارم.",
+   "wheat flour",
+   "I need wheat flour.",
+   ""
+  ],
+  [
+   "🍚",
+   "tuhksuhkur",
+   "پودر قند",
+   "Ma panen tuhksuhkrut koogi peale.",
+   "روی کیک پودر قند می‌ریزم.",
+   "icing sugar",
+   "I put icing sugar on top of the cake.",
+   ""
+  ],
+  [
+   "🍚",
+   "vanillisuhkur",
+   "شکر وانیلی",
+   "Ma lisan vanillisuhkrut.",
+   "شکر وانیلی اضافه می‌کنم.",
+   "vanilla sugar",
+   "I add vanilla sugar.",
+   ""
+  ],
+  [
+   "🍫",
+   "kakaopulber",
+   "پودر کاکائو",
+   "Kakaopulber on purgis.",
+   "پودر کاکائو توی شیشه است.",
+   "cocoa powder",
+   "The cocoa powder is in the jar.",
+   ""
+  ],
+  [
+   "🟤",
+   "kaneel",
+   "دارچین",
+   "Saiake kaneeliga, palun.",
+   "نان شیرینی با دارچین، لطفاً.",
+   "cinnamon",
+   "A cinnamon bun, please.",
+   ""
+  ],
+  [
+   "🍇",
+   "rosin",
+   "کشمش",
+   "Ma ei taha rosinaid.",
+   "کشمش نمی‌خواهم.",
+   "raisin",
+   "I don't want raisins.",
+   ""
+  ],
+  [
+   "🥜",
+   "pähkel",
+   "گردو، مغز (آجیل)",
+   "Kas koogis on pähkleid?",
+   "آیا توی کیک گردو هست؟",
+   "nut",
+   "Are there nuts in the cake?",
+   ""
+  ],
+  [
+   "🌰",
+   "mandel",
+   "بادام",
+   "Mandlid on kõvad.",
+   "بادام‌ها سفت‌اند.",
+   "almond",
+   "The almonds are hard.",
+   ""
+  ],
+  [
+   "🥄",
+   "teelusikatäis",
+   "یک قاشق چای‌خوریِ پر",
+   "Üks teelusikatäis suhkrut, palun.",
+   "یک قاشق چای‌خوری شکر، لطفاً.",
+   "a teaspoonful",
+   "One teaspoonful of sugar, please.",
+   ""
+  ],
+  [
+   "🥄",
+   "supilusikatäis",
+   "یک قاشق غذاخوریِ پر",
+   "Pane üks supilusikatäis mett!",
+   "یک قاشق غذاخوری عسل بریز!",
+   "a tablespoonful",
+   "Put in one tablespoonful of honey!",
+   ""
+  ],
+  [
+   "🤏",
+   "näpuotsatäis",
+   "یک ذره (به اندازهٔ نوک انگشت)",
+   "Näpuotsatäis soola on piisavalt.",
+   "یک ذره نمک کافی است.",
+   "a pinch",
+   "A pinch of salt is enough.",
+   ""
+  ],
+  [
+   "🍽️",
+   "portsjon",
+   "پُرس",
+   "Üks portsjon friikartuleid, palun.",
+   "یک پُرس سیب‌زمینی سرخ‌کرده، لطفاً.",
+   "portion",
+   "One portion of French fries, please.",
+   ""
+  ],
+  [
+   "🕛",
+   "lõunasöök",
+   "ناهار",
+   "Lõunasöök on kell kaksteist.",
+   "ناهار ساعت دوازده است.",
+   "lunch",
+   "Lunch is at twelve.",
+   ""
+  ],
+  [
+   "🌙",
+   "õhtusöök",
+   "شام",
+   "Õhtusöök on kell seitse.",
+   "شام ساعت هفت است.",
+   "dinner",
+   "Dinner is at seven.",
+   ""
+  ],
+  [
+   "🥗",
+   "eelroog",
+   "پیش‌غذا",
+   "Eelroog on salat.",
+   "پیش‌غذا سالاد است.",
+   "starter",
+   "The starter is a salad.",
+   ""
+  ],
+  [
+   "🍽️",
+   "pearoog",
+   "غذای اصلی",
+   "Kas pearoog on kala?",
+   "آیا غذای اصلی ماهی است؟",
+   "main course",
+   "Is the main course fish?",
+   ""
+  ],
+  [
+   "☕",
+   "kohvik",
+   "کافه",
+   "Kas kohvik on lahti?",
+   "آیا کافه باز است؟",
+   "café",
+   "Is the café open?",
+   ""
+  ],
+  [
+   "🛒",
+   "toidupood",
+   "سوپرمارکت، مغازهٔ مواد غذایی",
+   "Toidupood on homme kinni.",
+   "سوپرمارکت فردا بسته است.",
+   "grocery shop",
+   "The grocery shop is closed tomorrow.",
+   ""
+  ],
+  [
+   "🏪",
+   "pood",
+   "مغازه",
+   "Pood on väike.",
+   "مغازه کوچک است.",
+   "shop",
+   "The shop is small.",
+   ""
+  ],
+  [
+   "❤️",
+   "meeldib",
+   "خوشش می‌آید (Mulle meeldib = خوشم می‌آید)",
+   "Mulle meeldib jäätis.",
+   "از بستنی خوشم می‌آید.",
+   "is liked (Mulle meeldib = I like)",
+   "I like ice cream.",
+   ""
+  ],
+  [
+   "😋",
+   "maitseb",
+   "مزه می‌دهد (Mulle maitseb = به من مزه می‌دهد)",
+   "Mulle maitseb kohv piimaga.",
+   "قهوه با شیر به من مزه می‌دهد.",
+   "tastes good (Mulle maitseb = I like the taste)",
+   "I like coffee with milk.",
+   ""
+  ],
+  [
+   "👍",
+   "eelistan",
+   "ترجیح می‌دهم",
+   "Ma eelistan mahla.",
+   "آبمیوه را ترجیح می‌دهم.",
+   "I prefer",
+   "I prefer juice.",
+   ""
+  ],
+  [
+   "🤔",
+   "proovin",
+   "امتحان می‌کنم، می‌چشم",
+   "Ma proovin kooki.",
+   "کیک را امتحان می‌کنم.",
+   "I try",
+   "I'll try the cake.",
+   ""
+  ],
+  [
+   "🛒",
+   "ostan",
+   "می‌خرم",
+   "Ma ostan poest leiba.",
+   "از مغازه نان سیاه می‌خرم.",
+   "I buy",
+   "I buy rye bread at the shop.",
+   ""
+  ],
+  [
+   "👩‍🍳",
+   "valmistan",
+   "آماده می‌کنم، درست می‌کنم",
+   "Ma valmistan hommikusööki.",
+   "صبحانه آماده می‌کنم.",
+   "I prepare",
+   "I'm preparing breakfast.",
+   ""
+  ],
+  [
+   "🍽️",
+   "serveerin",
+   "سرو می‌کنم",
+   "Ma serveerin magustoitu.",
+   "دسر را سرو می‌کنم.",
+   "I serve",
+   "I'm serving the dessert.",
+   ""
+  ],
+  [
+   "➗",
+   "jagan",
+   "تقسیم می‌کنم",
+   "Ma jagan kooki lastega.",
+   "کیک را با بچه‌ها تقسیم می‌کنم.",
+   "I share, I divide",
+   "I share the cake with the children.",
+   ""
+  ],
+  [
+   "🧈",
+   "määrin",
+   "می‌مالم (روی نان)",
+   "Ma määrin võid leivale.",
+   "روی نان کره می‌مالم.",
+   "I spread",
+   "I spread butter on the bread.",
+   ""
+  ],
+  [
+   "🥄",
+   "vahustan",
+   "هم می‌زنم تا پف کند",
+   "Ma vahustan koort.",
+   "خامه را هم می‌زنم تا پف کند.",
+   "I whip",
+   "I'm whipping the cream.",
+   ""
+  ],
+  [
+   "🫕",
+   "sulatan",
+   "آب می‌کنم، ذوب می‌کنم",
+   "Ma sulatan šokolaadi.",
+   "شکلات را آب می‌کنم.",
+   "I melt",
+   "I'm melting chocolate.",
+   ""
+  ],
+  [
+   "🍊",
+   "pressin",
+   "می‌فشارم، آب می‌گیرم",
+   "Ma pressin apelsinimahla.",
+   "آب پرتقال می‌گیرم.",
+   "I squeeze",
+   "I'm squeezing orange juice.",
+   ""
+  ],
+  [
+   "🎂",
+   "kaunistan",
+   "تزئین می‌کنم",
+   "Ma kaunistan torti maasikatega.",
+   "کیک را با توت‌فرنگی تزئین می‌کنم.",
+   "I decorate",
+   "I'm decorating the cake with strawberries.",
+   ""
+  ],
+  [
+   "💪",
+   "kange",
+   "غلیظ، قوی (قهوه، چای)",
+   "Kohv on kange.",
+   "قهوه غلیظ است.",
+   "strong (coffee, tea)",
+   "The coffee is strong.",
+   ""
+  ],
+  [
+   "🪶",
+   "nõrk",
+   "رقیق، ضعیف",
+   "Kohv on liiga nõrk.",
+   "قهوه زیادی رقیق است.",
+   "weak",
+   "The coffee is too weak.",
+   ""
+  ],
+  [
+   "🥞",
+   "paks",
+   "کلفت، ضخیم",
+   "Pannkook on paks.",
+   "پنکیک کلفت است.",
+   "thick",
+   "The pancake is thick.",
+   ""
+  ],
+  [
+   "📄",
+   "õhuke",
+   "نازک",
+   "Põhi on õhuke.",
+   "کف پیتزا نازک است.",
+   "thin",
+   "The base is thin.",
+   ""
+  ],
+  [
+   "🥓",
+   "rasvane",
+   "چرب",
+   "Vorst on rasvane.",
+   "سوسیس چرب است.",
+   "fatty",
+   "The sausage is fatty.",
+   ""
+  ],
+  [
+   "🥛",
+   "lahja",
+   "کم‌چرب",
+   "Piim on lahja.",
+   "شیر کم‌چرب است.",
+   "low-fat, lean",
+   "The milk is low-fat.",
+   ""
+  ],
+  [
+   "🍞",
+   "krõbe",
+   "ترد",
+   "Röstsai on soe ja krõbe.",
+   "نان تُست گرم و ترد است.",
+   "crispy",
+   "The toast is warm and crispy.",
+   ""
+  ],
+  [
+   "🍐",
+   "mahlane",
+   "آبدار",
+   "Pirn on mahlane.",
+   "گلابی آبدار است.",
+   "juicy",
+   "The pear is juicy.",
+   ""
+  ],
+  [
+   "🍫",
+   "mõru",
+   "تلخ",
+   "Šokolaad on mõru.",
+   "شکلات تلخ است.",
+   "bitter",
+   "The chocolate is bitter.",
+   ""
+  ],
+  [
+   "🍌",
+   "küps",
+   "رسیده",
+   "Banaan on küps.",
+   "موز رسیده است.",
+   "ripe",
+   "The banana is ripe.",
+   ""
+  ],
+  [
+   "🫧",
+   "gaseeritud",
+   "گازدار",
+   "Kas vesi on gaseeritud?",
+   "آیا آب گازدار است؟",
+   "fizzy, carbonated",
+   "Is the water fizzy?",
+   ""
+  ],
+  [
+   "🌬️",
+   "jahe",
+   "خنک",
+   "Õhtu on jahe.",
+   "عصر خنک است.",
+   "cool",
+   "The evening is cool.",
+   ""
+  ]
+ ],
+ "extra": [],
+ "review": [
+  [
+   "🪑",
+   "laud",
+   "میز",
+   "Laud on puhas.",
+   "میز تمیز است.",
+   "table",
+   "The table is clean.",
+   ""
+  ],
+  [
+   "🪑",
+   "tool",
+   "صندلی",
+   "Tool on raske.",
+   "صندلی سنگین است.",
+   "chair",
+   "The chair is heavy.",
+   ""
+  ],
+  [
+   "✅",
+   "vaba",
+   "آزاد، خالی",
+   "Kas tool on vaba?",
+   "آیا صندلی خالی است؟",
+   "free, vacant",
+   "Is the chair free?",
+   ""
+  ],
+  [
+   "⛔",
+   "kinni",
+   "بسته؛ اشغال",
+   "Kraan on kinni.",
+   "شیر آب بسته است.",
+   "closed; occupied",
+   "The tap is off.",
+   ""
+  ],
+  [
+   "🔓",
+   "lahti",
+   "باز",
+   "Pudel on lahti.",
+   "در بطری باز است.",
+   "open",
+   "The bottle is open.",
+   ""
+  ],
+  [
+   "🫓",
+   "tainas",
+   "خمیر",
+   "Tainas on külmkapis.",
+   "خمیر توی یخچال است.",
+   "dough",
+   "The dough is in the fridge.",
+   ""
+  ],
+  [
+   "⚪",
+   "põhi",
+   "کفِ پیتزا، پایه",
+   "Põhi on veel toores.",
+   "کف پیتزا هنوز خام است.",
+   "base (of a pizza)",
+   "The base is still raw.",
+   ""
+  ],
+  [
+   "🥫",
+   "kaste",
+   "سس",
+   "Kaste on kausis.",
+   "سس توی کاسه است.",
+   "sauce",
+   "The sauce is in the bowl.",
+   ""
+  ],
+  [
+   "🍅",
+   "tomatikaste",
+   "سس گوجه",
+   "Tomatikaste on purgis.",
+   "سس گوجه توی شیشه است.",
+   "tomato sauce",
+   "The tomato sauce is in the jar.",
+   ""
+  ],
+  [
+   "🧀",
+   "juust",
+   "پنیر",
+   "Juust on taldrikul.",
+   "پنیر توی بشقاب است.",
+   "cheese",
+   "The cheese is on the plate.",
+   ""
+  ],
+  [
+   "➕",
+   "lisand",
+   "مادهٔ اضافه (روی پیتزا)",
+   "Lisand maksab üks euro.",
+   "یک مادهٔ اضافه یک یورو است.",
+   "extra topping",
+   "An extra topping costs one euro.",
+   ""
+  ],
+  [
+   "🍕",
+   "viil",
+   "برش",
+   "Viil on veel soe.",
+   "تکه (پیتزا) هنوز گرم است.",
+   "slice",
+   "The slice is still warm.",
+   ""
+  ]
+ ],
+ "gloss": {
+  "tahab": "می‌خواهد (← tahan)",
+  "sööb": "می‌خورد (← söön)",
+  "teeb": "درست می‌کند (← teen)",
+  "pane": "بگذار، بریز (← panen)",
+  "ja": "و",
+  "peale": "روی (… peale = روی …)"
+ },
+ "gloss_en": {
+  "tahab": "wants (← tahan)",
+  "sööb": "eats (← söön)",
+  "teeb": "makes (← teen)",
+  "pane": "put! (← panen)",
+  "ja": "and",
+  "peale": "onto (… peale = on top of …)"
+ },
+ "opposites": {
+  "kange": "nõrk",
+  "paks": "õhuke",
+  "rasvane": "lahja"
+ },
+ "family_ok": [
+  "maitseb"
+ ],
+ "groups": [
+  {
+   "et": "Kordamine",
+   "en": "Review",
+   "fa": "مرور",
+   "pages": [
+    [
+     "laud",
+     "tool",
+     "vaba",
+     "kinni",
+     "lahti",
+     "tainas"
+    ],
+    [
+     "põhi",
+     "kaste",
+     "tomatikaste",
+     "juust",
+     "lisand",
+     "viil"
+    ]
+   ]
+  },
+  {
+   "et": "Joogid",
+   "en": "Drinks",
+   "fa": "نوشیدنی‌ها",
+   "pages": [
+    [
+     "piim",
+     "mahl",
+     "apelsinimahl",
+     "õunamahl",
+     "kakao"
+    ],
+    [
+     "mineraalvesi",
+     "mullivesi",
+     "õlu",
+     "vein",
+     "siider"
+    ]
+   ]
+  },
+  {
+   "et": "Piimatooted ja munad",
+   "en": "Dairy and eggs",
+   "fa": "لبنیات و تخم‌مرغ",
+   "pages": [
+    [
+     "koor",
+     "vahukoor",
+     "hapukoor",
+     "jogurt",
+     "kefiir"
+    ],
+    [
+     "kohupiim",
+     "kodujuust",
+     "või",
+     "muna"
+    ]
+   ]
+  },
+  {
+   "et": "Hommikusöök",
+   "en": "Breakfast",
+   "fa": "صبحانه",
+   "pages": [
+    [
+     "hommikusöök",
+     "leib",
+     "sai",
+     "röstsai",
+     "võileib",
+     "vorst",
+     "puder"
+    ],
+    [
+     "kaerahelbed",
+     "müsli",
+     "mesi",
+     "moos",
+     "omlett",
+     "praemuna"
+    ]
+   ]
+  },
+  {
+   "et": "Puuviljad ja marjad",
+   "en": "Fruit and berries",
+   "fa": "میوه‌ها",
+   "pages": [
+    [
+     "puuvili",
+     "õun",
+     "apelsin",
+     "sidrun",
+     "pirn",
+     "ploom"
+    ],
+    [
+     "maasikas",
+     "vaarikas",
+     "mustikas",
+     "kirss",
+     "viinamari",
+     "arbuus"
+    ]
+   ]
+  },
+  {
+   "et": "Magustoidud",
+   "en": "Desserts",
+   "fa": "دسرها و شیرینی‌ها",
+   "pages": [
+    [
+     "magustoit",
+     "kook",
+     "šokolaadikook",
+     "tort",
+     "küpsis"
+    ],
+    [
+     "jäätis",
+     "pannkook",
+     "vahvel",
+     "saiake",
+     "kringel",
+     "puding"
+    ]
+   ]
+  },
+  {
+   "et": "Küpsetamine",
+   "en": "Baking",
+   "fa": "پخت کیک و شیرینی",
+   "pages": [
+    [
+     "küpsetuspulber",
+     "nisujahu",
+     "tuhksuhkur",
+     "vanillisuhkur",
+     "kakaopulber",
+     "kaneel",
+     "rosin",
+     "pähkel",
+     "mandel"
+    ]
+   ]
+  },
+  {
+   "et": "Kogused",
+   "en": "Amounts",
+   "fa": "مقدار",
+   "pages": [
+    [
+     "teelusikatäis",
+     "supilusikatäis",
+     "näpuotsatäis",
+     "portsjon"
+    ]
+   ]
+  },
+  {
+   "et": "Söögikorrad ja kohad",
+   "en": "Meals and places",
+   "fa": "وعده‌های غذایی و جاها",
+   "pages": [
+    [
+     "lõunasöök",
+     "õhtusöök",
+     "eelroog",
+     "pearoog",
+     "kohvik",
+     "pood",
+     "toidupood"
+    ]
+   ]
+  },
+  {
+   "et": "Tegusõnad",
+   "en": "Verbs",
+   "fa": "فعل‌ها",
+   "pages": [
+    [
+     "meeldib",
+     "maitseb",
+     "eelistan",
+     "proovin",
+     "ostan",
+     "valmistan",
+     "serveerin"
+    ],
+    [
+     "jagan",
+     "määrin",
+     "vahustan",
+     "sulatan",
+     "pressin",
+     "kaunistan"
+    ]
+   ]
+  },
+  {
+   "et": "Maitse ja omadused",
+   "en": "Taste and texture",
+   "fa": "مزه و ویژگی‌ها",
+   "pages": [
+    [
+     "kange",
+     "nõrk",
+     "paks",
+     "õhuke",
+     "rasvane",
+     "lahja"
+    ],
+    [
+     "krõbe",
+     "mahlane",
+     "mõru",
+     "küps",
+     "gaseeritud",
+     "jahe"
+    ]
+   ]
+  }
+ ],
+ "gec_note": {
+  "Ma määrin võid leivale.": "TartuNLP GEC rewrites every 'määrin' to 'määri' (the imperative). Vabamorf synthesize('määrima','n') = 'määrin'; kept."
+ }
+}
