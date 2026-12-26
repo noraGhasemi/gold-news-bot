@@ -48,7 +48,7 @@ def main():
             bad.append(t)
         # a hyphenated word («Tere-tere») is read as two words; compare word by word
         said = video.TOKEN.findall(info["normalized_text"].lower().replace("-", " "))
-        written = [w.lower() for w in video.TOKEN.findall(t.replace("-", " "))]
+        written = [w.lower() for w in video.TOKEN.findall(video.spoken(t).replace("-", " "))]
         if said != written:
             diff = [(w, x) for w, x in zip(written, said) if w != x and w not in TRANSLIT_EXCEPTIONS]
             if diff or len(said) != len(written):

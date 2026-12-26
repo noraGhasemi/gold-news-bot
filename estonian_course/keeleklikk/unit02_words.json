@@ -1,0 +1,1031 @@
+{
+ "unit": 2,
+ "source": "Keeleklikk unit 2 lesson pages (logged in, 2026-12-26), tools/kk_extract.py, cleaned by hand",
+ "dropped": {
+  "names": [
+   "epp",
+   "peep",
+   "tiina",
+   "peeter",
+   "muki",
+   "maarja",
+   "õunapuu",
+   "maria",
+   "ivanova",
+   "anna",
+   "anton",
+   "kristjan",
+   "karu",
+   "anu-liis",
+   "rebane",
+   "tamara",
+   "natalja",
+   "martin",
+   "georg",
+   "kaur-mattias",
+   "emmanuel",
+   "nublu",
+   "elfride",
+   "endel",
+   "eesmaa",
+   "evald",
+   "marianne",
+   "põld",
+   "kalle",
+   "margus",
+   "kristel",
+   "tiia",
+   "kristofer",
+   "mattias",
+   "liisa",
+   "johannes",
+   "jõgisoo",
+   "jaana",
+   "lind",
+   "madis",
+   "liina",
+   "hannes",
+   "marina",
+   "jane",
+   "eva",
+   "aleksander",
+   "siim",
+   "jaani",
+   "jaanika",
+   "ivan",
+   "põder",
+   "jaama",
+   "marika",
+   "maarika",
+   "kaarel",
+   "veera",
+   "vera",
+   "peter",
+   "kristina",
+   "kristiina",
+   "karoliina",
+   "roomeo",
+   "toomas",
+   "uuno",
+   "uno",
+   "nipitiri",
+   "kamm",
+   "julia",
+   "romeo",
+   "ingel"
+  ],
+  "english_leftovers": [
+   "i",
+   "m",
+   "it",
+   "s",
+   "ok",
+   "too",
+   "test"
+  ],
+  "letter_names (alphabet note)": [
+   "nn",
+   "oo",
+   "uu",
+   "kk",
+   "aa",
+   "ee"
+  ],
+  "letter_with_ga (alphabet note; e-ga kept as the card)": [
+   "õ-ga",
+   "a-ga",
+   "i-ga",
+   "u-ga",
+   "o-ga"
+  ],
+  "already_unit1": [
+   "tere",
+   "on",
+   "oi",
+   "kui",
+   "palun",
+   "ei",
+   "pole",
+   "ma",
+   "vabandust",
+   "midagi",
+   "mees",
+   "naine",
+   "jah",
+   "ülle",
+   "piret",
+   "aga",
+   "mis",
+   "aitäh",
+   "öö",
+   "istun"
+  ]
+ },
+ "step_titles": {
+  "2.1.1": "Animation: I'm Epp. Listen.",
+  "2.1.2": "Animation: I'm Epp. Listen and read.",
+  "2.1.3": "Animation: Please get aquainted! Listen.",
+  "2.1.4": "Animation: Please get aquainted! Listen and read.",
+  "2.1.5": "Animation: I'm not Anna. Listen.",
+  "2.1.6": "Animation: I'm not Anna. Listen and read.",
+  "2.1.7": "Animation: We probably have not met before. Listen.",
+  "2.1.8": "Animation: We probably have not met before. Listen and read.",
+  "2.1.9": "Exercise: Click on the correct translation.",
+  "2.1.10": "Exercise: Listen and fill in the missing word.",
+  "2.1.11": "Grammar tutorial: Let's get acquainted!",
+  "2.1.12": "Exercise: Choose the correct response.",
+  "2.1.13": "Grammar tutorial: I, you, he/she.",
+  "2.1.14": "Exercise: Click on the word that has the same meaning.",
+  "2.1.15": "Exercise: Click on the correct translation.",
+  "2.1.16": "Exercise: Listen and fill in the missing word.",
+  "2.1.17": "Grammar tutorial: I am Pilleriin.",
+  "2.1.18": "Exercise: Click on the correct translation.",
+  "2.1.19": "Exercise: Listen to the following, then click on the correct translation in English.",
+  "2.1.20": "Exercise: Choose the correct form.",
+  "2.1.21": "Exercise: Choose the correct form.",
+  "2.1.22": "Exercise: Change the sentence from negative to affirmative.",
+  "2.1.23": "Exercise: Click on the correct answer.",
+  "2.1.24": "Exercise: Practice speaking to the computer.",
+  "2.1.25": "Exercise: Practice speaking to the computer.",
+  "2.1.26": "Exercise: Practice speaking to the computer.",
+  "2.1.27": "Exercise: Listen and write.",
+  "2.1.28": "Exercise: Listen and write.",
+  "2.1.29": "Exercise: Listen and write.",
+  "2.2.1": "Animation: Do you speak Estonian? Listen.",
+  "2.2.2": "Animation: Do you speak Estonian? Listen and read.",
+  "2.2.3": "Animation: Do you speak Ukrainian? Listen.",
+  "2.2.4": "Animation: Do you speak Ukrainian? Listen and read.",
+  "2.2.5": "Animation: Can you speak English? Listen.",
+  "2.2.6": "Animation: Can you speak English? Listen and read.",
+  "2.2.7": "Animation: Can you speak Estonian? Listen.",
+  "2.2.8": "Animation: Can you speak Estonian? Listen and read.",
+  "2.2.9": "Animation: Can you speak Latvian? Listen.",
+  "2.2.10": "Animation: Can you speak Latvian? Listen and read.",
+  "2.2.11": "Exercise: Click on the correct translation.",
+  "2.2.12": "Exercise: Listen and fill in the missing word.",
+  "2.2.13": "Exercise: Choose the correct response.",
+  "2.2.14": "Exercise: Click on the pictures. Languages.",
+  "2.2.15": "Exercise: Read, listen, and then click on the right flag.",
+  "2.2.16": "Exercise: Click on the correct translation.",
+  "2.2.17": "Exercise: Listen and fill in the missing word.",
+  "2.2.18": "Exercise: Listen and fill in the missing word.",
+  "2.2.19": "Exercise: Listen and write.",
+  "2.2.20": "Grammar tutorial: I speak Estonian.",
+  "2.2.21": "Exercise: Choose the correct form.",
+  "2.2.22": "Exercise: Choose the correct word.",
+  "2.2.23": "Exercise: Fill in the correct ending of the word.",
+  "2.2.24": "Grammar tutorial: Formal and informal forms of address.",
+  "2.2.25": "Exercise: Choose the correct form.",
+  "2.2.26": "Exercise: Change the sentences using the formal address.",
+  "2.2.27": "Exercise: Change the sentences using the formal address.",
+  "2.2.28": "Grammar tutorial: Do you speak Estonian?",
+  "2.2.29": "Exercise: Click on the correct translation.",
+  "2.2.30": "Exercise: Click the words in the correct order to form a question.",
+  "2.2.31": "Exercise: Click on the positive response.",
+  "2.2.32": "Exercise: Choose the correct form.",
+  "2.2.33": "Exercise: Listen and fill in the missing word.",
+  "2.2.34": "Exercise: Click on the negative response.",
+  "2.2.35": "Exercise: Fill in the negative response.",
+  "2.2.36": "Exercise: Click on the correct answer.",
+  "2.2.37": "Exercise: Practice speaking to the computer.",
+  "2.2.38": "Exercise: Practice speaking to the computer.",
+  "2.2.39": "Exercise: Listen and write.",
+  "2.2.40": "Exercise: Listen and write.",
+  "2.3.1": "Animation: My name is Tiia. Listen.",
+  "2.3.2": "Animation: My name is Tiia. Listen and read.",
+  "2.3.3": "Animation: What's your name? Listen.",
+  "2.3.4": "Animation: What's your name? Listen and read.",
+  "2.3.5": "Animation: Is your name Marianne? Listen.",
+  "2.3.6": "Animation: Is your name Marianne? Listen and read.",
+  "2.3.7": "Animation: What's your surname? Listen.",
+  "2.3.8": "Animation: What's your surname? Listen and read.",
+  "2.3.9": "Animation: Who are you? Listen.",
+  "2.3.10": "Animation: Who are you? Listen and read.",
+  "2.3.11": "Exercise: Click on the correct translation.",
+  "2.3.12": "Exercise: Listen and fill in the missing word.",
+  "2.3.13": "Exercise: Click on the sentence that has the same meaning.",
+  "2.3.14": "Exercise: Listen and click on the name you hear.",
+  "2.3.15": "Grammar tutorial: My telephone, your telephone.",
+  "2.3.16": "Exercise: Click on the correct translation.",
+  "2.3.17": "Exercise: Choose the correct form.",
+  "2.3.18": "Exercise: Choose the correct form.",
+  "2.3.19": "Exercise: Listen and fill in the missing word.",
+  "2.3.20": "Exercise: Click on the correct answer.",
+  "2.3.21": "Exercise: Practice speaking to the computer.",
+  "2.3.22": "Exercise: Practice speaking to the computer.",
+  "2.3.23": "Exercise: Listen and write.",
+  "2.3.24": "Exercise: Listen and write.",
+  "2.4.1": "Animation: Lena. With one 'e'. Listen.",
+  "2.4.2": "Animation: Lena. With one 'e'. Listen and read.",
+  "2.4.3": "Animation: Põder. With an 'õ'. Listen.",
+  "2.4.4": "Animation: With an 'õ'. Listen and read.",
+  "2.4.5": "Animation: Peeter Jaama. With two 'a'-s. Listen.",
+  "2.4.6": "Animation: Peeter Jaama. With two 'a'-s. Listen and read.",
+  "2.4.7": "Grammar tutorial: Estonian alphabet.",
+  "2.4.8": "Exercise: Listen and click on the correct letter.",
+  "2.4.9": "Exercise: Listen and click on the correct letter.",
+  "2.4.10": "Grammar tutorial: With one or two a-s?",
+  "2.4.11": "Exercise: Listen and click on the correct name.",
+  "2.4.12": "Exercise: Practice speaking to the computer.",
+  "2.4.13": "Exercise: Practice speaking to the computer.",
+  "2.4.14": "Exercise: Practice speaking to the computer.",
+  "2.4.15": "Exercise: Listen and write.",
+  "2.4.16": "Exercise: Listen and write.",
+  "2.4.17": "Exercise: Listen and write.",
+  "2.4.18": "Exercise: Write to the teacher.",
+  "2.4.19": "Test."
+ },
+ "words": [
+  {
+   "form": "mina",
+   "step": "2.1.2",
+   "sentence": "Mina olen Epp.",
+   "sentence_en": "",
+   "n": 101
+  },
+  {
+   "form": "olen",
+   "step": "2.1.2",
+   "sentence": "Mina olen Epp.",
+   "sentence_en": "",
+   "n": 41
+  },
+  {
+   "form": "tema",
+   "step": "2.1.2",
+   "sentence": "Tere! Mina olen Tiina. Tema on Peeter. Ja see on Muki.",
+   "sentence_en": "Hello! I’m Tiina. He is Peeter. And this is Muki.",
+   "n": 23
+  },
+  {
+   "form": "ja",
+   "step": "2.1.2",
+   "sentence": "Tere! Mina olen Tiina. Tema on Peeter. Ja see on Muki.",
+   "sentence_en": "Hello! I’m Tiina. He is Peeter. And this is Muki.",
+   "n": 10
+  },
+  {
+   "form": "see",
+   "step": "2.1.2",
+   "sentence": "Tere! Mina olen Tiina. Tema on Peeter. Ja see on Muki.",
+   "sentence_en": "Hello! I’m Tiina. He is Peeter. And this is Muki.",
+   "n": 1
+  },
+  {
+   "form": "nunnu",
+   "step": "2.1.2",
+   "sentence": "Oi, kui nunnu koer!",
+   "sentence_en": "Oh, what a cute dog!",
+   "n": 4
+  },
+  {
+   "form": "koer",
+   "step": "2.1.2",
+   "sentence": "Oi, kui nunnu koer!",
+   "sentence_en": "Oh, what a cute dog!",
+   "n": 3
+  },
+  {
+   "form": "saage",
+   "step": "2.1.4",
+   "sentence": "Saage palun tuttavaks!",
+   "sentence_en": "Please get acquainted!",
+   "n": 11
+  },
+  {
+   "form": "tuttavaks",
+   "step": "2.1.4",
+   "sentence": "Saage palun tuttavaks!",
+   "sentence_en": "Please get acquainted!",
+   "n": 16
+  },
+  {
+   "form": "direktor",
+   "step": "2.1.4",
+   "sentence": "Direktor:",
+   "sentence_en": "",
+   "n": 4
+  },
+  {
+   "form": "õpetaja",
+   "step": "2.1.4",
+   "sentence": "Õpetaja:",
+   "sentence_en": "",
+   "n": 5
+  },
+  {
+   "form": "väga",
+   "step": "2.1.4",
+   "sentence": "Väga meeldiv!",
+   "sentence_en": "Nice to meet you!",
+   "n": 14
+  },
+  {
+   "form": "meeldiv",
+   "step": "2.1.4",
+   "sentence": "Väga meeldiv!",
+   "sentence_en": "Nice to meet you!",
+   "n": 14
+  },
+  {
+   "form": "samad",
+   "step": "2.1.4",
+   "sentence": "Samad sõnad!",
+   "sentence_en": "Nice to meet you too!",
+   "n": 6
+  },
+  {
+   "form": "sõnad",
+   "step": "2.1.4",
+   "sentence": "Samad sõnad!",
+   "sentence_en": "Nice to meet you too!",
+   "n": 5
+  },
+  {
+   "form": "ole",
+   "step": "2.1.6",
+   "sentence": "Mina ei ole Anna.",
+   "sentence_en": "I’m not Anna.",
+   "n": 17
+  },
+  {
+   "form": "õpilane",
+   "step": "2.1.6",
+   "sentence": "Õpilane:",
+   "sentence_en": "",
+   "n": 1
+  },
+  {
+   "form": "me",
+   "step": "2.1.8",
+   "sentence": "Me pole vist varem kohtunud.",
+   "sentence_en": "We probably have not met before.",
+   "n": 12
+  },
+  {
+   "form": "vist",
+   "step": "2.1.8",
+   "sentence": "Me pole vist varem kohtunud.",
+   "sentence_en": "We probably have not met before.",
+   "n": 16
+  },
+  {
+   "form": "varem",
+   "step": "2.1.8",
+   "sentence": "Me pole vist varem kohtunud.",
+   "sentence_en": "We probably have not met before.",
+   "n": 8
+  },
+  {
+   "form": "kohtunud",
+   "step": "2.1.8",
+   "sentence": "Me pole vist varem kohtunud.",
+   "sentence_en": "We probably have not met before.",
+   "n": 8
+  },
+  {
+   "form": "saame",
+   "step": "2.1.9",
+   "sentence": "Saame tuttavaks!",
+   "sentence_en": "Let's get acquainted!",
+   "n": 5
+  },
+  {
+   "form": "ta",
+   "step": "2.1.14",
+   "sentence": "ta",
+   "sentence_en": "",
+   "n": 22
+  },
+  {
+   "form": "nad",
+   "step": "2.1.14",
+   "sentence": "nad",
+   "sentence_en": "",
+   "n": 16
+  },
+  {
+   "form": "te",
+   "step": "2.1.14",
+   "sentence": "te",
+   "sentence_en": "",
+   "n": 38
+  },
+  {
+   "form": "sa",
+   "step": "2.1.14",
+   "sentence": "sa",
+   "sentence_en": "me",
+   "n": 53
+  },
+  {
+   "form": "meie",
+   "step": "2.1.14",
+   "sentence": "meie",
+   "sentence_en": "",
+   "n": 12
+  },
+  {
+   "form": "nemad",
+   "step": "2.1.14",
+   "sentence": "nemad",
+   "sentence_en": "me",
+   "n": 10
+  },
+  {
+   "form": "teie",
+   "step": "2.1.14",
+   "sentence": "teie",
+   "sentence_en": "",
+   "n": 33
+  },
+  {
+   "form": "sina",
+   "step": "2.1.14",
+   "sentence": "sina",
+   "sentence_en": "me",
+   "n": 22
+  },
+  {
+   "form": "kas",
+   "step": "2.1.16",
+   "sentence": "Kas",
+   "sentence_en": "",
+   "n": 108
+  },
+  {
+   "form": "oled",
+   "step": "2.1.16",
+   "sentence": "oled Tamara?",
+   "sentence_en": "",
+   "n": 8
+  },
+  {
+   "form": "oleme",
+   "step": "2.1.16",
+   "sentence": "oleme õpilased.",
+   "sentence_en": "",
+   "n": 3
+  },
+  {
+   "form": "õpilased",
+   "step": "2.1.16",
+   "sentence": "oleme õpilased.",
+   "sentence_en": "",
+   "n": 9
+  },
+  {
+   "form": "ahah",
+   "step": "2.1.16",
+   "sentence": "- Ahah.",
+   "sentence_en": "",
+   "n": 5
+  },
+  {
+   "form": "kes",
+   "step": "2.1.16",
+   "sentence": "- Kes",
+   "sentence_en": "",
+   "n": 11
+  },
+  {
+   "form": "olete",
+   "step": "2.1.16",
+   "sentence": "olete?",
+   "sentence_en": "",
+   "n": 14
+  },
+  {
+   "form": "direktorid",
+   "step": "2.1.16",
+   "sentence": "on vist direktorid.",
+   "sentence_en": "",
+   "n": 3
+  },
+  {
+   "form": "õpetajad",
+   "step": "2.1.18",
+   "sentence": "Te olete õpetajad.",
+   "sentence_en": "You are teachers.",
+   "n": 7
+  },
+  {
+   "form": "arvuti",
+   "step": "2.1.24",
+   "sentence": "Saame tuttavaks! Mina olen arvuti.",
+   "sentence_en": "Let's get acquainted! I am a computer.",
+   "n": 6
+  },
+  {
+   "form": "räägite",
+   "step": "2.2.2",
+   "sentence": "Kas te räägite eesti keelt?",
+   "sentence_en": "Do you speak Estonian?",
+   "n": 16
+  },
+  {
+   "form": "eesti",
+   "step": "2.2.2",
+   "sentence": "Kas te räägite eesti keelt?",
+   "sentence_en": "Do you speak Estonian?",
+   "n": 34
+  },
+  {
+   "form": "keelt",
+   "step": "2.2.2",
+   "sentence": "Kas te räägite eesti keelt?",
+   "sentence_en": "Do you speak Estonian?",
+   "n": 177
+  },
+  {
+   "form": "räägin",
+   "step": "2.2.2",
+   "sentence": "Räägin küll.",
+   "sentence_en": "Yes, I do.",
+   "n": 63
+  },
+  {
+   "form": "küll",
+   "step": "2.2.2",
+   "sentence": "Räägin küll.",
+   "sentence_en": "Yes, I do.",
+   "n": 31
+  },
+  {
+   "form": "räägid",
+   "step": "2.2.4",
+   "sentence": "Kas sa räägid ukraina keelt?",
+   "sentence_en": "Do you speak Ukrainian?",
+   "n": 27
+  },
+  {
+   "form": "ukraina",
+   "step": "2.2.4",
+   "sentence": "Kas sa räägid ukraina keelt?",
+   "sentence_en": "Do you speak Ukrainian?",
+   "n": 10
+  },
+  {
+   "form": "natukene",
+   "step": "2.2.4",
+   "sentence": "Jah, natukene.",
+   "sentence_en": "Yes, a little.",
+   "n": 9
+  },
+  {
+   "form": "oskad",
+   "step": "2.2.6",
+   "sentence": "Kas sa oskad inglise keelt?",
+   "sentence_en": "Do you speak English?",
+   "n": 16
+  },
+  {
+   "form": "inglise",
+   "step": "2.2.6",
+   "sentence": "Kas sa oskad inglise keelt?",
+   "sentence_en": "Do you speak English?",
+   "n": 14
+  },
+  {
+   "form": "kahjuks",
+   "step": "2.2.6",
+   "sentence": "Kahjuks ei oska. Aga sina?",
+   "sentence_en": "No, unfortunately I don’t. What about you (informal)?",
+   "n": 11
+  },
+  {
+   "form": "oska",
+   "step": "2.2.6",
+   "sentence": "Kahjuks ei oska. Aga sina?",
+   "sentence_en": "No, unfortunately I don’t. What about you (informal)?",
+   "n": 22
+  },
+  {
+   "form": "ka",
+   "step": "2.2.6",
+   "sentence": "Mina ka ei oska.",
+   "sentence_en": "I don’t speak it either.",
+   "n": 9
+  },
+  {
+   "form": "oskate",
+   "step": "2.2.8",
+   "sentence": "Kas te oskate eesti keelt?",
+   "sentence_en": "Do you speak Estonian?",
+   "n": 9
+  },
+  {
+   "form": "turist",
+   "step": "2.2.8",
+   "sentence": "Turist:",
+   "sentence_en": "",
+   "n": 1
+  },
+  {
+   "form": "võõras",
+   "step": "2.2.8",
+   "sentence": "Võõras:",
+   "sentence_en": "",
+   "n": 1
+  },
+  {
+   "form": "saa",
+   "step": "2.2.8",
+   "sentence": "Vabandust, ma ei saa aru.",
+   "sentence_en": "I'm sorry, I don't understand.",
+   "n": 10
+  },
+  {
+   "form": "aru",
+   "step": "2.2.8",
+   "sentence": "Vabandust, ma ei saa aru.",
+   "sentence_en": "I'm sorry, I don't understand.",
+   "n": 11
+  },
+  {
+   "form": "läti",
+   "step": "2.2.10",
+   "sentence": "Kas sa oskad läti keelt?",
+   "sentence_en": "Do you speak Latvian?",
+   "n": 13
+  },
+  {
+   "form": "oskan",
+   "step": "2.2.10",
+   "sentence": "Oskan küll.",
+   "sentence_en": "I do indeed.",
+   "n": 9
+  },
+  {
+   "form": "tõesti",
+   "step": "2.2.10",
+   "sentence": "Tõesti? Kui huvitav!",
+   "sentence_en": "Really? How interesting!",
+   "n": 7
+  },
+  {
+   "form": "huvitav",
+   "step": "2.2.10",
+   "sentence": "Tõesti? Kui huvitav!",
+   "sentence_en": "Really? How interesting!",
+   "n": 7
+  },
+  {
+   "form": "räägi",
+   "step": "2.2.11",
+   "sentence": "Ei räägi.",
+   "sentence_en": "I don't speak [Estonian].",
+   "n": 10
+  },
+  {
+   "form": "vene",
+   "step": "2.2.13",
+   "sentence": "Kas sa oskad vene keelt?",
+   "sentence_en": "",
+   "n": 10
+  },
+  {
+   "form": "itaalia",
+   "step": "2.2.14",
+   "sentence": "Mina räägin itaalia keelt.",
+   "sentence_en": "I speak Italian.",
+   "n": 8
+  },
+  {
+   "form": "saksa",
+   "step": "2.2.14",
+   "sentence": "Mina räägin saksa keelt.",
+   "sentence_en": "I speak German.",
+   "n": 10
+  },
+  {
+   "form": "prantsuse",
+   "step": "2.2.14",
+   "sentence": "Mina räägin prantsuse keelt.",
+   "sentence_en": "I speak French.",
+   "n": 10
+  },
+  {
+   "form": "hiina",
+   "step": "2.2.14",
+   "sentence": "Mina räägin hiina keelt.",
+   "sentence_en": "I speak Chinese.",
+   "n": 8
+  },
+  {
+   "form": "hispaania",
+   "step": "2.2.14",
+   "sentence": "Mina räägin hispaania keelt.",
+   "sentence_en": "I speak Spanish.",
+   "n": 8
+  },
+  {
+   "form": "jaapani",
+   "step": "2.2.14",
+   "sentence": "Mina räägin jaapani keelt.",
+   "sentence_en": "I speak Japanese.",
+   "n": 6
+  },
+  {
+   "form": "poola",
+   "step": "2.2.14",
+   "sentence": "Mina räägin poola keelt.",
+   "sentence_en": "I speak Polish.",
+   "n": 13
+  },
+  {
+   "form": "leedu",
+   "step": "2.2.14",
+   "sentence": "Mina räägin leedu keelt.",
+   "sentence_en": "I speak Lithuanian.",
+   "n": 8
+  },
+  {
+   "form": "soome",
+   "step": "2.2.14",
+   "sentence": "Mina räägin soome keelt.",
+   "sentence_en": "I speak Finnish.",
+   "n": 9
+  },
+  {
+   "form": "räägime",
+   "step": "2.2.16",
+   "sentence": "Me räägime hispaania keelt.",
+   "sentence_en": "",
+   "n": 4
+  },
+  {
+   "form": "räägivad",
+   "step": "2.2.16",
+   "sentence": "Nad räägivad hispaania keelt.",
+   "sentence_en": "",
+   "n": 3
+  },
+  {
+   "form": "räägib",
+   "step": "2.2.16",
+   "sentence": "Ta räägib saksa keelt.",
+   "sentence_en": "",
+   "n": 12
+  },
+  {
+   "form": "nimi",
+   "step": "2.2.25",
+   "sentence": "nimi on Peeter Põld?",
+   "sentence_en": "What’s your (formal) name?",
+   "n": 57
+  },
+  {
+   "form": "sinu",
+   "step": "2.2.26",
+   "sentence": "Mis sinu eesnimi on?",
+   "sentence_en": "",
+   "n": 18
+  },
+  {
+   "form": "eesnimi",
+   "step": "2.2.26",
+   "sentence": "Mis sinu eesnimi on?",
+   "sentence_en": "",
+   "n": 4
+  },
+  {
+   "form": "saad",
+   "step": "2.2.27",
+   "sentence": "Kas sa saad aru?",
+   "sentence_en": "",
+   "n": 1
+  },
+  {
+   "form": "oskab",
+   "step": "2.2.29",
+   "sentence": "Kristjan oskab inglise keelt.",
+   "sentence_en": "Can Kristjan speak English?",
+   "n": 5
+  },
+  {
+   "form": "oskavad",
+   "step": "2.2.32",
+   "sentence": "Kas nad oskavad ukraina keelt?",
+   "sentence_en": "",
+   "n": 3
+  },
+  {
+   "form": "natuke",
+   "step": "2.2.33",
+   "sentence": "natuke eesti keelt.",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "mandariini",
+   "step": "2.2.37",
+   "sentence": "Kas sa oskad mandariini keelt?",
+   "sentence_en": "Can you speak Mandarin?",
+   "n": 2
+  },
+  {
+   "form": "minu",
+   "step": "2.3.2",
+   "sentence": "Minu nimi on Tiia.",
+   "sentence_en": "My name is Tiia.",
+   "n": 14
+  },
+  {
+   "form": "üliõpilane",
+   "step": "2.3.2",
+   "sentence": "Üliõpilane:",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "su",
+   "step": "2.3.4",
+   "sentence": "Mis su nimi on?",
+   "sentence_en": "What's your name?",
+   "n": 12
+  },
+  {
+   "form": "kuule",
+   "step": "2.3.4",
+   "sentence": "Kuule, mis su nimi on?",
+   "sentence_en": "Listen, what's your name?",
+   "n": 4
+  },
+  {
+   "form": "mhmh",
+   "step": "2.3.6",
+   "sentence": "Mhmh.",
+   "sentence_en": "",
+   "n": 1
+  },
+  {
+   "form": "mhm",
+   "step": "2.3.6",
+   "sentence": "Mhm.",
+   "sentence_en": "",
+   "n": 1
+  },
+  {
+   "form": "nii",
+   "step": "2.3.6",
+   "sentence": "Nii ilus nimi!",
+   "sentence_en": "Such a beautiful name!",
+   "n": 3
+  },
+  {
+   "form": "ilus",
+   "step": "2.3.6",
+   "sentence": "Nii ilus nimi!",
+   "sentence_en": "Such a beautiful name!",
+   "n": 5
+  },
+  {
+   "form": "kuidas",
+   "step": "2.3.8",
+   "sentence": "Kuidas teie perekonnanimi on?",
+   "sentence_en": "What is your surname?",
+   "n": 16
+  },
+  {
+   "form": "perekonnanimi",
+   "step": "2.3.8",
+   "sentence": "Kuidas teie perekonnanimi on?",
+   "sentence_en": "What is your surname?",
+   "n": 9
+  },
+  {
+   "form": "kohtunik",
+   "step": "2.3.8",
+   "sentence": "Kohtunik:",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "selge",
+   "step": "2.3.8",
+   "sentence": "Selge. Palun, teie number on 9.",
+   "sentence_en": "I see. Here you are, your number is 9.",
+   "n": 7
+  },
+  {
+   "form": "number",
+   "step": "2.3.8",
+   "sentence": "Selge. Palun, teie number on 9.",
+   "sentence_en": "I see. Here you are, your number is 9.",
+   "n": 1
+  },
+  {
+   "form": "politseinik",
+   "step": "2.3.10",
+   "sentence": "Politseinik:",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "dokumendid",
+   "step": "2.3.10",
+   "sentence": "Teie dokumendid, palun.",
+   "sentence_en": "Your documents please.",
+   "n": 4
+  },
+  {
+   "form": "telefoninumber",
+   "step": "2.3.16",
+   "sentence": "tema telefoninumber",
+   "sentence_en": "your (formal, plural) phone number",
+   "n": 8
+  },
+  {
+   "form": "nende",
+   "step": "2.3.16",
+   "sentence": "nende telefoninumber",
+   "sentence_en": "his/her phone number",
+   "n": 1
+  },
+  {
+   "form": "politsei",
+   "step": "2.3.19",
+   "sentence": "- Kuidas politsei telefoninumber on?",
+   "sentence_en": "telefoninumber on 110.",
+   "n": 1
+  },
+  {
+   "form": "siin",
+   "step": "2.3.19",
+   "sentence": "- Palun, siin on",
+   "sentence_en": "",
+   "n": 1
+  },
+  {
+   "form": "mu",
+   "step": "2.3.22",
+   "sentence": "Jaani. Ja mu eesnimi on Jaanika.",
+   "sentence_en": "Jaani. And my first nime is Jaanika.",
+   "n": 1
+  },
+  {
+   "form": "ühe",
+   "step": "2.4.2",
+   "sentence": "Kas ühe või kahe e-ga?",
+   "sentence_en": "With one or two \"e\"-s?",
+   "n": 7
+  },
+  {
+   "form": "või",
+   "step": "2.4.2",
+   "sentence": "Kas ühe või kahe e-ga?",
+   "sentence_en": "With one or two \"e\"-s?",
+   "n": 5
+  },
+  {
+   "form": "kahe",
+   "step": "2.4.2",
+   "sentence": "Kas ühe või kahe e-ga?",
+   "sentence_en": "With one or two \"e\"-s?",
+   "n": 7
+  },
+  {
+   "form": "e-ga",
+   "step": "2.4.2",
+   "sentence": "Kas ühe või kahe e-ga?",
+   "sentence_en": "With one or two \"e\"-s?",
+   "n": 1
+  },
+  {
+   "form": "lihtsalt",
+   "step": "2.4.2",
+   "sentence": "Ahah. Mina olen lihtsalt Ivan.",
+   "sentence_en": "I see. I am just Ivan.",
+   "n": 1
+  },
+  {
+   "form": "puder",
+   "step": "2.4.4",
+   "sentence": "Puder?",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "giid",
+   "step": "2.4.6",
+   "sentence": "Giid:",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "ikka",
+   "step": "2.4.6",
+   "sentence": "Ikka kahe a-ga.",
+   "sentence_en": "With two \"a\"-s, of course.",
+   "n": 1
+  },
+  {
+   "form": "komm",
+   "step": "2.4.13",
+   "sentence": "Komm?",
+   "sentence_en": "Komm? (candy)",
+   "n": 2
+  }
+ ]
+}

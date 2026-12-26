@@ -79,13 +79,22 @@ def collapsed(norm, frames):
     return bad
 
 
+LETTER_GA = re.compile(r"\b([A-Za-zÕÄÖÜõäöüŠšŽž])-ga\b")
+
+
+def spoken(text: str) -> str:
+    """Text as the voice must get it. A letter with -ga ("e-ga" = with an e) is read by the TTS normaliser as the
+    letter name alone ("ee"), dropping -ga; written as one word ("eega") it is read in full."""
+    return LETTER_GA.sub(lambda m: m.group(1) + m.group(1).lower() + "ga", text)
+
+
 def tts(text, cache: Path, speed: float = SPEED):
     """Return (wav path, info dict) from the TartuNLP verbose endpoint (audio + durations)."""
-    key = "v" + hashlib.sha1(f"{SPEAKER}|{speed}|{text}".encode("utf-8")).hexdigest()[:16]
+    key = "v" + hashlib.sha1(f"{SPEAKER}|{speed}|{spoken(text)}".encode("utf-8")).hexdigest()[:16]
     wav, meta = cache / f"{key}.wav", cache / f"{key}.json"
     if wav.exists() and meta.exists():
         return wav, json.loads(meta.read_text(encoding="utf-8"))
-    body = json.dumps({"text": text, "speaker": SPEAKER, "speed": speed}).encode("utf-8")
+    body = json.dumps({"text": spoken(text), "speaker": SPEAKER, "speed": speed}).encode("utf-8")
     for attempt in range(6):
         try:
             req = urllib.request.Request(API_URL, data=body, method="POST",

@@ -1,0 +1,1464 @@
+{
+ "status": {
+  "gec": "ok",
+  "mt": "ok"
+ },
+ "gec_flagged": 2,
+ "items": [
+  {
+   "kind": "word",
+   "et": "mina",
+   "fa": "من (شکلِ کامل و تأکیدی) | EN: I (full, stressed form)",
+   "en": "I am"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina olen ema.",
+   "fa": "من مادر هستم. | EN: I am a mother.",
+   "en": "I am the mother.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "olen",
+   "fa": "هستم | EN: (I) am",
+   "en": "I am"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen laps.",
+   "fa": "من بچه هستم. | EN: I am a child.",
+   "en": "I'm a child.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tema",
+   "fa": "او (شکلِ کامل؛ هم مرد هم زن) | EN: he / she (full form)",
+   "en": "her"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tema on isa.",
+   "fa": "او پدر است. | EN: He is a father.",
+   "en": "He's the father.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ja",
+   "fa": "و | EN: and",
+   "en": "and."
+  },
+  {
+   "kind": "sentence",
+   "et": "See on ema ja see on isa.",
+   "fa": "این مادر است و این پدر است. | EN: This is mother and this is father.",
+   "en": "This is mom and this is dad.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "see",
+   "fa": "این | EN: this, it",
+   "en": "this"
+  },
+  {
+   "kind": "sentence",
+   "et": "See on koer.",
+   "fa": "این سگ است. | EN: This is a dog.",
+   "en": "That's a dog.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "nunnu",
+   "fa": "بامزه، ناز | EN: cute",
+   "en": "nunny"
+  },
+  {
+   "kind": "sentence",
+   "et": "Oi, kui nunnu koer!",
+   "fa": "اوه، چه سگِ بامزه‌ای! | EN: Oh, what a cute dog!",
+   "en": "Oh, what a naughty dog!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "koer",
+   "fa": "سگ | EN: dog",
+   "en": "dog"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema, see koer on nunnu!",
+   "fa": "مامان، این سگ بامزه است! | EN: Mom, this dog is cute!",
+   "en": "Mum, that dog is a nutter!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "saage",
+   "fa": "بشوید (اینجا: «آشنا شوید» — به چند نفر یا رسمی) | EN: get, become (you plural / formal)",
+   "en": "to get"
+  },
+  {
+   "kind": "sentence",
+   "et": "Saage palun tuttavaks!",
+   "fa": "لطفاً با هم آشنا شوید! | EN: Please get acquainted!",
+   "en": "Please introduce yourself.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tuttavaks",
+   "fa": "آشنا (در «آشنا شدن») | EN: acquainted (in \"get acquainted\")",
+   "en": "acquainted with"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema ja isa, saage tuttavaks!",
+   "fa": "مامان و بابا، با هم آشنا شوید! | EN: Mom and Dad, get acquainted!",
+   "en": "Mom and Dad, meet!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "direktor",
+   "fa": "مدیر | EN: director, head",
+   "en": "the director"
+  },
+  {
+   "kind": "sentence",
+   "et": "Teie ei ole vist direktor.",
+   "fa": "شما احتمالاً مدیر نیستید. | EN: You are probably not the director.",
+   "en": "You are not the director, are you?",
+   "gec": "Teie vist ei ole direktor."
+  },
+  {
+   "kind": "word",
+   "et": "õpetaja",
+   "fa": "معلم | EN: teacher",
+   "en": "teachers"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema on õpetaja.",
+   "fa": "مادر معلم است. | EN: Mother is a teacher.",
+   "en": "My mother is a teacher.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "väga",
+   "fa": "خیلی | EN: very",
+   "en": "very much"
+  },
+  {
+   "kind": "sentence",
+   "et": "Väga meeldiv!",
+   "fa": "از آشنایی‌تان خیلی خوشوقتم! | EN: Nice to meet you!",
+   "en": "That is very nice!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "meeldiv",
+   "fa": "خوشایند | EN: pleasant, nice",
+   "en": "pleasure"
+  },
+  {
+   "kind": "sentence",
+   "et": "See on väga meeldiv.",
+   "fa": "این خیلی خوشایند است. | EN: This is very pleasant.",
+   "en": "That's very nice.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "samad",
+   "fa": "همان (جمع) | EN: the same (plural)",
+   "en": "the same ones"
+  },
+  {
+   "kind": "sentence",
+   "et": "Samad sõnad!",
+   "fa": "من هم همین‌طور! (کلمه‌به‌کلمه: همان کلمه‌ها) | EN: Nice to meet you too! (lit. the same words)",
+   "en": "The same words!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sõnad",
+   "fa": "کلمه‌ها | EN: words",
+   "en": "the words"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis sõnad?",
+   "fa": "کدام کلمه‌ها؟ | EN: Which words?",
+   "en": "What are the words?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ole",
+   "fa": "(نیستم، نیستی، …) — شکلِ olema بعد از ei | EN: be (form after ei: not be)",
+   "en": "well"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nemad ei ole õpilased.",
+   "fa": "آن‌ها دانش‌آموز نیستند. | EN: They are not pupils.",
+   "en": "They are not students.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "õpilane",
+   "fa": "دانش‌آموز | EN: pupil, student",
+   "en": "the student"
+  },
+  {
+   "kind": "sentence",
+   "et": "Laps on õpilane.",
+   "fa": "بچه دانش‌آموز است. | EN: The child is a pupil.",
+   "en": "The child is a student.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "me",
+   "fa": "ما (شکلِ کوتاه) | EN: we (short form)",
+   "en": "we"
+  },
+  {
+   "kind": "sentence",
+   "et": "Me oleme direktorid.",
+   "fa": "ما مدیر هستیم. | EN: We are directors.",
+   "en": "We are the directors.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "vist",
+   "fa": "احتمالاً، فکر کنم | EN: probably, I think",
+   "en": "apparatus"
+  },
+  {
+   "kind": "sentence",
+   "et": "Me pole vist varem kohtunud.",
+   "fa": "فکر کنم قبلاً همدیگر را ندیده‌ایم. | EN: We probably have not met before.",
+   "en": "We haven't met before.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "varem",
+   "fa": "قبلاً | EN: before, earlier",
+   "en": "previously"
+  },
+  {
+   "kind": "sentence",
+   "et": "Me ei ole varem kohtunud.",
+   "fa": "ما قبلاً همدیگر را ندیده‌ایم. | EN: We have not met before.",
+   "en": "We have never met before.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kohtunud",
+   "fa": "ملاقات کرده، همدیگر را دیده | EN: met (have met)",
+   "en": "to meet"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema ja isa on kohtunud.",
+   "fa": "مادر و پدر همدیگر را دیده‌اند. | EN: Mother and father have met.",
+   "en": "Mom and Dad have met.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "saame",
+   "fa": "بیایید … شویم؛ می‌شویم | EN: let's (get acquainted); we get",
+   "en": "we can"
+  },
+  {
+   "kind": "sentence",
+   "et": "Saame tuttavaks!",
+   "fa": "بیا با هم آشنا شویم! | EN: Let's get acquainted!",
+   "en": "Nice to meet you!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ta",
+   "fa": "او (شکلِ کوتاه) | EN: he / she (short form)",
+   "en": "she"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ta on õpetaja.",
+   "fa": "او معلم است. | EN: He / She is a teacher.",
+   "en": "She is a teacher.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "nad",
+   "fa": "آن‌ها (شکلِ کوتاه) | EN: they (short form)",
+   "en": "they"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nad on õpilased.",
+   "fa": "آن‌ها دانش‌آموز هستند. | EN: They are pupils.",
+   "en": "They are students.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "te",
+   "fa": "شما (کوتاه؛ چند نفر یا رسمی) | EN: you (plural / formal, short form)",
+   "en": "to you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Te olete õpetajad.",
+   "fa": "شما معلم هستید. | EN: You are teachers.",
+   "en": "You are the teachers.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sa",
+   "fa": "تو (شکلِ کوتاه) | EN: you (one person, informal, short form)",
+   "en": "are you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa räägid ukraina keelt?",
+   "fa": "آیا تو اوکراینی صحبت می‌کنی؟ | EN: Do you speak Ukrainian?",
+   "en": "Do you speak Ukrainian?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "meie",
+   "fa": "ما (شکلِ کامل) | EN: we (full form)",
+   "en": "ours"
+  },
+  {
+   "kind": "sentence",
+   "et": "Meie räägime läti keelt.",
+   "fa": "ما لتونیایی صحبت می‌کنیم. | EN: We speak Latvian.",
+   "en": "We speak Latvian here.",
+   "gec": "Me räägime läti keelt."
+  },
+  {
+   "kind": "word",
+   "et": "nemad",
+   "fa": "آن‌ها (شکلِ کامل) | EN: they (full form)",
+   "en": "themselves"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kes nemad on?",
+   "fa": "آن‌ها کی هستند؟ | EN: Who are they?",
+   "en": "- Who are they?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "teie",
+   "fa": "شما (شکلِ کامل؛ چند نفر یا رسمی) | EN: you (plural / formal, full form)",
+   "en": "yours"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kes teie olete?",
+   "fa": "شما کی هستید؟ | EN: Who are you?",
+   "en": "- Who are you?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sina",
+   "fa": "تو (شکلِ کامل) | EN: you (one person, informal, full form)",
+   "en": "you are"
+  },
+  {
+   "kind": "sentence",
+   "et": "Sina ei ole isa.",
+   "fa": "تو پدر نیستی. | EN: You are not a father.",
+   "en": "You are not the father.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kas",
+   "fa": "آیا (اولِ سؤالِ بله/نه) | EN: question word (yes / no question)",
+   "en": "is it"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas see on koer?",
+   "fa": "آیا این سگ است؟ | EN: Is this a dog?",
+   "en": "Is that a dog?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oled",
+   "fa": "هستی | EN: (you) are",
+   "en": "you are"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa oled õpetaja?",
+   "fa": "آیا تو معلم هستی؟ | EN: Are you a teacher?",
+   "en": "- Are you a teacher?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oleme",
+   "fa": "هستیم | EN: (we) are",
+   "en": "we are"
+  },
+  {
+   "kind": "sentence",
+   "et": "Me oleme õpilased.",
+   "fa": "ما دانش‌آموز هستیم. | EN: We are pupils.",
+   "en": "- We're students.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "õpilased",
+   "fa": "دانش‌آموزها | EN: pupils",
+   "en": "the students"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas nad on õpilased?",
+   "fa": "آیا آن‌ها دانش‌آموز هستند؟ | EN: Are they pupils?",
+   "en": "- Are they students?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ahah",
+   "fa": "آهان (فهمیدم) | EN: aha, I see",
+   "en": "ahahahaha"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ahah, see on koer!",
+   "fa": "آهان، این سگ است! | EN: Aha, this is a dog!",
+   "en": "Ahah, that's a dog!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kes",
+   "fa": "چه کسی، کی | EN: who",
+   "en": "who"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kes see on?",
+   "fa": "این کیه؟ | EN: Who is this?",
+   "en": "Who is that?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "olete",
+   "fa": "هستید | EN: (you plural / formal) are",
+   "en": "you are"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te olete direktor?",
+   "fa": "آیا شما مدیر هستید؟ | EN: Are you the director?",
+   "en": "Are you the director?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "direktorid",
+   "fa": "مدیرها | EN: directors",
+   "en": "the directors"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema ja isa on direktorid.",
+   "fa": "مادر و پدر مدیر هستند. | EN: Mother and father are directors.",
+   "en": "The mother and father are directors.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "õpetajad",
+   "fa": "معلم‌ها | EN: teachers",
+   "en": "the teachers"
+  },
+  {
+   "kind": "sentence",
+   "et": "Me ei ole õpetajad.",
+   "fa": "ما معلم نیستیم. | EN: We are not teachers.",
+   "en": "We are not teachers.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "arvuti",
+   "fa": "کامپیوتر | EN: computer",
+   "en": "the computer"
+  },
+  {
+   "kind": "sentence",
+   "et": "Saame tuttavaks! Mina olen arvuti.",
+   "fa": "بیا آشنا شویم! من کامپیوتر هستم. | EN: Let's get acquainted! I am a computer.",
+   "en": "Nice to meet you! I am the computer.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "räägite",
+   "fa": "صحبت می‌کنید | EN: (you plural / formal) speak",
+   "en": "you are talking"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te räägite eesti keelt?",
+   "fa": "آیا شما استونیایی صحبت می‌کنید؟ | EN: Do you speak Estonian?",
+   "en": "- Do you speak Estonian?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "eesti",
+   "fa": "استونیایی، استونی | EN: Estonian",
+   "en": "Estonian"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina räägin eesti keelt.",
+   "fa": "من استونیایی صحبت می‌کنم. | EN: I speak Estonian.",
+   "en": "- I speak Estonian.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "keelt",
+   "fa": "زبان (شکلِ مفعولی؛ «… را») | EN: language (object form)",
+   "en": "the language"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te oskate eesti keelt?",
+   "fa": "آیا شما استونیایی بلدید؟ | EN: Do you know Estonian?",
+   "en": "Do you speak Estonian?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "räägin",
+   "fa": "صحبت می‌کنم | EN: (I) speak",
+   "en": "I am talking"
+  },
+  {
+   "kind": "sentence",
+   "et": "Räägin küll.",
+   "fa": "بله که صحبت می‌کنم. | EN: Yes, I do (speak it).",
+   "en": "I will tell you.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "küll",
+   "fa": "(تأکید) بله که، واقعاً | EN: indeed (stresses \"yes\")",
+   "en": "yes indeed"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma räägin küll eesti keelt.",
+   "fa": "من واقعاً استونیایی صحبت می‌کنم. | EN: I do speak Estonian.",
+   "en": "I do speak Estonian.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "räägid",
+   "fa": "صحبت می‌کنی | EN: (you) speak",
+   "en": "you are talking"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa räägid eesti keelt?",
+   "fa": "آیا تو استونیایی صحبت می‌کنی؟ | EN: Do you speak Estonian?",
+   "en": "- Do you speak Estonian?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ukraina",
+   "fa": "اوکراینی | EN: Ukrainian",
+   "en": "Ukrainian"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina räägin ukraina keelt.",
+   "fa": "من اوکراینی صحبت می‌کنم. | EN: I speak Ukrainian.",
+   "en": "I speak ukrainian.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "natukene",
+   "fa": "کمی، یه کوچولو | EN: a little",
+   "en": "a little bit"
+  },
+  {
+   "kind": "sentence",
+   "et": "Jah, natukene.",
+   "fa": "بله، کمی. | EN: Yes, a little.",
+   "en": "Yeah, a little bit.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oskad",
+   "fa": "بلدی | EN: (you) know, can",
+   "en": "you can"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa oskad inglise keelt?",
+   "fa": "آیا تو انگلیسی بلدی؟ | EN: Do you speak English?",
+   "en": "Do you speak English?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "inglise",
+   "fa": "انگلیسی | EN: English",
+   "en": "in English"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina räägin inglise keelt.",
+   "fa": "من انگلیسی صحبت می‌کنم. | EN: I speak English.",
+   "en": "- I speak English.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kahjuks",
+   "fa": "متأسفانه | EN: unfortunately",
+   "en": "unfortunately"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ei, kahjuks ei oska.",
+   "fa": "نه، متأسفانه بلد نیستم. | EN: No, unfortunately I don't.",
+   "en": "No, unfortunately I don't know.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oska",
+   "fa": "(بلد نیستم، …) — شکلِ oskama بعد از ei | EN: know (form after ei)",
+   "en": "to be able to"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kahjuks ei oska. Aga sina?",
+   "fa": "متأسفانه بلد نیستم. تو چطور؟ | EN: Unfortunately I don't. What about you?",
+   "en": "Unfortunately, I don't know. But what about you?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ka",
+   "fa": "هم | EN: also, too",
+   "en": "also"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina ka ei oska.",
+   "fa": "من هم بلد نیستم. | EN: I don't know it either.",
+   "en": "Neither do I know.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oskate",
+   "fa": "بلدید | EN: (you plural / formal) know, can",
+   "en": "can you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te oskate poola keelt?",
+   "fa": "آیا شما لهستانی بلدید؟ | EN: Can you speak Polish?",
+   "en": "Do you speak Polish?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "turist",
+   "fa": "گردشگر، توریست | EN: tourist",
+   "en": "the tourist"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ta on turist.",
+   "fa": "او توریست است. | EN: He / She is a tourist.",
+   "en": "She is a tourist.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "võõras",
+   "fa": "غریبه | EN: stranger",
+   "en": "foreigner"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kes see võõras on?",
+   "fa": "این غریبه کیه؟ | EN: Who is this stranger?",
+   "en": "Who is that stranger?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "saa",
+   "fa": "(در «aru saama» = فهمیدن) — شکلِ بعد از ei | EN: get (in \"aru saama\" = understand), form after ei",
+   "en": "to get"
+  },
+  {
+   "kind": "sentence",
+   "et": "Vabandust, ma ei saa aru.",
+   "fa": "ببخشید، نمی‌فهمم. | EN: Sorry, I don't understand.",
+   "en": "Sorry, I don't understand.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "aru",
+   "fa": "(در «aru saama» = فهمیدن) | EN: (part of \"aru saama\" = understand)",
+   "en": "understand"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema ei saa aru.",
+   "fa": "مادر نمی‌فهمد. | EN: Mother doesn't understand.",
+   "en": "Mom doesn't understand.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "läti",
+   "fa": "لتونیایی | EN: Latvian",
+   "en": "latvian"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa oskad läti keelt?",
+   "fa": "آیا تو لتونیایی بلدی؟ | EN: Do you speak Latvian?",
+   "en": "- Do you speak Latvian?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oskan",
+   "fa": "بلدم | EN: (I) know, can",
+   "en": "I can"
+  },
+  {
+   "kind": "sentence",
+   "et": "Oskan küll.",
+   "fa": "بله که بلدم. | EN: I do indeed.",
+   "en": "Of course I can.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tõesti",
+   "fa": "واقعاً | EN: really",
+   "en": "really?"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tõesti? Kui huvitav!",
+   "fa": "واقعاً؟ چه جالب! | EN: Really? How interesting!",
+   "en": "Is that true? How interesting!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "huvitav",
+   "fa": "جالب | EN: interesting",
+   "en": "intresting"
+  },
+  {
+   "kind": "sentence",
+   "et": "See on väga huvitav.",
+   "fa": "این خیلی جالب است. | EN: This is very interesting.",
+   "en": "That is very interesting.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "räägi",
+   "fa": "(صحبت نمی‌کنم، …) — شکلِ rääkima بعد از ei | EN: speak (form after ei)",
+   "en": "tell me"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ei räägi.",
+   "fa": "نه، صحبت نمی‌کنم. | EN: No, I don't (speak it).",
+   "en": "I don't talk.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "vene",
+   "fa": "روسی | EN: Russian",
+   "en": "Russian"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa räägid vene keelt?",
+   "fa": "آیا تو روسی صحبت می‌کنی؟ | EN: Do you speak Russian?",
+   "en": "- Do you speak Russian?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "itaalia",
+   "fa": "ایتالیایی | EN: Italian",
+   "en": "Italians"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te räägite itaalia keelt?",
+   "fa": "آیا شما ایتالیایی صحبت می‌کنید؟ | EN: Do you speak Italian?",
+   "en": "- Do you speak Italian?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "saksa",
+   "fa": "آلمانی | EN: German",
+   "en": "germanic"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina räägin saksa keelt.",
+   "fa": "من آلمانی صحبت می‌کنم. | EN: I speak German.",
+   "en": "- I speak German.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "prantsuse",
+   "fa": "فرانسوی | EN: French",
+   "en": "the French"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina räägin prantsuse keelt.",
+   "fa": "من فرانسوی صحبت می‌کنم. | EN: I speak French.",
+   "en": "- I speak French.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "hiina",
+   "fa": "چینی | EN: Chinese",
+   "en": "Chinese"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina räägin hiina keelt.",
+   "fa": "من چینی صحبت می‌کنم. | EN: I speak Chinese.",
+   "en": "- I speak Chinese.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "hispaania",
+   "fa": "اسپانیایی | EN: Spanish",
+   "en": "Spanish"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina räägin hispaania keelt.",
+   "fa": "من اسپانیایی صحبت می‌کنم. | EN: I speak Spanish.",
+   "en": "- I speak Spanish.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "jaapani",
+   "fa": "ژاپنی | EN: Japanese",
+   "en": "Japanese"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina räägin jaapani keelt.",
+   "fa": "من ژاپنی صحبت می‌کنم. | EN: I speak Japanese.",
+   "en": "- I speak Japanese.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "poola",
+   "fa": "لهستانی | EN: Polish",
+   "en": "Polish"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina räägin poola keelt.",
+   "fa": "من لهستانی صحبت می‌کنم. | EN: I speak Polish.",
+   "en": "- I speak Polish.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "leedu",
+   "fa": "لیتوانیایی | EN: Lithuanian",
+   "en": "Lithuanian"
+  },
+  {
+   "kind": "sentence",
+   "et": "Aga kas te räägite leedu keelt?",
+   "fa": "ولی آیا شما لیتوانیایی صحبت می‌کنید؟ | EN: But do you speak Lithuanian?",
+   "en": "But do you speak Lithuanian?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "soome",
+   "fa": "فنلاندی | EN: Finnish",
+   "en": "Finnish"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mina räägin soome keelt.",
+   "fa": "من فنلاندی صحبت می‌کنم. | EN: I speak Finnish.",
+   "en": "- I speak Finnish.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "räägime",
+   "fa": "صحبت می‌کنیم | EN: (we) speak",
+   "en": "let's talk"
+  },
+  {
+   "kind": "sentence",
+   "et": "Me räägime hispaania keelt.",
+   "fa": "ما اسپانیایی صحبت می‌کنیم. | EN: We speak Spanish.",
+   "en": "- We speak Spanish.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "räägivad",
+   "fa": "صحبت می‌کنند | EN: (they) speak",
+   "en": "are talking"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nad räägivad jaapani keelt.",
+   "fa": "آن‌ها ژاپنی صحبت می‌کنند. | EN: They speak Japanese.",
+   "en": "- They speak Japanese.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "räägib",
+   "fa": "صحبت می‌کند | EN: (he / she) speaks",
+   "en": "speaks"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ta räägib poola keelt.",
+   "fa": "او لهستانی صحبت می‌کند. | EN: He / She speaks Polish.",
+   "en": "- He speaks Polish.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "nimi",
+   "fa": "اسم | EN: name",
+   "en": "the name"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis su nimi on?",
+   "fa": "اسمت چیه؟ | EN: What's your name?",
+   "en": "- What's your name?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sinu",
+   "fa": "مالِ تو، …ِ تو (شکلِ کامل) | EN: your (one person, informal, full form)",
+   "en": "of yours"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas see on sinu koer?",
+   "fa": "آیا این سگِ توست؟ | EN: Is this your dog?",
+   "en": "Is that your dog?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "eesnimi",
+   "fa": "نامِ کوچک | EN: first name",
+   "en": "first name"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis sinu eesnimi on?",
+   "fa": "نامِ کوچکت چیه؟ | EN: What's your first name?",
+   "en": "What is your first name?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "saad",
+   "fa": "(می‌فهمی، …) — «تو»یِ saama | EN: (you) get, understand (with aru)",
+   "en": "you get"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa saad aru?",
+   "fa": "آیا می‌فهمی؟ | EN: Do you understand?",
+   "en": "Do you understand?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oskab",
+   "fa": "بلد است | EN: (he / she) knows, can",
+   "en": "is able to"
+  },
+  {
+   "kind": "sentence",
+   "et": "Aga kas ta oskab saksa keelt?",
+   "fa": "ولی آیا او آلمانی بلد است؟ | EN: But can he / she speak German?",
+   "en": "But does he speak German?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oskavad",
+   "fa": "بلدند | EN: (they) know, can",
+   "en": "are able to"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nad oskavad eesti keelt.",
+   "fa": "آن‌ها استونیایی بلدند. | EN: They know Estonian.",
+   "en": "They can speak Estonian.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "natuke",
+   "fa": "کمی | EN: a little",
+   "en": "a little bit"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma räägin natuke eesti keelt.",
+   "fa": "من کمی استونیایی صحبت می‌کنم. | EN: I speak a little Estonian.",
+   "en": "I speak a little Estonian.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mandariini",
+   "fa": "ماندارین (چینیِ رسمی) | EN: Mandarin",
+   "en": "mandarins"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa oskad mandariini keelt?",
+   "fa": "آیا تو ماندارین بلدی؟ | EN: Can you speak Mandarin?",
+   "en": "Do you speak Mandarin?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "minu",
+   "fa": "مالِ من، …ِ من (شکلِ کامل) | EN: my (full form)",
+   "en": "my own"
+  },
+  {
+   "kind": "sentence",
+   "et": "See on minu koer.",
+   "fa": "این سگِ من است. | EN: This is my dog.",
+   "en": "That's my dog.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "üliõpilane",
+   "fa": "دانشجو | EN: (university) student",
+   "en": "the student"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen üliõpilane.",
+   "fa": "من دانشجو هستم. | EN: I am a university student.",
+   "en": "- I'm a student.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "su",
+   "fa": "…ت، مالِ تو (شکلِ کوتاه) | EN: your (short form)",
+   "en": "you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuidas su nimi on?",
+   "fa": "اسمت چیه؟ (کلمه‌به‌کلمه: اسمت چطور است؟) | EN: What's your name?",
+   "en": "- What's your name?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kuule",
+   "fa": "ببین، گوش کن | EN: listen, hey",
+   "en": "hear me"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuule, mis su nimi on?",
+   "fa": "ببین، اسمت چیه؟ | EN: Listen, what's your name?",
+   "en": "Hey, what's your name?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mhmh",
+   "fa": "اوهوم (آره) | EN: uh-huh (yes)",
+   "en": "mhmhh"
+  },
+  {
+   "kind": "word",
+   "et": "mhm",
+   "fa": "اِهِم، باشه | EN: mhm",
+   "en": "mhmh"
+  },
+  {
+   "kind": "word",
+   "et": "nii",
+   "fa": "چه‌قدر، این‌قدر (در تعجب) | EN: so, such",
+   "en": "so that"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nii ilus nimi!",
+   "fa": "چه اسمِ قشنگی! | EN: Such a beautiful name!",
+   "en": "What a beautiful name!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ilus",
+   "fa": "قشنگ، زیبا | EN: beautiful",
+   "en": "beautiful"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ilus nimi.",
+   "fa": "اسمِ قشنگی است. | EN: Beautiful name.",
+   "en": "What a beautiful name.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kuidas",
+   "fa": "چطور | EN: how",
+   "en": "how"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuidas teie perekonnanimi on?",
+   "fa": "نامِ خانوادگیِ شما چیست؟ | EN: What is your surname?",
+   "en": "What is your family name?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "perekonnanimi",
+   "fa": "نامِ خانوادگی | EN: surname",
+   "en": "surname"
+  },
+  {
+   "kind": "sentence",
+   "et": "Teie perekonnanimi on ilus.",
+   "fa": "نامِ خانوادگیِ شما قشنگ است. | EN: Your surname is beautiful.",
+   "en": "Your name is beautiful.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kohtunik",
+   "fa": "قاضی | EN: judge",
+   "en": "the judge"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas ta on kohtunik?",
+   "fa": "آیا او قاضی است؟ | EN: Is he / she a judge?",
+   "en": "- Is he a judge?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "selge",
+   "fa": "روشن است، فهمیدم | EN: clear, I see",
+   "en": "clearly"
+  },
+  {
+   "kind": "sentence",
+   "et": "Selge, aitäh!",
+   "fa": "فهمیدم، ممنون! | EN: I see, thank you!",
+   "en": "Okay, thank you!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "number",
+   "fa": "شماره | EN: number",
+   "en": "number"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun, teie number on üheksa.",
+   "fa": "بفرمایید، شمارهٔ شما نُه است. | EN: Here you are, your number is nine.",
+   "en": "Please, your number is nine.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "politseinik",
+   "fa": "مأمورِ پلیس | EN: police officer",
+   "en": "policewoman"
+  },
+  {
+   "kind": "sentence",
+   "et": "Politseinik ei saa aru.",
+   "fa": "مأمورِ پلیس نمی‌فهمد. | EN: The police officer doesn't understand.",
+   "en": "The police officer doesn't understand.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "dokumendid",
+   "fa": "مدارک | EN: documents",
+   "en": "the documents"
+  },
+  {
+   "kind": "sentence",
+   "et": "Teie dokumendid, palun.",
+   "fa": "مدارکتان، لطفاً. | EN: Your documents, please.",
+   "en": "Your documents, please.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "telefoninumber",
+   "fa": "شمارهٔ تلفن | EN: phone number",
+   "en": "telephone number"
+  },
+  {
+   "kind": "sentence",
+   "et": "Selge. Ja mis su telefoninumber on?",
+   "fa": "فهمیدم. و شمارهٔ تلفنت چند است؟ | EN: I see. And what's your phone number?",
+   "en": "All right. And what is your phone number?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "nende",
+   "fa": "مالِ آن‌ها، …ِ آن‌ها | EN: their",
+   "en": "theirs"
+  },
+  {
+   "kind": "sentence",
+   "et": "See on nende koer.",
+   "fa": "این سگِ آن‌هاست. | EN: This is their dog.",
+   "en": "That's their dog.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "politsei",
+   "fa": "پلیس | EN: police",
+   "en": "policemen"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuidas politsei telefoninumber on?",
+   "fa": "شمارهٔ تلفنِ پلیس چند است؟ | EN: What is the police phone number?",
+   "en": "What is the police telephone number?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "siin",
+   "fa": "اینجا | EN: here",
+   "en": "in here"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palun, siin on dokumendid.",
+   "fa": "بفرمایید، مدارک اینجاست. | EN: Here you are, here are the documents.",
+   "en": "Please, here are the documents.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mu",
+   "fa": "…م، مالِ من (شکلِ کوتاه) | EN: my (short form)",
+   "en": "meie"
+  },
+  {
+   "kind": "sentence",
+   "et": "See on mu ema.",
+   "fa": "این مادرِ من است. | EN: This is my mother.",
+   "en": "This is my mother.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ühe",
+   "fa": "یک (در «با یک …») | EN: one (in \"with one …\")",
+   "en": "one"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ühe e-ga.",
+   "fa": "با یک e. | EN: With one \"e\".",
+   "en": "One with an e.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "või",
+   "fa": "یا | EN: or",
+   "en": "either"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kohv või limonaad?",
+   "fa": "قهوه یا لیموناد؟ | EN: Coffee or lemonade?",
+   "en": "Coffee or soda?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kahe",
+   "fa": "دو (در «با دو …») | EN: two (in \"with two …\")",
+   "en": "the two"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ikka kahe a-ga.",
+   "fa": "البته با دو a. | EN: With two \"a\"s, of course.",
+   "en": "Still with two a's.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "e-ga",
+   "fa": "با حرفِ e | EN: with an \"e\"",
+   "en": "with e-"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas ühe või kahe e-ga?",
+   "fa": "با یک e یا با دو e؟ | EN: With one or two \"e\"s?",
+   "en": "Is it with one or two e's?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lihtsalt",
+   "fa": "فقط، صرفاً | EN: just, simply",
+   "en": "just simply"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen lihtsalt õpilane.",
+   "fa": "من فقط یک دانش‌آموزم. | EN: I am just a pupil.",
+   "en": "- I'm just a student.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "puder",
+   "fa": "فرنی، پورهٔ غلات (مثلِ حلیم) | EN: porridge",
+   "en": "porridge"
+  },
+  {
+   "kind": "sentence",
+   "et": "Puder on siin.",
+   "fa": "فرنی اینجاست. | EN: The porridge is here.",
+   "en": "The porridge is here.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "giid",
+   "fa": "راهنمای تور | EN: tour guide",
+   "en": "tour guide"
+  },
+  {
+   "kind": "sentence",
+   "et": "Giid räägib inglise keelt.",
+   "fa": "راهنمای تور انگلیسی صحبت می‌کند. | EN: The guide speaks English.",
+   "en": "The tour guide speaks English.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ikka",
+   "fa": "البته، که (تأکید) | EN: of course, still",
+   "en": "always"
+  },
+  {
+   "kind": "sentence",
+   "et": "Jah, ikka!",
+   "fa": "بله، البته! | EN: Yes, of course!",
+   "en": "Yes, of course!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "komm",
+   "fa": "آب‌نبات، شکلاتِ کوچک | EN: sweet, candy",
+   "en": "sweets"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas see on komm?",
+   "fa": "آیا این آب‌نبات است؟ | EN: Is this a sweet?",
+   "en": "Is this a custom?",
+   "gec": "ok"
+  }
+ ]
+}

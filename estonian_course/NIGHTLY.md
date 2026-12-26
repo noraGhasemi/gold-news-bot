@@ -206,6 +206,21 @@ lesson; a sentence for each word where possible, on the same slide, read twice; 
   password in the environment's settings as variables KEELEKLIKK_EMAIL / KEELEKLIKK_PASSWORD (never in chat).
   Download politely (one page at a time, ≥ 0.3 s apart) and keep the pages out of the repository.
 
+### Unit 2 (lesson 2, built 2026-12-26)
+- The learner's Keeleklikk login worked on 2026-12-26 (given in chat by the learner's own choice; not stored
+  anywhere; the cookie and the password file were deleted after the download). Units 3–16 need the login again:
+  ask the learner (environment variables preferred). Login is a form post that the plain HTTP client gets
+  "Access denied" for: log in with Playwright (scratchpad kklogin.js: fill #name/#pass, press Enter), save the
+  storage state, fetch the pages with request.newContext({storageState}).
+- keeleklikk/unit02_words.json: 113 forms after cleaning; "dropped" lists names (70), English leftovers, letter
+  names (alphabet note) and the other letter-with-ga forms (a-ga, õ-ga … taught on the alphabet note; e-ga is
+  the card). Surnames that are also nouns (Karu, Rebane, Lind, Põder, Kamm) count as names in this unit.
+- 2.2.16 "Click on the correct translation" lists Estonian sentences whose translation is wrong: kk_audit
+  rejects them as "kk"; use them only as "own" (with taught words) or take another page's line.
+- check_lesson accepts a letter + "-ga" (e-ga) as Keeleklikk's spelling notation.
+- Notes (explanation slides) sit at the 9 grammar videos: 2.1.11, 2.1.13, 2.1.17, 2.2.20, 2.2.24, 2.2.28,
+  2.3.15, 2.4.7, 2.4.10 (videos not watched: YouTube blocks this server).
+
 ## Writing a lesson (format 7 — archived, replaced by format 8 on 2026-12-18)
 
 The learner asked (2026-12-17) for all words of the free Keeleklikk course (A1–A2), then Keeletee (B1), in the

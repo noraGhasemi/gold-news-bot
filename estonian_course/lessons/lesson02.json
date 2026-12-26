@@ -1,0 +1,1987 @@
+{
+ "num": 2,
+ "format": 8,
+ "series": "keeleklikk",
+ "unit": 2,
+ "kk_words": {
+  "from": 0,
+  "to": 112,
+  "source": "keeleklikk/unit02_words.json"
+ },
+ "names_skipped": [
+  "Aleksander",
+  "Anton",
+  "Anu-Liis",
+  "Eesmaa",
+  "Elfride",
+  "Emmanuel",
+  "Endel",
+  "Epp",
+  "Eva",
+  "Evald",
+  "Georg",
+  "Hannes",
+  "Ingel",
+  "Ivan",
+  "Ivanova",
+  "Jaama",
+  "Jaana",
+  "Jaani",
+  "Jaanika",
+  "Jane",
+  "Johannes",
+  "Julia",
+  "Jõgisoo",
+  "Kaarel",
+  "Kalle",
+  "Kamm",
+  "Karoliina",
+  "Karu",
+  "Kaur-Mattias",
+  "Kristel",
+  "Kristiina",
+  "Kristina",
+  "Kristjan",
+  "Kristofer",
+  "Liina",
+  "Liisa",
+  "Lind",
+  "Maarika",
+  "Maarja",
+  "Madis",
+  "Margus",
+  "Maria",
+  "Marianne",
+  "Marika",
+  "Marina",
+  "Martin",
+  "Mattias",
+  "Muki",
+  "Natalja",
+  "Nipitiri",
+  "Nublu",
+  "Peep",
+  "Peeter",
+  "Peter",
+  "Põder",
+  "Põld",
+  "Rebane",
+  "Romeo",
+  "Roomeo",
+  "Siim",
+  "Tamara",
+  "Tiia",
+  "Tiina",
+  "Toomas",
+  "Uno",
+  "Uuno",
+  "Veera",
+  "Vera",
+  "Õunapuu"
+ ],
+ "words": [
+  [
+   "🙋",
+   "mina",
+   "من (شکلِ کامل و تأکیدی)",
+   "Mina olen ema.",
+   "من مادر هستم.",
+   "I (full, stressed form)",
+   "I am a mother.",
+   "own"
+  ],
+  [
+   "🟰",
+   "olen",
+   "هستم",
+   "Ma olen laps.",
+   "من بچه هستم.",
+   "(I) am",
+   "I am a child.",
+   "own"
+  ],
+  [
+   "👉",
+   "tema",
+   "او (شکلِ کامل؛ هم مرد هم زن)",
+   "Tema on isa.",
+   "او پدر است.",
+   "he / she (full form)",
+   "He is a father.",
+   "own"
+  ],
+  [
+   "➕",
+   "ja",
+   "و",
+   "See on ema ja see on isa.",
+   "این مادر است و این پدر است.",
+   "and",
+   "This is mother and this is father.",
+   "own"
+  ],
+  [
+   "👇",
+   "see",
+   "این",
+   "See on koer.",
+   "این سگ است.",
+   "this, it",
+   "This is a dog.",
+   "own"
+  ],
+  [
+   "🥰",
+   "nunnu",
+   "بامزه، ناز",
+   "Oi, kui nunnu koer!",
+   "اوه، چه سگِ بامزه‌ای!",
+   "cute",
+   "Oh, what a cute dog!",
+   "kk"
+  ],
+  [
+   "🐕",
+   "koer",
+   "سگ",
+   "Ema, see koer on nunnu!",
+   "مامان، این سگ بامزه است!",
+   "dog",
+   "Mom, this dog is cute!",
+   "own"
+  ],
+  [
+   "🤝",
+   "saage",
+   "بشوید (اینجا: «آشنا شوید» — به چند نفر یا رسمی)",
+   "Saage palun tuttavaks!",
+   "لطفاً با هم آشنا شوید!",
+   "get, become (you plural / formal)",
+   "Please get acquainted!",
+   "kk"
+  ],
+  [
+   "🫱",
+   "tuttavaks",
+   "آشنا (در «آشنا شدن»)",
+   "Ema ja isa, saage tuttavaks!",
+   "مامان و بابا، با هم آشنا شوید!",
+   "acquainted (in \"get acquainted\")",
+   "Mom and Dad, get acquainted!",
+   "own"
+  ],
+  [
+   "👔",
+   "direktor",
+   "مدیر",
+   "Teie ei ole vist direktor.",
+   "شما احتمالاً مدیر نیستید.",
+   "director, head",
+   "You are probably not the director.",
+   "kk"
+  ],
+  [
+   "👩‍🏫",
+   "õpetaja",
+   "معلم",
+   "Ema on õpetaja.",
+   "مادر معلم است.",
+   "teacher",
+   "Mother is a teacher.",
+   "own"
+  ],
+  [
+   "💯",
+   "väga",
+   "خیلی",
+   "Väga meeldiv!",
+   "از آشنایی‌تان خیلی خوشوقتم!",
+   "very",
+   "Nice to meet you!",
+   "kk"
+  ],
+  [
+   "😊",
+   "meeldiv",
+   "خوشایند",
+   "See on väga meeldiv.",
+   "این خیلی خوشایند است.",
+   "pleasant, nice",
+   "This is very pleasant.",
+   "own"
+  ],
+  [
+   "🟰",
+   "samad",
+   "همان (جمع)",
+   "Samad sõnad!",
+   "من هم همین‌طور! (کلمه‌به‌کلمه: همان کلمه‌ها)",
+   "the same (plural)",
+   "Nice to meet you too! (lit. the same words)",
+   "kk"
+  ],
+  [
+   "💬",
+   "sõnad",
+   "کلمه‌ها",
+   "Mis sõnad?",
+   "کدام کلمه‌ها؟",
+   "words",
+   "Which words?",
+   "own"
+  ],
+  [
+   "🚫",
+   "ole",
+   "(نیستم، نیستی، …) — شکلِ olema بعد از ei",
+   "Nemad ei ole õpilased.",
+   "آن‌ها دانش‌آموز نیستند.",
+   "be (form after ei: not be)",
+   "They are not pupils.",
+   "kk"
+  ],
+  [
+   "🧑‍🎓",
+   "õpilane",
+   "دانش‌آموز",
+   "Laps on õpilane.",
+   "بچه دانش‌آموز است.",
+   "pupil, student",
+   "The child is a pupil.",
+   "own"
+  ],
+  [
+   "👥",
+   "me",
+   "ما (شکلِ کوتاه)",
+   "Me oleme direktorid.",
+   "ما مدیر هستیم.",
+   "we (short form)",
+   "We are directors.",
+   "kk"
+  ],
+  [
+   "🤔",
+   "vist",
+   "احتمالاً، فکر کنم",
+   "Me pole vist varem kohtunud.",
+   "فکر کنم قبلاً همدیگر را ندیده‌ایم.",
+   "probably, I think",
+   "We probably have not met before.",
+   "kk"
+  ],
+  [
+   "⏪",
+   "varem",
+   "قبلاً",
+   "Me ei ole varem kohtunud.",
+   "ما قبلاً همدیگر را ندیده‌ایم.",
+   "before, earlier",
+   "We have not met before.",
+   "own"
+  ],
+  [
+   "🤝",
+   "kohtunud",
+   "ملاقات کرده، همدیگر را دیده",
+   "Ema ja isa on kohtunud.",
+   "مادر و پدر همدیگر را دیده‌اند.",
+   "met (have met)",
+   "Mother and father have met.",
+   "own"
+  ],
+  [
+   "🤝",
+   "saame",
+   "بیایید … شویم؛ می‌شویم",
+   "Saame tuttavaks!",
+   "بیا با هم آشنا شویم!",
+   "let's (get acquainted); we get",
+   "Let's get acquainted!",
+   "kk"
+  ],
+  [
+   "👤",
+   "ta",
+   "او (شکلِ کوتاه)",
+   "Ta on õpetaja.",
+   "او معلم است.",
+   "he / she (short form)",
+   "He / She is a teacher.",
+   "own"
+  ],
+  [
+   "👥",
+   "nad",
+   "آن‌ها (شکلِ کوتاه)",
+   "Nad on õpilased.",
+   "آن‌ها دانش‌آموز هستند.",
+   "they (short form)",
+   "They are pupils.",
+   "kk"
+  ],
+  [
+   "👥",
+   "te",
+   "شما (کوتاه؛ چند نفر یا رسمی)",
+   "Te olete õpetajad.",
+   "شما معلم هستید.",
+   "you (plural / formal, short form)",
+   "You are teachers.",
+   "kk"
+  ],
+  [
+   "👤",
+   "sa",
+   "تو (شکلِ کوتاه)",
+   "Kas sa räägid ukraina keelt?",
+   "آیا تو اوکراینی صحبت می‌کنی؟",
+   "you (one person, informal, short form)",
+   "Do you speak Ukrainian?",
+   "kk"
+  ],
+  [
+   "👥",
+   "meie",
+   "ما (شکلِ کامل)",
+   "Meie räägime läti keelt.",
+   "ما لتونیایی صحبت می‌کنیم.",
+   "we (full form)",
+   "We speak Latvian.",
+   "kk"
+  ],
+  [
+   "👥",
+   "nemad",
+   "آن‌ها (شکلِ کامل)",
+   "Kes nemad on?",
+   "آن‌ها کی هستند؟",
+   "they (full form)",
+   "Who are they?",
+   "kk"
+  ],
+  [
+   "🎩",
+   "teie",
+   "شما (شکلِ کامل؛ چند نفر یا رسمی)",
+   "Kes teie olete?",
+   "شما کی هستید؟",
+   "you (plural / formal, full form)",
+   "Who are you?",
+   "kk"
+  ],
+  [
+   "👤",
+   "sina",
+   "تو (شکلِ کامل)",
+   "Sina ei ole isa.",
+   "تو پدر نیستی.",
+   "you (one person, informal, full form)",
+   "You are not a father.",
+   "own"
+  ],
+  [
+   "❓",
+   "kas",
+   "آیا (اولِ سؤالِ بله/نه)",
+   "Kas see on koer?",
+   "آیا این سگ است؟",
+   "question word (yes / no question)",
+   "Is this a dog?",
+   "own"
+  ],
+  [
+   "🟰",
+   "oled",
+   "هستی",
+   "Kas sa oled õpetaja?",
+   "آیا تو معلم هستی؟",
+   "(you) are",
+   "Are you a teacher?",
+   "own"
+  ],
+  [
+   "🟰",
+   "oleme",
+   "هستیم",
+   "Me oleme õpilased.",
+   "ما دانش‌آموز هستیم.",
+   "(we) are",
+   "We are pupils.",
+   "own"
+  ],
+  [
+   "🧑‍🎓",
+   "õpilased",
+   "دانش‌آموزها",
+   "Kas nad on õpilased?",
+   "آیا آن‌ها دانش‌آموز هستند؟",
+   "pupils",
+   "Are they pupils?",
+   "own"
+  ],
+  [
+   "💡",
+   "ahah",
+   "آهان (فهمیدم)",
+   "Ahah, see on koer!",
+   "آهان، این سگ است!",
+   "aha, I see",
+   "Aha, this is a dog!",
+   "own"
+  ],
+  [
+   "🧑",
+   "kes",
+   "چه کسی، کی",
+   "Kes see on?",
+   "این کیه؟",
+   "who",
+   "Who is this?",
+   "own"
+  ],
+  [
+   "🟰",
+   "olete",
+   "هستید",
+   "Kas te olete direktor?",
+   "آیا شما مدیر هستید؟",
+   "(you plural / formal) are",
+   "Are you the director?",
+   "own"
+  ],
+  [
+   "👔",
+   "direktorid",
+   "مدیرها",
+   "Ema ja isa on direktorid.",
+   "مادر و پدر مدیر هستند.",
+   "directors",
+   "Mother and father are directors.",
+   "own"
+  ],
+  [
+   "👩‍🏫",
+   "õpetajad",
+   "معلم‌ها",
+   "Me ei ole õpetajad.",
+   "ما معلم نیستیم.",
+   "teachers",
+   "We are not teachers.",
+   "kk"
+  ],
+  [
+   "💻",
+   "arvuti",
+   "کامپیوتر",
+   "Saame tuttavaks! Mina olen arvuti.",
+   "بیا آشنا شویم! من کامپیوتر هستم.",
+   "computer",
+   "Let's get acquainted! I am a computer.",
+   "kk"
+  ],
+  [
+   "🗣️",
+   "räägite",
+   "صحبت می‌کنید",
+   "Kas te räägite eesti keelt?",
+   "آیا شما استونیایی صحبت می‌کنید؟",
+   "(you plural / formal) speak",
+   "Do you speak Estonian?",
+   "kk"
+  ],
+  [
+   "🇪🇪",
+   "eesti",
+   "استونیایی، استونی",
+   "Mina räägin eesti keelt.",
+   "من استونیایی صحبت می‌کنم.",
+   "Estonian",
+   "I speak Estonian.",
+   "kk"
+  ],
+  [
+   "🗣️",
+   "keelt",
+   "زبان (شکلِ مفعولی؛ «… را»)",
+   "Kas te oskate eesti keelt?",
+   "آیا شما استونیایی بلدید؟",
+   "language (object form)",
+   "Do you know Estonian?",
+   "kk"
+  ],
+  [
+   "🗣️",
+   "räägin",
+   "صحبت می‌کنم",
+   "Räägin küll.",
+   "بله که صحبت می‌کنم.",
+   "(I) speak",
+   "Yes, I do (speak it).",
+   "kk"
+  ],
+  [
+   "✅",
+   "küll",
+   "(تأکید) بله که، واقعاً",
+   "Ma räägin küll eesti keelt.",
+   "من واقعاً استونیایی صحبت می‌کنم.",
+   "indeed (stresses \"yes\")",
+   "I do speak Estonian.",
+   "own"
+  ],
+  [
+   "🗣️",
+   "räägid",
+   "صحبت می‌کنی",
+   "Kas sa räägid eesti keelt?",
+   "آیا تو استونیایی صحبت می‌کنی؟",
+   "(you) speak",
+   "Do you speak Estonian?",
+   "kk"
+  ],
+  [
+   "🇺🇦",
+   "ukraina",
+   "اوکراینی",
+   "Mina räägin ukraina keelt.",
+   "من اوکراینی صحبت می‌کنم.",
+   "Ukrainian",
+   "I speak Ukrainian.",
+   "kk"
+  ],
+  [
+   "🤏",
+   "natukene",
+   "کمی، یه کوچولو",
+   "Jah, natukene.",
+   "بله، کمی.",
+   "a little",
+   "Yes, a little.",
+   "kk"
+  ],
+  [
+   "🧠",
+   "oskad",
+   "بلدی",
+   "Kas sa oskad inglise keelt?",
+   "آیا تو انگلیسی بلدی؟",
+   "(you) know, can",
+   "Do you speak English?",
+   "kk"
+  ],
+  [
+   "🇬🇧",
+   "inglise",
+   "انگلیسی",
+   "Mina räägin inglise keelt.",
+   "من انگلیسی صحبت می‌کنم.",
+   "English",
+   "I speak English.",
+   "kk"
+  ],
+  [
+   "😔",
+   "kahjuks",
+   "متأسفانه",
+   "Ei, kahjuks ei oska.",
+   "نه، متأسفانه بلد نیستم.",
+   "unfortunately",
+   "No, unfortunately I don't.",
+   "kk"
+  ],
+  [
+   "🚫",
+   "oska",
+   "(بلد نیستم، …) — شکلِ oskama بعد از ei",
+   "Kahjuks ei oska. Aga sina?",
+   "متأسفانه بلد نیستم. تو چطور؟",
+   "know (form after ei)",
+   "Unfortunately I don't. What about you?",
+   "kk"
+  ],
+  [
+   "➕",
+   "ka",
+   "هم",
+   "Mina ka ei oska.",
+   "من هم بلد نیستم.",
+   "also, too",
+   "I don't know it either.",
+   "kk"
+  ],
+  [
+   "🧠",
+   "oskate",
+   "بلدید",
+   "Kas te oskate poola keelt?",
+   "آیا شما لهستانی بلدید؟",
+   "(you plural / formal) know, can",
+   "Can you speak Polish?",
+   "kk"
+  ],
+  [
+   "🧳",
+   "turist",
+   "گردشگر، توریست",
+   "Ta on turist.",
+   "او توریست است.",
+   "tourist",
+   "He / She is a tourist.",
+   "own"
+  ],
+  [
+   "🕵️",
+   "võõras",
+   "غریبه",
+   "Kes see võõras on?",
+   "این غریبه کیه؟",
+   "stranger",
+   "Who is this stranger?",
+   "own"
+  ],
+  [
+   "🧩",
+   "saa",
+   "(در «aru saama» = فهمیدن) — شکلِ بعد از ei",
+   "Vabandust, ma ei saa aru.",
+   "ببخشید، نمی‌فهمم.",
+   "get (in \"aru saama\" = understand), form after ei",
+   "Sorry, I don't understand.",
+   "kk"
+  ],
+  [
+   "🧩",
+   "aru",
+   "(در «aru saama» = فهمیدن)",
+   "Ema ei saa aru.",
+   "مادر نمی‌فهمد.",
+   "(part of \"aru saama\" = understand)",
+   "Mother doesn't understand.",
+   "own"
+  ],
+  [
+   "🇱🇻",
+   "läti",
+   "لتونیایی",
+   "Kas sa oskad läti keelt?",
+   "آیا تو لتونیایی بلدی؟",
+   "Latvian",
+   "Do you speak Latvian?",
+   "kk"
+  ],
+  [
+   "🧠",
+   "oskan",
+   "بلدم",
+   "Oskan küll.",
+   "بله که بلدم.",
+   "(I) know, can",
+   "I do indeed.",
+   "kk"
+  ],
+  [
+   "😮",
+   "tõesti",
+   "واقعاً",
+   "Tõesti? Kui huvitav!",
+   "واقعاً؟ چه جالب!",
+   "really",
+   "Really? How interesting!",
+   "kk"
+  ],
+  [
+   "🤩",
+   "huvitav",
+   "جالب",
+   "See on väga huvitav.",
+   "این خیلی جالب است.",
+   "interesting",
+   "This is very interesting.",
+   "own"
+  ],
+  [
+   "🤐",
+   "räägi",
+   "(صحبت نمی‌کنم، …) — شکلِ rääkima بعد از ei",
+   "Ei räägi.",
+   "نه، صحبت نمی‌کنم.",
+   "speak (form after ei)",
+   "No, I don't (speak it).",
+   "kk"
+  ],
+  [
+   "🇷🇺",
+   "vene",
+   "روسی",
+   "Kas sa räägid vene keelt?",
+   "آیا تو روسی صحبت می‌کنی؟",
+   "Russian",
+   "Do you speak Russian?",
+   "kk"
+  ],
+  [
+   "🇮🇹",
+   "itaalia",
+   "ایتالیایی",
+   "Kas te räägite itaalia keelt?",
+   "آیا شما ایتالیایی صحبت می‌کنید؟",
+   "Italian",
+   "Do you speak Italian?",
+   "kk"
+  ],
+  [
+   "🇩🇪",
+   "saksa",
+   "آلمانی",
+   "Mina räägin saksa keelt.",
+   "من آلمانی صحبت می‌کنم.",
+   "German",
+   "I speak German.",
+   "kk"
+  ],
+  [
+   "🇫🇷",
+   "prantsuse",
+   "فرانسوی",
+   "Mina räägin prantsuse keelt.",
+   "من فرانسوی صحبت می‌کنم.",
+   "French",
+   "I speak French.",
+   "kk"
+  ],
+  [
+   "🇨🇳",
+   "hiina",
+   "چینی",
+   "Mina räägin hiina keelt.",
+   "من چینی صحبت می‌کنم.",
+   "Chinese",
+   "I speak Chinese.",
+   "kk"
+  ],
+  [
+   "🇪🇸",
+   "hispaania",
+   "اسپانیایی",
+   "Mina räägin hispaania keelt.",
+   "من اسپانیایی صحبت می‌کنم.",
+   "Spanish",
+   "I speak Spanish.",
+   "kk"
+  ],
+  [
+   "🇯🇵",
+   "jaapani",
+   "ژاپنی",
+   "Mina räägin jaapani keelt.",
+   "من ژاپنی صحبت می‌کنم.",
+   "Japanese",
+   "I speak Japanese.",
+   "kk"
+  ],
+  [
+   "🇵🇱",
+   "poola",
+   "لهستانی",
+   "Mina räägin poola keelt.",
+   "من لهستانی صحبت می‌کنم.",
+   "Polish",
+   "I speak Polish.",
+   "kk"
+  ],
+  [
+   "🇱🇹",
+   "leedu",
+   "لیتوانیایی",
+   "Aga kas te räägite leedu keelt?",
+   "ولی آیا شما لیتوانیایی صحبت می‌کنید؟",
+   "Lithuanian",
+   "But do you speak Lithuanian?",
+   "kk"
+  ],
+  [
+   "🇫🇮",
+   "soome",
+   "فنلاندی",
+   "Mina räägin soome keelt.",
+   "من فنلاندی صحبت می‌کنم.",
+   "Finnish",
+   "I speak Finnish.",
+   "kk"
+  ],
+  [
+   "🗣️",
+   "räägime",
+   "صحبت می‌کنیم",
+   "Me räägime hispaania keelt.",
+   "ما اسپانیایی صحبت می‌کنیم.",
+   "(we) speak",
+   "We speak Spanish.",
+   "kk"
+  ],
+  [
+   "🗣️",
+   "räägivad",
+   "صحبت می‌کنند",
+   "Nad räägivad jaapani keelt.",
+   "آن‌ها ژاپنی صحبت می‌کنند.",
+   "(they) speak",
+   "They speak Japanese.",
+   "own"
+  ],
+  [
+   "🗣️",
+   "räägib",
+   "صحبت می‌کند",
+   "Ta räägib poola keelt.",
+   "او لهستانی صحبت می‌کند.",
+   "(he / she) speaks",
+   "He / She speaks Polish.",
+   "own"
+  ],
+  [
+   "🏷️",
+   "nimi",
+   "اسم",
+   "Mis su nimi on?",
+   "اسمت چیه؟",
+   "name",
+   "What's your name?",
+   "kk"
+  ],
+  [
+   "👉",
+   "sinu",
+   "مالِ تو، …ِ تو (شکلِ کامل)",
+   "Kas see on sinu koer?",
+   "آیا این سگِ توست؟",
+   "your (one person, informal, full form)",
+   "Is this your dog?",
+   "own"
+  ],
+  [
+   "🏷️",
+   "eesnimi",
+   "نامِ کوچک",
+   "Mis sinu eesnimi on?",
+   "نامِ کوچکت چیه؟",
+   "first name",
+   "What's your first name?",
+   "kk"
+  ],
+  [
+   "🧩",
+   "saad",
+   "(می‌فهمی، …) — «تو»یِ saama",
+   "Kas sa saad aru?",
+   "آیا می‌فهمی؟",
+   "(you) get, understand (with aru)",
+   "Do you understand?",
+   "kk"
+  ],
+  [
+   "🧠",
+   "oskab",
+   "بلد است",
+   "Aga kas ta oskab saksa keelt?",
+   "ولی آیا او آلمانی بلد است؟",
+   "(he / she) knows, can",
+   "But can he / she speak German?",
+   "kk"
+  ],
+  [
+   "🧠",
+   "oskavad",
+   "بلدند",
+   "Nad oskavad eesti keelt.",
+   "آن‌ها استونیایی بلدند.",
+   "(they) know, can",
+   "They know Estonian.",
+   "own"
+  ],
+  [
+   "🤏",
+   "natuke",
+   "کمی",
+   "Ma räägin natuke eesti keelt.",
+   "من کمی استونیایی صحبت می‌کنم.",
+   "a little",
+   "I speak a little Estonian.",
+   "kk"
+  ],
+  [
+   "🇨🇳",
+   "mandariini",
+   "ماندارین (چینیِ رسمی)",
+   "Kas sa oskad mandariini keelt?",
+   "آیا تو ماندارین بلدی؟",
+   "Mandarin",
+   "Can you speak Mandarin?",
+   "kk"
+  ],
+  [
+   "👈",
+   "minu",
+   "مالِ من، …ِ من (شکلِ کامل)",
+   "See on minu koer.",
+   "این سگِ من است.",
+   "my (full form)",
+   "This is my dog.",
+   "own"
+  ],
+  [
+   "🎓",
+   "üliõpilane",
+   "دانشجو",
+   "Ma olen üliõpilane.",
+   "من دانشجو هستم.",
+   "(university) student",
+   "I am a university student.",
+   "own"
+  ],
+  [
+   "👉",
+   "su",
+   "…ت، مالِ تو (شکلِ کوتاه)",
+   "Kuidas su nimi on?",
+   "اسمت چیه؟ (کلمه‌به‌کلمه: اسمت چطور است؟)",
+   "your (short form)",
+   "What's your name?",
+   "kk"
+  ],
+  [
+   "👂",
+   "kuule",
+   "ببین، گوش کن",
+   "Kuule, mis su nimi on?",
+   "ببین، اسمت چیه؟",
+   "listen, hey",
+   "Listen, what's your name?",
+   "kk"
+  ],
+  [
+   "👍",
+   "mhmh",
+   "اوهوم (آره)",
+   "",
+   "",
+   "uh-huh (yes)",
+   "",
+   ""
+  ],
+  [
+   "🙂",
+   "mhm",
+   "اِهِم، باشه",
+   "",
+   "",
+   "mhm",
+   "",
+   ""
+  ],
+  [
+   "‼️",
+   "nii",
+   "چه‌قدر، این‌قدر (در تعجب)",
+   "Nii ilus nimi!",
+   "چه اسمِ قشنگی!",
+   "so, such",
+   "Such a beautiful name!",
+   "kk"
+  ],
+  [
+   "🌸",
+   "ilus",
+   "قشنگ، زیبا",
+   "Ilus nimi.",
+   "اسمِ قشنگی است.",
+   "beautiful",
+   "Beautiful name.",
+   "kk"
+  ],
+  [
+   "❔",
+   "kuidas",
+   "چطور",
+   "Kuidas teie perekonnanimi on?",
+   "نامِ خانوادگیِ شما چیست؟",
+   "how",
+   "What is your surname?",
+   "kk"
+  ],
+  [
+   "👪",
+   "perekonnanimi",
+   "نامِ خانوادگی",
+   "Teie perekonnanimi on ilus.",
+   "نامِ خانوادگیِ شما قشنگ است.",
+   "surname",
+   "Your surname is beautiful.",
+   "own"
+  ],
+  [
+   "⚖️",
+   "kohtunik",
+   "قاضی",
+   "Kas ta on kohtunik?",
+   "آیا او قاضی است؟",
+   "judge",
+   "Is he / she a judge?",
+   "own"
+  ],
+  [
+   "👌",
+   "selge",
+   "روشن است، فهمیدم",
+   "Selge, aitäh!",
+   "فهمیدم، ممنون!",
+   "clear, I see",
+   "I see, thank you!",
+   "own"
+  ],
+  [
+   "🔢",
+   "number",
+   "شماره",
+   "Palun, teie number on üheksa.",
+   "بفرمایید، شمارهٔ شما نُه است.",
+   "number",
+   "Here you are, your number is nine.",
+   "own"
+  ],
+  [
+   "👮",
+   "politseinik",
+   "مأمورِ پلیس",
+   "Politseinik ei saa aru.",
+   "مأمورِ پلیس نمی‌فهمد.",
+   "police officer",
+   "The police officer doesn't understand.",
+   "own"
+  ],
+  [
+   "📄",
+   "dokumendid",
+   "مدارک",
+   "Teie dokumendid, palun.",
+   "مدارکتان، لطفاً.",
+   "documents",
+   "Your documents, please.",
+   "kk"
+  ],
+  [
+   "📞",
+   "telefoninumber",
+   "شمارهٔ تلفن",
+   "Selge. Ja mis su telefoninumber on?",
+   "فهمیدم. و شمارهٔ تلفنت چند است؟",
+   "phone number",
+   "I see. And what's your phone number?",
+   "kk"
+  ],
+  [
+   "👥",
+   "nende",
+   "مالِ آن‌ها، …ِ آن‌ها",
+   "See on nende koer.",
+   "این سگِ آن‌هاست.",
+   "their",
+   "This is their dog.",
+   "own"
+  ],
+  [
+   "🚓",
+   "politsei",
+   "پلیس",
+   "Kuidas politsei telefoninumber on?",
+   "شمارهٔ تلفنِ پلیس چند است؟",
+   "police",
+   "What is the police phone number?",
+   "kk"
+  ],
+  [
+   "📍",
+   "siin",
+   "اینجا",
+   "Palun, siin on dokumendid.",
+   "بفرمایید، مدارک اینجاست.",
+   "here",
+   "Here you are, here are the documents.",
+   "own"
+  ],
+  [
+   "👈",
+   "mu",
+   "…م، مالِ من (شکلِ کوتاه)",
+   "See on mu ema.",
+   "این مادرِ من است.",
+   "my (short form)",
+   "This is my mother.",
+   "own"
+  ],
+  [
+   "1️⃣",
+   "ühe",
+   "یک (در «با یک …»)",
+   "Ühe e-ga.",
+   "با یک e.",
+   "one (in \"with one …\")",
+   "With one \"e\".",
+   "own"
+  ],
+  [
+   "↔️",
+   "või",
+   "یا",
+   "Kohv või limonaad?",
+   "قهوه یا لیموناد؟",
+   "or",
+   "Coffee or lemonade?",
+   "own"
+  ],
+  [
+   "2️⃣",
+   "kahe",
+   "دو (در «با دو …»)",
+   "Ikka kahe a-ga.",
+   "البته با دو a.",
+   "two (in \"with two …\")",
+   "With two \"a\"s, of course.",
+   "kk"
+  ],
+  [
+   "🔤",
+   "e-ga",
+   "با حرفِ e",
+   "Kas ühe või kahe e-ga?",
+   "با یک e یا با دو e؟",
+   "with an \"e\"",
+   "With one or two \"e\"s?",
+   "kk"
+  ],
+  [
+   "🙂",
+   "lihtsalt",
+   "فقط، صرفاً",
+   "Ma olen lihtsalt õpilane.",
+   "من فقط یک دانش‌آموزم.",
+   "just, simply",
+   "I am just a pupil.",
+   "own"
+  ],
+  [
+   "🥣",
+   "puder",
+   "فرنی، پورهٔ غلات (مثلِ حلیم)",
+   "Puder on siin.",
+   "فرنی اینجاست.",
+   "porridge",
+   "The porridge is here.",
+   "own"
+  ],
+  [
+   "🧭",
+   "giid",
+   "راهنمای تور",
+   "Giid räägib inglise keelt.",
+   "راهنمای تور انگلیسی صحبت می‌کند.",
+   "tour guide",
+   "The guide speaks English.",
+   "own"
+  ],
+  [
+   "👍",
+   "ikka",
+   "البته، که (تأکید)",
+   "Jah, ikka!",
+   "بله، البته!",
+   "of course, still",
+   "Yes, of course!",
+   "own"
+  ],
+  [
+   "🍬",
+   "komm",
+   "آب‌نبات، شکلاتِ کوچک",
+   "Kas see on komm?",
+   "آیا این آب‌نبات است؟",
+   "sweet, candy",
+   "Is this a sweet?",
+   "own"
+  ]
+ ],
+ "extra": [],
+ "gloss": {
+  "a-ga": "با حرفِ a"
+ },
+ "gloss_en": {
+  "a-ga": "with an \"a\""
+ },
+ "opposites": {},
+ "groups": [
+  {
+   "fa": "2.1 · آشنا شدن",
+   "et": "Tutvumine",
+   "en": "Getting acquainted",
+   "chapter": "2.1",
+   "pages": [
+    [
+     "mina",
+     "olen",
+     "tema",
+     "ja",
+     "see",
+     "nunnu",
+     "koer",
+     "saage"
+    ],
+    [
+     "tuttavaks",
+     "direktor",
+     "õpetaja",
+     "väga",
+     "meeldiv",
+     "samad",
+     "sõnad",
+     "ole"
+    ],
+    [
+     "õpilane",
+     "me",
+     "vist",
+     "varem",
+     "kohtunud",
+     "saame"
+    ],
+    [
+     "ta",
+     "nad",
+     "te",
+     "sa",
+     "meie",
+     "nemad",
+     "teie",
+     "sina"
+    ],
+    [
+     "kas",
+     "oled",
+     "oleme",
+     "õpilased",
+     "ahah",
+     "kes",
+     "olete",
+     "direktorid"
+    ],
+    [
+     "õpetajad",
+     "arvuti"
+    ]
+   ]
+  },
+  {
+   "fa": "2.2 · آیا استونیایی صحبت می‌کنید؟",
+   "et": "Kas te räägite eesti keelt?",
+   "en": "Do you speak Estonian?",
+   "chapter": "2.2",
+   "pages": [
+    [
+     "räägite",
+     "eesti",
+     "keelt",
+     "räägin",
+     "küll",
+     "räägid",
+     "ukraina",
+     "natukene"
+    ],
+    [
+     "oskad",
+     "inglise",
+     "kahjuks",
+     "oska",
+     "ka",
+     "oskate",
+     "turist",
+     "võõras"
+    ],
+    [
+     "saa",
+     "aru",
+     "läti",
+     "oskan",
+     "tõesti",
+     "huvitav",
+     "räägi",
+     "vene"
+    ],
+    [
+     "itaalia",
+     "saksa",
+     "prantsuse",
+     "hiina",
+     "hispaania",
+     "jaapani",
+     "poola",
+     "leedu"
+    ],
+    [
+     "soome",
+     "räägime",
+     "räägivad",
+     "räägib"
+    ],
+    [
+     "nimi",
+     "sinu",
+     "eesnimi",
+     "saad"
+    ],
+    [
+     "oskab",
+     "oskavad",
+     "natuke",
+     "mandariini"
+    ]
+   ]
+  },
+  {
+   "fa": "2.3 · اسمت چیه؟",
+   "et": "Mis su nimi on?",
+   "en": "What's your name?",
+   "chapter": "2.3",
+   "pages": [
+    [
+     "minu",
+     "üliõpilane",
+     "su",
+     "kuule",
+     "mhmh",
+     "mhm",
+     "nii",
+     "ilus"
+    ],
+    [
+     "kuidas",
+     "perekonnanimi",
+     "kohtunik",
+     "selge",
+     "number",
+     "politseinik",
+     "dokumendid"
+    ],
+    [
+     "telefoninumber",
+     "nende",
+     "politsei",
+     "siin",
+     "mu"
+    ]
+   ]
+  },
+  {
+   "fa": "2.4 · با یک a یا دو تا؟",
+   "et": "Ühe või kahe a-ga?",
+   "en": "With one or two a's?",
+   "chapter": "2.4",
+   "pages": [
+    [
+     "ühe",
+     "või",
+     "kahe",
+     "e-ga",
+     "lihtsalt",
+     "puder",
+     "giid",
+     "ikka"
+    ],
+    [
+     "komm"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "h": "توضیح: آشنا شدن («[[Saame tuttavaks!]]»)",
+   "p": [
+    "خودت را معرفی کن: [[Mina olen …]] = من … هستم.",
+    "[[Saame tuttavaks!]] = بیا با هم آشنا شویم (خودت هم جزوِ آن‌هایی). [[Saage tuttavaks!]] = شما با هم آشنا شوید (دو نفرِ دیگر را به هم معرفی می‌کنی). [[palun]] آن را مؤدبانه‌تر می‌کند: [[Saage palun tuttavaks!]]",
+    "جوابِ معرفی: [[Väga meeldiv!]] = از آشنایی‌تان خوشوقتم. و جوابِ آن: [[Samad sõnad!]] = من هم همین‌طور.",
+    "اگر مطمئن نیستی قبلاً کسی را دیده‌ای: [[Me pole vist varem kohtunud.]] = فکر کنم قبلاً همدیگر را ندیده‌ایم."
+   ],
+   "after": "saame",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: ضمیرها («من، تو، او …»)",
+   "p": [
+    "هر ضمیر دو شکل دارد: کامل و کوتاه. معنی یکی است. شکلِ کامل برای تأکید یا مقایسه است ([[Mina olen ema, tema on isa.]])؛ در حرفِ معمولی بیشتر شکلِ کوتاه می‌آید.",
+    "[[tema]] / [[ta]] هم برای مرد است هم برای زن (استونیایی «او»ی مذکر و مؤنث ندارد، مثلِ فارسی).",
+    "[[teie]] / [[te]] = شما: برای چند نفر، و برای یک نفر وقتی مؤدبانه و رسمی حرف می‌زنی."
+   ],
+   "table": {
+    "head": [
+     "کامل",
+     "کوتاه"
+    ],
+    "cols": [
+     "ex",
+     "ex"
+    ],
+    "rows": [
+     [
+      [
+       "mina",
+       "من",
+       "I"
+      ],
+      [
+       "ma",
+       "من",
+       "I"
+      ]
+     ],
+     [
+      [
+       "sina",
+       "تو",
+       "you (one person)"
+      ],
+      [
+       "sa",
+       "تو",
+       "you (one person)"
+      ]
+     ],
+     [
+      [
+       "tema",
+       "او",
+       "he / she"
+      ],
+      [
+       "ta",
+       "او",
+       "he / she"
+      ]
+     ],
+     [
+      [
+       "meie",
+       "ما",
+       "we"
+      ],
+      [
+       "me",
+       "ما",
+       "we"
+      ]
+     ],
+     [
+      [
+       "teie",
+       "شما",
+       "you (plural / formal)"
+      ],
+      [
+       "te",
+       "شما",
+       "you (plural / formal)"
+      ]
+     ],
+     [
+      [
+       "nemad",
+       "آن‌ها",
+       "they"
+      ],
+      [
+       "nad",
+       "آن‌ها",
+       "they"
+      ]
+     ]
+    ]
+   },
+   "after": "saame",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: «هستم، هستی، …» (فعلِ [[olema]] = بودن)",
+   "p": [
+    "[[olema]] = بودن. شکلِ آن با هر ضمیر فرق می‌کند: [[olen]]، [[oled]]، [[on]]، [[oleme]]، [[olete]]، [[on]] (برای «او» و «آن‌ها» هر دو [[on]]).",
+    "منفی برای همهٔ ضمیرها یکی است: [[ei ole]]، یا کوتاه‌تر: [[pole]]."
+   ],
+   "table": {
+    "head": [
+     "مثبت",
+     "منفی"
+    ],
+    "cols": [
+     "ex",
+     "ex"
+    ],
+    "rows": [
+     [
+      [
+       "Ma olen õpetaja.",
+       "من معلم هستم.",
+       "I am a teacher."
+      ],
+      [
+       "Ma ei ole õpetaja.",
+       "من معلم نیستم.",
+       "I am not a teacher."
+      ]
+     ],
+     [
+      [
+       "Sa oled õpilane.",
+       "تو دانش‌آموز هستی.",
+       "You are a pupil."
+      ],
+      [
+       "Sa ei ole õpilane.",
+       "تو دانش‌آموز نیستی.",
+       "You are not a pupil."
+      ]
+     ],
+     [
+      [
+       "Ta on direktor.",
+       "او مدیر است.",
+       "He / She is the director."
+      ],
+      [
+       "Ta ei ole direktor.",
+       "او مدیر نیست.",
+       "He / She is not the director."
+      ]
+     ],
+     [
+      [
+       "Me oleme ema ja isa.",
+       "ما مادر و پدر هستیم.",
+       "We are mother and father."
+      ],
+      [
+       "Me ei ole ema ja isa.",
+       "ما مادر و پدر نیستیم.",
+       "We are not mother and father."
+      ]
+     ],
+     [
+      [
+       "Te olete õpilased.",
+       "شما دانش‌آموز هستید.",
+       "You are pupils."
+      ],
+      [
+       "Te ei ole õpilased.",
+       "شما دانش‌آموز نیستید.",
+       "You are not pupils."
+      ]
+     ],
+     [
+      [
+       "Nad on direktorid.",
+       "آن‌ها مدیر هستند.",
+       "They are directors."
+      ],
+      [
+       "Nad ei ole direktorid.",
+       "آن‌ها مدیر نیستند.",
+       "They are not directors."
+      ]
+     ]
+    ]
+   },
+   "after": "direktorid",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: «صحبت می‌کنم» (فعلِ [[rääkima]])",
+   "p": [
+    "[[rääkima]] = صحبت کردن. آخرِ فعل نشان می‌دهد چه کسی: ‎-n‎ من، ‎-d‎ تو، ‎-b‎ او، ‎-me‎ ما، ‎-te‎ شما، ‎-vad‎ آن‌ها.",
+    "منفی: [[ei]] + [[räägi]] برای همه. زبان بعد از این فعل شکلِ [[keelt]] می‌گیرد: [[eesti keelt]] = (زبانِ) استونیایی را."
+   ],
+   "table": {
+    "head": [
+     "مثبت",
+     "منفی"
+    ],
+    "cols": [
+     "ex",
+     "ex"
+    ],
+    "rows": [
+     [
+      [
+       "Ma räägin eesti keelt.",
+       "من استونیایی صحبت می‌کنم.",
+       "I speak Estonian."
+      ],
+      [
+       "Ma ei räägi eesti keelt.",
+       "من استونیایی صحبت نمی‌کنم.",
+       "I don't speak Estonian."
+      ]
+     ],
+     [
+      [
+       "Sa räägid inglise keelt.",
+       "تو انگلیسی صحبت می‌کنی.",
+       "You speak English."
+      ],
+      [
+       "Sa ei räägi inglise keelt.",
+       "تو انگلیسی صحبت نمی‌کنی.",
+       "You don't speak English."
+      ]
+     ],
+     [
+      [
+       "Ta räägib vene keelt.",
+       "او روسی صحبت می‌کند.",
+       "He / She speaks Russian."
+      ],
+      [
+       "Ta ei räägi vene keelt.",
+       "او روسی صحبت نمی‌کند.",
+       "He / She doesn't speak Russian."
+      ]
+     ],
+     [
+      [
+       "Me räägime soome keelt.",
+       "ما فنلاندی صحبت می‌کنیم.",
+       "We speak Finnish."
+      ],
+      [
+       "Me ei räägi soome keelt.",
+       "ما فنلاندی صحبت نمی‌کنیم.",
+       "We don't speak Finnish."
+      ]
+     ],
+     [
+      [
+       "Te räägite läti keelt.",
+       "شما لتونیایی صحبت می‌کنید.",
+       "You speak Latvian."
+      ],
+      [
+       "Te ei räägi läti keelt.",
+       "شما لتونیایی صحبت نمی‌کنید.",
+       "You don't speak Latvian."
+      ]
+     ],
+     [
+      [
+       "Nad räägivad itaalia keelt.",
+       "آن‌ها ایتالیایی صحبت می‌کنند.",
+       "They speak Italian."
+      ],
+      [
+       "Nad ei räägi itaalia keelt.",
+       "آن‌ها ایتالیایی صحبت نمی‌کنند.",
+       "They don't speak Italian."
+      ]
+     ]
+    ]
+   },
+   "after": "räägib",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: «تو» و «شما» (خودمانی و رسمی)",
+   "p": [
+    "با دوست، خانواده و بچه‌ها: [[sina]] / [[sa]] و فعل با ‎-d‎ ([[räägid]]، [[oled]]).",
+    "با غریبه، مدیر، معلم، مأمور (و همیشه با چند نفر): [[teie]] / [[te]] و فعل با ‎-te‎ ([[räägite]]، [[olete]])."
+   ],
+   "table": {
+    "head": [
+     "خودمانی (تو)",
+     "رسمی (شما)"
+    ],
+    "cols": [
+     "ex",
+     "ex"
+    ],
+    "rows": [
+     [
+      [
+       "Kas sina oled direktor?",
+       "آیا تو مدیر هستی؟",
+       "Are you the director?"
+      ],
+      [
+       "Kas teie olete direktor?",
+       "آیا شما مدیر هستید؟",
+       "Are you the director? (formal)"
+      ]
+     ],
+     [
+      [
+       "Kas sa räägid soome keelt?",
+       "آیا تو فنلاندی صحبت می‌کنی؟",
+       "Do you speak Finnish?"
+      ],
+      [
+       "Kas te räägite soome keelt?",
+       "آیا شما فنلاندی صحبت می‌کنید؟",
+       "Do you speak Finnish? (formal)"
+      ]
+     ],
+     [
+      [
+       "Sina oled õpilane.",
+       "تو دانش‌آموز هستی.",
+       "You are a pupil."
+      ],
+      [
+       "Teie olete õpilane.",
+       "شما دانش‌آموز هستید.",
+       "You are a pupil. (formal)"
+      ]
+     ]
+    ]
+   },
+   "after": "räägib",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: سؤالِ بله/نه و فعلِ [[oskama]] (بلد بودن)",
+   "p": [
+    "سؤالِ بله/نه: [[Kas]] + جملهٔ معمولی: [[Kas sa räägid eesti keelt?]]",
+    "جوابِ مثبت: [[Jah.]] / [[Räägin küll.]] / [[Oskan küll.]] / [[Natukene.]] — جوابِ منفی: [[Ei.]] / [[Ei räägi.]] / [[Kahjuks ei oska.]]",
+    "[[oskama]] = بلد بودن، توانستن. برای زبان‌ها هم [[rääkima]] می‌آید هم [[oskama]]."
+   ],
+   "table": {
+    "head": [
+     "مثبت",
+     "منفی"
+    ],
+    "cols": [
+     "ex",
+     "ex"
+    ],
+    "rows": [
+     [
+      [
+       "Ma oskan saksa keelt.",
+       "من آلمانی بلدم.",
+       "I know German."
+      ],
+      [
+       "Ma ei oska saksa keelt.",
+       "من آلمانی بلد نیستم.",
+       "I don't know German."
+      ]
+     ],
+     [
+      [
+       "Sa oskad poola keelt.",
+       "تو لهستانی بلدی.",
+       "You know Polish."
+      ],
+      [
+       "Sa ei oska poola keelt.",
+       "تو لهستانی بلد نیستی.",
+       "You don't know Polish."
+      ]
+     ],
+     [
+      [
+       "Ta oskab hispaania keelt.",
+       "او اسپانیایی بلد است.",
+       "He / She knows Spanish."
+      ],
+      [
+       "Ta ei oska hispaania keelt.",
+       "او اسپانیایی بلد نیست.",
+       "He / She doesn't know Spanish."
+      ]
+     ],
+     [
+      [
+       "Me oskame jaapani keelt.",
+       "ما ژاپنی بلدیم.",
+       "We know Japanese."
+      ],
+      [
+       "Me ei oska jaapani keelt.",
+       "ما ژاپنی بلد نیستیم.",
+       "We don't know Japanese."
+      ]
+     ],
+     [
+      [
+       "Te oskate leedu keelt.",
+       "شما لیتوانیایی بلدید.",
+       "You know Lithuanian."
+      ],
+      [
+       "Te ei oska leedu keelt.",
+       "شما لیتوانیایی بلد نیستید.",
+       "You don't know Lithuanian."
+      ]
+     ],
+     [
+      [
+       "Nad oskavad prantsuse keelt.",
+       "آن‌ها فرانسوی بلدند.",
+       "They know French."
+      ],
+      [
+       "Nad ei oska prantsuse keelt.",
+       "آن‌ها فرانسوی بلد نیستند.",
+       "They don't know French."
+      ]
+     ]
+    ]
+   },
+   "after": "saad",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: «مالِ من، مالِ تو …» ([[minu koer]]، [[sinu koer]])",
+   "p": [
+    "«…ِ من» = [[minu]] (کوتاه: [[mu]])، «…ِ تو» = [[sinu]] (کوتاه: [[su]])، «…ِ او» = [[tema]]، «…ِ ما» = [[meie]]، «…ِ شما» = [[teie]]، «…ِ آن‌ها» = [[nende]].",
+    "این کلمه قبل از اسم می‌آید و خودِ اسم عوض نمی‌شود: [[minu nimi]] = اسمِ من."
+   ],
+   "table": {
+    "head": [
+     "استونیایی",
+     "فارسی"
+    ],
+    "cols": [
+     "ex",
+     "fa"
+    ],
+    "rows": [
+     [
+      [
+       "minu koer",
+       "سگِ من",
+       "my dog"
+      ],
+      "مالِ من"
+     ],
+     [
+      [
+       "sinu koer",
+       "سگِ تو",
+       "your dog"
+      ],
+      "مالِ تو"
+     ],
+     [
+      [
+       "tema koer",
+       "سگِ او",
+       "his / her dog"
+      ],
+      "مالِ او"
+     ],
+     [
+      [
+       "meie koer",
+       "سگِ ما",
+       "our dog"
+      ],
+      "مالِ ما"
+     ],
+     [
+      [
+       "teie koer",
+       "سگِ شما",
+       "your dog (plural / formal)"
+      ],
+      "مالِ شما"
+     ],
+     [
+      [
+       "nende koer",
+       "سگِ آن‌ها",
+       "their dog"
+      ],
+      "مالِ آن‌ها"
+     ]
+    ]
+   },
+   "after": "dokumendid",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: الفبای استونیایی",
+   "p": [
+    "حرف‌ها: a b d e f g h i j k l m n o p r s š z ž t u v õ ä ö ü — حرف‌های c q w x y فقط در کلمه‌ها و اسم‌های خارجی می‌آیند.",
+    "حرف‌های ویژه: [[õ]] (صدایی بینِ «او» و «اِ»)، [[ä]] (مثلِ «اَ»ی کشیده)، [[ö]]، [[ü]]، و [[š]] (ش)، [[ž]] (ژ). روی کیبوردِ آزمون همه هستند.",
+    "اسم را حرف‌به‌حرف می‌پرسند: [[Kas ühe või kahe e-ga?]] = با یک e یا با دو e؟ ‎-ga‎ یعنی «با»: [[e-ga]]، [[a-ga]] (با a)، [[õ-ga]] (با õ)، [[i-ga]]، [[o-ga]]، [[u-ga]]."
+   ],
+   "after": "ikka",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: یک حرف یا دو حرف؟ ([[a]] یا [[aa]])",
+   "p": [
+    "در استونیایی صدای کشیده را با دو حرف می‌نویسند و همین معنی را عوض می‌کند. پس همیشه دقیق گوش کن و دقیق بنویس.",
+    "یک حرف عوض شود، کلمه هم عوض می‌شود: [[põder]] (گوزن) و [[puder]] (فرنی)."
+   ],
+   "table": {
+    "head": [
+     "کوتاه",
+     "کشیده"
+    ],
+    "cols": [
+     "L",
+     "ex"
+    ],
+    "rows": [
+     [
+      "sa",
+      [
+       "saa",
+       "(شکلِ saama بعد از ei)",
+       "get (after ei)"
+      ]
+     ],
+     [
+      "te",
+      [
+       "tee",
+       "بکن! (و: چای)",
+       "do! (also: tea)"
+      ]
+     ]
+    ]
+   },
+   "after": "ikka",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  }
+ ],
+ "gec_note": {
+  "Teie ei ole vist direktor.": "TartuNLP GEC prefers 'Teie vist ei ole direktor.'; this is Keeleklikk's own line (2.1.22) and both word orders are correct; kept.",
+  "Meie räägime läti keelt.": "GEC prefers the short pronoun 'Me'; Keeleklikk's own line (2.2.33) uses the stressed full form, which is correct; kept."
+ }
+}

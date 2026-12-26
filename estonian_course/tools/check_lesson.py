@@ -24,7 +24,8 @@ def et_tokens(s):
 
 
 def unknown(tokens):
-    toks = [t for t in tokens if t not in ALLOWED]
+    # a letter with the -ga ending ("e-ga" = with an e) is Keeleklikk's spelling notation (unit 2.4)
+    toks = [t for t in tokens if t not in ALLOWED and not re.fullmatch(r"[A-Za-zÕÄÖÜõäöüŠšŽž]-ga", t)]
     if not toks:
         return []
     # spellcheck is strict; analyze() guesses forms even for non-words.
