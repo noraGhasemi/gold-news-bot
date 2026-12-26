@@ -693,7 +693,7 @@
    "kind": "word",
    "et": "olgu",
    "fa": "باشه | EN: OK",
-   "en": "okay"
+   "en": "okay?"
   },
   {
    "kind": "sentence",
@@ -911,9 +911,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Ära söö šokolaadi, joo parem kohvi!",
-   "fa": "شکلات نخور، به‌جایش قهوه بنوش! | EN: Don't eat chocolate, drink coffee instead!",
-   "en": "Don't eat chocolate, drink coffee instead!",
+   "et": "Söö šokolaadi!",
+   "fa": "شکلات بخور! | EN: Eat chocolate!",
+   "en": "Eat some chocolate!",
    "gec": "ok"
   },
   {
@@ -1224,7 +1224,7 @@
    "kind": "sentence",
    "et": "Andke andeks!",
    "fa": "ببخشید! (مرا ببخشید) | EN: Forgive me!",
-   "en": "I'm sorry!",
+   "en": "Excuse me!",
    "gec": "ok"
   },
   {
@@ -1441,9 +1441,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Appi! Kell on juba üksteist!",
-   "fa": "وای! ساعت دیگر یازده است! | EN: Oh no! It is already eleven!",
-   "en": "Help me! It's already eleven o'clock!",
+   "et": "Appi! Kell on juba kolmveerand kaksteist!",
+   "fa": "وای! ساعت دیگر یک ربع به دوازده است! | EN: Oh no! It's already a quarter to twelve!",
+   "en": "Help me! It's already three quarters to twelve!",
    "gec": "ok"
   },
   {

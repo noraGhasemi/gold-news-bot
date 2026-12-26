@@ -839,10 +839,10 @@
    "🍫",
    "šokolaadi",
    "شکلات (شکلِ مفعولی)",
-   "Ära söö šokolaadi, joo parem kohvi!",
-   "شکلات نخور، به‌جایش قهوه بنوش!",
+   "Söö šokolaadi!",
+   "شکلات بخور!",
    "chocolate (object form)",
-   "Don't eat chocolate, drink coffee instead!",
+   "Eat chocolate!",
    "own"
   ],
   [
@@ -1279,11 +1279,11 @@
    "🆘",
    "appi",
    "کمک!؛ وای!",
-   "Appi! Kell on juba üksteist!",
-   "وای! ساعت دیگر یازده است!",
+   "Appi! Kell on juba kolmveerand kaksteist!",
+   "وای! ساعت دیگر یک ربع به دوازده است!",
    "help!; oh dear!",
-   "Oh no! It is already eleven!",
-   "own"
+   "Oh no! It's already a quarter to twelve!",
+   "kk"
   ],
   [
    "2️⃣",
@@ -1564,144 +1564,74 @@
  },
  "groups": [
   {
-   "et": "Tervitused",
+   "fa": "1.1 · سلام کردن",
+   "et": "Tervitamine",
    "en": "Greetings",
-   "fa": "1.1 · سلام‌ها",
+   "chapter": "1.1",
    "pages": [
     [
      "tere",
-     "tere-tere",
-     "tervist"
-    ]
-   ],
-   "chapter": "1.1"
-  },
-  {
-   "et": "Päeva osad ja soovid",
-   "en": "Times of day, greetings and wishes",
-   "fa": "1.1 · صبح، روز، عصر، شب",
-   "pages": [
-    [
-     "head",
-     "hommik",
      "hommikust",
-     "hommikut",
-     "päev",
-     "päevast",
-     "päeva",
-     "õhtu"
-    ],
-    [
-     "õhtust",
-     "õhtut",
-     "öö",
-     "ööd"
-    ]
-   ],
-   "chapter": "1.1"
-  },
-  {
-   "et": "Inimesed",
-   "en": "People and family",
-   "fa": "1.1 · خانواده و آدم‌ها",
-   "pages": [
-    [
      "ema",
-     "isa",
      "laps",
      "kullake",
      "mees",
-     "naine"
-    ]
-   ],
-   "chapter": "1.1"
-  },
-  {
-   "et": "Hüüatused",
-   "en": "Exclamations",
-   "fa": "1.1 · صداهای تعجب",
-   "pages": [
-    [
+     "naine",
      "oi"
-    ]
-   ],
-   "chapter": "1.1"
-  },
-  {
-   "et": "Inimesed",
-   "en": "People and family",
-   "fa": "1.2 · خانواده و آدم‌ها",
-   "pages": [
+    ],
     [
-     "poiss",
-     "tüdruk",
-     "proua",
-     "härra",
-     "teller"
+     "päevast",
+     "isa",
+     "tere-tere",
+     "õhtust",
+     "hommik",
+     "päev",
+     "õhtu",
+     "öö"
+    ],
+    [
+     "head",
+     "ööd",
+     "hommikut",
+     "päeva"
     ]
-   ],
-   "chapter": "1.2"
+   ]
   },
   {
-   "et": "Hüvastijätud",
-   "en": "Goodbyes",
-   "fa": "1.2 · خداحافظی‌ها",
+   "fa": "1.2 · خداحافظی",
+   "et": "Hüvastijätt",
+   "en": "Saying goodbye",
+   "chapter": "1.2",
    "pages": [
     [
      "aega",
      "tšau",
-     "nägemist",
+     "poiss",
+     "noh",
      "nägemiseni",
-     "kohtumiseni",
-     "kuulmiseni",
-     "kõike",
-     "homme"
+     "siis",
+     "tüdruk",
+     "nägemist"
     ],
     [
+     "proua",
+     "härra",
+     "teller",
+     "kõike",
      "homseni",
-     "ülehomme",
-     "ülehomseni"
-    ]
-   ],
-   "chapter": "1.2"
-  },
-  {
-   "et": "Väikesed sõnad",
-   "en": "Small words",
-   "fa": "1.2 · کلمه‌های کوچک و پرکاربرد",
-   "pages": [
-    [
+     "kuulmiseni",
      "jah",
-     "ei",
-     "siis",
-     "noh"
-    ]
-   ],
-   "chapter": "1.2"
-  },
-  {
-   "et": "Nädalapäevad",
-   "en": "Days of the week",
-   "fa": "1.2 · روزهای هفته",
-   "pages": [
+     "õhtut"
+    ],
     [
      "esmaspäev",
-     "esmaspäevani",
      "teisipäev",
      "kolmapäev",
      "neljapäev",
      "reede",
      "laupäev",
      "pühapäev"
-    ]
-   ],
-   "chapter": "1.2"
-  },
-  {
-   "et": "Kuud",
-   "en": "Months",
-   "fa": "1.2 · ماه‌ها",
-   "pages": [
+    ],
     [
      "jaanuar",
      "veebruar",
@@ -1716,268 +1646,465 @@
      "september",
      "oktoober",
      "november",
-     "detsember"
+     "detsember",
+     "ülehomseni",
+     "ülehomme",
+     "esmaspäevani"
     ]
-   ],
-   "chapter": "1.2"
+   ]
   },
   {
-   "et": "Väikesed sõnad",
-   "en": "Small words",
-   "fa": "1.3 · کلمه‌های کوچک و پرکاربرد",
+   "fa": "1.3 · خواهش و «نکن!»",
+   "et": "Palumine ja keelamine",
+   "en": "Requests and prohibitions",
+   "chapter": "1.3",
    "pages": [
     [
-     "mulle",
-     "sulle",
+     "tule",
+     "mine",
      "siia",
-     "kuhu",
      "kohe",
-     "olgu",
-     "veel",
-     "rohkem"
+     "tulen",
+     "istu",
+     "palun",
+     "kuhu"
     ],
     [
-     "enam",
-     "niimoodi",
-     "parem",
-     "aga"
-    ]
-   ],
-   "chapter": "1.3"
-  },
-  {
-   "et": "Käsud ja mina",
-   "en": "Commands and \"I …\"",
-   "fa": "1.3 · دستورها و «من … می‌کنم»",
-   "pages": [
-    [
      "ma",
-     "tule",
-     "tulen",
-     "mine",
-     "istu",
      "istun",
      "helista",
+     "mulle",
+     "olgu",
      "helistan",
-     "joo"
+     "joo",
+     "veel"
+    ],
+    [
+     "kohvi",
+     "kohv",
+     "noor",
+     "vana",
+     "ei",
+     "aitäh",
+     "rohkem",
+     "taha"
+    ],
+    [
+     "ära",
+     "tee",
+     "teen",
+     "niimoodi",
+     "vabandust",
+     "enam",
+     "söö",
+     "šokolaadi"
+    ],
+    [
+     "šokolaad",
+     "parem",
+     "banaani",
+     "banaan"
     ],
     [
      "joon",
-     "söö",
-     "söön",
-     "tee",
-     "teen",
-     "ära",
+     "sulle",
+     "homme",
+     "aga",
      "tahan",
-     "taha"
-    ]
-   ],
-   "chapter": "1.3"
-  },
-  {
-   "et": "Tänamine ja vabandamine",
-   "en": "Please, thanks and sorry",
-   "fa": "1.3 · لطفاً، تشکر و عذرخواهی",
-   "pages": [
-    [
-     "palun",
-     "palun-palun",
-     "aitäh",
-     "vabandust"
-    ]
-   ],
-   "chapter": "1.3"
-  },
-  {
-   "et": "Inimesed",
-   "en": "People and family",
-   "fa": "1.3 · خانواده و آدم‌ها",
-   "pages": [
-    [
-     "noor",
-     "vana"
-    ]
-   ],
-   "chapter": "1.3"
-  },
-  {
-   "et": "Söök ja jook",
-   "en": "Food and drink",
-   "fa": "1.3 · خوردنی و نوشیدنی",
-   "pages": [
-    [
-     "kohv",
-     "kohvi",
-     "šokolaad",
-     "šokolaadi",
-     "banaan",
-     "banaani",
+     "limonaadi",
      "limonaad",
-     "limonaadi"
-    ]
-   ],
-   "chapter": "1.3"
-  },
-  {
-   "et": "Hüüatused",
-   "en": "Exclamations",
-   "fa": "1.3 · صداهای تعجب",
-   "pages": [
-    [
      "böö"
     ]
-   ],
-   "chapter": "1.3"
+   ]
   },
   {
-   "et": "Tänamine ja vabandamine",
-   "en": "Please, thanks and sorry",
-   "fa": "1.4 · لطفاً، تشکر و عذرخواهی",
+   "fa": "1.4 · لطفاً، ممنون، ببخشید",
+   "et": "Palun, aitäh, vabandust",
+   "en": "Please, thank you, sorry",
+   "chapter": "1.4",
    "pages": [
     [
-     "tänu",
      "suur",
-     "suur-suur",
      "väike",
-     "väärt",
+     "tänu",
      "pole",
-     "midagi"
-    ]
-   ],
-   "chapter": "1.4"
-  },
-  {
-   "et": "Vabandamine",
-   "en": "Sorry, and \"it's OK\"",
-   "fa": "1.4 · عذرخواهی و «اشکالی ندارد»",
-   "pages": [
-    [
-     "vabandage",
-     "anna",
-     "andke",
-     "andeks",
-     "viga",
-     "hullu"
-    ]
-   ],
-   "chapter": "1.4"
-  },
-  {
-   "et": "Inimesed",
-   "en": "People",
-   "fa": "1.4 · آدم‌ها",
-   "pages": [
+     "väärt",
+     "palun-palun",
+     "midagi",
+     "viga"
+    ],
     [
      "klient",
-     "juuksur"
-    ]
-   ],
-   "chapter": "1.4"
-  },
-  {
-   "et": "Hüüatused",
-   "en": "Exclamations",
-   "fa": "1.4 · صداهای تعجب",
-   "pages": [
+     "ai",
+     "juuksur",
+     "anna",
+     "andeks",
+     "hullu"
+    ],
     [
-     "ai"
+     "suur-suur",
+     "vabandage",
+     "andke"
     ]
-   ],
-   "chapter": "1.4"
+   ]
   },
   {
-   "et": "Inimesed",
-   "en": "People",
-   "fa": "1.5 · آدم‌ها",
-   "pages": [
-    [
-     "noormees",
-     "neiu",
-     "reisija",
-     "reisisaatja"
-    ]
-   ],
-   "chapter": "1.5"
-  },
-  {
-   "et": "Mis kell on?",
-   "en": "What time is it?",
    "fa": "1.5 · ساعت چند است؟",
+   "et": "Mis kell on?",
+   "en": "What's the time?",
+   "chapter": "1.5",
    "pages": [
     [
      "mis",
      "kell",
      "on",
-     "kui",
-     "palju"
-    ],
-    [
-     "vähe",
-     "juba",
-     "hetk",
-     "vaatan"
-    ]
-   ],
-   "chapter": "1.5"
-  },
-  {
-   "et": "Numbrid 1–12",
-   "en": "Numbers 1–12",
-   "fa": "1.5 · عددها",
-   "pages": [
-    [
+     "noormees",
+     "neiu",
      "üks",
-     "kaks",
-     "kolm",
-     "neli",
-     "viis",
-     "kuus",
-     "seitse",
-     "kaheksa"
+     "juba",
+     "seitse"
     ],
-    [
-     "üheksa",
-     "kümme",
-     "üksteist",
-     "kaksteist"
-    ]
-   ],
-   "chapter": "1.5"
-  },
-  {
-   "et": "Pool ja veerand",
-   "en": "Half and quarter",
-   "fa": "1.5 · نیم و ربع",
-   "pages": [
     [
      "pool",
+     "kui",
+     "palju",
+     "vähe",
      "veerand",
-     "kolmveerand"
-    ]
-   ],
-   "chapter": "1.5"
-  },
-  {
-   "et": "Hüüatused",
-   "en": "Exclamations",
-   "fa": "1.5 · صداهای تعجب",
-   "pages": [
+     "kolm",
+     "reisija",
+     "reisisaatja"
+    ],
     [
-     "appi"
-    ]
-   ],
-   "chapter": "1.5"
-  },
-  {
-   "et": "Tänamine",
-   "en": "Thanks",
-   "fa": "1.5 · تشکر",
-   "pages": [
+     "hetk",
+     "vaatan",
+     "kolmveerand",
+     "kaksteist",
+     "appi",
+     "kaks",
+     "neli",
+     "viis"
+    ],
     [
-     "tänan"
+     "kuus",
+     "kaheksa",
+     "üheksa",
+     "kümme",
+     "üksteist"
+    ],
+    [
+     "tervist",
+     "tänan",
+     "kohtumiseni",
+     "söön"
     ]
-   ],
-   "chapter": "1.5"
+   ]
   }
- ]
+ ],
+ "notes": [
+  {
+   "h": "توضیح: سلام کردن («[[Tere!]]»)",
+   "p": [
+    "[[Tere!]] = سلام؛ برای همه و در هر ساعتی از روز. [[Tere-tere!]] = سلام سلام (گرم و خودمانی).",
+    "با بخش‌های روز: [[hommik]] صبح ← [[Tere hommikust!]] · [[päev]] روز ← [[Tere päevast!]] · [[õhtu]] عصر ← [[Tere õhtust!]]",
+    "در این سلام‌ها کلمه شکلِ ‎-st‎ می‌گیرد. کوتاه‌ترش هم رایج است: [[Hommikust!]]",
+    "با [[öö]] (شب) سلامِ رایجی نیست؛ شب فقط آرزو می‌کنیم: [[Head ööd!]] = شب بخیر (همین بخش، کمی بعد)."
+   ],
+   "after": "öö",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: خداحافظی («[[Head aega!]]»)",
+   "p": [
+    "[[Head aega!]] = خداحافظ (معمولی‌ترین). [[Nägemist!]] = خداحافظ. [[Tšau!]] = خداحافظ / سلام (خودمانی).",
+    "پسوندِ ‎-ni‎ یعنی «تا …»: [[nägemiseni]] = تا دیدارِ بعد · [[homseni]] = تا فردا · [[kuulmiseni]] = تا بعد (پشت تلفن).",
+    "آرزو با [[head]] (خوب): [[Head õhtut!]] = عصر خوبی داشته باشی · [[Head ööd!]] = شب بخیر · [[Kõike head!]] = موفق باشی."
+   ],
+   "after": "pühapäev",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: روزهای هفته و ماه‌ها",
+   "p": [
+    "اسم روزها و ماه‌ها با حرف کوچک نوشته می‌شود: [[esmaspäev]]، [[jaanuar]] (نه Esmaspäev، Jaanuar)، مگر اولِ جمله.",
+    "[[päev]] = روز. چهار روزِ اولِ هفته شماره دارند: [[esmaspäev]] روزِ «اول» · [[teisipäev]] روزِ «دوم» · [[kolmapäev]] روزِ «سوم» · [[neljapäev]] روزِ «چهارم».",
+    "اسم ماه‌ها شبیهِ انگلیسی است: [[jaanuar]] January · [[veebruar]] February · … · [[detsember]] December."
+   ],
+   "after": "pühapäev",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: دستور و «نکن!» («[[Istu! Ära istu!]]»)",
+   "p": [
+    "دستور به یک نفر (تو) = شکلِ کوتاهِ فعل: [[Tule!]] بیا · [[Istu!]] بنشین · [[Helista!]] زنگ بزن · [[Joo!]] بنوش · [[Söö!]] بخور.",
+    "«نکن!» = [[ära]] + همان شکل: [[Ära istu!]] = ننشین! [[palun]] دستور را مؤدبانه می‌کند: [[Istu, palun!]]"
+   ],
+   "table": {
+    "head": [
+     "دستور (تو)",
+     "«نکن!» (تو)"
+    ],
+    "cols": [
+     "ex",
+     "ex"
+    ],
+    "rows": [
+     [
+      [
+       "Tule!",
+       "بیا!",
+       "Come!"
+      ],
+      [
+       "Ära tule!",
+       "نیا!",
+       "Don't come!"
+      ]
+     ],
+     [
+      [
+       "Mine!",
+       "برو!",
+       "Go!"
+      ],
+      [
+       "Ära mine!",
+       "نرو!",
+       "Don't go!"
+      ]
+     ],
+     [
+      [
+       "Istu!",
+       "بنشین!",
+       "Sit down!"
+      ],
+      [
+       "Ära istu!",
+       "ننشین!",
+       "Don't sit down!"
+      ]
+     ],
+     [
+      [
+       "Helista!",
+       "زنگ بزن!",
+       "Call!"
+      ],
+      [
+       "Ära helista!",
+       "زنگ نزن!",
+       "Don't call!"
+      ]
+     ],
+     [
+      [
+       "Joo!",
+       "بنوش!",
+       "Drink!"
+      ],
+      [
+       "Ära joo!",
+       "ننوش!",
+       "Don't drink!"
+      ]
+     ],
+     [
+      [
+       "Söö!",
+       "بخور!",
+       "Eat!"
+      ],
+      [
+       "Ära söö!",
+       "نخور!",
+       "Don't eat!"
+      ]
+     ]
+    ]
+   },
+   "after": "banaan",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: «من …» و «من … نمی‌…»",
+   "p": [
+    "«من …» = [[ma]] + فعل با ‎-n‎ در آخر: [[ma istun]] = می‌نشینم.",
+    "منفی برای همهٔ شخص‌ها = [[ei]] + شکلِ بدونِ ‎-n‎: [[ma ei istu]] = نمی‌نشینم. همهٔ شکل‌ها با ضمیرها (ma, sa, ta, me, te, nad) در جدولِ زیرِ هر جمله هست."
+   ],
+   "table": {
+    "head": [
+     "من … (مثبت)",
+     "من … (منفی)"
+    ],
+    "cols": [
+     "ex",
+     "ex"
+    ],
+    "rows": [
+     [
+      [
+       "Ma tulen.",
+       "می‌آیم.",
+       "I'm coming."
+      ],
+      [
+       "Ma ei tule.",
+       "نمی‌آیم.",
+       "I'm not coming."
+      ]
+     ],
+     [
+      [
+       "Ma istun.",
+       "می‌نشینم.",
+       "I sit down."
+      ],
+      [
+       "Ma ei istu.",
+       "نمی‌نشینم.",
+       "I don't sit down."
+      ]
+     ],
+     [
+      [
+       "Ma helistan.",
+       "زنگ می‌زنم.",
+       "I'll call."
+      ],
+      [
+       "Ma ei helista.",
+       "زنگ نمی‌زنم.",
+       "I won't call."
+      ]
+     ],
+     [
+      [
+       "Ma joon.",
+       "می‌نوشم.",
+       "I drink."
+      ],
+      [
+       "Ma ei joo.",
+       "نمی‌نوشم.",
+       "I don't drink."
+      ]
+     ],
+     [
+      [
+       "Ma teen.",
+       "انجام می‌دهم.",
+       "I do (it)."
+      ],
+      [
+       "Ma ei tee.",
+       "انجام نمی‌دهم.",
+       "I don't do (it)."
+      ]
+     ]
+    ]
+   },
+   "after": "banaan",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: «ممنون» و «ببخشید» و جوابشان",
+   "p": [
+    "تشکر: [[Aitäh!]] = ممنون · [[Suur tänu!]] = خیلی ممنون.",
+    "جوابِ تشکر: [[Palun!]] / [[Palun-palun!]] = خواهش می‌کنم · [[Pole tänu väärt!]] = قابلی ندارد · [[Pole midagi!]] = چیزی نیست.",
+    "عذرخواهی: [[Vabandust!]] = ببخشید · [[Anna andeks!]] = مرا ببخش (به یک نفر).",
+    "جوابِ عذرخواهی: [[Pole viga!]] / [[Pole hullu!]] = اشکالی ندارد.",
+    "شکلِ رسمی یا برای چند نفر کمی بعد می‌آید: [[Vabandage!]] · [[Andke andeks!]]"
+   ],
+   "after": "hullu",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: ساعت («[[Kell on kaksteist.]]»)",
+   "p": [
+    "سؤال: [[Mis kell on?]] یا [[Kui palju kell on?]] = ساعت چند است؟ جواب: [[Kell on …]] + عدد.",
+    "مهم: ربع و نیم را با ساعتِ «بعدی» می‌گویند، نه ساعتِ قبلی:",
+    "[[veerand viis]] = یک ربع از راهِ پنج = 4:15 · [[pool viis]] = نیمِ راهِ پنج = 4:30 (نه 5:30!) · [[kolmveerand viis]] = سه ربع از راهِ پنج = 4:45"
+   ],
+   "table": {
+    "head": [
+     "ساعت",
+     "استونیایی"
+    ],
+    "cols": [
+     "L",
+     "ex"
+    ],
+    "rows": [
+     [
+      "4:15",
+      [
+       "Kell on veerand viis.",
+       "ساعت چهار و ربع است.",
+       "It's a quarter past four."
+      ]
+     ],
+     [
+      "4:30",
+      [
+       "Kell on pool viis.",
+       "ساعت چهار و نیم است.",
+       "It's half past four."
+      ]
+     ],
+     [
+      "4:45",
+      [
+       "Kell on kolmveerand viis.",
+       "ساعت یک ربع به پنج است.",
+       "It's a quarter to five."
+      ]
+     ],
+     [
+      "12:15",
+      [
+       "Kell on veerand üks.",
+       "ساعت دوازده و ربع است.",
+       "It's a quarter past twelve."
+      ]
+     ],
+     [
+      "12:30",
+      [
+       "Kell on pool üks.",
+       "ساعت دوازده و نیم است.",
+       "It's half past twelve."
+      ]
+     ],
+     [
+      "12:45",
+      [
+       "Kell on kolmveerand üks.",
+       "ساعت یک ربع به یک است.",
+       "It's a quarter to one."
+      ]
+     ]
+    ]
+   },
+   "after": "üksteist",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  }
+ ],
+ "gec_note": {
+  "Istu!": "TartuNLP GEC prefers the formal 'Istuge!'; Keeleklikk itself uses 'Istu, palun!' (1.3.4); kept.",
+  "Kell on veerand viis. / Kell on pool viis.": "GEC asks for 'viit'; Keeleklikk's own lines use the nominative ('Kell on veerand kolm.' 1.5.8, 'Kell on pool seitse.' 1.5.6) and GEC itself accepts 'Kell on kolmveerand viis.'; kept."
+ }
 }

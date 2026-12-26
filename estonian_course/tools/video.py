@@ -335,6 +335,33 @@ def theme_knowledge(les, ui, known, glossary):
             glossary.en[t.lower()] = ui["form_of_en"].format(base)
 
 
+def note_item(note, ui, pron):
+    """An explanation page: heading, Persian lines, optional table whose "ex" cells
+    [et, fa, en] are read aloud twice each at normal speed."""
+    table = None
+    plan = [("sil", 0.8)]
+    if note.get("table"):
+        t = note["table"]
+        rows = []
+        for row in t["rows"]:
+            out = []
+            for kind, cell in zip(t["cols"], row):
+                if kind == "ex":
+                    out.append({"et": cell[0], "pron": pron(cell[0]) if cell[0] else "", "fa": cell[1],
+                                "en": cell[2] if len(cell) > 2 else ""})
+                    if cell[0]:
+                        plan += [("tts", cell[0]), ("sil", NORMAL_GAP + 0.3), ("tts", cell[0]), ("sil", STEP_GAP)]
+                else:
+                    out.append(cell)
+            rows.append(out)
+        table = {"head": t["head"], "cols": t["cols"], "rows": rows}
+    if len(plan) == 1:
+        plan = [("sil", round(6 + 0.07 * sum(len(x) for x in note.get("p", []) + note.get("p2", [])), 1))]
+    slide = {"type": "lesson", "h": note["h"], "p": note.get("p", []), "p2": note.get("p2", []), "table": table,
+             "tag": note.get("tag", ui.get("grammar_tag", "")), "gloss": []}
+    return {"slide": slide, "plan": plan, "kind": "lesson"}
+
+
 def format8(les, ui, items, known, glossary, title, pron):
     """Format 8: every Keeleklikk word form, one card each or grouped by topic.
 
@@ -390,6 +417,10 @@ def format8(les, ui, items, known, glossary, title, pron):
                      "part": f"{part} / {parts}" if parts > 1 else "", "rows": rows, "gloss": gloss,
                      "counter": counter, "tag": g["fa"]}
             items.append({"slide": slide, "kind": "group", "plan": plan})
+        # explanation slides at the place of a Keeleklikk grammar video (learner, 2026-12-26)
+        for note in les.get("notes", []):
+            if ws and note["after"] == ws[-1][1]:
+                items.append(note_item(note, ui, pron))
     if missing:
         raise SystemExit(f"no meaning for these sentence words (add a card, gloss or forms.json entry): {missing}")
     quiz = [{"emoji": w[0], "et": w[1], "fa": w[2], "en": w[5]} for w in order]
