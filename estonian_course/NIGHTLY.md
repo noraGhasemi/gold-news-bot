@@ -302,6 +302,13 @@ request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present
 - Learner (2026-12-26): the offline slides sent with display "render" did not start (the app's preview does not run
   the page's script). Send tundNN.html with display "attach" (open it in a browser) and ALWAYS the MP4 too (plays
   inside the app): python3 tools/deck_video.py N /tmp/estonian_build.
+- Learner (2026-12-26, again): even the attached tundNN.html did not start: the Claude app and phone file viewers
+  open HTML with scripts off, and the scripted deck builds every page in JavaScript. ALWAYS also build the
+  script-free copy (pages pre-rendered, CSS radio navigation, an audio player per page, quiz as a tap-to-reveal
+  list): python3 tools/static_deck.py N /tmp/estonian_build -> deck/offline/tundNN_slides.html (run after
+  deck_video.py). Check it with JavaScript disabled in Playwright (next/prev through every page, one audio plays).
+  Deliver tundNN_slides.html FIRST (the one that opens everywhere), then tundNN.html (full player + typing quiz,
+  Chrome only) and the MP4, all with display "attach".
 - Learner (2026-12-23): "always give the finished file after your explanations". Every message that delivers a
   file: write the explanation first, then call SendUserFile as the LAST step of the turn (no text after it).
 
