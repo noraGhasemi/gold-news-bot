@@ -362,7 +362,7 @@ if (QP && qbox) {
     }
     return a.map((c, i) => keep[i] || !/\p{L}/u.test(c) ? esc(c) : `<mark>${esc(c)}</mark>`).join('');
   }
-  let order = [], at = 0, right = 0, wrong = [], answered = false, rec = null;
+  let order = [], at = 0, right = 0, wrong = [], skipped = [], answered = false, rec = null;
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   const touch = matchMedia('(pointer: coarse)').matches;
   let ownKbd = false;
@@ -377,7 +377,7 @@ if (QP && qbox) {
     document.getElementById('qgo').onclick = () => begin(ITEMS);
   }
   const top = () => { qbox.parentElement.scrollTop = 0; };
-  function begin(list) { order = shuffle(list); at = 0; right = 0; wrong = []; ask(); }
+  function begin(list) { order = shuffle(list); at = 0; right = 0; wrong = []; skipped = []; ask(); }
   function ask() {
     if (at >= order.length) return done();
     const q = order[at]; answered = false; top();
@@ -388,7 +388,7 @@ if (QP && qbox) {
       <div class="alts" id="qalts"></div>
       <div class="kb" id="qkb">${KB.map(r => `<div class="kr">${r.map(k => `<button type="button" data-k="${k}"${k === ' ' ? ' class="sp"' : k.length > 1 ? ' class="wide"' : 'õäöüšž'.includes(k) ? ' class="et"' : ''}>${k === ' ' ? 'space' : k}</button>`).join('')}</div>`).join('')}</div>
       <div class="fb fa" id="qfb" aria-live="polite"></div>
-      <div class="qb"><button class="main" id="qok">${esc(U.quiz_check)}</button>${q.audio ? `<button id="qlisten">${esc(U.quiz_listen)}</button>` : ''}<button id="qskip">${esc(U.quiz_skip)}</button></div>`;
+      <div class="qb"><button class="main" id="qok">${esc(U.quiz_check)}</button>${q.audio ? `<button id="qlisten">${esc(U.quiz_listen)}</button>` : ''}<button id="qshow">${esc(U.quiz_answer)}</button><button id="qnext">${esc(U.quiz_next_skip)}</button></div>`;
     const inp = document.getElementById('qin');
     let shift = false;
     const setShift = v => { shift = v; qbox.querySelectorAll('#qkb button').forEach(b => {
@@ -452,7 +452,9 @@ if (QP && qbox) {
       try { r.start(); } catch (e) { r.onerror({error: 'not-allowed'}); r.onend(); }
     };
     document.getElementById('qok').onclick = () => answered ? next() : check(false);
-    document.getElementById('qskip').onclick = () => answered ? next() : check(true);
+    // answer: show it (counts as not known); next: leave the question unanswered, not counted as wrong
+    document.getElementById('qshow').onclick = () => { if (!answered) check(true); };
+    document.getElementById('qnext').onclick = () => { if (!answered) skipped.push(q); next(); };
     const l = document.getElementById('qlisten');
     if (l) l.onclick = () => { stop(); qa.src = q.audio; qa.currentTime = 0; qa.play().catch(() => {}); };
     inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); answered ? next() : check(false); } });
@@ -479,22 +481,25 @@ if (QP && qbox) {
     } else {
       wrong.push(q); inp.classList.add('bad');
       const almost = !skip && plain(got) === plain(want);
-      fb.innerHTML = `<span class="bad">✗ ${esc(almost ? U.quiz_almost : U.quiz_wrong)}</span><span class="ans">${skip ? esc(q.et) : marked(q.et, inp.value)}</span>` +
+      fb.innerHTML = (skip ? `<span>${esc(U.quiz_shown)}</span>` : `<span class="bad">✗ ${esc(almost ? U.quiz_almost : U.quiz_wrong)}</span>`) + `<span class="ans">${skip ? esc(q.et) : marked(q.et, inp.value)}</span>` +
         (skip ? '' : `<span>${esc(U.quiz_yours)} <bdi class="yours">${esc(inp.value)}</bdi></span>`);
     }
-    document.getElementById('qok').textContent = U.quiz_next;
-    document.getElementById('qskip').hidden = true;
+    document.getElementById('qok').hidden = true;
+    document.getElementById('qshow').hidden = true;
+    document.getElementById('qnext').textContent = U.quiz_next;
     if (q.audio) { stop(); qa.src = q.audio; qa.currentTime = 0; qa.play().catch(() => {}); }
   }
   function next() { if (rec) { try { rec.abort(); } catch (e) {} rec = null; } at++; ask(); }
   function done() {
     top();
     qbox.innerHTML = `<div class="gt fa">${esc(U.quiz_done)}</div>
-      <div class="big"><bdi>${right} / ${order.length}</bdi> <span class="fa">${esc(U.quiz_score)}</span></div>
+      <div class="big"><bdi>${right} / ${order.length - skipped.length}</bdi> <span class="fa">${esc(U.quiz_score)}</span></div>
+      ${skipped.length ? `<p class="lp fa">${esc(U.quiz_skipped)} <bdi>${skipped.length}</bdi></p>` : ''}
       ${wrong.length ? `<p class="lp fa">${esc(U.quiz_review)}</p><div class="qlist">${wrong.map(q => `<div><bdi class="et"><b>${esc(q.et)}</b></bdi> = <span class="fa">${esc(q.fa)}</span> / <span class="en">${esc(q.en)}</span></div>`).join('')}</div>` : ''}
-      <div class="qb">${wrong.length ? `<button class="main" id="qre">${esc(U.quiz_retry)} (${wrong.length})</button>` : ''}<button id="qall">${esc(U.quiz_restart)}</button></div>`;
-    const w = wrong.slice();
+      <div class="qb">${wrong.length ? `<button class="main" id="qre">${esc(U.quiz_retry)} (${wrong.length})</button>` : ''}${skipped.length ? `<button id="qsk">${esc(U.quiz_retry_skipped)} (${skipped.length})</button>` : ''}<button id="qall">${esc(U.quiz_restart)}</button></div>`;
+    const w = wrong.slice(), sk = skipped.slice();
     if (w.length) document.getElementById('qre').onclick = () => begin(w);
+    if (sk.length) document.getElementById('qsk').onclick = () => begin(sk);
     document.getElementById('qall').onclick = () => begin(ITEMS);
   }
   intro();
