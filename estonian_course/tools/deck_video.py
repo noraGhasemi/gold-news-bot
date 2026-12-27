@@ -56,10 +56,10 @@ def main():
     pages = data["pages"]
     shots = work / f"shots{n:02d}"
     shots.mkdir(parents=True, exist_ok=True)
-    for old in shots.glob("*.png"):
+    for old in list(shots.glob("*.png")) + list(shots.glob("*.json")):
         old.unlink()
     print(run(["node", str(TOOLS / "deck_shots.js"), str(html_out), str(shots), str(len(pages))]).stdout.strip())
-    if len(list(shots.glob("p*.png"))) != len(pages):
+    if len(list(shots.glob("p[0-9][0-9][0-9].png"))) != len(pages):
         raise SystemExit("not every page was captured")
 
     seg_dir = work / f"seg{n:02d}"
@@ -67,18 +67,35 @@ def main():
     lines, expected = [], 0.0
     common = ["-vf", "scale=720:-2,format=yuv420p", "-r", "30", "-c:v", "libx264", "-tune", "stillimage",
               "-preset", "veryfast", "-c:a", "aac", "-b:a", "96k", "-ar", "44100", "-ac", "1"]
-    for i, pg in enumerate(pages, 1):
-        img, seg = shots / f"p{i:03d}.png", seg_dir / f"s{i:03d}.mp4"
-        if pg.get("audio"):
-            secs = duration(deck / pg["audio"]) + HOLD_AFTER_AUDIO
-            src = ["-i", str(deck / pg["audio"]), "-af", f"apad=whole_dur={secs:.3f}"]
+    def piece(img, seg, audio, start, secs):
+        if audio:
+            src = ["-ss", f"{start:.3f}", "-i", str(audio), "-af", f"apad=whole_dur={secs:.3f}"]
         else:
-            secs = TITLE_SECONDS
             src = ["-f", "lavfi", "-t", f"{secs}", "-i", "anullsrc=r=44100:cl=mono"]
         run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", "30", "-t", f"{secs:.3f}", "-i", str(img)]
             + src + common + ["-t", f"{secs:.3f}", str(seg)])
-        expected += secs
         lines.append(f"file '{seg}'")
+
+    for i, pg in enumerate(pages, 1):
+        img = shots / f"p{i:03d}.png"
+        if not pg.get("audio"):
+            piece(img, seg_dir / f"s{i:03d}.mp4", None, 0, TITLE_SECONDS)
+            expected += TITLE_SECONDS
+            continue
+        audio = deck / pg["audio"]
+        total = duration(audio) + HOLD_AFTER_AUDIO
+        # (start time, picture): the word being read is shown highlighted at the top of the screen
+        cuts = [(0.0, img)]
+        if pg.get("marks"):
+            cuts = [(float(t), shots / f"p{i:03d}_r{r:02d}.png") for t, r in pg["marks"]]
+            cuts[0] = (0.0, cuts[0][1])
+        elif (shots / f"p{i:03d}_end.json").exists():
+            info = json.loads((shots / f"p{i:03d}_end.json").read_text())
+            cuts = [(0.0, img), (total * info["ch"] / info["sh"], shots / f"p{i:03d}_end.png")]
+        for k, (start, pic) in enumerate(cuts):
+            end = cuts[k + 1][0] if k + 1 < len(cuts) else total
+            piece(pic, seg_dir / f"s{i:03d}_{k:02d}.mp4", audio, start, end - start)
+        expected += total
     lst = seg_dir / "list.txt"
     lst.write_text("\n".join(lines) + "\n")
     run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy",

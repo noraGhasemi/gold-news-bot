@@ -328,6 +328,14 @@ request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present
   lesson 1's (8.85 MB) rendered; the preview apparently has a size limit near 9 MB. static_deck.py now cuts the
   deck into parts of at most 4 MB (tundNN_slides_1.html, _2, ...; one file if it fits). Each part says which
   part comes next. Deliver every part, in order, with display "render".
+- Learner (2026-12-27, again): the split HTML parts ALSO showed only source code. On the learner's device the app
+  never renders HTML files. Deliver instead, in this order: (1) the artifact link (real slides, voice reads each
+  word twice and the sentences, next/previous); (2) tundNN.mp4 (voice; the picture now follows the word being read,
+  one frame per word row, deck_shots.js + deck_video.py); (3) tundNN_slides.pdf for reading (python3
+  tools/deck_pdf.py N /tmp/estonian_build after static_deck.py; one word per page, each verb table once).
+  The HTML files are only for Chrome on the MacBook.
+- Check every meaning against the Keeleklikk dictionary (sõnastik page, saved as kkdl/dict.html, ~2900 entries
+  with English and step) and every kk sentence translation against the page's own English line.
 - Learner (2026-12-23): "always give the finished file after your explanations". Every message that delivers a
   file: write the explanation first, then call SendUserFile as the LAST step of the turn (no text after it).
 
