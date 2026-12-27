@@ -1,0 +1,2882 @@
+{
+ "status": {
+  "gec": "ok",
+  "mt": "ok"
+ },
+ "gec_flagged": 43,
+ "items": [
+  {
+   "kind": "word",
+   "et": "läheb",
+   "fa": "می‌رود (در «Kuidas läheb?» = حالت چطور است؟) | EN: goes (in \"Kuidas läheb?\" = how are you?)",
+   "en": "is going to"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuidas läheb? Hästi!",
+   "fa": "حالت چطور است؟ خوب! | EN: How are you? Fine!",
+   "en": "How are you doing? Very good!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "hästi",
+   "fa": "خوب (قید: به‌خوبی) | EN: well, fine",
+   "en": "very well"
+  },
+  {
+   "kind": "sentence",
+   "et": "Väga hästi! Aga sina?",
+   "fa": "خیلی خوب! تو چطور؟ | EN: Very well! And you?",
+   "en": "Very good! But what about you?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "küsimast",
+   "fa": "پرسیدن (فقط در «Tänan küsimast!» = ممنون که پرسیدی) | EN: asking (in \"Tänan küsimast!\" = thanks for asking)",
+   "en": "questioning"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tänan küsimast, hästi. Aga sinul?",
+   "fa": "ممنون که پرسیدی، خوبم. تو چطور؟ | EN: Fine, thanks for asking. And you?",
+   "en": "Thank you for asking, all right. What about you?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sinul",
+   "fa": "پیشِ تو، برای تو (شکلِ کامل؛ کوتاه: sul). «Aga sinul?» = تو چطور؟ | EN: at you, for you (full form; short: sul)",
+   "en": "you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Hästi. Aga sinul?",
+   "fa": "خوبم. تو چطور؟ | EN: Fine. And you?",
+   "en": "Very well. What about you?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "elad",
+   "fa": "زندگی می‌کنی (در «Kuidas elad?» = حالت چطور است؟) | EN: (you) live (in \"Kuidas elad?\" = how are you?)",
+   "en": "live"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuidas elad? Väga hästi!",
+   "fa": "حالت چطور است؟ خیلی خوب! | EN: How are you? Very well!",
+   "en": "How are you doing? Very good!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "normaalselt",
+   "fa": "معمولی، بد نیست (به معنای واقعی: به‌طورِ عادی) | EN: fine, OK (lit. normally)",
+   "en": "in a normal way"
+  },
+  {
+   "kind": "sentence",
+   "et": "Normaalselt! Kuidas sul läheb?",
+   "fa": "معمولی! تو حالت چطور است؟ | EN: Fine! How are you?",
+   "en": "Normally! How are you doing?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "elate",
+   "fa": "زندگی می‌کنید (در «Kuidas elate?» = حالتان چطور است؟ — برای چند نفر یا رسمی) | EN: (you, plural / formal) live (in \"Kuidas elate?\" = how are you?)",
+   "en": "live"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere hommikust! Kuidas elate?",
+   "fa": "صبح بخیر! حالتان چطور است؟ | EN: Good morning! How are you?",
+   "en": "- Good morning! How are you living?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "suurepäraselt",
+   "fa": "عالی (قید: به‌طورِ عالی) | EN: wonderfully, excellent",
+   "en": "wonderfully"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuidas elate? Suurepäraselt!",
+   "fa": "حالتان چطور است؟ عالی! | EN: How are you? Wonderful!",
+   "en": "How are you living? Well done!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "arst",
+   "fa": "پزشک، دکتر | EN: doctor",
+   "en": "doctors"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema on arst.",
+   "fa": "مادر پزشک است. | EN: Mother is a doctor.",
+   "en": "My mother is a doctor.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "patsient",
+   "fa": "بیمار (پیشِ پزشک) | EN: patient",
+   "en": "the patient"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen patsient ja tema on arst.",
+   "fa": "من بیمار هستم و او پزشک است. | EN: I am a patient and he / she is a doctor.",
+   "en": "I'm the patient and he's the doctor.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tore",
+   "fa": "خوب، عالی (چیزی که خوشحالت می‌کند) | EN: nice, great",
+   "en": "cool"
+  },
+  {
+   "kind": "sentence",
+   "et": "Väga tore.",
+   "fa": "خیلی خوب. | EN: Great.",
+   "en": "That's very nice.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sul",
+   "fa": "پیشِ تو، برای تو (کوتاهِ sinul). «Kuidas sul läheb?» = حالت چطور است؟ | EN: at you, for you (short of sinul)",
+   "en": "you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuidas sul läheb?",
+   "fa": "حالت چطور است؟ | EN: How are you?",
+   "en": "How are you doing?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "halvasti",
+   "fa": "بد (قید: به‌بدی) | EN: badly, poorly",
+   "en": "badly"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuidas sul läheb? Halvasti!",
+   "fa": "حالت چطور است؟ بد! | EN: How are you? Terrible!",
+   "en": "How are you doing? Badly!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pea",
+   "fa": "سر | EN: head",
+   "en": "the head"
+  },
+  {
+   "kind": "sentence",
+   "et": "Halvasti! Pea valutab.",
+   "fa": "بد! سرم درد می‌کند. | EN: Terrible! I have a headache.",
+   "en": "Badly! My head hurts.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "valutab",
+   "fa": "درد می‌کند | EN: aches, hurts",
+   "en": "it hurts"
+  },
+  {
+   "kind": "sentence",
+   "et": "Oi, pea valutab!",
+   "fa": "وای، سرم درد می‌کند! | EN: Oh, my head hurts!",
+   "en": "Oh, my head hurts!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "paha",
+   "fa": "بد | EN: bad",
+   "en": "badly"
+  },
+  {
+   "kind": "sentence",
+   "et": "Paha lugu!",
+   "fa": "چه بد! (متأسفم که این را می‌شنوم) | EN: I'm sorry to hear that!",
+   "en": "What a bad story!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lugu",
+   "fa": "داستان، ماجرا (در «Paha lugu!» = چه بد!) | EN: story (in \"Paha lugu!\" = what a pity!)",
+   "en": "the story"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pea valutab? Paha lugu.",
+   "fa": "سرت درد می‌کند؟ چه بد. | EN: Your head hurts? I'm sorry to hear that.",
+   "en": "Does your head hurt? It's a bad story.",
+   "gec": "Kas pea valutab?"
+  },
+  {
+   "kind": "word",
+   "et": "kah",
+   "fa": "هم (= ka، در گفتار). «Läheb kah!» = بد نیست، می‌گذرد | EN: also (= ka, spoken). \"Läheb kah!\" = it's OK, so-so",
+   "en": "two hundred"
+  },
+  {
+   "kind": "sentence",
+   "et": "Läheb kah!",
+   "fa": "بد نیست، می‌گذرد! | EN: It's OK!",
+   "en": "Damn it!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "elu",
+   "fa": "زندگی | EN: life",
+   "en": "the life"
+  },
+  {
+   "kind": "sentence",
+   "et": "Elu on ilus!",
+   "fa": "زندگی زیباست! | EN: Life is beautiful!",
+   "en": "Life is beautiful!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ah",
+   "fa": "آه (بی‌حوصله: «خب دیگه…») | EN: ah (a shrug)",
+   "en": "ahh"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ah, läheb kah.",
+   "fa": "آه، می‌گذرد. | EN: Ah, it's OK.",
+   "en": "Oh, it's going to be okay.",
+   "gec": "Ah, läheb ka."
+  },
+  {
+   "kind": "word",
+   "et": "oh",
+   "fa": "اوه! (تعجب یا دلسوزی) | EN: oh!",
+   "en": "Oh!"
+  },
+  {
+   "kind": "sentence",
+   "et": "Oh, paha lugu!",
+   "fa": "اوه، چه بد! | EN: Oh, I'm sorry to hear that!",
+   "en": "Oh, bad story!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Tallinnas",
+   "fa": "در تالین | EN: in Tallinn",
+   "en": "In Tallinn,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen praegu Tallinnas.",
+   "fa": "من الان در تالین هستم. | EN: I'm in Tallinn now.",
+   "en": "I am currently in Tallinn.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "no",
+   "fa": "خب (در شروعِ جمله؛ «No tere!» = خب، سلام!) | EN: well (at the start: \"No tere!\" = well, hello!)",
+   "en": "No"
+  },
+  {
+   "kind": "sentence",
+   "et": "No tere, kullake!",
+   "fa": "خب، سلام عزیزم! | EN: Well, hello, dear!",
+   "en": "No hello, sweetheart!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kus",
+   "fa": "کجا | EN: where",
+   "en": "Where?"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere, kullake! Kus sa oled?",
+   "fa": "سلام عزیزم! کجایی؟ | EN: Hello, dear. Where are you?",
+   "en": "Hello, sweetheart! - Where are you?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "praegu",
+   "fa": "الان، در حالِ حاضر | EN: now, at the moment",
+   "en": "nowadays"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen praegu Soomes.",
+   "fa": "من الان در فنلاند هستم. | EN: I'm in Finland now.",
+   "en": "I am currently in Finland.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "vahva",
+   "fa": "عالی، باحال | EN: great, cool",
+   "en": "awesome"
+  },
+  {
+   "kind": "sentence",
+   "et": "Väga vahva! Mina ka.",
+   "fa": "خیلی عالی! من هم (همین‌طور). | EN: That's great! So am I.",
+   "en": "That's great! I do, too.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Soomes",
+   "fa": "در فنلاند | EN: in Finland",
+   "en": "In Finland"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen hetkel Soomes. Kas räägime homme?",
+   "fa": "من فعلاً در فنلاند هستم. فردا صحبت کنیم؟ | EN: I am in Finland at the moment. Shall we speak tomorrow?",
+   "en": "I am currently in Finland. Shall we talk tomorrow?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "hallo",
+   "fa": "الو (پشتِ تلفن) | EN: hello (on the phone)",
+   "en": "hello"
+  },
+  {
+   "kind": "sentence",
+   "et": "Hallo! Kus te olete?",
+   "fa": "الو! کجا هستید؟ | EN: Hello! Where are you?",
+   "en": "Hello! - Where are you?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kuuleb",
+   "fa": "می‌شنود (پشتِ تلفن: «Kas X kuuleb?» = X هستی؟ — به معنای واقعی: X می‌شنود؟) | EN: hears (on the phone: \"Kas X kuuleb?\" = is that X?)",
+   "en": "hear"
+  },
+  {
+   "kind": "sentence",
+   "et": "Hallo, kas ema kuuleb?",
+   "fa": "الو، مامان هستی؟ (به معنای واقعی: مامان می‌شنود؟) | EN: Hello, is that Mom? (lit. does Mom hear?)",
+   "en": "Hello, does Mom hear me?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "hetkel",
+   "fa": "فعلاً، در این لحظه | EN: at the moment",
+   "en": "at the moment"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen hetkel Tallinnas.",
+   "fa": "من فعلاً در تالین هستم. | EN: I'm in Tallinn at the moment.",
+   "en": "I am currently in Tallinn.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Eestis",
+   "fa": "در استونی | EN: in Estonia",
+   "en": "In Estonia"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa oled juba Eestis?",
+   "fa": "آیا دیگر در استونی هستی؟ | EN: Are you already in Estonia?",
+   "en": "Are you in Estonia already?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Venemaal",
+   "fa": "در روسیه | EN: in Russia",
+   "en": "In Russia,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ei, ma olen veel Venemaal.",
+   "fa": "نه، من هنوز در روسیه هستم. | EN: No, I'm still in Russia.",
+   "en": "No, I'm still in Russia.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Sillamäel",
+   "fa": "در سیلامه (شهری در شمالِ شرقیِ استونی) | EN: in Sillamäe (a town in north-east Estonia)",
+   "en": "In Sillamäe"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen täna Sillamäel.",
+   "fa": "من امروز در سیلامه هستم. | EN: I am in Sillamäe today.",
+   "en": "I am in Sillamäe today.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sekretär",
+   "fa": "منشی | EN: secretary",
+   "en": "secretary"
+  },
+  {
+   "kind": "sentence",
+   "et": "Sekretär on siin.",
+   "fa": "منشی اینجاست. | EN: The secretary is here.",
+   "en": "The secretary is here.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "täna",
+   "fa": "امروز | EN: today",
+   "en": "today"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma pole täna Soomes.",
+   "fa": "من امروز در فنلاند نیستم. | EN: I'm not in Finland today.",
+   "en": "I am not in Finland today.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ootab",
+   "fa": "منتظر است، صبر می‌کند (او) | EN: waits, is waiting (he / she)",
+   "en": "is waiting for"
+  },
+  {
+   "kind": "sentence",
+   "et": "Direktor ootab siin.",
+   "fa": "مدیر اینجا منتظر است. | EN: The director is waiting here.",
+   "en": "The director is waiting for you here.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "teid",
+   "fa": "شما را (مفعول) | EN: you (object; plural / formal)",
+   "en": "to you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Direktor ootab teid.",
+   "fa": "مدیر منتظرِ شماست. | EN: The director is waiting for you.",
+   "en": "The director is waiting for you.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pagan",
+   "fa": "لعنتی! (در «Pagan küll!») | EN: damn! (in \"Pagan küll!\")",
+   "en": "pagan"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pagan küll! Ma tulen kohe.",
+   "fa": "لعنتی! الان می‌آیم. | EN: Damn! I'll come at once.",
+   "en": "What a pagan! I'm coming right away.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Aafrikas",
+   "fa": "در آفریقا | EN: in Africa",
+   "en": "In Africa"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen Aafrikas.",
+   "fa": "من در آفریقا هستم. | EN: I'm in Africa.",
+   "en": "- I'm in Africa.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "rääkida",
+   "fa": "صحبت کردن (مصدر؛ «Ma ei saa rääkida» = نمی‌توانم صحبت کنم) | EN: to speak (infinitive; \"Ma ei saa rääkida\" = I can't speak)",
+   "en": "to speak"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma ei saa praegu rääkida.",
+   "fa": "الان نمی‌توانم صحبت کنم. | EN: I can't speak right now.",
+   "en": "I can't speak right now.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lahe",
+   "fa": "باحال | EN: cool",
+   "en": "beautiful"
+  },
+  {
+   "kind": "sentence",
+   "et": "Väga lahe!",
+   "fa": "خیلی باحال است! | EN: That's very cool!",
+   "en": "That's awesome!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Tallinn",
+   "fa": "تالین (پایتختِ استونی، مرکزِ استانِ هاریو) | EN: Tallinn (capital of Estonia)",
+   "en": "Tallinn"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tallinn on ilus.",
+   "fa": "تالین زیباست. | EN: Tallinn is beautiful.",
+   "en": "Tallinn is a beautiful city.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Raplamaal",
+   "fa": "در استانِ راپلا | EN: in Rapla County",
+   "en": "In Raplamaa"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen täna Raplamaal.",
+   "fa": "من امروز در استانِ راپلا هستم. | EN: I am in Rapla County today.",
+   "en": "I am in Raplamaa today.",
+   "gec": "Ma olen täna Raplas."
+  },
+  {
+   "kind": "word",
+   "et": "Järvamaal",
+   "fa": "در استانِ یِروا | EN: in Järva County",
+   "en": "In Järvamaa"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen Järvamaal, Paides.",
+   "fa": "من در استانِ یِروا هستم، در پایده. | EN: I'm in Järva County, in Paide.",
+   "en": "I am in Järva County, Paide.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Harjumaal",
+   "fa": "در استانِ هاریو (استانِ تالین) | EN: in Harju County",
+   "en": "In Harju County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tallinn on Harjumaal.",
+   "fa": "تالین در استانِ هاریو است. | EN: Tallinn is in Harju County.",
+   "en": "Tallinn is located in Harju County.",
+   "gec": "Tallinn asub Harjumaal."
+  },
+  {
+   "kind": "word",
+   "et": "Rapla",
+   "fa": "راپلا (شهر؛ مرکزِ استانِ راپلا) | EN: Rapla (town)",
+   "en": "Rapla County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Rapla on Raplamaal.",
+   "fa": "راپلا در استانِ راپلا است. | EN: Rapla is in Rapla County.",
+   "en": "Rapla is a municipality in Raplamaa County, Estonia.",
+   "gec": "Rapla asub Raplamaal."
+  },
+  {
+   "kind": "word",
+   "et": "Läänemaal",
+   "fa": "در استانِ لِئانه (غربِ استونی) | EN: in Lääne County",
+   "en": "In Läänemaa County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa oled praegu Läänemaal?",
+   "fa": "آیا الان در استانِ لِئانه هستی؟ | EN: Are you in Lääne County now?",
+   "en": "Are you in Läänemaa right now?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Paide",
+   "fa": "پایده (شهر؛ مرکزِ استانِ یِروا) | EN: Paide (town)",
+   "en": "Paide County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Paide on Järvamaal.",
+   "fa": "پایده در استانِ یِروا است. | EN: Paide is in Järva County.",
+   "en": "Paide is in Järva County.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Viljandimaal",
+   "fa": "در استانِ ویلیاندی | EN: in Viljandi County",
+   "en": "In Viljandimaa"
+  },
+  {
+   "kind": "sentence",
+   "et": "Õpetaja on homme Viljandimaal.",
+   "fa": "معلم فردا در استانِ ویلیاندی است. | EN: The teacher is in Viljandi County tomorrow.",
+   "en": "The teacher will be in Viljandi tomorrow.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Ida-Virumaal",
+   "fa": "در استانِ ایدا-ویرو (شمالِ شرقیِ استونی) | EN: in Ida-Viru County (East Viru)",
+   "en": "In Ida-Viru County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Direktor on praegu Ida-Virumaal.",
+   "fa": "مدیر الان در استانِ ایدا-ویرو است. | EN: The director is in Ida-Viru County now.",
+   "en": "The director is currently in Ida-Virumaa.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Haapsalu",
+   "fa": "هاپسالو (شهر؛ مرکزِ استانِ لِئانه) | EN: Haapsalu (town)",
+   "en": "Hapsalu"
+  },
+  {
+   "kind": "sentence",
+   "et": "Haapsalu on Läänemaal.",
+   "fa": "هاپسالو در استانِ لِئانه است. | EN: Haapsalu is in Lääne County.",
+   "en": "Haapsalu is in Lääne maakond.",
+   "gec": "Haapsalu asub Läänemaal."
+  },
+  {
+   "kind": "word",
+   "et": "Põlvamaal",
+   "fa": "در استانِ پولوا | EN: in Põlva County",
+   "en": "In Põlvamaa"
+  },
+  {
+   "kind": "sentence",
+   "et": "Me oleme praegu Põlvamaal.",
+   "fa": "ما الان در استانِ پولوا هستیم. | EN: We are in Põlva County now.",
+   "en": "We are currently in Põlva.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Võrumaal",
+   "fa": "در استانِ وورو | EN: in Võru County",
+   "en": "In Võrumaa"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa oled juba Võrumaal?",
+   "fa": "آیا دیگر به استانِ وورو رسیده‌ای؟ (به معنای واقعی: آیا دیگر در استانِ وورو هستی؟) | EN: Are you already in Võru County?",
+   "en": "Are you already in Võrumaa?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Kuressaare",
+   "fa": "کورِسااره (شهر؛ مرکزِ جزیره و استانِ سااره) | EN: Kuressaare (town)",
+   "en": "Kuressaare"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuressaare on väga ilus.",
+   "fa": "کورِسااره خیلی زیباست. | EN: Kuressaare is very beautiful.",
+   "en": "Kuressaare is very beautiful.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Pärnumaal",
+   "fa": "در استانِ پرنو | EN: in Pärnu County",
+   "en": "In Pärnumaa"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema on hetkel Pärnumaal.",
+   "fa": "مادر فعلاً در استانِ پرنو است. | EN: Mother is in Pärnu County at the moment.",
+   "en": "Ema is currently in Pärnu County.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Saaremaal",
+   "fa": "در سااره‌ما (بزرگ‌ترین جزیرهٔ استونی؛ همچنین نامِ استان) | EN: on Saaremaa (Estonia's largest island; also a county)",
+   "en": "In Saaremaa"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuressaare on Saaremaal.",
+   "fa": "کورِسااره در سااره‌ما است. | EN: Kuressaare is on Saaremaa.",
+   "en": "Kuressaare is on Saaremaa.",
+   "gec": "Kuressaare asub Saaremaal."
+  },
+  {
+   "kind": "word",
+   "et": "Hiiumaal",
+   "fa": "در هیوما (جزیره؛ همچنین نامِ استان) | EN: on Hiiumaa (an island; also a county)",
+   "en": "In Hiiumaa"
+  },
+  {
+   "kind": "sentence",
+   "et": "Homme ma olen Hiiumaal.",
+   "fa": "فردا من در هیوما هستم. | EN: Tomorrow I'll be on Hiiumaa.",
+   "en": "Tomorrow I will be in Hiiumaa.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Kärdla",
+   "fa": "کِردلا (شهر؛ مرکزِ جزیرهٔ هیوما) | EN: Kärdla (town)",
+   "en": "Kärdla Municipality"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kärdla on Hiiumaal.",
+   "fa": "کِردلا در هیوما است. | EN: Kärdla is on Hiiumaa.",
+   "en": "Kärdla is a town in Hiiumaa.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Pärnu",
+   "fa": "پرنو (شهر؛ مرکزِ استانِ پرنو) | EN: Pärnu (town)",
+   "en": "In Pärnu"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pärnu on Pärnumaal.",
+   "fa": "پرنو در استانِ پرنو است. | EN: Pärnu is in Pärnu County.",
+   "en": "Pärnu is in Pärnumaa county.",
+   "gec": "Pärnu asub Pärnumaal."
+  },
+  {
+   "kind": "word",
+   "et": "Jõgevamaal",
+   "fa": "در استانِ یوگِوا | EN: in Jõgeva County",
+   "en": "In Jõgeva County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Isa on täna Jõgevamaal.",
+   "fa": "پدر امروز در استانِ یوگِوا است. | EN: Father is in Jõgeva County today.",
+   "en": "Father is in Jõgevamaa today.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Lääne-Virumaal",
+   "fa": "در استانِ لِئانه-ویرو | EN: in Lääne-Viru County (West Viru)",
+   "en": "Lääne-Virumaa"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te olete Lääne-Virumaal?",
+   "fa": "آیا شما در استانِ لِئانه-ویرو هستید؟ | EN: Are you in Lääne-Viru County?",
+   "en": "Are you in Lääne-Virumaa?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Jõgeva",
+   "fa": "یوگِوا (شهر؛ مرکزِ استانِ یوگِوا) | EN: Jõgeva (town)",
+   "en": "Jõgeva County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Jõgeva on Jõgevamaal.",
+   "fa": "یوگِوا در استانِ یوگِوا است. | EN: Jõgeva is in Jõgeva County.",
+   "en": "Jõgeva is a town in Jõgeva County, Estonia.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Rakvere",
+   "fa": "راکوِره (شهر؛ مرکزِ استانِ لِئانه-ویرو) | EN: Rakvere (town)",
+   "en": "Rakvere County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Rakvere on Lääne-Virumaal.",
+   "fa": "راکوِره در استانِ لِئانه-ویرو است. | EN: Rakvere is in Lääne-Viru County.",
+   "en": "Rakvere is in Lääne-Virumaa county.",
+   "gec": "Rakvere asub Lääne-Virumaal."
+  },
+  {
+   "kind": "word",
+   "et": "Jõhvi",
+   "fa": "یوهوی (شهر؛ مرکزِ استانِ ایدا-ویرو) | EN: Jõhvi (town)",
+   "en": "Jõhvi town"
+  },
+  {
+   "kind": "sentence",
+   "et": "Jõhvi on Ida-Virumaal.",
+   "fa": "یوهوی در استانِ ایدا-ویرو است. | EN: Jõhvi is in Ida-Viru County.",
+   "en": "Jõhvi is a town in Ida-Virumaa County, Estonia.",
+   "gec": "Jõhvi asub Ida-Virumaal."
+  },
+  {
+   "kind": "word",
+   "et": "Narva",
+   "fa": "نارْوا (شهری در مرزِ روسیه، در استانِ ایدا-ویرو) | EN: Narva (town on the Russian border)",
+   "en": "in Narva"
+  },
+  {
+   "kind": "sentence",
+   "et": "Narva on ka Ida-Virumaal.",
+   "fa": "نارْوا هم در استانِ ایدا-ویرو است. | EN: Narva is in Ida-Viru County too.",
+   "en": "Narva is also in Ida-Viru County.",
+   "gec": "Narva asub ka Ida-Virumaal."
+  },
+  {
+   "kind": "word",
+   "et": "Viljandi",
+   "fa": "ویلیاندی (شهر؛ مرکزِ استانِ ویلیاندی) | EN: Viljandi (town)",
+   "en": "Viljandi County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Viljandi on Viljandimaal.",
+   "fa": "ویلیاندی در استانِ ویلیاندی است. | EN: Viljandi is in Viljandi County.",
+   "en": "Viljandi is in Viljandimaa county.",
+   "gec": "Viljandi asub Viljandimaal."
+  },
+  {
+   "kind": "word",
+   "et": "Tartu",
+   "fa": "تارتو (دومین شهرِ بزرگِ استونی) | EN: Tartu (Estonia's second city)",
+   "en": "Tartu"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tartu on huvitav.",
+   "fa": "تارتو جالب است. | EN: Tartu is interesting.",
+   "en": "Tartu is an interesting place.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Valgamaal",
+   "fa": "در استانِ والگا | EN: in Valga County",
+   "en": "In Valga County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mu isa on Valgamaal.",
+   "fa": "پدرم در استانِ والگا است. | EN: My father is in Valga County.",
+   "en": "My father is in Valga.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Tartumaal",
+   "fa": "در استانِ تارتو | EN: in Tartu County",
+   "en": "In Tartu County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tartu on Tartumaal.",
+   "fa": "تارتو در استانِ تارتو است. | EN: Tartu is in Tartu County.",
+   "en": "Tartu is in the county of Tartumaa.",
+   "gec": "Tartu asub Tartumaal."
+  },
+  {
+   "kind": "word",
+   "et": "Valga",
+   "fa": "والگا (شهری در مرزِ لتونی؛ مرکزِ استانِ والگا) | EN: Valga (town on the Latvian border)",
+   "en": "Valga County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Valga on Valgamaal.",
+   "fa": "والگا در استانِ والگا است. | EN: Valga is in Valga County.",
+   "en": "Valga is in Valga County.",
+   "gec": "Valga asub Valgamaal."
+  },
+  {
+   "kind": "word",
+   "et": "Võru",
+   "fa": "وورو (شهر؛ مرکزِ استانِ وورو) | EN: Võru (town)",
+   "en": "Võru County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Võru on Võrumaal.",
+   "fa": "وورو در استانِ وورو است. | EN: Võru is in Võru County.",
+   "en": "Võru is in Võru County.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Põlva",
+   "fa": "پولوا (شهر؛ مرکزِ استانِ پولوا) | EN: Põlva (town)",
+   "en": "Põlva County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Põlva on Põlvamaal.",
+   "fa": "پولوا در استانِ پولوا است. | EN: Põlva is in Põlva County.",
+   "en": "Põlva is a rural municipality in Põlva County in Estonia.",
+   "gec": "Põlva asub Põlvamaal."
+  },
+  {
+   "kind": "word",
+   "et": "elab",
+   "fa": "زندگی می‌کند (او) | EN: lives (he / she)",
+   "en": "to live"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema elab Tallinnas.",
+   "fa": "مادر در تالین زندگی می‌کند. | EN: Mother lives in Tallinn.",
+   "en": "My mother lives in Tallinn.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Tartus",
+   "fa": "در تارتو | EN: in Tartu",
+   "en": "In Tartu"
+  },
+  {
+   "kind": "sentence",
+   "et": "Isa elab Tartus.",
+   "fa": "پدر در تارتو زندگی می‌کند. | EN: Father lives in Tartu.",
+   "en": "My father lives in Tartu.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Narvas",
+   "fa": "در نارْوا | EN: in Narva",
+   "en": "In Narva"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa elad Narvas?",
+   "fa": "آیا تو در نارْوا زندگی می‌کنی؟ | EN: Do you live in Narva?",
+   "en": "- Do you live in Narva?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Kohtla-Järvel",
+   "fa": "در کوهتلا-یِرْوه (شهری در استانِ ایدا-ویرو) | EN: in Kohtla-Järve (a town in Ida-Viru County)",
+   "en": "in Kohtla-Järve County"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tema elab Kohtla-Järvel.",
+   "fa": "او در کوهتلا-یِرْوه زندگی می‌کند. | EN: He / she lives in Kohtla-Järve.",
+   "en": "He lives in Kohtla-Järve.",
+   "gec": "Ta elab Kohtla-Järvel."
+  },
+  {
+   "kind": "word",
+   "et": "Mustamäel",
+   "fa": "در موستامه (محله‌ای در تالین) | EN: in Mustamäe (a district of Tallinn)",
+   "en": "In Mustamäe"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Mustamäel.",
+   "fa": "من در موستامه زندگی می‌کنم. | EN: I live in Mustamäe.",
+   "en": "- I live in Mustamäe.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "elan",
+   "fa": "زندگی می‌کنم | EN: (I) live",
+   "en": "live"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Eestis.",
+   "fa": "من در استونی زندگی می‌کنم. | EN: I live in Estonia.",
+   "en": "- I live in Estonia.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Moskvas",
+   "fa": "در مسکو | EN: in Moscow",
+   "en": "In Moscow,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Venemaal, Moskvas.",
+   "fa": "من در روسیه، در مسکو زندگی می‌کنم. | EN: I live in Russia, in Moscow.",
+   "en": "I live in Russia, in Moscow.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Lätis",
+   "fa": "در لتونی | EN: in Latvia",
+   "en": "in Latvia"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te elate Lätis?",
+   "fa": "آیا شما در لتونی زندگی می‌کنید؟ | EN: Do you live in Latvia?",
+   "en": "- Do you live in Latvia?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Riias",
+   "fa": "در ریگا | EN: in Riga",
+   "en": "In Riga"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Lätis, Riias.",
+   "fa": "من در لتونی، در ریگا زندگی می‌کنم. | EN: I live in Latvia, in Riga.",
+   "en": "I live in Latvia, in Riga.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Helsingis",
+   "fa": "در هلسینکی | EN: in Helsinki",
+   "en": "In Helsinki,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Soomes, Helsingis.",
+   "fa": "من در فنلاند، در هلسینکی زندگی می‌کنم. | EN: I live in Finland, in Helsinki.",
+   "en": "I live in Finland, in Helsinki.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Itaalias",
+   "fa": "در ایتالیا | EN: in Italy",
+   "en": "In Italy,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ta elab Itaalias.",
+   "fa": "او در ایتالیا زندگی می‌کند. | EN: He / she lives in Italy.",
+   "en": "- He lives in Italy.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Roomas",
+   "fa": "در رُم | EN: in Rome",
+   "en": "In Rome,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Itaalias, Roomas.",
+   "fa": "من در ایتالیا، در رُم زندگی می‌کنم. | EN: I live in Italy, in Rome.",
+   "en": "I live in Italy, in Rome.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Jaapanis",
+   "fa": "در ژاپن | EN: in Japan",
+   "en": "In Japan,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa elad Jaapanis?",
+   "fa": "آیا تو در ژاپن زندگی می‌کنی؟ | EN: Do you live in Japan?",
+   "en": "- Do you live in Japan?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Tokyos",
+   "fa": "در توکیو | EN: in Tokyo",
+   "en": "In Tokyo"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Jaapanis, Tokyos.",
+   "fa": "من در ژاپن، در توکیو زندگی می‌کنم. | EN: I live in Japan, in Tokyo.",
+   "en": "I live in Japan, in Tokyo.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Poolas",
+   "fa": "در لهستان | EN: in Poland",
+   "en": "in Poland"
+  },
+  {
+   "kind": "sentence",
+   "et": "Isa elab Poolas.",
+   "fa": "پدر در لهستان زندگی می‌کند. | EN: Father lives in Poland.",
+   "en": "My father lives in Poland.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Varssavis",
+   "fa": "در ورشو | EN: in Warsaw",
+   "en": "In Warsaw"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Poolas, Varssavis.",
+   "fa": "من در لهستان، در ورشو زندگی می‌کنم. | EN: I live in Poland, in Warsaw.",
+   "en": "I live in Poland, in Warsaw.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Inglismaal",
+   "fa": "در انگلستان | EN: in England",
+   "en": "In England"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te elate Inglismaal?",
+   "fa": "آیا شما در انگلستان زندگی می‌کنید؟ | EN: Do you live in England?",
+   "en": "- Do you live in England?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Londonis",
+   "fa": "در لندن | EN: in London",
+   "en": "In London,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Inglismaal, Londonis.",
+   "fa": "من در انگلستان، در لندن زندگی می‌کنم. | EN: I live in England, in London.",
+   "en": "I live in England, in London.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Hiinas",
+   "fa": "در چین | EN: in China",
+   "en": "In China,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema elab Hiinas.",
+   "fa": "مادر در چین زندگی می‌کند. | EN: Mother lives in China.",
+   "en": "My mother lives in China.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Pekingis",
+   "fa": "در پکن | EN: in Beijing",
+   "en": "In Beijing,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Hiinas, Pekingis.",
+   "fa": "من در چین، در پکن زندگی می‌کنم. | EN: I live in China, in Beijing.",
+   "en": "I live in China, in Beijing.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Leedus",
+   "fa": "در لیتوانی | EN: in Lithuania",
+   "en": "In Lithuania"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa elad Leedus?",
+   "fa": "آیا تو در لیتوانی زندگی می‌کنی؟ | EN: Do you live in Lithuania?",
+   "en": "Do you live in Lithuania?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Vilniuses",
+   "fa": "در ویلنیوس | EN: in Vilnius",
+   "en": "In Vilnius"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Leedus, Vilniuses.",
+   "fa": "من در لیتوانی، در ویلنیوس زندگی می‌کنم. | EN: I live in Lithuania, in Vilnius.",
+   "en": "I live in Lithuania, in Vilnius.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Saksamaal",
+   "fa": "در آلمان | EN: in Germany",
+   "en": "In Germany,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Õpetaja elab Saksamaal.",
+   "fa": "معلم در آلمان زندگی می‌کند. | EN: The teacher lives in Germany.",
+   "en": "The teacher lives in Germany.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Berliinis",
+   "fa": "در برلین | EN: in Berlin",
+   "en": "In Berlin,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Saksamaal, Berliinis.",
+   "fa": "من در آلمان، در برلین زندگی می‌کنم. | EN: I live in Germany, in Berlin.",
+   "en": "I live in Germany, in Berlin.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Hispaanias",
+   "fa": "در اسپانیا | EN: in Spain",
+   "en": "In Spain,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te elate Hispaanias?",
+   "fa": "آیا شما در اسپانیا زندگی می‌کنید؟ | EN: Do you live in Spain?",
+   "en": "- Do you live in Spain?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Madridis",
+   "fa": "در مادرید | EN: in Madrid",
+   "en": "In Madrid,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Hispaanias, Madridis.",
+   "fa": "من در اسپانیا، در مادرید زندگی می‌کنم. | EN: I live in Spain, in Madrid.",
+   "en": "I live in Spain, in Madrid.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Ukrainas",
+   "fa": "در اوکراین | EN: in Ukraine",
+   "en": "In Ukraine"
+  },
+  {
+   "kind": "sentence",
+   "et": "Direktor elab Ukrainas.",
+   "fa": "مدیر در اوکراین زندگی می‌کند. | EN: The director lives in Ukraine.",
+   "en": "The director lives in Ukraine.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Kiievis",
+   "fa": "در کی‌یف | EN: in Kyiv",
+   "en": "In Kiev"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Ukrainas, Kiievis.",
+   "fa": "من در اوکراین، در کی‌یف زندگی می‌کنم. | EN: I live in Ukraine, in Kyiv.",
+   "en": "I live in Ukraine, in Kyiv.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Prantsusmaal",
+   "fa": "در فرانسه | EN: in France",
+   "en": "In France,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa elad Prantsusmaal?",
+   "fa": "آیا تو در فرانسه زندگی می‌کنی؟ | EN: Do you live in France?",
+   "en": "- Do you live in France?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Pariisis",
+   "fa": "در پاریس | EN: in Paris",
+   "en": "In Paris,"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Prantsusmaal, Pariisis.",
+   "fa": "من در فرانسه، در پاریس زندگی می‌کنم. | EN: I live in France, in Paris.",
+   "en": "I live in France, in Paris.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ootan",
+   "fa": "صبر می‌کنم، منتظر می‌مانم | EN: (I) wait",
+   "en": "I'm waiting."
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma ootan siin!",
+   "fa": "من اینجا منتظر می‌مانم! | EN: I'll wait here!",
+   "en": "I'll wait here!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Paides",
+   "fa": "در پایده | EN: in Paide",
+   "en": "In Paides"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa elad Paides?",
+   "fa": "آیا تو در پایده زندگی می‌کنی؟ | EN: Do you live in Paide?",
+   "en": "Do you live in Paides?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Kuressaares",
+   "fa": "در کورِسااره | EN: in Kuressaare",
+   "en": "In Kuressaare"
+  },
+  {
+   "kind": "sentence",
+   "et": "Homme ma olen Saaremaal, Kuressaares.",
+   "fa": "فردا من در سااره‌ما هستم، در کورِسااره. | EN: Tomorrow I'll be on Saaremaa, in Kuressaare.",
+   "en": "Tomorrow I will be in Saaremaa, in Kuressaare.",
+   "gec": "Homme olen ma Saaremaal, Kuressaares."
+  },
+  {
+   "kind": "word",
+   "et": "Vaikse ookeani ääres",
+   "fa": "کنارِ اقیانوسِ آرام (vaikse = آرامِ، ookeani = اقیانوسِ، ääres = کنارِ) | EN: by the Pacific Ocean (vaikse = quiet, ookeani = ocean's, ääres = by)",
+   "en": "Along the Pacific"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen Vaikse ookeani ääres.",
+   "fa": "من کنارِ اقیانوسِ آرام هستم. | EN: I am by the Pacific Ocean.",
+   "en": "I'm on the Pacific.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kesklinnas",
+   "fa": "در مرکزِ شهر | EN: in the city centre",
+   "en": "in the city centre"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan kesklinnas.",
+   "fa": "من در مرکزِ شهر زندگی می‌کنم. | EN: I live in the city centre.",
+   "en": "I live in the downtown area.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "aadress",
+   "fa": "نشانی، آدرس | EN: address",
+   "en": "addresses"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis su aadress on?",
+   "fa": "آدرست چیست؟ | EN: What is your address?",
+   "en": "What is your address?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "maantee",
+   "fa": "جاده (در نامِ خیابان‌ها: خیابان، جاده) | EN: road, highway",
+   "en": "main road"
+  },
+  {
+   "kind": "sentence",
+   "et": "Narva maantee on siin.",
+   "fa": "جادهٔ نارْوا اینجاست. | EN: Narva Road is here.",
+   "en": "Narva Road is here.",
+   "gec": "Siin on Narva maantee."
+  },
+  {
+   "kind": "word",
+   "et": "viin",
+   "fa": "می‌برم، می‌رسانم (کسی یا چیزی را به جایی) | EN: (I) take (someone somewhere)",
+   "en": "whisky"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma viin su ära.",
+   "fa": "من تو را (آنجا) می‌رسانم. | EN: I'll take you there.",
+   "en": "I'll take you away.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "nüüd",
+   "fa": "حالا، اکنون | EN: now",
+   "en": "Now."
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere! Hästi läheb. Ma elan nüüd Mustamäel.",
+   "fa": "سلام! خوبم. حالا در موستامه زندگی می‌کنم. | EN: Hi! I'm doing well. I live in Mustamäe now.",
+   "en": "Hello! It's going well. Now I live in Mustamäe.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tohoh",
+   "fa": "اِ، جدی؟! (تعجب) | EN: oho! you don't say!",
+   "en": "tohohoh"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tohoh! Väga tore!",
+   "fa": "جدی؟! خیلی خوب است! | EN: You don't say! Great!",
+   "en": "Tohoh! That's great!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "majas",
+   "fa": "در خانه، در ساختمان (پایه: maja) | EN: in the house / building (base: maja)",
+   "en": "in the house"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan siin majas.",
+   "fa": "من در این ساختمان زندگی می‌کنم. | EN: I live in this house.",
+   "en": "I live in this house.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "taksos",
+   "fa": "در تاکسی | EN: in a taxi",
+   "en": "taxi"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen praegu taksos.",
+   "fa": "من الان در تاکسی هستم. | EN: I'm in a taxi now.",
+   "en": "I'm in a taxi right now.",
+   "gec": "Ma olen praegu takso juures."
+  },
+  {
+   "kind": "word",
+   "et": "Sõpruse puiestee",
+   "fa": "خیابانِ سوپروسه (نامِ یک خیابان؛ sõpruse = دوستی، puiestee = بلوار) | EN: Sõpruse Avenue (sõprus = friendship, puiestee = avenue)",
+   "en": "Friendship Boulevard"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere! Sõpruse puiestee, palun.",
+   "fa": "سلام! خیابانِ سوپروسه، لطفاً. | EN: Hello! Sõpruse Avenue, please.",
+   "en": "Hello! Friendship Avenue, please.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "taksojuht",
+   "fa": "رانندهٔ تاکسی | EN: taxi driver",
+   "en": "taxi driver"
+  },
+  {
+   "kind": "sentence",
+   "et": "Taksojuht ootab teid.",
+   "fa": "رانندهٔ تاکسی منتظرِ شماست. | EN: The taxi driver is waiting for you.",
+   "en": "The taxi driver is waiting for you.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ametnik",
+   "fa": "کارمندِ اداره | EN: official, clerk",
+   "en": "officials"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te olete ametnik?",
+   "fa": "آیا شما کارمندِ اداره هستید؟ | EN: Are you an official?",
+   "en": "Are you an officer?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "järgmine",
+   "fa": "بعدی | EN: next",
+   "en": "the next one"
+  },
+  {
+   "kind": "sentence",
+   "et": "Järgmine, palun.",
+   "fa": "نفرِ بعدی، لطفاً. | EN: Next, please.",
+   "en": "Next one, please.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Kalda tee",
+   "fa": "خیابانِ کالدا (نامِ یک خیابان؛ kalda = ساحلِ، tee = راه) | EN: Kalda Road (kalda = shore's, tee = road)",
+   "en": "Kalda Street"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mu aadress on Kalda tee kümme.",
+   "fa": "آدرسِ من خیابانِ کالدا، پلاکِ ده است. | EN: My address is 10 Kalda Road.",
+   "en": "My address is 10 Kalda Street.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kolmteist",
+   "fa": "سیزده (۱۳) | EN: thirteen (13)",
+   "en": "thirteenth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Tartu maantee kolmteist.",
+   "fa": "من در جادهٔ تارتو، پلاکِ سیزده زندگی می‌کنم. | EN: I live at 13 Tartu Road.",
+   "en": "I live at 13 Tartu Road.",
+   "gec": "Ma elan Tartu maanteel kolmeteistkümnel."
+  },
+  {
+   "kind": "word",
+   "et": "neliteist",
+   "fa": "چهارده (۱۴) | EN: fourteen (14)",
+   "en": "fourteenth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mu aadress on Pärnu maantee neliteist.",
+   "fa": "آدرسِ من جادهٔ پرنو، پلاکِ چهارده است. | EN: My address is 14 Pärnu Road.",
+   "en": "My address is number 14 Pärnu Road.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "viisteist",
+   "fa": "پانزده (۱۵) | EN: fifteen (15)",
+   "en": "fifteenth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Narva maantee viisteist, palun.",
+   "fa": "جادهٔ نارْوا، پلاکِ پانزده، لطفاً. | EN: 15 Narva Road, please.",
+   "en": "Narva road fifteen, please.",
+   "gec": "Narva maantee 15, palun."
+  },
+  {
+   "kind": "word",
+   "et": "kuusteist",
+   "fa": "شانزده (۱۶) | EN: sixteen (16)",
+   "en": "sixteenth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa elad Valga maantee kuusteist?",
+   "fa": "آیا تو در جادهٔ والگا، پلاکِ شانزده زندگی می‌کنی؟ | EN: Do you live at 16 Valga Road?",
+   "en": "Do you live at 16 Valga maantee?",
+   "gec": "Kas sa elad Valga maantee kuues?"
+  },
+  {
+   "kind": "word",
+   "et": "seitseteist",
+   "fa": "هفده (۱۷) | EN: seventeen (17)",
+   "en": "seventeenth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ta elab Võru maantee seitseteist.",
+   "fa": "او در جادهٔ وورو، پلاکِ هفده زندگی می‌کند. | EN: He / she lives at 17 Võru Road.",
+   "en": "He lives at 17 Võru Road.",
+   "gec": "Ta elab Võru maantee seitsmendal."
+  },
+  {
+   "kind": "word",
+   "et": "kaheksateist",
+   "fa": "هجده (۱۸) | EN: eighteen (18)",
+   "en": "eighteenth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Minu aadress on Jõhvi maantee kaheksateist.",
+   "fa": "آدرسِ من جادهٔ یوهوی، پلاکِ هجده است. | EN: My address is 18 Jõhvi Road.",
+   "en": "My address is 18 Jõhvi maantee.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "üheksateist",
+   "fa": "نوزده (۱۹) | EN: nineteen (19)",
+   "en": "nineteenth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis kell on? Kell on üheksateist.",
+   "fa": "ساعت چند است؟ ساعت نوزده است. | EN: What time is it? It is nineteen o'clock.",
+   "en": "- What time is it? It's nineteen o'clock.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kakskümmend",
+   "fa": "بیست (۲۰) | EN: twenty (20)",
+   "en": "twentieth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Rakvere maantee kakskümmend.",
+   "fa": "من در جادهٔ راکوِره، پلاکِ بیست زندگی می‌کنم. | EN: I live at 20 Rakvere Road.",
+   "en": "I live at 20 Rakvere Road.",
+   "gec": "Ma elan Rakvere maanteel kakskümmend."
+  },
+  {
+   "kind": "word",
+   "et": "kolmkümmend",
+   "fa": "سی (۳۰) | EN: thirty (30)",
+   "en": "thirtieth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Haapsalu maantee kolmkümmend, palun.",
+   "fa": "جادهٔ هاپسالو، پلاکِ سی، لطفاً. | EN: 30 Haapsalu Road, please.",
+   "en": "Haapsalu Road, thirty, please.",
+   "gec": "Haapsalu maantee 30, palun."
+  },
+  {
+   "kind": "word",
+   "et": "nelikümmend",
+   "fa": "چهل (۴۰) | EN: forty (40)",
+   "en": "forty"
+  },
+  {
+   "kind": "sentence",
+   "et": "Jõgeva maantee nelikümmend.",
+   "fa": "جادهٔ یوگِوا، پلاکِ چهل. | EN: 40 Jõgeva Road.",
+   "en": "Jõgeva maantee forty.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "viiskümmend",
+   "fa": "پنجاه (۵۰) | EN: fifty (50)",
+   "en": "fifty"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kirjuta üles. Minu telefoninumber on viiskümmend üks, viiskümmend seitse, viissada üheksa.",
+   "fa": "یادداشت کن. شماره تلفنِ من پنجاه‌ویک، پنجاه‌وهفت، پانصدونه است. | EN: Write this down. My phone number is fifty-one, fifty-seven, five hundred and nine.",
+   "en": "Please write it down. My telephone number is fifty-one, fifty-seven, five hundred and nine.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kuuskümmend",
+   "fa": "شصت (۶۰) | EN: sixty (60)",
+   "en": "sixty"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema elab Pärnu maantee kuuskümmend.",
+   "fa": "مادر در جادهٔ پرنو، پلاکِ شصت زندگی می‌کند. | EN: Mother lives at 60 Pärnu Road.",
+   "en": "Mom lives at 60 Pärnu Road.",
+   "gec": "Ema elab Pärnu maanteel kuuekümnendal."
+  },
+  {
+   "kind": "word",
+   "et": "seitsekümmend",
+   "fa": "هفتاد (۷۰) | EN: seventy (70)",
+   "en": "seventieth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mu isa elab Narva maantee seitsekümmend.",
+   "fa": "پدرم در جادهٔ نارْوا، پلاکِ هفتاد زندگی می‌کند. | EN: My father lives at 70 Narva Road.",
+   "en": "My father lives at 70 Narva Road.",
+   "gec": "Mu isa elab Narva maanteel seitsekümmend."
+  },
+  {
+   "kind": "word",
+   "et": "kaheksakümmend",
+   "fa": "هشتاد (۸۰) | EN: eighty (80)",
+   "en": "eight tens"
+  },
+  {
+   "kind": "sentence",
+   "et": "Valga maantee kaheksakümmend.",
+   "fa": "جادهٔ والگا، پلاکِ هشتاد. | EN: 80 Valga Road.",
+   "en": "Valga Road eighty.",
+   "gec": "Valga maantee 80."
+  },
+  {
+   "kind": "word",
+   "et": "üheksakümmend",
+   "fa": "نود (۹۰) | EN: ninety (90)",
+   "en": "ninetieth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas teie aadress on Võru maantee üheksakümmend?",
+   "fa": "آیا آدرسِ شما جادهٔ وورو، پلاکِ نود است؟ | EN: Is your address 90 Võru Road?",
+   "en": "Is your address Võru maantee 90?",
+   "gec": "Kas teie aadress on Võru maantee 90?"
+  },
+  {
+   "kind": "word",
+   "et": "Tallinna",
+   "fa": "ِ تالین (شکلِ ملکی؛ Tallinna maantee = جادهٔ تالین) | EN: Tallinn's (genitive; Tallinna maantee = Tallinn Road)",
+   "en": "Tallinn"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tallinna maantee kakskümmend kaheksa.",
+   "fa": "جادهٔ تالین، پلاکِ بیست‌وهشت. | EN: 28 Tallinn Road.",
+   "en": "Tallinn Road twenty-eight.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sada",
+   "fa": "صد (۱۰۰) | EN: (one) hundred (100)",
+   "en": "one hundred"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma elan Rakvere maantee sada kakskümmend kuus.",
+   "fa": "من در جادهٔ راکوِره، پلاکِ صدوبیست‌وشش زندگی می‌کنم. | EN: I live at 126 Rakvere Road.",
+   "en": "I live at 126 Rakvere Road.",
+   "gec": "Ma elan Rakvere maantee 126."
+  },
+  {
+   "kind": "word",
+   "et": "kakssada",
+   "fa": "دویست (۲۰۰) | EN: two hundred (200)",
+   "en": "two-hundredth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Narva maantee kakssada üksteist.",
+   "fa": "جادهٔ نارْوا، پلاکِ دویست‌ویازده. | EN: 211 Narva Road.",
+   "en": "Narva maantee two hundred eleven.",
+   "gec": "Narva maantee 211."
+  },
+  {
+   "kind": "word",
+   "et": "kolmsada",
+   "fa": "سیصد (۳۰۰) | EN: three hundred (300)",
+   "en": "three-hundredth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mu aadress on Jõhvi maantee kolmsada.",
+   "fa": "آدرسِ من جادهٔ یوهوی، پلاکِ سیصد است. | EN: My address is 300 Jõhvi Road.",
+   "en": "My address is 300 Jõhvi maantee.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "nelisada",
+   "fa": "چهارصد (۴۰۰) | EN: four hundred (400)",
+   "en": "four-hundredth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Võru maantee nelisada neli.",
+   "fa": "جادهٔ وورو، پلاکِ چهارصدوچهار. | EN: 404 Võru Road.",
+   "en": "Võru road four hundred and four.",
+   "gec": "Võru maantee 414."
+  },
+  {
+   "kind": "word",
+   "et": "viissada",
+   "fa": "پانصد (۵۰۰) | EN: five hundred (500)",
+   "en": "five-hundredth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Haapsalu maantee viissada, palun.",
+   "fa": "جادهٔ هاپسالو، پلاکِ پانصد، لطفاً. | EN: 500 Haapsalu Road, please.",
+   "en": "Haapsalu road five hundred, please.",
+   "gec": "Haapsalu maantee 500, palun."
+  },
+  {
+   "kind": "word",
+   "et": "kuussada",
+   "fa": "ششصد (۶۰۰) | EN: six hundred (600)",
+   "en": "six-hundredth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tartu maantee kuussada kuusteist.",
+   "fa": "جادهٔ تارتو، پلاکِ ششصدوشانزده. | EN: 616 Tartu Road.",
+   "en": "Tartu maantee six hundred sixteen.",
+   "gec": "Tartu maantee 616."
+  },
+  {
+   "kind": "word",
+   "et": "seitsesada",
+   "fa": "هفتصد (۷۰۰) | EN: seven hundred (700)",
+   "en": "seven hundredth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ta elab Pärnu maantee seitsesada.",
+   "fa": "او در جادهٔ پرنو، پلاکِ هفتصد زندگی می‌کند. | EN: He / she lives at 700 Pärnu Road.",
+   "en": "He lives at 700 Pärnu Road.",
+   "gec": "Ta elab Pärnu maantee seitsmesajas."
+  },
+  {
+   "kind": "word",
+   "et": "kaheksasada",
+   "fa": "هشتصد (۸۰۰) | EN: eight hundred (800)",
+   "en": "eight hundredth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Isa elab Jõgeva maantee kaheksasada.",
+   "fa": "پدر در جادهٔ یوگِوا، پلاکِ هشتصد زندگی می‌کند. | EN: Father lives at 800 Jõgeva Road.",
+   "en": "Dad lives at 800 Jõgeva Road.",
+   "gec": "Isa elab Jõgeva maanteel kaheksasajas."
+  },
+  {
+   "kind": "word",
+   "et": "üheksasada",
+   "fa": "نهصد (۹۰۰) | EN: nine hundred (900)",
+   "en": "nine-hundredth"
+  },
+  {
+   "kind": "sentence",
+   "et": "Narva maantee üheksasada üheksakümmend üheksa.",
+   "fa": "جادهٔ نارْوا، پلاکِ نهصدونودونه. | EN: 999 Narva Road.",
+   "en": "Narva maantee nine hundred ninety nine.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tuhat",
+   "fa": "هزار (۱۰۰۰) | EN: (one) thousand (1000)",
+   "en": "thousand"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuus tuhat? See on palju!",
+   "fa": "شش هزار؟ زیاد است! | EN: Six thousand? That's a lot!",
+   "en": "- Six thousand? That's a lot!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "Riia",
+   "fa": "ریگا (پایتختِ لتونی)؛ Riia maantee = جادهٔ ریگا | EN: Riga (capital of Latvia); Riia maantee = Riga Road",
+   "en": "In Riga"
+  },
+  {
+   "kind": "sentence",
+   "et": "Riia maantee kakssada kaheksakümmend kaks.",
+   "fa": "جادهٔ ریگا، پلاکِ دویست‌وهشتادودو. | EN: 282 Riga Road.",
+   "en": "Riga Highway two hundred eighty two.",
+   "gec": "Riia maantee 282."
+  },
+  {
+   "kind": "word",
+   "et": "Peterburi",
+   "fa": "(سن) پترزبورگ (شهری در روسیه)؛ Peterburi maantee = جادهٔ پترزبورگ | EN: St Petersburg; Peterburi maantee = St Petersburg Road",
+   "en": "St Petersburg"
+  },
+  {
+   "kind": "sentence",
+   "et": "Peterburi maantee kakssada üheksateist.",
+   "fa": "جادهٔ پترزبورگ، پلاکِ دویست‌ونوزده. | EN: 219 St Petersburg Road.",
+   "en": "Peterburi maantee kakssada üksteist.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ela",
+   "fa": "(ei ela =) زندگی نمی‌کنم / نمی‌کنی / … (شکلِ منفی، برای همه یکی)؛ و امری: زندگی کن! | EN: (ei ela =) don't live (negative form, the same for every person); also: live!",
+   "en": "to live"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ei, ma ei ela kesklinnas.",
+   "fa": "نه، من در مرکزِ شهر زندگی نمی‌کنم. | EN: No, I don't live in the city centre.",
+   "en": "No, I don't live in the city centre.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "naaber",
+   "fa": "همسایه | EN: neighbour",
+   "en": "neighbours"
+  },
+  {
+   "kind": "sentence",
+   "et": "Siin jah. Ma olen sinu naaber.",
+   "fa": "بله، همین‌جا. من همسایه‌ات هستم. | EN: Here, yes. I am your neighbour.",
+   "en": "Yes, here. I am your neighbour.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ilusad",
+   "fa": "زیبا (جمع؛ مفرد: ilus) | EN: beautiful (plural; singular: ilus)",
+   "en": "the beautiful"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ilusad roosid.",
+   "fa": "رزهای زیبا. | EN: Beautiful roses.",
+   "en": "Beautiful roses.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "roosid",
+   "fa": "گل‌های رز (جمعِ roos) | EN: roses (plural of roos)",
+   "en": "the roses"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ilusad punased roosid!",
+   "fa": "چه رزهای قرمزِ زیبایی! | EN: Beautiful red roses!",
+   "en": "Beautiful red roses!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lillemüüja",
+   "fa": "گل‌فروش | EN: florist",
+   "en": "flower-seller"
+  },
+  {
+   "kind": "sentence",
+   "et": "Lillemüüja on noor.",
+   "fa": "گل‌فروش جوان است. | EN: The florist is young.",
+   "en": "The Flower Girl is young.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "punased",
+   "fa": "قرمز (جمع؛ مفرد: punane) | EN: red (plural; singular: punane)",
+   "en": "the reds"
+  },
+  {
+   "kind": "sentence",
+   "et": "Roosid on punased.",
+   "fa": "رزها قرمز هستند. | EN: The roses are red.",
+   "en": "The roses are red.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "soovite",
+   "fa": "میل دارید، می‌خواهید (به «شما»؛ مؤدبانه) | EN: (you, plural / formal) would like, wish",
+   "en": "do you want"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas te soovite kohvi?",
+   "fa": "قهوه میل دارید؟ | EN: Would you like some coffee?",
+   "en": "Would you like some coffee?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "hmm",
+   "fa": "هوم… (در حالِ فکر کردن) | EN: hm",
+   "en": "hmmmm"
+  },
+  {
+   "kind": "sentence",
+   "et": "Hmm. Miks ka mitte?",
+   "fa": "هوم. چرا که نه؟ | EN: Hmm. Why not?",
+   "en": "Hmmm. - Why not?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "miks",
+   "fa": "چرا | EN: why",
+   "en": "why?"
+  },
+  {
+   "kind": "sentence",
+   "et": "Miks sa ei tule?",
+   "fa": "چرا نمی‌آیی؟ | EN: Why aren't you coming?",
+   "en": "Why don't you come?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mitte",
+   "fa": "نه (در «Miks ka mitte?» = چرا که نه؟) | EN: not (in \"Miks ka mitte?\" = why not?)",
+   "en": "do not"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kohvi? Miks ka mitte!",
+   "fa": "قهوه؟ چرا که نه! | EN: Coffee? Why not!",
+   "en": "Would you like some coffee? Why not indeed!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "liiga",
+   "fa": "زیادی، بیش از حد | EN: too (much)",
+   "en": "excessively"
+  },
+  {
+   "kind": "sentence",
+   "et": "Te räägite liiga kiiresti.",
+   "fa": "شما زیادی تند صحبت می‌کنید. | EN: You're speaking too fast.",
+   "en": "You're speaking too fast.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kiiresti",
+   "fa": "تند، سریع | EN: fast, quickly",
+   "en": "rapidly"
+  },
+  {
+   "kind": "sentence",
+   "et": "Sa räägid liiga kiiresti.",
+   "fa": "تو زیادی تند حرف می‌زنی. | EN: You're speaking too fast.",
+   "en": "You're speaking too fast.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "raamat",
+   "fa": "کتاب | EN: book",
+   "en": "book"
+  },
+  {
+   "kind": "sentence",
+   "et": "See raamat on huvitav.",
+   "fa": "این کتاب جالب است. | EN: This book is interesting.",
+   "en": "This book is interesting.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "uus",
+   "fa": "نو، جدید | EN: new",
+   "en": "the new"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma olen teie uus õpetaja.",
+   "fa": "من معلمِ جدیدِ شما هستم. | EN: I am your new teacher.",
+   "en": "I am your new teacher.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mida",
+   "fa": "چه، چه چیزی (شکلِ مفعولیِ mis) | EN: what (partitive of mis)",
+   "en": "what?"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mida? Korda palun!",
+   "fa": "چی؟ لطفاً تکرار کن! | EN: What? Repeat that, please!",
+   "en": "What is it? Order, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sõna",
+   "fa": "کلمه | EN: word",
+   "en": "the word"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mida see sõna tähendab?",
+   "fa": "این کلمه یعنی چه؟ | EN: What does this word mean?",
+   "en": "What does this word mean?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tähendab",
+   "fa": "یعنی، معنی می‌دهد | EN: means",
+   "en": "it means"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mida tähendab „kompvekid“?",
+   "fa": "«kompvekid» یعنی چه؟ | EN: What does \"kompvekid\" mean?",
+   "en": "What does \"comps\" mean?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kompvekid",
+   "fa": "آب‌نبات‌ها، شکلات‌ها (جمعِ kompvek) | EN: sweets, candies (plural of kompvek)",
+   "en": "candies"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kompvekid on kommid.",
+   "fa": "«kompvekid» همان آب‌نبات‌ها (kommid) است. | EN: \"Kompvekid\" are candies.",
+   "en": "Kompvekid are candies.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kommid",
+   "fa": "آب‌نبات‌ها (جمعِ komm) | EN: sweets, candies (plural of komm)",
+   "en": "candy"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kommid on siin.",
+   "fa": "آب‌نبات‌ها اینجا هستند. | EN: The sweets are here.",
+   "en": "The candies are here.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "aeglasemalt",
+   "fa": "آهسته‌تر | EN: more slowly",
+   "en": "more slowly"
+  },
+  {
+   "kind": "sentence",
+   "et": "Aeglasemalt, palun!",
+   "fa": "آهسته‌تر، لطفاً! | EN: Slower, please!",
+   "en": "Slower, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kirjuta",
+   "fa": "بنویس! (امری به «تو»)؛ ei kirjuta = نمی‌نویسم / … | EN: write! (to one person); ei kirjuta = don't write",
+   "en": "to write"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kirjuta mulle!",
+   "fa": "به من بنویس! | EN: Write to me!",
+   "en": "Write to me!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "üles",
+   "fa": "بالا (در «üles kirjutama» = یادداشت کردن) | EN: up (in \"üles kirjutama\" = to write down)",
+   "en": "upwards"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kirjuta üles!",
+   "fa": "یادداشت کن! (به معنای واقعی: بالا بنویس!) | EN: Write it down!",
+   "en": "Write it down!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oota",
+   "fa": "صبر کن! (امری به «تو») | EN: wait! (to one person)",
+   "en": "Wait."
+  },
+  {
+   "kind": "sentence",
+   "et": "Oota, ütle uuesti.",
+   "fa": "صبر کن، دوباره بگو. | EN: Wait, say that again.",
+   "en": "Wait, say that again.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ütle",
+   "fa": "بگو! (امری به «تو») | EN: say! (to one person)",
+   "en": "tell me"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ütle uuesti, palun!",
+   "fa": "لطفاً دوباره بگو! | EN: Say that again, please!",
+   "en": "Say it again, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "uuesti",
+   "fa": "دوباره | EN: again",
+   "en": "once again"
+  },
+  {
+   "kind": "sentence",
+   "et": "Helista mulle uuesti!",
+   "fa": "دوباره به من زنگ بزن! | EN: Call me again!",
+   "en": "Call me again!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "null",
+   "fa": "صفر | EN: zero",
+   "en": "null"
+  },
+  {
+   "kind": "sentence",
+   "et": "Viis üks viis seitse viis null üheksa.",
+   "fa": "پنج، یک، پنج، هفت، پنج، صفر، نه. | EN: Five one five seven five zero nine.",
+   "en": "Five one, five seven, five zero, one nine.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "õigesti",
+   "fa": "درست | EN: correctly, right",
+   "en": "rightly"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas nii on õigesti?",
+   "fa": "آیا این‌طوری درست است؟ | EN: Is this correct?",
+   "en": "Is this correct?",
+   "gec": "Kas nii on õige?"
+  },
+  {
+   "kind": "word",
+   "et": "õnne",
+   "fa": "خوشبختی، شانس (در «Palju õnne!» = تبریک می‌گویم!) | EN: luck, happiness (in \"Palju õnne!\" = congratulations!)",
+   "en": "lucky"
+  },
+  {
+   "kind": "sentence",
+   "et": "Palju õnne sünnipäevaks!",
+   "fa": "تولدت مبارک! | EN: Happy birthday!",
+   "en": "Happy Birthday!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sünnipäevaks",
+   "fa": "برای تولد (پایه: sünnipäev = تولد) | EN: for (the) birthday (base: sünnipäev = birthday)",
+   "en": "for my birthday"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema, palju õnne sünnipäevaks!",
+   "fa": "مامان، تولدت مبارک! | EN: Mom, happy birthday!",
+   "en": "Mom, Happy Birthday!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "korda",
+   "fa": "تکرار کن! (امری به «تو») | EN: repeat! (to one person)",
+   "en": "in order to"
+  },
+  {
+   "kind": "sentence",
+   "et": "Korda, palun!",
+   "fa": "لطفاً تکرار کن! | EN: Repeat that, please!",
+   "en": "Order, please!",
+   "gec": "Korda palun!"
+  },
+  {
+   "kind": "word",
+   "et": "proovige",
+   "fa": "امتحان کنید! (امری به «شما») | EN: try! (to several people / formal)",
+   "en": "try to"
+  },
+  {
+   "kind": "sentence",
+   "et": "Proovige palun kohvi!",
+   "fa": "لطفاً قهوه را امتحان کنید! | EN: Please try the coffee!",
+   "en": "Please try the coffee!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "hall",
+   "fa": "خاکستری | EN: grey",
+   "en": "hale"
+  },
+  {
+   "kind": "sentence",
+   "et": "Isa koer on hall.",
+   "fa": "سگِ پدر خاکستری است. | EN: Father's dog is grey.",
+   "en": "My father's dog is grey.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "roheline",
+   "fa": "سبز | EN: green",
+   "en": "the green"
+  },
+  {
+   "kind": "sentence",
+   "et": "See komm on roheline.",
+   "fa": "این آب‌نبات سبز است. | EN: This sweet is green.",
+   "en": "This candy is green.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "roosa",
+   "fa": "صورتی | EN: pink",
+   "en": "pinkish"
+  },
+  {
+   "kind": "sentence",
+   "et": "roosa roos",
+   "fa": "رزِ صورتی | EN: a pink rose",
+   "en": "a pink rose",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oranž",
+   "fa": "نارنجی | EN: orange",
+   "en": "oranges"
+  },
+  {
+   "kind": "sentence",
+   "et": "See arvuti on oranž.",
+   "fa": "این کامپیوتر نارنجی است. | EN: This computer is orange.",
+   "en": "This computer is orange.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sinine",
+   "fa": "آبی | EN: blue",
+   "en": "the blue"
+  },
+  {
+   "kind": "sentence",
+   "et": "sinine õhupall",
+   "fa": "بادکنکِ آبی | EN: a blue balloon",
+   "en": "a blue balloon",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pruun",
+   "fa": "قهوه‌ای | EN: brown",
+   "en": "brownish"
+  },
+  {
+   "kind": "sentence",
+   "et": "Koer on pruun.",
+   "fa": "سگ قهوه‌ای است. | EN: The dog is brown.",
+   "en": "The dog is brown.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lilla",
+   "fa": "بنفش | EN: purple",
+   "en": "violet"
+  },
+  {
+   "kind": "sentence",
+   "et": "lilla õhupall",
+   "fa": "بادکنکِ بنفش | EN: a purple balloon",
+   "en": "a purple balloon",
+   "gec": "Lilla õhupall"
+  },
+  {
+   "kind": "word",
+   "et": "punane",
+   "fa": "قرمز | EN: red",
+   "en": "the red one"
+  },
+  {
+   "kind": "sentence",
+   "et": "punane roos",
+   "fa": "رزِ قرمز | EN: a red rose",
+   "en": "a red rose",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "valge",
+   "fa": "سفید | EN: white",
+   "en": "whiteness"
+  },
+  {
+   "kind": "sentence",
+   "et": "valge roos",
+   "fa": "رزِ سفید | EN: a white rose",
+   "en": "the white rose",
+   "gec": "Valge roos"
+  },
+  {
+   "kind": "word",
+   "et": "kollane",
+   "fa": "زرد | EN: yellow",
+   "en": "the yellow"
+  },
+  {
+   "kind": "sentence",
+   "et": "kollane õhupall",
+   "fa": "بادکنکِ زرد | EN: a yellow balloon",
+   "en": "a yellow balloon",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "must",
+   "fa": "سیاه | EN: black",
+   "en": "moust"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mu koer on must.",
+   "fa": "سگِ من سیاه است. | EN: My dog is black.",
+   "en": "- My dog is black.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tumekollane",
+   "fa": "زردِ تیره | EN: dark yellow",
+   "en": "mustard yellow"
+  },
+  {
+   "kind": "sentence",
+   "et": "Puder on tumekollane.",
+   "fa": "فرنی زردِ تیره است. | EN: The porridge is dark yellow.",
+   "en": "The porridge is dark yellow.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kirju",
+   "fa": "رنگارنگ، رنگ‌به‌رنگ | EN: multicoloured, mottled",
+   "en": "letters"
+  },
+  {
+   "kind": "sentence",
+   "et": "Õpetaja koer on kirju.",
+   "fa": "سگِ معلم رنگارنگ (ابلق) است. | EN: The teacher's dog is multicoloured.",
+   "en": "The teacher's dog is speckled.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "triibuline",
+   "fa": "راه‌راه | EN: striped",
+   "en": "stripey"
+  },
+  {
+   "kind": "sentence",
+   "et": "See komm on triibuline.",
+   "fa": "این آب‌نبات راه‌راه است. | EN: This sweet is striped.",
+   "en": "This candy is striped.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tumepunane",
+   "fa": "قرمزِ تیره | EN: dark red",
+   "en": "blood red"
+  },
+  {
+   "kind": "sentence",
+   "et": "Minu arvuti on tumepunane.",
+   "fa": "کامپیوترِ من قرمزِ تیره است. | EN: My computer is dark red.",
+   "en": "My computer is a dark red.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tumesinine",
+   "fa": "آبیِ تیره، سُرمه‌ای | EN: dark blue",
+   "en": "dusky blue"
+  },
+  {
+   "kind": "sentence",
+   "et": "Minu raamat on tumesinine.",
+   "fa": "کتابِ من آبیِ تیره است. | EN: My book is dark blue.",
+   "en": "My book is dark blue.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "helepunane",
+   "fa": "قرمزِ روشن | EN: light red",
+   "en": "bright red"
+  },
+  {
+   "kind": "sentence",
+   "et": "Õpetaja raamat on helepunane.",
+   "fa": "کتابِ معلم قرمزِ روشن است. | EN: The teacher's book is light red.",
+   "en": "The teacher's book is bright red.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lilleline",
+   "fa": "گل‌دار (با نقشِ گل) | EN: flowery, floral",
+   "en": "flowering"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ema arvuti on lilleline.",
+   "fa": "کامپیوترِ مادر گل‌دار است. | EN: Mother's computer is flowery.",
+   "en": "Mum's computer is beautiful.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "helesinine",
+   "fa": "آبیِ روشن | EN: light blue",
+   "en": "light blue"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sinu arvuti on helesinine?",
+   "fa": "آیا کامپیوترِ تو آبیِ روشن است؟ | EN: Is your computer light blue?",
+   "en": "Is your computer a light blue?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ruuduline",
+   "fa": "چهارخانه | EN: checkered",
+   "en": "squared"
+  },
+  {
+   "kind": "sentence",
+   "et": "See raamat on ruuduline.",
+   "fa": "این کتاب چهارخانه است. | EN: This book is checkered.",
+   "en": "This book is ruled.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "täpiline",
+   "fa": "خال‌خالی | EN: spotted",
+   "en": "spotted"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mu koer on täpiline.",
+   "fa": "سگِ من خال‌خالی است. | EN: My dog is spotted.",
+   "en": "My dog is spotted.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "helekollane",
+   "fa": "زردِ روشن | EN: light yellow",
+   "en": "light yellow"
+  },
+  {
+   "kind": "sentence",
+   "et": "See komm on helekollane.",
+   "fa": "این آب‌نبات زردِ روشن است. | EN: This sweet is light yellow.",
+   "en": "This candy is a light yellow.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "õhupall",
+   "fa": "بادکنک | EN: balloon",
+   "en": "hot air balloon"
+  },
+  {
+   "kind": "sentence",
+   "et": "valge õhupall",
+   "fa": "بادکنکِ سفید | EN: a white balloon",
+   "en": "a white balloon",
+   "gec": "Valge õhupall"
+  },
+  {
+   "kind": "word",
+   "et": "valged",
+   "fa": "سفید (جمع؛ مفرد: valge) | EN: white (plural; singular: valge)",
+   "en": "the whites"
+  },
+  {
+   "kind": "sentence",
+   "et": "valged õhupallid",
+   "fa": "بادکنک‌های سفید | EN: white balloons",
+   "en": "white air balloons",
+   "gec": "Valged õhupallid"
+  },
+  {
+   "kind": "word",
+   "et": "õhupallid",
+   "fa": "بادکنک‌ها (جمعِ õhupall) | EN: balloons (plural of õhupall)",
+   "en": "air balloons"
+  },
+  {
+   "kind": "sentence",
+   "et": "punased õhupallid",
+   "fa": "بادکنک‌های قرمز | EN: red balloons",
+   "en": "the red balloons",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "roosad",
+   "fa": "صورتی (جمع؛ مفرد: roosa) | EN: pink (plural; singular: roosa)",
+   "en": "pinkish"
+  },
+  {
+   "kind": "sentence",
+   "et": "roosad roosid",
+   "fa": "رزهای صورتی | EN: pink roses",
+   "en": "the pink roses",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lillad",
+   "fa": "بنفش (جمع؛ مفرد: lilla) | EN: purple (plural; singular: lilla)",
+   "en": "purples"
+  },
+  {
+   "kind": "sentence",
+   "et": "lillad õhupallid",
+   "fa": "بادکنک‌های بنفش | EN: purple balloons",
+   "en": "purple balloons",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sinised",
+   "fa": "آبی (جمع؛ مفرد: sinine) | EN: blue (plural; singular: sinine)",
+   "en": "the blues"
+  },
+  {
+   "kind": "sentence",
+   "et": "sinised kommid",
+   "fa": "آب‌نبات‌های آبی | EN: blue sweets",
+   "en": "blue tablets",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "rohelised",
+   "fa": "سبز (جمع؛ مفرد: roheline) | EN: green (plural; singular: roheline)",
+   "en": "the greens"
+  },
+  {
+   "kind": "sentence",
+   "et": "rohelised kommid",
+   "fa": "آب‌نبات‌های سبز | EN: green sweets",
+   "en": "the green candies",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kollased",
+   "fa": "زرد (جمع؛ مفرد: kollane) | EN: yellow (plural; singular: kollane)",
+   "en": "the yellow"
+  },
+  {
+   "kind": "sentence",
+   "et": "kollased roosid",
+   "fa": "رزهای زرد | EN: yellow roses",
+   "en": "the yellow roses",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "roos",
+   "fa": "گلِ رز | EN: rose",
+   "en": "roses"
+  },
+  {
+   "kind": "sentence",
+   "et": "Roos on väga ilus.",
+   "fa": "رز خیلی زیباست. | EN: The rose is very beautiful.",
+   "en": "The rose is very beautiful.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ütelge",
+   "fa": "بگویید! (امری به «شما») | EN: say! (to several people / formal)",
+   "en": "tell us"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ütelge uuesti, palun!",
+   "fa": "لطفاً دوباره بگویید! | EN: Say that again, please!",
+   "en": "Tell me again, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "korrake",
+   "fa": "تکرار کنید! (امری به «شما») | EN: repeat! (to several people / formal)",
+   "en": "repeatedly"
+  },
+  {
+   "kind": "sentence",
+   "et": "Korrake, palun!",
+   "fa": "لطفاً تکرار کنید! | EN: Repeat that, please!",
+   "en": "Repeat, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sind",
+   "fa": "تو را (مفعول) | EN: you (object; one person)",
+   "en": "of you"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma ootan sind.",
+   "fa": "من منتظرِ تو هستم. | EN: I'm waiting for you.",
+   "en": "I'll be waiting for you.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mind",
+   "fa": "مرا، من را (مفعول) | EN: me (object)",
+   "en": "to me"
+  },
+  {
+   "kind": "sentence",
+   "et": "Oota mind!",
+   "fa": "منتظرم بمان! (صبر کن تا من هم بیایم!) | EN: Wait for me!",
+   "en": "Please wait for me!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "saan",
+   "fa": "می‌گیرم؛ «Ma saan aru» = می‌فهمم | EN: (I) get; \"Ma saan aru\" = I understand",
+   "en": "I can"
+  },
+  {
+   "kind": "sentence",
+   "et": "Jah, ma saan aru.",
+   "fa": "بله، می‌فهمم. | EN: Yes, I understand.",
+   "en": "Yeah, I understand.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kirjutan",
+   "fa": "می‌نویسم | EN: (I) write",
+   "en": "I will write"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ma kirjutan üles.",
+   "fa": "یادداشت می‌کنم. | EN: I'm writing it down.",
+   "en": "I will write it down.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kirjutad",
+   "fa": "می‌نویسی | EN: (you) write",
+   "en": "you write"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas sa kirjutad üles?",
+   "fa": "آیا یادداشت می‌کنی؟ | EN: Are you writing it down?",
+   "en": "Are you writing it down?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "vii",
+   "fa": "ببر! (امری به «تو»)؛ ei vii = نمی‌برم / … | EN: take! (to one person); ei vii = don't take",
+   "en": "to take"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ära vii mind ära!",
+   "fa": "مرا (آنجا) نبر! | EN: Don't take me there!",
+   "en": "Don't take me away!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sõbrake",
+   "fa": "رفیق، دوستِ عزیز (خودمانی و مهربان؛ پایه: sõber = دوست) | EN: buddy, (little) friend (base: sõber = friend)",
+   "en": "my friend"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tere, sõbrake!",
+   "fa": "سلام رفیق! | EN: Hello, buddy!",
+   "en": "Hello, buddy!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "keeles",
+   "fa": "به زبانِ …، در زبانِ … (eesti keeles = به استونیایی) | EN: in (a) language (eesti keeles = in Estonian)",
+   "en": "in the language of"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuidas see on eesti keeles?",
+   "fa": "این به استونیایی چه می‌شود؟ | EN: How do you say this in Estonian?",
+   "en": "How is that in Estonian?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kehvasti",
+   "fa": "بد، ضعیف (= halvasti) | EN: poorly, badly (= halvasti)",
+   "en": "poorly"
+  },
+  {
+   "kind": "sentence",
+   "et": "Halvasti! Kehvasti!",
+   "fa": "بد! خیلی بد! | EN: Bad! Poorly!",
+   "en": "Badly! Poorly!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mul",
+   "fa": "پیشِ من (کوتاهِ minul). «Mul läheb halvasti» = حالم بد است | EN: at me, for me (short of minul)",
+   "en": "I have"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mul läheb halvasti.",
+   "fa": "حالم بد است. | EN: I'm not doing well.",
+   "en": "I'm not feeling well.",
+   "gec": "ok"
+  }
+ ]
+}

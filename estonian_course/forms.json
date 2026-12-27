@@ -517,7 +517,7 @@
    "imp_neg_pl": "بلد نباشید"
   },
   "saama": {
-   "fa": "گرفتن؛ شدن",
+   "fa": "گرفتن؛ شدن؛ توانستن (با مصدرِ ‎-da‎: ei saa rääkida = نمی‌تواند صحبت کند)؛ aru saama = فهمیدن",
    "pres": [
     "می‌گیرم / می‌شوم",
     "می‌گیری / می‌شوی",
@@ -547,6 +547,74 @@
    "imp": "ملاقات کن",
    "imp_neg": "ملاقات نکن",
    "note": "kohtunud = ملاقات کرده (pole kohtunud = همدیگر را ندیده‌ایم)"
+  },
+  "elama": {
+   "fa": "زندگی کردن",
+   "pres": "زندگی می‌کن",
+   "neg": "زندگی نمی‌کن",
+   "imp": "زندگی کن",
+   "imp_neg": "زندگی نکن"
+  },
+  "minema": {
+   "fa": "رفتن (Kuidas läheb? = حالت چطور است؟)",
+   "pres": "می‌رو",
+   "neg": "نمی‌رو",
+   "imp": "برو",
+   "imp_neg": "نرو",
+   "imp_pl": "بروید",
+   "imp_neg_pl": "نروید"
+  },
+  "valutama": {
+   "fa": "درد کردن",
+   "pres": "درد می‌کن",
+   "neg": "درد نمی‌کن",
+   "imp": "درد کن",
+   "imp_neg": "درد نکن"
+  },
+  "kuulma": {
+   "fa": "شنیدن",
+   "pres": "می‌شنو",
+   "neg": "نمی‌شنو",
+   "imp": "بشنو",
+   "imp_neg": "نشنو"
+  },
+  "viima": {
+   "fa": "بردن (ära viima = بردن، رساندن)",
+   "pres": "می‌بر",
+   "neg": "نمی‌بر",
+   "imp": "ببر",
+   "imp_neg": "نبر"
+  },
+  "tähendama": {
+   "fa": "معنی دادن",
+   "pres": "معنی می‌ده",
+   "neg": "معنی نمی‌ده",
+   "imp": "معنی بده",
+   "imp_neg": "معنی نده"
+  },
+  "kirjutama": {
+   "fa": "نوشتن (üles kirjutama = یادداشت کردن)",
+   "pres": "می‌نویس",
+   "neg": "نمی‌نویس",
+   "imp": "بنویس",
+   "imp_neg": "ننویس"
+  },
+  "ütlema": {
+   "fa": "گفتن",
+   "pres": "می‌گوی",
+   "neg": "نمی‌گوی",
+   "imp": "بگو",
+   "imp_neg": "نگو",
+   "imp_pl": "بگویید",
+   "imp_neg_pl": "نگویید",
+   "note": "امری به «شما»: ütelge یا öelge (هر دو درست است)."
+  },
+  "kordama": {
+   "fa": "تکرار کردن",
+   "pres": "تکرار می‌کن",
+   "neg": "تکرار نمی‌کن",
+   "imp": "تکرار کن",
+   "imp_neg": "تکرار نکن"
   }
  },
  "pronouns": {
@@ -766,7 +834,8 @@
   "sg ter": "«تا …» (terminatiiv)",
   "sg tr": "«به‌صورتِ …» (translatiiv)",
   "sg es": "«به‌عنوانِ …» (essiiv)",
-  "sg g_obj": "genitiiv به‌جای مفعول: «همهٔ آن، یک دانه» (بعد از فعل‌هایی مثل võtma، tellima)"
+  "sg g_obj": "genitiiv به‌جای مفعول: «همهٔ آن، یک دانه» (بعد از فعل‌هایی مثل võtma، tellima)",
+  "sg tr_for": "«برای …» (translatiiv؛ در تبریک: Palju õnne sünnipäevaks! = تولدت مبارک!)"
  },
  "context": {
   "note": "How an ambiguous noun form (same spelling for two cases) is resolved; anything else stops the build until forms.json 'case_overrides' decides it.",
@@ -876,7 +945,8 @@
   ],
   "prefer_verb": [
    "tule",
-   "joon"
+   "joon",
+   "korda"
   ],
   "agrees_partitive": [
    "head",
@@ -886,7 +956,12 @@
  "case_overrides": {
   "Pane prügi prügikasti!||prügikasti": "adt",
   "Ma ostan poest leiba.||leiba": "sg p",
-  "Kas sa oskad mandariini keelt?||mandariini": "sg g"
+  "Kas sa oskad mandariini keelt?||mandariini": "sg g",
+  "Kohvi? Miks ka mitte!||Kohvi": "sg p",
+  "Palju õnne sünnipäevaks!||sünnipäevaks": "sg tr_for",
+  "Ema, palju õnne sünnipäevaks!||sünnipäevaks": "sg tr_for",
+  "Kas sa elad Paides?||Paides": "sg in",
+  "Ma olen Järvamaal, Paides.||Paides": "sg in"
  },
  "fixed_forms": {
   "hommikust": {
@@ -923,6 +998,11 @@
  "lemma_fix": {
   "note": "Vabamorf lemma errors found by reading the notes: word -> correct lemma, or null when the word is itself a base form",
   "tomatikaste": null,
-  "taignas": "tainas"
+  "taignas": "tainas",
+  "jõhvi": null,
+  "paide": null,
+  "paides": "paide",
+  "roomas": "rooma",
+  "mustamäel": "mustamäe"
  }
 }

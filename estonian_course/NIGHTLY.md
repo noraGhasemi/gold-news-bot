@@ -354,3 +354,9 @@ request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present
   (recorded in the lesson's gec_note). "pitsalabidas" was dropped: no use of the word could be found; replaced by
   "pajakindad" (a shop category name on an Estonian kitchenware site). breakdown.py: a forced non-partitive case
   in case_overrides no longer carries the partitive "why" text.
+
+## Lesson 3 notes (2026-12-27)
+- Before `deck.py`, run `python3 tools/tts_prefetch.py N /tmp/estonian_build` (4 parallel requests to the same Tartu voice; deck.py then only checks and assembles). Run it twice: the second run fetches the tap-to-hear texts.
+- Names of several words (Sõpruse puiestee, Kalda tee, Vaikse ookeani ääres) are one card; check_lesson counts each word of such a card as taught.
+- Numbers Keeleklikk teaches only as audio + digits (3.3.11-3.3.17) are cards too (number words).
+- TartuNLP GEC is not reliable on house numbers (asks for digits or ordinals); check number words with Vabamorf spellcheck instead. Its other disagreements are recorded in the lesson's gec_note.

@@ -164,7 +164,7 @@ def format8(path, lesson):
     # forms an earlier lesson already taught as an extra family word are not cards again
     taught_extra = {w[1].lower() for num, o in lessons.items() if num < lesson["num"] for w in o.get("extra", [])}
     skipped = {n.lower() for n in lesson.get("names_skipped", [])}
-    want = [f for f in order[lesson["kk_words"]["from"]:lesson["kk_words"]["to"] + 1]
+    want = [f.lower() for f in order[lesson["kk_words"]["from"]:lesson["kk_words"]["to"] + 1]
             if f.lower() not in taught_extra and f.lower() not in skipped]
     cards = [w[1].lower() for w in lesson["words"]]
     if cards != want:
@@ -200,7 +200,8 @@ def format8(path, lesson):
         import video
         shown = set(known)
         for _, _, _, ws in video.group_pages(lesson):
-            shown |= {w[1].lower() for w in ws}
+            # a card can be a name of several words (Sõpruse puiestee): each of its words is taught with it
+            shown |= {w[1].lower() for w in ws} | {t.lower() for w in ws for t in et_tokens(w[1])}
             for w in ws:
                 seen_before[w[1]] = set(shown)
     sents = []
@@ -220,7 +221,8 @@ def format8(path, lesson):
             new = [t for t in et_tokens(w[3]) if t.lower() not in here]
             if w[7] == "own" and new:
                 problems.append(f"made sentence for {w[1]!r} uses words not taught yet: {new}")
-            missing = [t for t in new if t.lower() not in set(cards) | {x[1].lower() for x in extra} and t.lower() not in gloss]
+            card_words = set(cards) | {t.lower() for c in cards for t in et_tokens(c)}
+            missing = [t for t in new if t.lower() not in card_words | {x[1].lower() for x in extra} and t.lower() not in gloss]
             if missing:
                 problems.append(f"sentence for {w[1]!r}: no note for {missing}")
     dup = sorted({s for s in sents if sents.count(s) > 1})

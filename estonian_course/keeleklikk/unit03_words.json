@@ -1,0 +1,1797 @@
+{
+ "unit": 3,
+ "source": "Keeleklikk unit 3 lesson pages (logged in, 2026-12-27), tools/kk_extract.py, then cleaned: see dropped and notes",
+ "dropped": {
+  "names": [
+   "kaarel",
+   "jaanus",
+   "leili",
+   "annika",
+   "mikk",
+   "ott",
+   "leena",
+   "aleks",
+   "mihkel",
+   "mari",
+   "diana",
+   "jürgen",
+   "ivanov",
+   "raul",
+   "teele",
+   "petri",
+   "vladimir",
+   "andres",
+   "viktoria",
+   "margit",
+   "ruslan",
+   "kaire",
+   "madis",
+   "andrei",
+   "kristjan",
+   "anu-liis",
+   "jaanika",
+   "karoliina",
+   "vello",
+   "sirje"
+  ],
+  "english_leftovers": [
+   "road",
+   "please",
+   "pink",
+   "test",
+   "s",
+   "l"
+  ],
+  "already_lessons_1_2": [
+   "kuidas",
+   "tere",
+   "noh",
+   "tänan",
+   "aga",
+   "pole",
+   "ka",
+   "viga",
+   "väga",
+   "oi",
+   "sina",
+   "hommikust",
+   "teie",
+   "mina",
+   "te",
+   "sinu",
+   "nimi",
+   "on",
+   "ilus",
+   "selge",
+   "aitäh",
+   "tõesti",
+   "kes",
+   "olete",
+   "ma",
+   "olen",
+   "kullake",
+   "sa",
+   "oled",
+   "siin",
+   "kas",
+   "räägime",
+   "homme",
+   "jah",
+   "helista",
+   "siis",
+   "palun",
+   "mulle",
+   "juba",
+   "ei",
+   "veel",
+   "vabandust",
+   "kui",
+   "direktor",
+   "härra",
+   "küll",
+   "tulen",
+   "kohe",
+   "saa",
+   "räägib",
+   "tule",
+   "ole",
+   "helistan",
+   "sulle",
+   "aru",
+   "arvuti",
+   "tšau",
+   "head",
+   "aega",
+   "mis",
+   "su",
+   "ära",
+   "või",
+   "klient",
+   "mees",
+   "tee",
+   "räägite",
+   "õpetaja",
+   "ja",
+   "me",
+   "õpilane",
+   "see",
+   "laps",
+   "ema",
+   "minu",
+   "telefoninumber",
+   "üks",
+   "seitse",
+   "üheksa",
+   "viis",
+   "nii",
+   "kuule",
+   "midagi",
+   "palju",
+   "komm",
+   "räägid",
+   "meie",
+   "tema",
+   "nad",
+   "nemad",
+   "saad",
+   "vene",
+   "ahah",
+   "palun-palun",
+   "nägemiseni",
+   "anna",
+   "istu"
+  ],
+  "repeats_after_gap_fill": [
+   "Soomes",
+   "Venemaal",
+   "Tallinnas",
+   "Sillamäel",
+   "Mustamäel",
+   "Jõgeva",
+   "Valga",
+   "Pärnu",
+   "Rakvere",
+   "Jõhvi",
+   "Võru",
+   "Haapsalu"
+  ]
+ },
+ "words": [
+  {
+   "form": "läheb",
+   "step": "3.1.2",
+   "sentence": "Kuidas läheb? Hästi!",
+   "sentence_en": "How are you? Fine!",
+   "n": 22
+  },
+  {
+   "form": "hästi",
+   "step": "3.1.2",
+   "sentence": "Kuidas läheb? Hästi!",
+   "sentence_en": "How are you? Fine!",
+   "n": 22
+  },
+  {
+   "form": "küsimast",
+   "step": "3.1.2",
+   "sentence": "Tänan küsimast, hästi. Aga sinul?",
+   "sentence_en": "Fine, thanks. And you?",
+   "n": 4
+  },
+  {
+   "form": "sinul",
+   "step": "3.1.2",
+   "sentence": "Tänan küsimast, hästi. Aga sinul?",
+   "sentence_en": "Fine, thanks. And you?",
+   "n": 3
+  },
+  {
+   "form": "elad",
+   "step": "3.1.4",
+   "sentence": "Kuidas elad? Väga hästi!",
+   "sentence_en": "How are you? Very well!",
+   "n": 18
+  },
+  {
+   "form": "normaalselt",
+   "step": "3.1.4",
+   "sentence": "Normaalselt.",
+   "sentence_en": "Fine.",
+   "n": 8
+  },
+  {
+   "form": "elate",
+   "step": "3.1.6",
+   "sentence": "Kuidas elate? Suurepäraselt!",
+   "sentence_en": "How are you? Wonderful!",
+   "n": 9
+  },
+  {
+   "form": "suurepäraselt",
+   "step": "3.1.6",
+   "sentence": "Kuidas elate? Suurepäraselt!",
+   "sentence_en": "How are you? Wonderful!",
+   "n": 12
+  },
+  {
+   "form": "arst",
+   "step": "3.1.6",
+   "sentence": "Arst:",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "patsient",
+   "step": "3.1.6",
+   "sentence": "Patsient:",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "tore",
+   "step": "3.1.6",
+   "sentence": "Väga tore.",
+   "sentence_en": "Great.",
+   "n": 5
+  },
+  {
+   "form": "sul",
+   "step": "3.1.8",
+   "sentence": "Kuidas sul läheb? Halvasti!",
+   "sentence_en": "How are you? Terrible!",
+   "n": 4
+  },
+  {
+   "form": "halvasti",
+   "step": "3.1.8",
+   "sentence": "Kuidas sul läheb? Halvasti!",
+   "sentence_en": "How are you? Terrible!",
+   "n": 11
+  },
+  {
+   "form": "pea",
+   "step": "3.1.8",
+   "sentence": "Halvasti! Pea valutab.",
+   "sentence_en": "Terrible! I have a headache.",
+   "n": 5
+  },
+  {
+   "form": "valutab",
+   "step": "3.1.8",
+   "sentence": "Halvasti! Pea valutab.",
+   "sentence_en": "Terrible! I have a headache.",
+   "n": 5
+  },
+  {
+   "form": "paha",
+   "step": "3.1.8",
+   "sentence": "Paha lugu!",
+   "sentence_en": "I’m sorry to hear that!",
+   "n": 7
+  },
+  {
+   "form": "lugu",
+   "step": "3.1.8",
+   "sentence": "Paha lugu!",
+   "sentence_en": "I’m sorry to hear that!",
+   "n": 7
+  },
+  {
+   "form": "kah",
+   "step": "3.1.12",
+   "sentence": "Läheb kah!",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "elu",
+   "step": "3.1.12",
+   "sentence": "Elu on ilus!",
+   "sentence_en": "",
+   "n": 4
+  },
+  {
+   "form": "ah",
+   "step": "3.1.15",
+   "sentence": "Ah, läheb kah.",
+   "sentence_en": "What do you say when you're asked how are you doing and you are doing terribly?",
+   "n": 1
+  },
+  {
+   "form": "oh",
+   "step": "3.1.17",
+   "sentence": "Oh!",
+   "sentence_en": "",
+   "n": 3
+  },
+  {
+   "form": "Tallinnas",
+   "step": "3.2.2",
+   "sentence": "Ma olen Tallinnas.",
+   "sentence_en": "I'm in Tallinn.",
+   "n": 13
+  },
+  {
+   "form": "no",
+   "step": "3.2.2",
+   "sentence": "No tere, Aleks!",
+   "sentence_en": "Hello, Aleks!",
+   "n": 1
+  },
+  {
+   "form": "kus",
+   "step": "3.2.2",
+   "sentence": "Tere, kullake! Kus sa oled?",
+   "sentence_en": "Hello, dear. Where are you?",
+   "n": 21
+  },
+  {
+   "form": "praegu",
+   "step": "3.2.2",
+   "sentence": "Ma olen praegu Tallinnas.",
+   "sentence_en": "I'm in Tallinn now.",
+   "n": 15
+  },
+  {
+   "form": "vahva",
+   "step": "3.2.2",
+   "sentence": "Väga vahva! Mina ka.",
+   "sentence_en": "That’s great! So am I.",
+   "n": 4
+  },
+  {
+   "form": "Soomes",
+   "step": "3.2.4",
+   "sentence": "Ma olen Soomes.",
+   "sentence_en": "I'm in Finland.",
+   "n": 8
+  },
+  {
+   "form": "hallo",
+   "step": "3.2.4",
+   "sentence": "Hallo! Mihkel kuuleb.",
+   "sentence_en": "Hello! This is Mihkel.",
+   "n": 10
+  },
+  {
+   "form": "kuuleb",
+   "step": "3.2.4",
+   "sentence": "Hallo! Mihkel kuuleb.",
+   "sentence_en": "Hello! This is Mihkel.",
+   "n": 9
+  },
+  {
+   "form": "hetkel",
+   "step": "3.2.4",
+   "sentence": "Ma olen hetkel Soomes. Kas räägime homme?",
+   "sentence_en": "I am in Finland at the moment. Shall we speak tomorrow?",
+   "n": 4
+  },
+  {
+   "form": "Eestis",
+   "step": "3.2.6",
+   "sentence": "Kas sa oled juba Eestis?",
+   "sentence_en": "Are you already in Estonia?",
+   "n": 5
+  },
+  {
+   "form": "Venemaal",
+   "step": "3.2.6",
+   "sentence": "Tere, Diana! Ei, ma olen veel Venemaal.",
+   "sentence_en": "Hello, Diana! No, I am still in Russia.",
+   "n": 6
+  },
+  {
+   "form": "Sillamäel",
+   "step": "3.2.8",
+   "sentence": "Ma olen Sillamäel.",
+   "sentence_en": "I'm in Sillamäe.",
+   "n": 2
+  },
+  {
+   "form": "sekretär",
+   "step": "3.2.8",
+   "sentence": "Sekretär:",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "täna",
+   "step": "3.2.8",
+   "sentence": "Ma olen täna Sillamäel.",
+   "sentence_en": "I am in Sillamäe today.",
+   "n": 3
+  },
+  {
+   "form": "ootab",
+   "step": "3.2.8",
+   "sentence": "Härra Ivanov ootab teid siin.",
+   "sentence_en": "Mister Ivanov is waiting for you here.",
+   "n": 1
+  },
+  {
+   "form": "teid",
+   "step": "3.2.8",
+   "sentence": "Härra Ivanov ootab teid siin.",
+   "sentence_en": "Mister Ivanov is waiting for you here.",
+   "n": 1
+  },
+  {
+   "form": "pagan",
+   "step": "3.2.8",
+   "sentence": "Pagan küll! Ma tulen kohe.",
+   "sentence_en": "Damn! I will come at once.",
+   "n": 4
+  },
+  {
+   "form": "Aafrikas",
+   "step": "3.2.10",
+   "sentence": "Ma olen Aafrikas.",
+   "sentence_en": "I'm in Africa.",
+   "n": 2
+  },
+  {
+   "form": "rääkida",
+   "step": "3.2.10",
+   "sentence": "Oi, tere, Raul! Ma ei saa praegu rääkida.",
+   "sentence_en": "Oh, hello Raul! I can't speak right now.",
+   "n": 8
+  },
+  {
+   "form": "lahe",
+   "step": "3.2.10",
+   "sentence": "Väga lahe!",
+   "sentence_en": "That’s very cool!",
+   "n": 2
+  },
+  {
+   "form": "Tallinn",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Raplamaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Järvamaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Harjumaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Rapla",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Läänemaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Paide",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Viljandimaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Ida-Virumaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Haapsalu",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Põlvamaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Võrumaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Kuressaare",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Pärnumaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Saaremaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Hiiumaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Kärdla",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Pärnu",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Jõgevamaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Lääne-Virumaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Jõgeva",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Rakvere",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Jõhvi",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Narva",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Viljandi",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Tartu",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Valgamaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Tartumaal",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Valga",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Võru",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "Põlva",
+   "step": "3.2.18",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "town prompt or county answer of 3.2.18"
+  },
+  {
+   "form": "elab",
+   "step": "3.2.19",
+   "sentence": "Petri elab Soome",
+   "sentence_en": "",
+   "n": 8
+  },
+  {
+   "form": "Tartus",
+   "step": "3.2.19",
+   "sentence": "Andres elab Tartu",
+   "sentence_en": "",
+   "n": 6,
+   "note": "gap exercise: shown as \"tartu\", the learner writes the ending"
+  },
+  {
+   "form": "Narvas",
+   "step": "3.2.19",
+   "sentence": "Margit elab Narva",
+   "sentence_en": "",
+   "n": 7,
+   "note": "gap exercise: shown as \"narva\", the learner writes the ending"
+  },
+  {
+   "form": "Kohtla-Järvel",
+   "step": "3.2.19",
+   "sentence": "Ruslan elab Kohtla-Järve",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"kohtla-järve\", the learner writes the ending"
+  },
+  {
+   "form": "Mustamäel",
+   "step": "3.2.19",
+   "sentence": "Kaire elab Mustamäe",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"mustamäe\", the learner writes the ending"
+  },
+  {
+   "form": "elan",
+   "step": "3.2.20",
+   "sentence": "Ma elan Venemaa",
+   "sentence_en": "",
+   "n": 34
+  },
+  {
+   "form": "Moskvas",
+   "step": "3.2.20",
+   "sentence": "Ma elan Moskva",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"moskva\", the learner writes the ending"
+  },
+  {
+   "form": "Lätis",
+   "step": "3.2.20",
+   "sentence": "Ma elan Läti",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"läti\", the learner writes the ending"
+  },
+  {
+   "form": "Riias",
+   "step": "3.2.20",
+   "sentence": "Ma elan Riia",
+   "sentence_en": "",
+   "n": 3,
+   "note": "gap exercise: shown as \"riia\", the learner writes the ending"
+  },
+  {
+   "form": "Helsingis",
+   "step": "3.2.20",
+   "sentence": "Ma elan Helsingi",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"helsingi\", the learner writes the ending"
+  },
+  {
+   "form": "Itaalias",
+   "step": "3.2.20",
+   "sentence": "Ma elan Itaalia",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"itaalia\", the learner writes the ending"
+  },
+  {
+   "form": "Roomas",
+   "step": "3.2.20",
+   "sentence": "Ma elan Rooma",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"rooma\", the learner writes the ending"
+  },
+  {
+   "form": "Jaapanis",
+   "step": "3.2.20",
+   "sentence": "Ma elan Jaapani",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"jaapani\", the learner writes the ending"
+  },
+  {
+   "form": "Tokyos",
+   "step": "3.2.20",
+   "sentence": "Ma elan Tokyo",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"tokyo\", the learner writes the ending"
+  },
+  {
+   "form": "Poolas",
+   "step": "3.2.20",
+   "sentence": "Ma elan Poola",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"poola\", the learner writes the ending"
+  },
+  {
+   "form": "Varssavis",
+   "step": "3.2.20",
+   "sentence": "Ma elan Varssavi",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"varssavi\", the learner writes the ending"
+  },
+  {
+   "form": "Inglismaal",
+   "step": "3.2.20",
+   "sentence": "Ma elan Inglismaa",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"inglismaa\", the learner writes the ending"
+  },
+  {
+   "form": "Londonis",
+   "step": "3.2.20",
+   "sentence": "Ma elan Londoni",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"londoni\", the learner writes the ending"
+  },
+  {
+   "form": "Hiinas",
+   "step": "3.2.20",
+   "sentence": "Ma elan Hiina",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"hiina\", the learner writes the ending"
+  },
+  {
+   "form": "Pekingis",
+   "step": "3.2.20",
+   "sentence": "Ma elan Pekingi",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"pekingi\", the learner writes the ending"
+  },
+  {
+   "form": "Leedus",
+   "step": "3.2.20",
+   "sentence": "Ma elan Leedu",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"leedu\", the learner writes the ending"
+  },
+  {
+   "form": "Vilniuses",
+   "step": "3.2.20",
+   "sentence": "Ma elan Vilniuse",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"vilniuse\", the learner writes the ending"
+  },
+  {
+   "form": "Saksamaal",
+   "step": "3.2.20",
+   "sentence": "Ma elan Saksamaa",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"saksamaa\", the learner writes the ending"
+  },
+  {
+   "form": "Berliinis",
+   "step": "3.2.20",
+   "sentence": "Ma elan Berliini",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"berliini\", the learner writes the ending"
+  },
+  {
+   "form": "Hispaanias",
+   "step": "3.2.20",
+   "sentence": "Ma elan Hispaania",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"hispaania\", the learner writes the ending"
+  },
+  {
+   "form": "Madridis",
+   "step": "3.2.20",
+   "sentence": "Ma elan Madridi",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"madridi\", the learner writes the ending"
+  },
+  {
+   "form": "Ukrainas",
+   "step": "3.2.20",
+   "sentence": "Ma elan Ukraina",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"ukraina\", the learner writes the ending"
+  },
+  {
+   "form": "Kiievis",
+   "step": "3.2.20",
+   "sentence": "Ma elan Kiievi",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"kiievi\", the learner writes the ending"
+  },
+  {
+   "form": "Prantsusmaal",
+   "step": "3.2.20",
+   "sentence": "Ma elan Prantsusmaa",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"prantsusmaa\", the learner writes the ending"
+  },
+  {
+   "form": "Pariisis",
+   "step": "3.2.20",
+   "sentence": "Ma elan Pariisi",
+   "sentence_en": "",
+   "n": 1,
+   "note": "gap exercise: shown as \"pariisi\", the learner writes the ending"
+  },
+  {
+   "form": "ootan",
+   "step": "3.2.21",
+   "sentence": "Ma ootan siin!",
+   "sentence_en": "What do you say if things are going so badly you would like to swear?",
+   "n": 1
+  },
+  {
+   "form": "Paides",
+   "step": "3.2.22",
+   "sentence": "Ma olen Järvamaal, Paides.",
+   "sentence_en": "I'm in Järva County, in Paide.",
+   "n": 1
+  },
+  {
+   "form": "Kuressaares",
+   "step": "3.2.22",
+   "sentence": "Homme ma olen Saaremaal, Kuressaares.",
+   "sentence_en": "Tomorrow I will be in Saaremaa, in Kuressaare.",
+   "n": 1
+  },
+  {
+   "form": "Vaikse ookeani ääres",
+   "step": "3.2.23",
+   "sentence": "Ma olen Vaikse ookeani ääres.",
+   "sentence_en": "I am near the Pacific Ocean.",
+   "n": 2,
+   "note": "one card for Vaikse + ookeani + ääres (they only occur together in Keeleklikk)"
+  },
+  {
+   "form": "kesklinnas",
+   "step": "3.3.2",
+   "sentence": "Ma elan kesklinnas.",
+   "sentence_en": "In live in the city centre.",
+   "n": 6
+  },
+  {
+   "form": "aadress",
+   "step": "3.3.2",
+   "sentence": "Mis su aadress on?",
+   "sentence_en": "What is your address?",
+   "n": 10
+  },
+  {
+   "form": "maantee",
+   "step": "3.3.2",
+   "sentence": "Narva maantee 15.",
+   "sentence_en": "",
+   "n": 29
+  },
+  {
+   "form": "viin",
+   "step": "3.3.2",
+   "sentence": "Ma viin su ära.",
+   "sentence_en": "I'll take you there.",
+   "n": 4
+  },
+  {
+   "form": "nüüd",
+   "step": "3.3.4",
+   "sentence": "Tere! Hästi läheb. Ma elan nüüd Mustamäel.",
+   "sentence_en": "Hi! I'm doing well. I live in Mustamäe now.",
+   "n": 3
+  },
+  {
+   "form": "tohoh",
+   "step": "3.3.4",
+   "sentence": "Tohoh! Siin majas või?",
+   "sentence_en": "You don't say! In this house here?",
+   "n": 4
+  },
+  {
+   "form": "majas",
+   "step": "3.3.4",
+   "sentence": "Tohoh! Siin majas või?",
+   "sentence_en": "You don't say! In this house here?",
+   "n": 4
+  },
+  {
+   "form": "taksos",
+   "step": "3.3.6",
+   "sentence": "Taksos.",
+   "sentence_en": "In the taxi.",
+   "n": 1
+  },
+  {
+   "form": "Sõpruse puiestee",
+   "step": "3.3.6",
+   "sentence": "Tere! Sõpruse puiestee 145, palun.",
+   "sentence_en": "Hello! 145 Sõpruse Road please.",
+   "n": 5,
+   "note": "one card for Sõpruse + puiestee (they only occur together in Keeleklikk)"
+  },
+  {
+   "form": "taksojuht",
+   "step": "3.3.6",
+   "sentence": "Taksojuht:",
+   "sentence_en": "",
+   "n": 1
+  },
+  {
+   "form": "ametnik",
+   "step": "3.3.8",
+   "sentence": "Ametnik:",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "järgmine",
+   "step": "3.3.8",
+   "sentence": "Järgmine, palun.",
+   "sentence_en": "Next, please.",
+   "n": 2
+  },
+  {
+   "form": "Kalda tee",
+   "step": "3.3.8",
+   "sentence": "Kalda tee 148–10.",
+   "sentence_en": "",
+   "n": 2,
+   "note": "one card for Kalda (they only occur together in Keeleklikk)"
+  },
+  {
+   "form": "kolmteist",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "neliteist",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "viisteist",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "kuusteist",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "seitseteist",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "kaheksateist",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "üheksateist",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "kakskümmend",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "kolmkümmend",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "nelikümmend",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "viiskümmend",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "kuuskümmend",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "seitsekümmend",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "kaheksakümmend",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "üheksakümmend",
+   "step": "3.3.11",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.11 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "Tallinna",
+   "step": "3.3.13",
+   "sentence": "Tallinna maantee",
+   "sentence_en": "",
+   "n": 2,
+   "note": "street name in 3.3.13 (Tallinna maantee); earlier only as the gap stem of Tallinnas"
+  },
+  {
+   "form": "sada",
+   "step": "3.3.16",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.16 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "kakssada",
+   "step": "3.3.16",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.16 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "kolmsada",
+   "step": "3.3.16",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.16 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "nelisada",
+   "step": "3.3.16",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.16 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "viissada",
+   "step": "3.3.16",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.16 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "kuussada",
+   "step": "3.3.16",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.16 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "seitsesada",
+   "step": "3.3.16",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.16 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "kaheksasada",
+   "step": "3.3.16",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.16 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "üheksasada",
+   "step": "3.3.16",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.16 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "tuhat",
+   "step": "3.3.16",
+   "sentence": "",
+   "sentence_en": "",
+   "n": 1,
+   "note": "number from the grammar video 3.3.16 and the number exercises (audio, digits on screen)"
+  },
+  {
+   "form": "Riia",
+   "step": "3.3.19",
+   "sentence": "Riia maantee",
+   "sentence_en": "",
+   "n": 2,
+   "note": "street name in 3.3.19 (Riia maantee); earlier only as the gap stem of Riias"
+  },
+  {
+   "form": "Peterburi",
+   "step": "3.3.19",
+   "sentence": "Peterburi maantee 211",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "ela",
+   "step": "3.3.23",
+   "sentence": "Ei ela.",
+   "sentence_en": "No I don't. (lit. I don't live)",
+   "n": 1
+  },
+  {
+   "form": "naaber",
+   "step": "3.3.24",
+   "sentence": "Siin jah. Ma olen sinu naaber.",
+   "sentence_en": "Here yes. I am your neighbour.",
+   "n": 2
+  },
+  {
+   "form": "ilusad",
+   "step": "3.4.2",
+   "sentence": "Ilusad roosid.",
+   "sentence_en": "These are beautiful roses.",
+   "n": 2
+  },
+  {
+   "form": "roosid",
+   "step": "3.4.2",
+   "sentence": "Ilusad roosid.",
+   "sentence_en": "These are beautiful roses.",
+   "n": 6
+  },
+  {
+   "form": "lillemüüja",
+   "step": "3.4.2",
+   "sentence": "Lillemüüja:",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "punased",
+   "step": "3.4.2",
+   "sentence": "Ilusad punased roosid!",
+   "sentence_en": "These red roses are beautiful!",
+   "n": 5
+  },
+  {
+   "form": "soovite",
+   "step": "3.4.2",
+   "sentence": "Soovite?",
+   "sentence_en": "Would you like some?",
+   "n": 2
+  },
+  {
+   "form": "hmm",
+   "step": "3.4.2",
+   "sentence": "Hmm. Miks ka mitte?",
+   "sentence_en": "Hmm. Why not?",
+   "n": 1
+  },
+  {
+   "form": "miks",
+   "step": "3.4.2",
+   "sentence": "Hmm. Miks ka mitte?",
+   "sentence_en": "Hmm. Why not?",
+   "n": 2
+  },
+  {
+   "form": "mitte",
+   "step": "3.4.2",
+   "sentence": "Hmm. Miks ka mitte?",
+   "sentence_en": "Hmm. Why not?",
+   "n": 2
+  },
+  {
+   "form": "liiga",
+   "step": "3.4.4",
+   "sentence": "Te räägite liiga kiiresti.",
+   "sentence_en": "You’re speaking too fast.",
+   "n": 9
+  },
+  {
+   "form": "kiiresti",
+   "step": "3.4.4",
+   "sentence": "Te räägite liiga kiiresti.",
+   "sentence_en": "You’re speaking too fast.",
+   "n": 9
+  },
+  {
+   "form": "raamat",
+   "step": "3.4.4",
+   "sentence": "Tere! Mina olen Karoliina Raamat. Ma olen teie uus õpetaja ja täna me räägime …",
+   "sentence_en": "Hello! I am Karoliina Raamat. I am your new teacher and today we will discuss...",
+   "n": 2
+  },
+  {
+   "form": "uus",
+   "step": "3.4.4",
+   "sentence": "Tere! Mina olen Karoliina Raamat. Ma olen teie uus õpetaja ja täna me räägime …",
+   "sentence_en": "Hello! I am Karoliina Raamat. I am your new teacher and today we will discuss...",
+   "n": 1
+  },
+  {
+   "form": "mida",
+   "step": "3.4.6",
+   "sentence": "Mida see sõna tähendab?",
+   "sentence_en": "What does that word mean?",
+   "n": 16
+  },
+  {
+   "form": "sõna",
+   "step": "3.4.6",
+   "sentence": "Mida see sõna tähendab?",
+   "sentence_en": "What does that word mean?",
+   "n": 9
+  },
+  {
+   "form": "tähendab",
+   "step": "3.4.6",
+   "sentence": "Mida see sõna tähendab?",
+   "sentence_en": "What does that word mean?",
+   "n": 11
+  },
+  {
+   "form": "kompvekid",
+   "step": "3.4.6",
+   "sentence": "Kompvekid. Mida see sõna tähendab?",
+   "sentence_en": "Kompvekid. What does that word mean?",
+   "n": 3
+  },
+  {
+   "form": "kommid",
+   "step": "3.4.6",
+   "sentence": "Kompvekid on kommid.",
+   "sentence_en": "“Kompvekid” are candy.",
+   "n": 4
+  },
+  {
+   "form": "aeglasemalt",
+   "step": "3.4.8",
+   "sentence": "Aeglasemalt, palun!",
+   "sentence_en": "Slower, please!",
+   "n": 7
+  },
+  {
+   "form": "kirjuta",
+   "step": "3.4.8",
+   "sentence": "Kirjuta üles. Minu telefoninumber on viiskümmend üks, viiskümmend seitse, viissada üheksa.",
+   "sentence_en": "Write this down. My phone number is fifty one fifty seven five hundred and nine.",
+   "n": 9
+  },
+  {
+   "form": "üles",
+   "step": "3.4.8",
+   "sentence": "Kirjuta üles. Minu telefoninumber on viiskümmend üks, viiskümmend seitse, viissada üheksa.",
+   "sentence_en": "Write this down. My phone number is fifty one fifty seven five hundred and nine.",
+   "n": 13
+  },
+  {
+   "form": "oota",
+   "step": "3.4.8",
+   "sentence": "Oota, ütle uuesti.",
+   "sentence_en": "Wait, please say that again.",
+   "n": 3
+  },
+  {
+   "form": "ütle",
+   "step": "3.4.8",
+   "sentence": "Oota, ütle uuesti.",
+   "sentence_en": "Wait, please say that again.",
+   "n": 6
+  },
+  {
+   "form": "uuesti",
+   "step": "3.4.8",
+   "sentence": "Oota, ütle uuesti.",
+   "sentence_en": "Wait, please say that again.",
+   "n": 6
+  },
+  {
+   "form": "null",
+   "step": "3.4.8",
+   "sentence": "Viis üks viis seitse viis null üheksa.",
+   "sentence_en": "Five one five seven five zero nine.",
+   "n": 3
+  },
+  {
+   "form": "õigesti",
+   "step": "3.4.8",
+   "sentence": "Jah. Kas nii on õigesti: viis üks viis seitse viis null üheksa?",
+   "sentence_en": "Yes. Is this correct: five one five seven five zero nine?.",
+   "n": 3
+  },
+  {
+   "form": "õnne",
+   "step": "3.4.10",
+   "sentence": "Hallo! Palju õnne sünnipäevaks!",
+   "sentence_en": "Hello! Happy birthday!",
+   "n": 4
+  },
+  {
+   "form": "sünnipäevaks",
+   "step": "3.4.10",
+   "sentence": "Hallo! Palju õnne sünnipäevaks!",
+   "sentence_en": "Hello! Happy birthday!",
+   "n": 4
+  },
+  {
+   "form": "korda",
+   "step": "3.4.10",
+   "sentence": "Mida? Korda palun!",
+   "sentence_en": "What? Could you please repeat that!?",
+   "n": 6
+  },
+  {
+   "form": "proovige",
+   "step": "3.4.13",
+   "sentence": "Proovige palun.",
+   "sentence_en": "",
+   "n": 4
+  },
+  {
+   "form": "hall",
+   "step": "3.4.15",
+   "sentence": "hall",
+   "sentence_en": "gray",
+   "n": 5
+  },
+  {
+   "form": "roheline",
+   "step": "3.4.15",
+   "sentence": "roheline",
+   "sentence_en": "green",
+   "n": 6
+  },
+  {
+   "form": "roosa",
+   "step": "3.4.15",
+   "sentence": "roosa",
+   "sentence_en": "",
+   "n": 7
+  },
+  {
+   "form": "oranž",
+   "step": "3.4.15",
+   "sentence": "oranž",
+   "sentence_en": "orange",
+   "n": 4
+  },
+  {
+   "form": "sinine",
+   "step": "3.4.15",
+   "sentence": "sinine",
+   "sentence_en": "blue",
+   "n": 6
+  },
+  {
+   "form": "pruun",
+   "step": "3.4.15",
+   "sentence": "pruun",
+   "sentence_en": "brown",
+   "n": 6
+  },
+  {
+   "form": "lilla",
+   "step": "3.4.15",
+   "sentence": "lilla",
+   "sentence_en": "purple",
+   "n": 6
+  },
+  {
+   "form": "punane",
+   "step": "3.4.15",
+   "sentence": "punane",
+   "sentence_en": "red",
+   "n": 7
+  },
+  {
+   "form": "valge",
+   "step": "3.4.15",
+   "sentence": "valge",
+   "sentence_en": "white",
+   "n": 8
+  },
+  {
+   "form": "kollane",
+   "step": "3.4.15",
+   "sentence": "kollane",
+   "sentence_en": "yellow",
+   "n": 7
+  },
+  {
+   "form": "must",
+   "step": "3.4.15",
+   "sentence": "must",
+   "sentence_en": "black",
+   "n": 5
+  },
+  {
+   "form": "tumekollane",
+   "step": "3.4.19",
+   "sentence": "tumekollane",
+   "sentence_en": "dark yellow",
+   "n": 2
+  },
+  {
+   "form": "kirju",
+   "step": "3.4.19",
+   "sentence": "kirju",
+   "sentence_en": "multicoloured",
+   "n": 2
+  },
+  {
+   "form": "triibuline",
+   "step": "3.4.19",
+   "sentence": "triibuline",
+   "sentence_en": "striped",
+   "n": 3
+  },
+  {
+   "form": "tumepunane",
+   "step": "3.4.19",
+   "sentence": "tumepunane",
+   "sentence_en": "dark red",
+   "n": 2
+  },
+  {
+   "form": "tumesinine",
+   "step": "3.4.19",
+   "sentence": "tumesinine",
+   "sentence_en": "dark blue",
+   "n": 3
+  },
+  {
+   "form": "helepunane",
+   "step": "3.4.19",
+   "sentence": "helepunane",
+   "sentence_en": "light red",
+   "n": 3
+  },
+  {
+   "form": "lilleline",
+   "step": "3.4.19",
+   "sentence": "lilleline",
+   "sentence_en": "floral",
+   "n": 3
+  },
+  {
+   "form": "helesinine",
+   "step": "3.4.19",
+   "sentence": "helesinine",
+   "sentence_en": "light blue",
+   "n": 3
+  },
+  {
+   "form": "ruuduline",
+   "step": "3.4.19",
+   "sentence": "ruuduline",
+   "sentence_en": "checkered",
+   "n": 3
+  },
+  {
+   "form": "täpiline",
+   "step": "3.4.19",
+   "sentence": "täpiline",
+   "sentence_en": "spotted",
+   "n": 2
+  },
+  {
+   "form": "helekollane",
+   "step": "3.4.19",
+   "sentence": "helekollane",
+   "sentence_en": "light yellow",
+   "n": 2
+  },
+  {
+   "form": "õhupall",
+   "step": "3.4.24",
+   "sentence": "valge õhupall",
+   "sentence_en": "",
+   "n": 14
+  },
+  {
+   "form": "valged",
+   "step": "3.4.24",
+   "sentence": "valged õhupallid",
+   "sentence_en": "What can be seen in the picture?",
+   "n": 3
+  },
+  {
+   "form": "õhupallid",
+   "step": "3.4.24",
+   "sentence": "valged õhupallid",
+   "sentence_en": "What can be seen in the picture?",
+   "n": 14
+  },
+  {
+   "form": "roosad",
+   "step": "3.4.24",
+   "sentence": "roosad õhupallid",
+   "sentence_en": "",
+   "n": 3
+  },
+  {
+   "form": "lillad",
+   "step": "3.4.24",
+   "sentence": "lillad õhupallid",
+   "sentence_en": "What can be seen in the picture?",
+   "n": 2
+  },
+  {
+   "form": "sinised",
+   "step": "3.4.24",
+   "sentence": "sinised õhupallid",
+   "sentence_en": "What can be seen in the picture?",
+   "n": 3
+  },
+  {
+   "form": "rohelised",
+   "step": "3.4.24",
+   "sentence": "rohelised õhupallid",
+   "sentence_en": "What can be seen in the picture?",
+   "n": 3
+  },
+  {
+   "form": "kollased",
+   "step": "3.4.24",
+   "sentence": "kollased õhupallid",
+   "sentence_en": "What can be seen in the picture?",
+   "n": 3
+  },
+  {
+   "form": "roos",
+   "step": "3.4.25",
+   "sentence": "punane roos",
+   "sentence_en": "What can be seen in the picture?",
+   "n": 4
+  },
+  {
+   "form": "ütelge",
+   "step": "3.4.27",
+   "sentence": "Ütelge uuesti, palun!",
+   "sentence_en": "What does this word mean?",
+   "n": 1
+  },
+  {
+   "form": "korrake",
+   "step": "3.4.27",
+   "sentence": "Korrake, palun!",
+   "sentence_en": "You're speaking too fast. (plural, formal)",
+   "n": 1
+  },
+  {
+   "form": "sind",
+   "step": "3.4.29",
+   "sentence": "sind ära.",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "mind",
+   "step": "3.4.29",
+   "sentence": "mind ära!",
+   "sentence_en": "",
+   "n": 2
+  },
+  {
+   "form": "saan",
+   "step": "3.4.31",
+   "sentence": "saan",
+   "sentence_en": "",
+   "n": 1
+  },
+  {
+   "form": "kirjutan",
+   "step": "3.4.31",
+   "sentence": "kirjutan",
+   "sentence_en": "I'm not writing it down.",
+   "n": 1
+  },
+  {
+   "form": "kirjutad",
+   "step": "3.4.31",
+   "sentence": "kirjutad",
+   "sentence_en": "I'll take you there.",
+   "n": 1
+  },
+  {
+   "form": "vii",
+   "step": "3.4.31",
+   "sentence": "vii",
+   "sentence_en": "Do not take me there!",
+   "n": 2
+  },
+  {
+   "form": "sõbrake",
+   "step": "3.4.34",
+   "sentence": "Tere, sõbrake!",
+   "sentence_en": "Hello, buddy!",
+   "n": 8
+  },
+  {
+   "form": "keeles",
+   "step": "3.4.34",
+   "sentence": "'Sõbrake' on vene keeles 'дружок'. Kirjuta üles!",
+   "sentence_en": "'Sõbrake' means 'дружок' in Russian (buddy in English). Write it down!",
+   "n": 2
+  },
+  {
+   "form": "kehvasti",
+   "step": "3.4.38",
+   "sentence": "Halvasti! Kehvasti!",
+   "sentence_en": "3. You're calling a friend and would like to know where he/she is. What would you say?",
+   "n": 1
+  },
+  {
+   "form": "mul",
+   "step": "3.4.38",
+   "sentence": "Mul läheb halvasti.",
+   "sentence_en": "",
+   "n": 1
+  }
+ ]
+}

@@ -1,0 +1,3257 @@
+{
+ "num": 3,
+ "format": 8,
+ "series": "keeleklikk",
+ "unit": 3,
+ "kk_words": {
+  "from": 0,
+  "to": 220,
+  "source": "keeleklikk/unit03_words.json"
+ },
+ "names_skipped": [
+  "Aleks",
+  "Andrei",
+  "Andres",
+  "Annika",
+  "Anu-Liis",
+  "Diana",
+  "Ivanov",
+  "Jaanika",
+  "Jaanus",
+  "Jürgen",
+  "Kaarel",
+  "Kaire",
+  "Karoliina",
+  "Kristjan",
+  "Leena",
+  "Leili",
+  "Madis",
+  "Margit",
+  "Mari",
+  "Mihkel",
+  "Mikk",
+  "Ott",
+  "Petri",
+  "Raul",
+  "Ruslan",
+  "Sirje",
+  "Teele",
+  "Vello",
+  "Viktoria",
+  "Vladimir"
+ ],
+ "words": [
+  [
+   "🚶",
+   "läheb",
+   "می‌رود (در «Kuidas läheb?» = حالت چطور است؟)",
+   "Kuidas läheb? Hästi!",
+   "حالت چطور است؟ خوب!",
+   "goes (in \"Kuidas läheb?\" = how are you?)",
+   "How are you? Fine!",
+   "kk"
+  ],
+  [
+   "👍",
+   "hästi",
+   "خوب (قید: به‌خوبی)",
+   "Väga hästi! Aga sina?",
+   "خیلی خوب! تو چطور؟",
+   "well, fine",
+   "Very well! And you?",
+   "kk"
+  ],
+  [
+   "🙏",
+   "küsimast",
+   "پرسیدن (فقط در «Tänan küsimast!» = ممنون که پرسیدی)",
+   "Tänan küsimast, hästi. Aga sinul?",
+   "ممنون که پرسیدی، خوبم. تو چطور؟",
+   "asking (in \"Tänan küsimast!\" = thanks for asking)",
+   "Fine, thanks for asking. And you?",
+   "kk"
+  ],
+  [
+   "👉",
+   "sinul",
+   "پیشِ تو، برای تو (شکلِ کامل؛ کوتاه: sul). «Aga sinul?» = تو چطور؟",
+   "Hästi. Aga sinul?",
+   "خوبم. تو چطور؟",
+   "at you, for you (full form; short: sul)",
+   "Fine. And you?",
+   "kk"
+  ],
+  [
+   "🏡",
+   "elad",
+   "زندگی می‌کنی (در «Kuidas elad?» = حالت چطور است؟)",
+   "Kuidas elad? Väga hästi!",
+   "حالت چطور است؟ خیلی خوب!",
+   "(you) live (in \"Kuidas elad?\" = how are you?)",
+   "How are you? Very well!",
+   "kk"
+  ],
+  [
+   "🙂",
+   "normaalselt",
+   "معمولی، بد نیست (به معنای واقعی: به‌طورِ عادی)",
+   "Normaalselt! Kuidas sul läheb?",
+   "معمولی! تو حالت چطور است؟",
+   "fine, OK (lit. normally)",
+   "Fine! How are you?",
+   "kk"
+  ],
+  [
+   "🏘️",
+   "elate",
+   "زندگی می‌کنید (در «Kuidas elate?» = حالتان چطور است؟ — برای چند نفر یا رسمی)",
+   "Tere hommikust! Kuidas elate?",
+   "صبح بخیر! حالتان چطور است؟",
+   "(you, plural / formal) live (in \"Kuidas elate?\" = how are you?)",
+   "Good morning! How are you?",
+   "kk"
+  ],
+  [
+   "🌟",
+   "suurepäraselt",
+   "عالی (قید: به‌طورِ عالی)",
+   "Kuidas elate? Suurepäraselt!",
+   "حالتان چطور است؟ عالی!",
+   "wonderfully, excellent",
+   "How are you? Wonderful!",
+   "kk"
+  ],
+  [
+   "🩺",
+   "arst",
+   "پزشک، دکتر",
+   "Ema on arst.",
+   "مادر پزشک است.",
+   "doctor",
+   "Mother is a doctor.",
+   "own"
+  ],
+  [
+   "🤒",
+   "patsient",
+   "بیمار (پیشِ پزشک)",
+   "Ma olen patsient ja tema on arst.",
+   "من بیمار هستم و او پزشک است.",
+   "patient",
+   "I am a patient and he / she is a doctor.",
+   "own"
+  ],
+  [
+   "😀",
+   "tore",
+   "خوب، عالی (چیزی که خوشحالت می‌کند)",
+   "Väga tore.",
+   "خیلی خوب.",
+   "nice, great",
+   "Great.",
+   "kk"
+  ],
+  [
+   "👉",
+   "sul",
+   "پیشِ تو، برای تو (کوتاهِ sinul). «Kuidas sul läheb?» = حالت چطور است؟",
+   "Kuidas sul läheb?",
+   "حالت چطور است؟",
+   "at you, for you (short of sinul)",
+   "How are you?",
+   "kk"
+  ],
+  [
+   "👎",
+   "halvasti",
+   "بد (قید: به‌بدی)",
+   "Kuidas sul läheb? Halvasti!",
+   "حالت چطور است؟ بد!",
+   "badly, poorly",
+   "How are you? Terrible!",
+   "kk"
+  ],
+  [
+   "🧠",
+   "pea",
+   "سر",
+   "Halvasti! Pea valutab.",
+   "بد! سرم درد می‌کند.",
+   "head",
+   "Terrible! I have a headache.",
+   "kk"
+  ],
+  [
+   "🤕",
+   "valutab",
+   "درد می‌کند",
+   "Oi, pea valutab!",
+   "وای، سرم درد می‌کند!",
+   "aches, hurts",
+   "Oh, my head hurts!",
+   "own"
+  ],
+  [
+   "😞",
+   "paha",
+   "بد",
+   "Paha lugu!",
+   "چه بد! (متأسفم که این را می‌شنوم)",
+   "bad",
+   "I'm sorry to hear that!",
+   "kk"
+  ],
+  [
+   "📖",
+   "lugu",
+   "داستان، ماجرا (در «Paha lugu!» = چه بد!)",
+   "Kas pea valutab? Paha lugu.",
+   "سرت درد می‌کند؟ چه بد.",
+   "story (in \"Paha lugu!\" = what a pity!)",
+   "Does your head hurt? I'm sorry to hear that.",
+   "own"
+  ],
+  [
+   "➕",
+   "kah",
+   "هم (= ka، در گفتار). «Läheb kah!» = بد نیست، می‌گذرد",
+   "Läheb kah!",
+   "بد نیست، می‌گذرد!",
+   "also (= ka, spoken). \"Läheb kah!\" = it's OK, so-so",
+   "It's OK!",
+   "kk"
+  ],
+  [
+   "🌱",
+   "elu",
+   "زندگی",
+   "Elu on ilus!",
+   "زندگی زیباست!",
+   "life",
+   "Life is beautiful!",
+   "kk"
+  ],
+  [
+   "😮‍💨",
+   "ah",
+   "آه (بی‌حوصله: «خب دیگه…»)",
+   "Ah, läheb kah.",
+   "آه، می‌گذرد.",
+   "ah (a shrug)",
+   "Ah, it's OK.",
+   "kk_opt"
+  ],
+  [
+   "😲",
+   "oh",
+   "اوه! (تعجب یا دلسوزی)",
+   "Oh, paha lugu!",
+   "اوه، چه بد!",
+   "oh!",
+   "Oh, I'm sorry to hear that!",
+   "own"
+  ],
+  [
+   "🏙️",
+   "Tallinnas",
+   "در تالین",
+   "Ma olen praegu Tallinnas.",
+   "من الان در تالین هستم.",
+   "in Tallinn",
+   "I'm in Tallinn now.",
+   "kk"
+  ],
+  [
+   "🤗",
+   "no",
+   "خب (در شروعِ جمله؛ «No tere!» = خب، سلام!)",
+   "No tere, kullake!",
+   "خب، سلام عزیزم!",
+   "well (at the start: \"No tere!\" = well, hello!)",
+   "Well, hello, dear!",
+   "own"
+  ],
+  [
+   "📍",
+   "kus",
+   "کجا",
+   "Tere, kullake! Kus sa oled?",
+   "سلام عزیزم! کجایی؟",
+   "where",
+   "Hello, dear. Where are you?",
+   "kk"
+  ],
+  [
+   "⏱️",
+   "praegu",
+   "الان، در حالِ حاضر",
+   "Ma olen praegu Soomes.",
+   "من الان در فنلاند هستم.",
+   "now, at the moment",
+   "I'm in Finland now.",
+   "kk"
+  ],
+  [
+   "🤩",
+   "vahva",
+   "عالی، باحال",
+   "Väga vahva! Mina ka.",
+   "خیلی عالی! من هم (همین‌طور).",
+   "great, cool",
+   "That's great! So am I.",
+   "kk"
+  ],
+  [
+   "🇫🇮",
+   "Soomes",
+   "در فنلاند",
+   "Ma olen hetkel Soomes. Kas räägime homme?",
+   "من فعلاً در فنلاند هستم. فردا صحبت کنیم؟",
+   "in Finland",
+   "I am in Finland at the moment. Shall we speak tomorrow?",
+   "kk"
+  ],
+  [
+   "☎️",
+   "hallo",
+   "الو (پشتِ تلفن)",
+   "Hallo! Kus te olete?",
+   "الو! کجا هستید؟",
+   "hello (on the phone)",
+   "Hello! Where are you?",
+   "kk"
+  ],
+  [
+   "👂",
+   "kuuleb",
+   "می‌شنود (پشتِ تلفن: «Kas X kuuleb?» = X هستی؟ — به معنای واقعی: X می‌شنود؟)",
+   "Hallo, kas ema kuuleb?",
+   "الو، مامان هستی؟ (به معنای واقعی: مامان می‌شنود؟)",
+   "hears (on the phone: \"Kas X kuuleb?\" = is that X?)",
+   "Hello, is that Mom? (lit. does Mom hear?)",
+   "own"
+  ],
+  [
+   "⏳",
+   "hetkel",
+   "فعلاً، در این لحظه",
+   "Ma olen hetkel Tallinnas.",
+   "من فعلاً در تالین هستم.",
+   "at the moment",
+   "I'm in Tallinn at the moment.",
+   "kk"
+  ],
+  [
+   "🇪🇪",
+   "Eestis",
+   "در استونی",
+   "Kas sa oled juba Eestis?",
+   "آیا دیگر در استونی هستی؟",
+   "in Estonia",
+   "Are you already in Estonia?",
+   "kk"
+  ],
+  [
+   "🇷🇺",
+   "Venemaal",
+   "در روسیه",
+   "Ei, ma olen veel Venemaal.",
+   "نه، من هنوز در روسیه هستم.",
+   "in Russia",
+   "No, I'm still in Russia.",
+   "kk"
+  ],
+  [
+   "🏘️",
+   "Sillamäel",
+   "در سیلامه (شهری در شمالِ شرقیِ استونی)",
+   "Ma olen täna Sillamäel.",
+   "من امروز در سیلامه هستم.",
+   "in Sillamäe (a town in north-east Estonia)",
+   "I am in Sillamäe today.",
+   "kk"
+  ],
+  [
+   "🗂️",
+   "sekretär",
+   "منشی",
+   "Sekretär on siin.",
+   "منشی اینجاست.",
+   "secretary",
+   "The secretary is here.",
+   "own"
+  ],
+  [
+   "📅",
+   "täna",
+   "امروز",
+   "Ma pole täna Soomes.",
+   "من امروز در فنلاند نیستم.",
+   "today",
+   "I'm not in Finland today.",
+   "kk_opt"
+  ],
+  [
+   "⌛",
+   "ootab",
+   "منتظر است، صبر می‌کند (او)",
+   "Direktor ootab siin.",
+   "مدیر اینجا منتظر است.",
+   "waits, is waiting (he / she)",
+   "The director is waiting here.",
+   "own"
+  ],
+  [
+   "🫵",
+   "teid",
+   "شما را (مفعول)",
+   "Direktor ootab teid.",
+   "مدیر منتظرِ شماست.",
+   "you (object; plural / formal)",
+   "The director is waiting for you.",
+   "own"
+  ],
+  [
+   "😤",
+   "pagan",
+   "لعنتی! (در «Pagan küll!»)",
+   "Pagan küll! Ma tulen kohe.",
+   "لعنتی! الان می‌آیم.",
+   "damn! (in \"Pagan küll!\")",
+   "Damn! I'll come at once.",
+   "kk"
+  ],
+  [
+   "🌍",
+   "Aafrikas",
+   "در آفریقا",
+   "Ma olen Aafrikas.",
+   "من در آفریقا هستم.",
+   "in Africa",
+   "I'm in Africa.",
+   "kk"
+  ],
+  [
+   "🗣️",
+   "rääkida",
+   "صحبت کردن (مصدر؛ «Ma ei saa rääkida» = نمی‌توانم صحبت کنم)",
+   "Ma ei saa praegu rääkida.",
+   "الان نمی‌توانم صحبت کنم.",
+   "to speak (infinitive; \"Ma ei saa rääkida\" = I can't speak)",
+   "I can't speak right now.",
+   "kk"
+  ],
+  [
+   "😎",
+   "lahe",
+   "باحال",
+   "Väga lahe!",
+   "خیلی باحال است!",
+   "cool",
+   "That's very cool!",
+   "kk"
+  ],
+  [
+   "🏰",
+   "Tallinn",
+   "تالین (پایتختِ استونی، مرکزِ استانِ هاریو)",
+   "Tallinn on ilus.",
+   "تالین زیباست.",
+   "Tallinn (capital of Estonia)",
+   "Tallinn is beautiful.",
+   "own"
+  ],
+  [
+   "🌾",
+   "Raplamaal",
+   "در استانِ راپلا",
+   "Ma olen täna Raplamaal.",
+   "من امروز در استانِ راپلا هستم.",
+   "in Rapla County",
+   "I am in Rapla County today.",
+   "own"
+  ],
+  [
+   "🌾",
+   "Järvamaal",
+   "در استانِ یِروا",
+   "Ma olen Järvamaal, Paides.",
+   "من در استانِ یِروا هستم، در پایده.",
+   "in Järva County",
+   "I'm in Järva County, in Paide.",
+   "kk"
+  ],
+  [
+   "🌾",
+   "Harjumaal",
+   "در استانِ هاریو (استانِ تالین)",
+   "Tallinn on Harjumaal.",
+   "تالین در استانِ هاریو است.",
+   "in Harju County",
+   "Tallinn is in Harju County.",
+   "own"
+  ],
+  [
+   "📍",
+   "Rapla",
+   "راپلا (شهر؛ مرکزِ استانِ راپلا)",
+   "Rapla on Raplamaal.",
+   "راپلا در استانِ راپلا است.",
+   "Rapla (town)",
+   "Rapla is in Rapla County.",
+   "own"
+  ],
+  [
+   "🌾",
+   "Läänemaal",
+   "در استانِ لِئانه (غربِ استونی)",
+   "Kas sa oled praegu Läänemaal?",
+   "آیا الان در استانِ لِئانه هستی؟",
+   "in Lääne County",
+   "Are you in Lääne County now?",
+   "own"
+  ],
+  [
+   "📍",
+   "Paide",
+   "پایده (شهر؛ مرکزِ استانِ یِروا)",
+   "Paide on Järvamaal.",
+   "پایده در استانِ یِروا است.",
+   "Paide (town)",
+   "Paide is in Järva County.",
+   "own"
+  ],
+  [
+   "🌾",
+   "Viljandimaal",
+   "در استانِ ویلیاندی",
+   "Õpetaja on homme Viljandimaal.",
+   "معلم فردا در استانِ ویلیاندی است.",
+   "in Viljandi County",
+   "The teacher is in Viljandi County tomorrow.",
+   "own"
+  ],
+  [
+   "🌾",
+   "Ida-Virumaal",
+   "در استانِ ایدا-ویرو (شمالِ شرقیِ استونی)",
+   "Direktor on praegu Ida-Virumaal.",
+   "مدیر الان در استانِ ایدا-ویرو است.",
+   "in Ida-Viru County (East Viru)",
+   "The director is in Ida-Viru County now.",
+   "own"
+  ],
+  [
+   "📍",
+   "Haapsalu",
+   "هاپسالو (شهر؛ مرکزِ استانِ لِئانه)",
+   "Haapsalu on Läänemaal.",
+   "هاپسالو در استانِ لِئانه است.",
+   "Haapsalu (town)",
+   "Haapsalu is in Lääne County.",
+   "own"
+  ],
+  [
+   "🌾",
+   "Põlvamaal",
+   "در استانِ پولوا",
+   "Me oleme praegu Põlvamaal.",
+   "ما الان در استانِ پولوا هستیم.",
+   "in Põlva County",
+   "We are in Põlva County now.",
+   "own"
+  ],
+  [
+   "🌾",
+   "Võrumaal",
+   "در استانِ وورو",
+   "Kas sa oled juba Võrumaal?",
+   "آیا دیگر به استانِ وورو رسیده‌ای؟ (به معنای واقعی: آیا دیگر در استانِ وورو هستی؟)",
+   "in Võru County",
+   "Are you already in Võru County?",
+   "own"
+  ],
+  [
+   "📍",
+   "Kuressaare",
+   "کورِسااره (شهر؛ مرکزِ جزیره و استانِ سااره)",
+   "Kuressaare on väga ilus.",
+   "کورِسااره خیلی زیباست.",
+   "Kuressaare (town)",
+   "Kuressaare is very beautiful.",
+   "own"
+  ],
+  [
+   "🌾",
+   "Pärnumaal",
+   "در استانِ پرنو",
+   "Ema on hetkel Pärnumaal.",
+   "مادر فعلاً در استانِ پرنو است.",
+   "in Pärnu County",
+   "Mother is in Pärnu County at the moment.",
+   "own"
+  ],
+  [
+   "🏝️",
+   "Saaremaal",
+   "در سااره‌ما (بزرگ‌ترین جزیرهٔ استونی؛ همچنین نامِ استان)",
+   "Kuressaare on Saaremaal.",
+   "کورِسااره در سااره‌ما است.",
+   "on Saaremaa (Estonia's largest island; also a county)",
+   "Kuressaare is on Saaremaa.",
+   "own"
+  ],
+  [
+   "🏝️",
+   "Hiiumaal",
+   "در هیوما (جزیره؛ همچنین نامِ استان)",
+   "Homme ma olen Hiiumaal.",
+   "فردا من در هیوما هستم.",
+   "on Hiiumaa (an island; also a county)",
+   "Tomorrow I'll be on Hiiumaa.",
+   "own"
+  ],
+  [
+   "📍",
+   "Kärdla",
+   "کِردلا (شهر؛ مرکزِ جزیرهٔ هیوما)",
+   "Kärdla on Hiiumaal.",
+   "کِردلا در هیوما است.",
+   "Kärdla (town)",
+   "Kärdla is on Hiiumaa.",
+   "own"
+  ],
+  [
+   "📍",
+   "Pärnu",
+   "پرنو (شهر؛ مرکزِ استانِ پرنو)",
+   "Pärnu on Pärnumaal.",
+   "پرنو در استانِ پرنو است.",
+   "Pärnu (town)",
+   "Pärnu is in Pärnu County.",
+   "own"
+  ],
+  [
+   "🌾",
+   "Jõgevamaal",
+   "در استانِ یوگِوا",
+   "Isa on täna Jõgevamaal.",
+   "پدر امروز در استانِ یوگِوا است.",
+   "in Jõgeva County",
+   "Father is in Jõgeva County today.",
+   "own"
+  ],
+  [
+   "🌾",
+   "Lääne-Virumaal",
+   "در استانِ لِئانه-ویرو",
+   "Kas te olete Lääne-Virumaal?",
+   "آیا شما در استانِ لِئانه-ویرو هستید؟",
+   "in Lääne-Viru County (West Viru)",
+   "Are you in Lääne-Viru County?",
+   "own"
+  ],
+  [
+   "📍",
+   "Jõgeva",
+   "یوگِوا (شهر؛ مرکزِ استانِ یوگِوا)",
+   "Jõgeva on Jõgevamaal.",
+   "یوگِوا در استانِ یوگِوا است.",
+   "Jõgeva (town)",
+   "Jõgeva is in Jõgeva County.",
+   "own"
+  ],
+  [
+   "📍",
+   "Rakvere",
+   "راکوِره (شهر؛ مرکزِ استانِ لِئانه-ویرو)",
+   "Rakvere on Lääne-Virumaal.",
+   "راکوِره در استانِ لِئانه-ویرو است.",
+   "Rakvere (town)",
+   "Rakvere is in Lääne-Viru County.",
+   "own"
+  ],
+  [
+   "📍",
+   "Jõhvi",
+   "یوهوی (شهر؛ مرکزِ استانِ ایدا-ویرو)",
+   "Jõhvi on Ida-Virumaal.",
+   "یوهوی در استانِ ایدا-ویرو است.",
+   "Jõhvi (town)",
+   "Jõhvi is in Ida-Viru County.",
+   "own"
+  ],
+  [
+   "📍",
+   "Narva",
+   "نارْوا (شهری در مرزِ روسیه، در استانِ ایدا-ویرو)",
+   "Narva on ka Ida-Virumaal.",
+   "نارْوا هم در استانِ ایدا-ویرو است.",
+   "Narva (town on the Russian border)",
+   "Narva is in Ida-Viru County too.",
+   "own"
+  ],
+  [
+   "📍",
+   "Viljandi",
+   "ویلیاندی (شهر؛ مرکزِ استانِ ویلیاندی)",
+   "Viljandi on Viljandimaal.",
+   "ویلیاندی در استانِ ویلیاندی است.",
+   "Viljandi (town)",
+   "Viljandi is in Viljandi County.",
+   "own"
+  ],
+  [
+   "🎓",
+   "Tartu",
+   "تارتو (دومین شهرِ بزرگِ استونی)",
+   "Tartu on huvitav.",
+   "تارتو جالب است.",
+   "Tartu (Estonia's second city)",
+   "Tartu is interesting.",
+   "own"
+  ],
+  [
+   "🌾",
+   "Valgamaal",
+   "در استانِ والگا",
+   "Mu isa on Valgamaal.",
+   "پدرم در استانِ والگا است.",
+   "in Valga County",
+   "My father is in Valga County.",
+   "own"
+  ],
+  [
+   "🌾",
+   "Tartumaal",
+   "در استانِ تارتو",
+   "Tartu on Tartumaal.",
+   "تارتو در استانِ تارتو است.",
+   "in Tartu County",
+   "Tartu is in Tartu County.",
+   "own"
+  ],
+  [
+   "📍",
+   "Valga",
+   "والگا (شهری در مرزِ لتونی؛ مرکزِ استانِ والگا)",
+   "Valga on Valgamaal.",
+   "والگا در استانِ والگا است.",
+   "Valga (town on the Latvian border)",
+   "Valga is in Valga County.",
+   "own"
+  ],
+  [
+   "📍",
+   "Võru",
+   "وورو (شهر؛ مرکزِ استانِ وورو)",
+   "Võru on Võrumaal.",
+   "وورو در استانِ وورو است.",
+   "Võru (town)",
+   "Võru is in Võru County.",
+   "own"
+  ],
+  [
+   "📍",
+   "Põlva",
+   "پولوا (شهر؛ مرکزِ استانِ پولوا)",
+   "Põlva on Põlvamaal.",
+   "پولوا در استانِ پولوا است.",
+   "Põlva (town)",
+   "Põlva is in Põlva County.",
+   "own"
+  ],
+  [
+   "🏠",
+   "elab",
+   "زندگی می‌کند (او)",
+   "Ema elab Tallinnas.",
+   "مادر در تالین زندگی می‌کند.",
+   "lives (he / she)",
+   "Mother lives in Tallinn.",
+   "own"
+  ],
+  [
+   "🎓",
+   "Tartus",
+   "در تارتو",
+   "Isa elab Tartus.",
+   "پدر در تارتو زندگی می‌کند.",
+   "in Tartu",
+   "Father lives in Tartu.",
+   "own"
+  ],
+  [
+   "🏭",
+   "Narvas",
+   "در نارْوا",
+   "Kas sa elad Narvas?",
+   "آیا تو در نارْوا زندگی می‌کنی؟",
+   "in Narva",
+   "Do you live in Narva?",
+   "own"
+  ],
+  [
+   "🏭",
+   "Kohtla-Järvel",
+   "در کوهتلا-یِرْوه (شهری در استانِ ایدا-ویرو)",
+   "Ta elab Kohtla-Järvel.",
+   "او در کوهتلا-یِرْوه زندگی می‌کند.",
+   "in Kohtla-Järve (a town in Ida-Viru County)",
+   "He / she lives in Kohtla-Järve.",
+   "own"
+  ],
+  [
+   "🏢",
+   "Mustamäel",
+   "در موستامه (محله‌ای در تالین)",
+   "Ma elan Mustamäel.",
+   "من در موستامه زندگی می‌کنم.",
+   "in Mustamäe (a district of Tallinn)",
+   "I live in Mustamäe.",
+   "kk"
+  ],
+  [
+   "🏡",
+   "elan",
+   "زندگی می‌کنم",
+   "Ma elan Eestis.",
+   "من در استونی زندگی می‌کنم.",
+   "(I) live",
+   "I live in Estonia.",
+   "own"
+  ],
+  [
+   "🇷🇺",
+   "Moskvas",
+   "در مسکو",
+   "Ma elan Venemaal, Moskvas.",
+   "من در روسیه، در مسکو زندگی می‌کنم.",
+   "in Moscow",
+   "I live in Russia, in Moscow.",
+   "own"
+  ],
+  [
+   "🇱🇻",
+   "Lätis",
+   "در لتونی",
+   "Kas te elate Lätis?",
+   "آیا شما در لتونی زندگی می‌کنید؟",
+   "in Latvia",
+   "Do you live in Latvia?",
+   "own"
+  ],
+  [
+   "🇱🇻",
+   "Riias",
+   "در ریگا",
+   "Ma elan Lätis, Riias.",
+   "من در لتونی، در ریگا زندگی می‌کنم.",
+   "in Riga",
+   "I live in Latvia, in Riga.",
+   "own"
+  ],
+  [
+   "🇫🇮",
+   "Helsingis",
+   "در هلسینکی",
+   "Ma elan Soomes, Helsingis.",
+   "من در فنلاند، در هلسینکی زندگی می‌کنم.",
+   "in Helsinki",
+   "I live in Finland, in Helsinki.",
+   "own"
+  ],
+  [
+   "🇮🇹",
+   "Itaalias",
+   "در ایتالیا",
+   "Ta elab Itaalias.",
+   "او در ایتالیا زندگی می‌کند.",
+   "in Italy",
+   "He / she lives in Italy.",
+   "own"
+  ],
+  [
+   "🇮🇹",
+   "Roomas",
+   "در رُم",
+   "Ma elan Itaalias, Roomas.",
+   "من در ایتالیا، در رُم زندگی می‌کنم.",
+   "in Rome",
+   "I live in Italy, in Rome.",
+   "own"
+  ],
+  [
+   "🇯🇵",
+   "Jaapanis",
+   "در ژاپن",
+   "Kas sa elad Jaapanis?",
+   "آیا تو در ژاپن زندگی می‌کنی؟",
+   "in Japan",
+   "Do you live in Japan?",
+   "own"
+  ],
+  [
+   "🇯🇵",
+   "Tokyos",
+   "در توکیو",
+   "Ma elan Jaapanis, Tokyos.",
+   "من در ژاپن، در توکیو زندگی می‌کنم.",
+   "in Tokyo",
+   "I live in Japan, in Tokyo.",
+   "own"
+  ],
+  [
+   "🇵🇱",
+   "Poolas",
+   "در لهستان",
+   "Isa elab Poolas.",
+   "پدر در لهستان زندگی می‌کند.",
+   "in Poland",
+   "Father lives in Poland.",
+   "own"
+  ],
+  [
+   "🇵🇱",
+   "Varssavis",
+   "در ورشو",
+   "Ma elan Poolas, Varssavis.",
+   "من در لهستان، در ورشو زندگی می‌کنم.",
+   "in Warsaw",
+   "I live in Poland, in Warsaw.",
+   "own"
+  ],
+  [
+   "🏴",
+   "Inglismaal",
+   "در انگلستان",
+   "Kas te elate Inglismaal?",
+   "آیا شما در انگلستان زندگی می‌کنید؟",
+   "in England",
+   "Do you live in England?",
+   "own"
+  ],
+  [
+   "🏴",
+   "Londonis",
+   "در لندن",
+   "Ma elan Inglismaal, Londonis.",
+   "من در انگلستان، در لندن زندگی می‌کنم.",
+   "in London",
+   "I live in England, in London.",
+   "own"
+  ],
+  [
+   "🇨🇳",
+   "Hiinas",
+   "در چین",
+   "Ema elab Hiinas.",
+   "مادر در چین زندگی می‌کند.",
+   "in China",
+   "Mother lives in China.",
+   "own"
+  ],
+  [
+   "🇨🇳",
+   "Pekingis",
+   "در پکن",
+   "Ma elan Hiinas, Pekingis.",
+   "من در چین، در پکن زندگی می‌کنم.",
+   "in Beijing",
+   "I live in China, in Beijing.",
+   "own"
+  ],
+  [
+   "🇱🇹",
+   "Leedus",
+   "در لیتوانی",
+   "Kas sa elad Leedus?",
+   "آیا تو در لیتوانی زندگی می‌کنی؟",
+   "in Lithuania",
+   "Do you live in Lithuania?",
+   "own"
+  ],
+  [
+   "🇱🇹",
+   "Vilniuses",
+   "در ویلنیوس",
+   "Ma elan Leedus, Vilniuses.",
+   "من در لیتوانی، در ویلنیوس زندگی می‌کنم.",
+   "in Vilnius",
+   "I live in Lithuania, in Vilnius.",
+   "own"
+  ],
+  [
+   "🇩🇪",
+   "Saksamaal",
+   "در آلمان",
+   "Õpetaja elab Saksamaal.",
+   "معلم در آلمان زندگی می‌کند.",
+   "in Germany",
+   "The teacher lives in Germany.",
+   "own"
+  ],
+  [
+   "🇩🇪",
+   "Berliinis",
+   "در برلین",
+   "Ma elan Saksamaal, Berliinis.",
+   "من در آلمان، در برلین زندگی می‌کنم.",
+   "in Berlin",
+   "I live in Germany, in Berlin.",
+   "own"
+  ],
+  [
+   "🇪🇸",
+   "Hispaanias",
+   "در اسپانیا",
+   "Kas te elate Hispaanias?",
+   "آیا شما در اسپانیا زندگی می‌کنید؟",
+   "in Spain",
+   "Do you live in Spain?",
+   "own"
+  ],
+  [
+   "🇪🇸",
+   "Madridis",
+   "در مادرید",
+   "Ma elan Hispaanias, Madridis.",
+   "من در اسپانیا، در مادرید زندگی می‌کنم.",
+   "in Madrid",
+   "I live in Spain, in Madrid.",
+   "own"
+  ],
+  [
+   "🇺🇦",
+   "Ukrainas",
+   "در اوکراین",
+   "Direktor elab Ukrainas.",
+   "مدیر در اوکراین زندگی می‌کند.",
+   "in Ukraine",
+   "The director lives in Ukraine.",
+   "own"
+  ],
+  [
+   "🇺🇦",
+   "Kiievis",
+   "در کی‌یف",
+   "Ma elan Ukrainas, Kiievis.",
+   "من در اوکراین، در کی‌یف زندگی می‌کنم.",
+   "in Kyiv",
+   "I live in Ukraine, in Kyiv.",
+   "own"
+  ],
+  [
+   "🇫🇷",
+   "Prantsusmaal",
+   "در فرانسه",
+   "Kas sa elad Prantsusmaal?",
+   "آیا تو در فرانسه زندگی می‌کنی؟",
+   "in France",
+   "Do you live in France?",
+   "own"
+  ],
+  [
+   "🇫🇷",
+   "Pariisis",
+   "در پاریس",
+   "Ma elan Prantsusmaal, Pariisis.",
+   "من در فرانسه، در پاریس زندگی می‌کنم.",
+   "in Paris",
+   "I live in France, in Paris.",
+   "own"
+  ],
+  [
+   "⏳",
+   "ootan",
+   "صبر می‌کنم، منتظر می‌مانم",
+   "Ma ootan siin!",
+   "من اینجا منتظر می‌مانم!",
+   "(I) wait",
+   "I'll wait here!",
+   "kk_opt"
+  ],
+  [
+   "📍",
+   "Paides",
+   "در پایده",
+   "Kas sa elad Paides?",
+   "آیا تو در پایده زندگی می‌کنی؟",
+   "in Paide",
+   "Do you live in Paide?",
+   "own"
+  ],
+  [
+   "🏝️",
+   "Kuressaares",
+   "در کورِسااره",
+   "Homme ma olen Saaremaal, Kuressaares.",
+   "فردا من در سااره‌ما هستم، در کورِسااره.",
+   "in Kuressaare",
+   "Tomorrow I'll be on Saaremaa, in Kuressaare.",
+   "kk"
+  ],
+  [
+   "🌊",
+   "Vaikse ookeani ääres",
+   "کنارِ اقیانوسِ آرام (vaikse = آرامِ، ookeani = اقیانوسِ، ääres = کنارِ)",
+   "Ma olen Vaikse ookeani ääres.",
+   "من کنارِ اقیانوسِ آرام هستم.",
+   "by the Pacific Ocean (vaikse = quiet, ookeani = ocean's, ääres = by)",
+   "I am by the Pacific Ocean.",
+   "kk"
+  ],
+  [
+   "🏙️",
+   "kesklinnas",
+   "در مرکزِ شهر",
+   "Ma elan kesklinnas.",
+   "من در مرکزِ شهر زندگی می‌کنم.",
+   "in the city centre",
+   "I live in the city centre.",
+   "kk"
+  ],
+  [
+   "📮",
+   "aadress",
+   "نشانی، آدرس",
+   "Mis su aadress on?",
+   "آدرست چیست؟",
+   "address",
+   "What is your address?",
+   "kk"
+  ],
+  [
+   "🛣️",
+   "maantee",
+   "جاده (در نامِ خیابان‌ها: خیابان، جاده)",
+   "Siin on Narva maantee.",
+   "اینجا جادهٔ نارْوا است.",
+   "road, highway",
+   "Here is Narva Road.",
+   "own"
+  ],
+  [
+   "🚕",
+   "viin",
+   "می‌برم، می‌رسانم (کسی یا چیزی را به جایی)",
+   "Ma viin su ära.",
+   "من تو را (آنجا) می‌رسانم.",
+   "(I) take (someone somewhere)",
+   "I'll take you there.",
+   "kk"
+  ],
+  [
+   "⏰",
+   "nüüd",
+   "حالا، اکنون",
+   "Tere! Hästi läheb. Ma elan nüüd Mustamäel.",
+   "سلام! خوبم. حالا در موستامه زندگی می‌کنم.",
+   "now",
+   "Hi! I'm doing well. I live in Mustamäe now.",
+   "kk"
+  ],
+  [
+   "😯",
+   "tohoh",
+   "اِ، جدی؟! (تعجب)",
+   "Tohoh! Väga tore!",
+   "جدی؟! خیلی خوب است!",
+   "oho! you don't say!",
+   "You don't say! Great!",
+   "kk"
+  ],
+  [
+   "🏠",
+   "majas",
+   "در خانه، در ساختمان (پایه: maja)",
+   "Ma elan siin majas.",
+   "من در این ساختمان زندگی می‌کنم.",
+   "in the house / building (base: maja)",
+   "I live in this house.",
+   "kk"
+  ],
+  [
+   "🚖",
+   "taksos",
+   "در تاکسی",
+   "Ma olen praegu taksos.",
+   "من الان در تاکسی هستم.",
+   "in a taxi",
+   "I'm in a taxi now.",
+   "own"
+  ],
+  [
+   "🌳",
+   "Sõpruse puiestee",
+   "خیابانِ سوپروسه (نامِ یک خیابان؛ sõpruse = دوستی، puiestee = بلوار)",
+   "Tere! Sõpruse puiestee, palun.",
+   "سلام! خیابانِ سوپروسه، لطفاً.",
+   "Sõpruse Avenue (sõprus = friendship, puiestee = avenue)",
+   "Hello! Sõpruse Avenue, please.",
+   "own"
+  ],
+  [
+   "🚕",
+   "taksojuht",
+   "رانندهٔ تاکسی",
+   "Taksojuht ootab teid.",
+   "رانندهٔ تاکسی منتظرِ شماست.",
+   "taxi driver",
+   "The taxi driver is waiting for you.",
+   "own"
+  ],
+  [
+   "🏛️",
+   "ametnik",
+   "کارمندِ اداره",
+   "Kas te olete ametnik?",
+   "آیا شما کارمندِ اداره هستید؟",
+   "official, clerk",
+   "Are you an official?",
+   "own"
+  ],
+  [
+   "➡️",
+   "järgmine",
+   "بعدی",
+   "Järgmine, palun.",
+   "نفرِ بعدی، لطفاً.",
+   "next",
+   "Next, please.",
+   "kk"
+  ],
+  [
+   "🏞️",
+   "Kalda tee",
+   "خیابانِ کالدا (نامِ یک خیابان؛ kalda = ساحلِ، tee = راه)",
+   "Mu aadress on Kalda tee kümme.",
+   "آدرسِ من خیابانِ کالدا، پلاکِ ده است.",
+   "Kalda Road (kalda = shore's, tee = road)",
+   "My address is 10 Kalda Road.",
+   "own"
+  ],
+  [
+   "🔢",
+   "kolmteist",
+   "سیزده (۱۳)",
+   "Tema aadress on Tartu maantee kolmteist.",
+   "آدرسِ او جادهٔ تارتو، پلاکِ سیزده است.",
+   "thirteen (13)",
+   "His / her address is 13 Tartu Road.",
+   "own"
+  ],
+  [
+   "🔢",
+   "neliteist",
+   "چهارده (۱۴)",
+   "Mu aadress on Pärnu maantee neliteist.",
+   "آدرسِ من جادهٔ پرنو، پلاکِ چهارده است.",
+   "fourteen (14)",
+   "My address is 14 Pärnu Road.",
+   "own"
+  ],
+  [
+   "🔢",
+   "viisteist",
+   "پانزده (۱۵)",
+   "Narva maantee viisteist, palun.",
+   "جادهٔ نارْوا، پلاکِ پانزده، لطفاً.",
+   "fifteen (15)",
+   "15 Narva Road, please.",
+   "own"
+  ],
+  [
+   "🔢",
+   "kuusteist",
+   "شانزده (۱۶)",
+   "Kas su aadress on Valga maantee kuusteist?",
+   "آیا آدرست جادهٔ والگا، پلاکِ شانزده است؟",
+   "sixteen (16)",
+   "Is your address 16 Valga Road?",
+   "own"
+  ],
+  [
+   "🔢",
+   "seitseteist",
+   "هفده (۱۷)",
+   "Võru maantee seitseteist? Selge.",
+   "جادهٔ وورو، پلاکِ هفده؟ فهمیدم.",
+   "seventeen (17)",
+   "17 Võru Road? I see.",
+   "own"
+  ],
+  [
+   "🔢",
+   "kaheksateist",
+   "هجده (۱۸)",
+   "Minu aadress on Jõhvi maantee kaheksateist.",
+   "آدرسِ من جادهٔ یوهوی، پلاکِ هجده است.",
+   "eighteen (18)",
+   "My address is 18 Jõhvi Road.",
+   "own"
+  ],
+  [
+   "🔢",
+   "üheksateist",
+   "نوزده (۱۹)",
+   "Mis kell on? Kell on üheksateist.",
+   "ساعت چند است؟ ساعت نوزده است.",
+   "nineteen (19)",
+   "What time is it? It is nineteen o'clock.",
+   "own"
+  ],
+  [
+   "🔢",
+   "kakskümmend",
+   "بیست (۲۰)",
+   "Rakvere maantee kakskümmend, jah.",
+   "جادهٔ راکوِره، پلاکِ بیست، بله.",
+   "twenty (20)",
+   "20 Rakvere Road, yes.",
+   "own"
+  ],
+  [
+   "🔢",
+   "kolmkümmend",
+   "سی (۳۰)",
+   "Haapsalu maantee kolmkümmend, palun.",
+   "جادهٔ هاپسالو، پلاکِ سی، لطفاً.",
+   "thirty (30)",
+   "30 Haapsalu Road, please.",
+   "own"
+  ],
+  [
+   "🔢",
+   "nelikümmend",
+   "چهل (۴۰)",
+   "Jõgeva maantee nelikümmend.",
+   "جادهٔ یوگِوا، پلاکِ چهل.",
+   "forty (40)",
+   "40 Jõgeva Road.",
+   "own"
+  ],
+  [
+   "🔢",
+   "viiskümmend",
+   "پنجاه (۵۰)",
+   "Kirjuta üles. Minu telefoninumber on viiskümmend üks, viiskümmend seitse, viissada üheksa.",
+   "یادداشت کن. شماره تلفنِ من پنجاه‌ویک، پنجاه‌وهفت، پانصدونه است.",
+   "fifty (50)",
+   "Write this down. My phone number is fifty-one, fifty-seven, five hundred and nine.",
+   "kk"
+  ],
+  [
+   "🔢",
+   "kuuskümmend",
+   "شصت (۶۰)",
+   "Ema aadress on Pärnu maantee kuuskümmend.",
+   "آدرسِ مادر جادهٔ پرنو، پلاکِ شصت است.",
+   "sixty (60)",
+   "Mother's address is 60 Pärnu Road.",
+   "own"
+  ],
+  [
+   "🔢",
+   "seitsekümmend",
+   "هفتاد (۷۰)",
+   "Isa aadress on Narva maantee seitsekümmend.",
+   "آدرسِ پدر جادهٔ نارْوا، پلاکِ هفتاد است.",
+   "seventy (70)",
+   "Father's address is 70 Narva Road.",
+   "own"
+  ],
+  [
+   "🔢",
+   "kaheksakümmend",
+   "هشتاد (۸۰)",
+   "Valga maantee kaheksakümmend.",
+   "جادهٔ والگا، پلاکِ هشتاد.",
+   "eighty (80)",
+   "80 Valga Road.",
+   "own"
+  ],
+  [
+   "🔢",
+   "üheksakümmend",
+   "نود (۹۰)",
+   "Kas teie aadress on Võru maantee üheksakümmend?",
+   "آیا آدرسِ شما جادهٔ وورو، پلاکِ نود است؟",
+   "ninety (90)",
+   "Is your address 90 Võru Road?",
+   "own"
+  ],
+  [
+   "🏙️",
+   "Tallinna",
+   "ِ تالین (شکلِ ملکی؛ Tallinna maantee = جادهٔ تالین)",
+   "Tallinna maantee kakskümmend kaheksa.",
+   "جادهٔ تالین، پلاکِ بیست‌وهشت.",
+   "Tallinn's (genitive; Tallinna maantee = Tallinn Road)",
+   "28 Tallinn Road.",
+   "own"
+  ],
+  [
+   "💯",
+   "sada",
+   "صد (۱۰۰)",
+   "Taksojuht, Rakvere maantee sada kakskümmend kuus, palun!",
+   "آقای راننده، جادهٔ راکوِره، پلاکِ صدوبیست‌وشش، لطفاً!",
+   "(one) hundred (100)",
+   "Driver, 126 Rakvere Road, please!",
+   "own"
+  ],
+  [
+   "🔢",
+   "kakssada",
+   "دویست (۲۰۰)",
+   "Narva maantee kakssada üksteist.",
+   "جادهٔ نارْوا، پلاکِ دویست‌ویازده.",
+   "two hundred (200)",
+   "211 Narva Road.",
+   "own"
+  ],
+  [
+   "🔢",
+   "kolmsada",
+   "سیصد (۳۰۰)",
+   "Mu aadress on Jõhvi maantee kolmsada.",
+   "آدرسِ من جادهٔ یوهوی، پلاکِ سیصد است.",
+   "three hundred (300)",
+   "My address is 300 Jõhvi Road.",
+   "own"
+  ],
+  [
+   "🔢",
+   "nelisada",
+   "چهارصد (۴۰۰)",
+   "Võru maantee nelisada neli.",
+   "جادهٔ وورو، پلاکِ چهارصدوچهار.",
+   "four hundred (400)",
+   "404 Võru Road.",
+   "own"
+  ],
+  [
+   "🔢",
+   "viissada",
+   "پانصد (۵۰۰)",
+   "Haapsalu maantee viissada, palun.",
+   "جادهٔ هاپسالو، پلاکِ پانصد، لطفاً.",
+   "five hundred (500)",
+   "500 Haapsalu Road, please.",
+   "own"
+  ],
+  [
+   "🔢",
+   "kuussada",
+   "ششصد (۶۰۰)",
+   "Tartu maantee kuussada kuusteist.",
+   "جادهٔ تارتو، پلاکِ ششصدوشانزده.",
+   "six hundred (600)",
+   "616 Tartu Road.",
+   "own"
+  ],
+  [
+   "🔢",
+   "seitsesada",
+   "هفتصد (۷۰۰)",
+   "Kas see on Pärnu maantee seitsesada?",
+   "آیا این جادهٔ پرنو، پلاکِ هفتصد است؟",
+   "seven hundred (700)",
+   "Is this 700 Pärnu Road?",
+   "own"
+  ],
+  [
+   "🔢",
+   "kaheksasada",
+   "هشتصد (۸۰۰)",
+   "Õpetaja aadress on Jõgeva maantee kaheksasada.",
+   "آدرسِ معلم جادهٔ یوگِوا، پلاکِ هشتصد است.",
+   "eight hundred (800)",
+   "The teacher's address is 800 Jõgeva Road.",
+   "own"
+  ],
+  [
+   "🔢",
+   "üheksasada",
+   "نهصد (۹۰۰)",
+   "Narva maantee üheksasada üheksakümmend üheksa.",
+   "جادهٔ نارْوا، پلاکِ نهصدونودونه.",
+   "nine hundred (900)",
+   "999 Narva Road.",
+   "own"
+  ],
+  [
+   "🔢",
+   "tuhat",
+   "هزار (۱۰۰۰)",
+   "Kuus tuhat? See on palju!",
+   "شش هزار؟ زیاد است!",
+   "(one) thousand (1000)",
+   "Six thousand? That's a lot!",
+   "own"
+  ],
+  [
+   "🇱🇻",
+   "Riia",
+   "ریگا (پایتختِ لتونی)؛ Riia maantee = جادهٔ ریگا",
+   "Riia maantee kakssada kaheksakümmend kaks.",
+   "جادهٔ ریگا، پلاکِ دویست‌وهشتادودو.",
+   "Riga (capital of Latvia); Riia maantee = Riga Road",
+   "282 Riga Road.",
+   "own"
+  ],
+  [
+   "🇷🇺",
+   "Peterburi",
+   "(سن) پترزبورگ (شهری در روسیه)؛ Peterburi maantee = جادهٔ پترزبورگ",
+   "Peterburi maantee kakssada üheksateist.",
+   "جادهٔ پترزبورگ، پلاکِ دویست‌ونوزده.",
+   "St Petersburg; Peterburi maantee = St Petersburg Road",
+   "219 St Petersburg Road.",
+   "own"
+  ],
+  [
+   "🙅",
+   "ela",
+   "(ei ela =) زندگی نمی‌کنم / نمی‌کنی / … (شکلِ منفی، برای همه یکی)؛ و امری: زندگی کن!",
+   "Ei, ma ei ela kesklinnas.",
+   "نه، من در مرکزِ شهر زندگی نمی‌کنم.",
+   "(ei ela =) don't live (negative form, the same for every person); also: live!",
+   "No, I don't live in the city centre.",
+   "own"
+  ],
+  [
+   "🏘️",
+   "naaber",
+   "همسایه",
+   "Siin jah. Ma olen sinu naaber.",
+   "بله، همین‌جا. من همسایه‌ات هستم.",
+   "neighbour",
+   "Here, yes. I am your neighbour.",
+   "kk"
+  ],
+  [
+   "💐",
+   "ilusad",
+   "زیبا (جمع؛ مفرد: ilus)",
+   "Ilusad roosid.",
+   "رزهای زیبا.",
+   "beautiful (plural; singular: ilus)",
+   "Beautiful roses.",
+   "kk"
+  ],
+  [
+   "🌹",
+   "roosid",
+   "گل‌های رز (جمعِ roos)",
+   "Ilusad punased roosid!",
+   "چه رزهای قرمزِ زیبایی!",
+   "roses (plural of roos)",
+   "Beautiful red roses!",
+   "kk"
+  ],
+  [
+   "💐",
+   "lillemüüja",
+   "گل‌فروش",
+   "Lillemüüja on noor.",
+   "گل‌فروش جوان است.",
+   "florist",
+   "The florist is young.",
+   "own"
+  ],
+  [
+   "🔴",
+   "punased",
+   "قرمز (جمع؛ مفرد: punane)",
+   "Roosid on punased.",
+   "رزها قرمز هستند.",
+   "red (plural; singular: punane)",
+   "The roses are red.",
+   "own"
+  ],
+  [
+   "🛍️",
+   "soovite",
+   "میل دارید، می‌خواهید (به «شما»؛ مؤدبانه)",
+   "Kas te soovite kohvi?",
+   "قهوه میل دارید؟",
+   "(you, plural / formal) would like, wish",
+   "Would you like some coffee?",
+   "own"
+  ],
+  [
+   "🤔",
+   "hmm",
+   "هوم… (در حالِ فکر کردن)",
+   "Hmm. Miks ka mitte?",
+   "هوم. چرا که نه؟",
+   "hm",
+   "Hmm. Why not?",
+   "kk"
+  ],
+  [
+   "❓",
+   "miks",
+   "چرا",
+   "Miks sa ei tule?",
+   "چرا نمی‌آیی؟",
+   "why",
+   "Why aren't you coming?",
+   "own"
+  ],
+  [
+   "🚫",
+   "mitte",
+   "نه (در «Miks ka mitte?» = چرا که نه؟)",
+   "Kohvi? Miks ka mitte!",
+   "قهوه؟ چرا که نه!",
+   "not (in \"Miks ka mitte?\" = why not?)",
+   "Coffee? Why not!",
+   "own"
+  ],
+  [
+   "⚠️",
+   "liiga",
+   "زیادی، بیش از حد",
+   "Te räägite liiga kiiresti.",
+   "شما زیادی تند صحبت می‌کنید.",
+   "too (much)",
+   "You're speaking too fast.",
+   "kk"
+  ],
+  [
+   "⚡",
+   "kiiresti",
+   "تند، سریع",
+   "Sa räägid liiga kiiresti.",
+   "تو زیادی تند حرف می‌زنی.",
+   "fast, quickly",
+   "You're speaking too fast.",
+   "kk"
+  ],
+  [
+   "📕",
+   "raamat",
+   "کتاب",
+   "See raamat on huvitav.",
+   "این کتاب جالب است.",
+   "book",
+   "This book is interesting.",
+   "own"
+  ],
+  [
+   "🆕",
+   "uus",
+   "نو، جدید",
+   "Ma olen teie uus õpetaja.",
+   "من معلمِ جدیدِ شما هستم.",
+   "new",
+   "I am your new teacher.",
+   "own"
+  ],
+  [
+   "❔",
+   "mida",
+   "چه، چه چیزی (شکلِ مفعولیِ mis)",
+   "Mida? Korda palun!",
+   "چی؟ لطفاً تکرار کن!",
+   "what (partitive of mis)",
+   "What? Repeat that, please!",
+   "kk"
+  ],
+  [
+   "🔤",
+   "sõna",
+   "کلمه",
+   "Mida see sõna tähendab?",
+   "این کلمه یعنی چه؟",
+   "word",
+   "What does this word mean?",
+   "kk"
+  ],
+  [
+   "💡",
+   "tähendab",
+   "یعنی، معنی می‌دهد",
+   "Mida tähendab „kompvekid“?",
+   "«kompvekid» یعنی چه؟",
+   "means",
+   "What does \"kompvekid\" mean?",
+   "kk"
+  ],
+  [
+   "🍬",
+   "kompvekid",
+   "آب‌نبات‌ها، شکلات‌ها (جمعِ kompvek)",
+   "Kompvekid on kommid.",
+   "«kompvekid» همان آب‌نبات‌ها (kommid) است.",
+   "sweets, candies (plural of kompvek)",
+   "\"Kompvekid\" are candies.",
+   "kk"
+  ],
+  [
+   "🍭",
+   "kommid",
+   "آب‌نبات‌ها (جمعِ komm)",
+   "Kommid on siin.",
+   "آب‌نبات‌ها اینجا هستند.",
+   "sweets, candies (plural of komm)",
+   "The sweets are here.",
+   "own"
+  ],
+  [
+   "🐢",
+   "aeglasemalt",
+   "آهسته‌تر",
+   "Aeglasemalt, palun!",
+   "آهسته‌تر، لطفاً!",
+   "more slowly",
+   "Slower, please!",
+   "kk"
+  ],
+  [
+   "✍️",
+   "kirjuta",
+   "بنویس! (امری به «تو»)؛ ei kirjuta = نمی‌نویسم / …",
+   "Kirjuta mulle!",
+   "به من بنویس!",
+   "write! (to one person); ei kirjuta = don't write",
+   "Write to me!",
+   "kk_opt"
+  ],
+  [
+   "⬆️",
+   "üles",
+   "بالا (در «üles kirjutama» = یادداشت کردن)",
+   "Kirjuta üles!",
+   "یادداشت کن! (به معنای واقعی: بالا بنویس!)",
+   "up (in \"üles kirjutama\" = to write down)",
+   "Write it down!",
+   "kk"
+  ],
+  [
+   "✋",
+   "oota",
+   "صبر کن! (امری به «تو»)",
+   "Oota, ütle uuesti.",
+   "صبر کن، دوباره بگو.",
+   "wait! (to one person)",
+   "Wait, say that again.",
+   "kk"
+  ],
+  [
+   "💬",
+   "ütle",
+   "بگو! (امری به «تو»)",
+   "Ütle uuesti, palun!",
+   "لطفاً دوباره بگو!",
+   "say! (to one person)",
+   "Say that again, please!",
+   "kk"
+  ],
+  [
+   "🔁",
+   "uuesti",
+   "دوباره",
+   "Helista mulle uuesti!",
+   "دوباره به من زنگ بزن!",
+   "again",
+   "Call me again!",
+   "own"
+  ],
+  [
+   "0️⃣",
+   "null",
+   "صفر",
+   "Viis üks viis seitse viis null üheksa.",
+   "پنج، یک، پنج، هفت، پنج، صفر، نه.",
+   "zero",
+   "Five one five seven five zero nine.",
+   "kk"
+  ],
+  [
+   "✅",
+   "õigesti",
+   "درست",
+   "Kas nii on õigesti?",
+   "آیا این‌طوری درست است؟",
+   "correctly, right",
+   "Is this correct?",
+   "kk"
+  ],
+  [
+   "🍀",
+   "õnne",
+   "خوشبختی، شانس (در «Palju õnne!» = تبریک می‌گویم!)",
+   "Palju õnne sünnipäevaks!",
+   "تولدت مبارک!",
+   "luck, happiness (in \"Palju õnne!\" = congratulations!)",
+   "Happy birthday!",
+   "kk"
+  ],
+  [
+   "🎂",
+   "sünnipäevaks",
+   "برای تولد (پایه: sünnipäev = تولد)",
+   "Ema, palju õnne sünnipäevaks!",
+   "مامان، تولدت مبارک!",
+   "for (the) birthday (base: sünnipäev = birthday)",
+   "Mom, happy birthday!",
+   "own"
+  ],
+  [
+   "🔄",
+   "korda",
+   "تکرار کن! (امری به «تو»)",
+   "Korda, palun!",
+   "لطفاً تکرار کن!",
+   "repeat! (to one person)",
+   "Repeat that, please!",
+   "kk"
+  ],
+  [
+   "🧪",
+   "proovige",
+   "امتحان کنید! (امری به «شما»)",
+   "Proovige palun kohvi!",
+   "لطفاً قهوه را امتحان کنید!",
+   "try! (to several people / formal)",
+   "Please try the coffee!",
+   "own"
+  ],
+  [
+   "🩶",
+   "hall",
+   "خاکستری",
+   "Isa koer on hall.",
+   "سگِ پدر خاکستری است.",
+   "grey",
+   "Father's dog is grey.",
+   "own"
+  ],
+  [
+   "💚",
+   "roheline",
+   "سبز",
+   "See komm on roheline.",
+   "این آب‌نبات سبز است.",
+   "green",
+   "This sweet is green.",
+   "own"
+  ],
+  [
+   "🩷",
+   "roosa",
+   "صورتی",
+   "roosa roos",
+   "رزِ صورتی",
+   "pink",
+   "a pink rose",
+   "kk_opt"
+  ],
+  [
+   "🧡",
+   "oranž",
+   "نارنجی",
+   "See arvuti on oranž.",
+   "این کامپیوتر نارنجی است.",
+   "orange",
+   "This computer is orange.",
+   "own"
+  ],
+  [
+   "💙",
+   "sinine",
+   "آبی",
+   "sinine õhupall",
+   "بادکنکِ آبی",
+   "blue",
+   "a blue balloon",
+   "kk"
+  ],
+  [
+   "🤎",
+   "pruun",
+   "قهوه‌ای",
+   "Koer on pruun.",
+   "سگ قهوه‌ای است.",
+   "brown",
+   "The dog is brown.",
+   "own"
+  ],
+  [
+   "💜",
+   "lilla",
+   "بنفش",
+   "lilla õhupall",
+   "بادکنکِ بنفش",
+   "purple",
+   "a purple balloon",
+   "kk"
+  ],
+  [
+   "❤️",
+   "punane",
+   "قرمز",
+   "punane roos",
+   "رزِ قرمز",
+   "red",
+   "a red rose",
+   "kk"
+  ],
+  [
+   "🤍",
+   "valge",
+   "سفید",
+   "valge roos",
+   "رزِ سفید",
+   "white",
+   "a white rose",
+   "kk_opt"
+  ],
+  [
+   "💛",
+   "kollane",
+   "زرد",
+   "kollane õhupall",
+   "بادکنکِ زرد",
+   "yellow",
+   "a yellow balloon",
+   "kk"
+  ],
+  [
+   "🖤",
+   "must",
+   "سیاه",
+   "Mu koer on must.",
+   "سگِ من سیاه است.",
+   "black",
+   "My dog is black.",
+   "own"
+  ],
+  [
+   "🟨",
+   "tumekollane",
+   "زردِ تیره",
+   "Puder on tumekollane.",
+   "فرنی زردِ تیره است.",
+   "dark yellow",
+   "The porridge is dark yellow.",
+   "own"
+  ],
+  [
+   "🎨",
+   "kirju",
+   "رنگارنگ، رنگ‌به‌رنگ",
+   "Õpetaja koer on kirju.",
+   "سگِ معلم رنگارنگ (ابلق) است.",
+   "multicoloured, mottled",
+   "The teacher's dog is multicoloured.",
+   "own"
+  ],
+  [
+   "🦓",
+   "triibuline",
+   "راه‌راه",
+   "See komm on triibuline.",
+   "این آب‌نبات راه‌راه است.",
+   "striped",
+   "This sweet is striped.",
+   "own"
+  ],
+  [
+   "🟥",
+   "tumepunane",
+   "قرمزِ تیره",
+   "Minu arvuti on tumepunane.",
+   "کامپیوترِ من قرمزِ تیره است.",
+   "dark red",
+   "My computer is dark red.",
+   "own"
+  ],
+  [
+   "🟦",
+   "tumesinine",
+   "آبیِ تیره، سُرمه‌ای",
+   "Minu raamat on tumesinine.",
+   "کتابِ من آبیِ تیره است.",
+   "dark blue",
+   "My book is dark blue.",
+   "own"
+  ],
+  [
+   "🌸",
+   "helepunane",
+   "قرمزِ روشن",
+   "Õpetaja raamat on helepunane.",
+   "کتابِ معلم قرمزِ روشن است.",
+   "light red",
+   "The teacher's book is light red.",
+   "own"
+  ],
+  [
+   "🌼",
+   "lilleline",
+   "گل‌دار (با نقشِ گل)",
+   "Ema arvuti on lilleline.",
+   "کامپیوترِ مادر گل‌دار است.",
+   "flowery, floral",
+   "Mother's computer is flowery.",
+   "own"
+  ],
+  [
+   "🩵",
+   "helesinine",
+   "آبیِ روشن",
+   "Kas sinu arvuti on helesinine?",
+   "آیا کامپیوترِ تو آبیِ روشن است؟",
+   "light blue",
+   "Is your computer light blue?",
+   "own"
+  ],
+  [
+   "🏁",
+   "ruuduline",
+   "چهارخانه",
+   "See raamat on ruuduline.",
+   "این کتاب چهارخانه است.",
+   "checkered",
+   "This book is checkered.",
+   "own"
+  ],
+  [
+   "🐞",
+   "täpiline",
+   "خال‌خالی",
+   "Mu koer on täpiline.",
+   "سگِ من خال‌خالی است.",
+   "spotted",
+   "My dog is spotted.",
+   "own"
+  ],
+  [
+   "🌕",
+   "helekollane",
+   "زردِ روشن",
+   "See komm on helekollane.",
+   "این آب‌نبات زردِ روشن است.",
+   "light yellow",
+   "This sweet is light yellow.",
+   "own"
+  ],
+  [
+   "🎈",
+   "õhupall",
+   "بادکنک",
+   "valge õhupall",
+   "بادکنکِ سفید",
+   "balloon",
+   "a white balloon",
+   "kk"
+  ],
+  [
+   "🤍",
+   "valged",
+   "سفید (جمع؛ مفرد: valge)",
+   "valged õhupallid",
+   "بادکنک‌های سفید",
+   "white (plural; singular: valge)",
+   "white balloons",
+   "kk"
+  ],
+  [
+   "🎈",
+   "õhupallid",
+   "بادکنک‌ها (جمعِ õhupall)",
+   "punased õhupallid",
+   "بادکنک‌های قرمز",
+   "balloons (plural of õhupall)",
+   "red balloons",
+   "kk"
+  ],
+  [
+   "🩷",
+   "roosad",
+   "صورتی (جمع؛ مفرد: roosa)",
+   "roosad roosid",
+   "رزهای صورتی",
+   "pink (plural; singular: roosa)",
+   "pink roses",
+   "kk"
+  ],
+  [
+   "💜",
+   "lillad",
+   "بنفش (جمع؛ مفرد: lilla)",
+   "lillad õhupallid",
+   "بادکنک‌های بنفش",
+   "purple (plural; singular: lilla)",
+   "purple balloons",
+   "kk"
+  ],
+  [
+   "💙",
+   "sinised",
+   "آبی (جمع؛ مفرد: sinine)",
+   "sinised kommid",
+   "آب‌نبات‌های آبی",
+   "blue (plural; singular: sinine)",
+   "blue sweets",
+   "kk"
+  ],
+  [
+   "💚",
+   "rohelised",
+   "سبز (جمع؛ مفرد: roheline)",
+   "rohelised kommid",
+   "آب‌نبات‌های سبز",
+   "green (plural; singular: roheline)",
+   "green sweets",
+   "kk_opt"
+  ],
+  [
+   "💛",
+   "kollased",
+   "زرد (جمع؛ مفرد: kollane)",
+   "kollased roosid",
+   "رزهای زرد",
+   "yellow (plural; singular: kollane)",
+   "yellow roses",
+   "kk_opt"
+  ],
+  [
+   "🌹",
+   "roos",
+   "گلِ رز",
+   "Roos on väga ilus.",
+   "رز خیلی زیباست.",
+   "rose",
+   "The rose is very beautiful.",
+   "own"
+  ],
+  [
+   "💬",
+   "ütelge",
+   "بگویید! (امری به «شما»)",
+   "Ütelge uuesti, palun!",
+   "لطفاً دوباره بگویید!",
+   "say! (to several people / formal)",
+   "Say that again, please!",
+   "kk"
+  ],
+  [
+   "🔄",
+   "korrake",
+   "تکرار کنید! (امری به «شما»)",
+   "Korrake, palun!",
+   "لطفاً تکرار کنید!",
+   "repeat! (to several people / formal)",
+   "Repeat that, please!",
+   "kk"
+  ],
+  [
+   "🫵",
+   "sind",
+   "تو را (مفعول)",
+   "Ma ootan sind.",
+   "من منتظرِ تو هستم.",
+   "you (object; one person)",
+   "I'm waiting for you.",
+   "own"
+  ],
+  [
+   "🙋",
+   "mind",
+   "مرا، من را (مفعول)",
+   "Oota mind!",
+   "منتظرم بمان! (صبر کن تا من هم بیایم!)",
+   "me (object)",
+   "Wait for me!",
+   "own"
+  ],
+  [
+   "👌",
+   "saan",
+   "می‌گیرم؛ «Ma saan aru» = می‌فهمم",
+   "Jah, ma saan aru.",
+   "بله، می‌فهمم.",
+   "(I) get; \"Ma saan aru\" = I understand",
+   "Yes, I understand.",
+   "own"
+  ],
+  [
+   "✍️",
+   "kirjutan",
+   "می‌نویسم",
+   "Ma kirjutan üles.",
+   "یادداشت می‌کنم.",
+   "(I) write",
+   "I'm writing it down.",
+   "own"
+  ],
+  [
+   "✍️",
+   "kirjutad",
+   "می‌نویسی",
+   "Kas sa kirjutad üles?",
+   "آیا یادداشت می‌کنی؟",
+   "(you) write",
+   "Are you writing it down?",
+   "own"
+  ],
+  [
+   "🚕",
+   "vii",
+   "ببر! (امری به «تو»)؛ ei vii = نمی‌برم / …",
+   "Ära vii mind ära!",
+   "مرا (آنجا) نبر!",
+   "take! (to one person); ei vii = don't take",
+   "Don't take me there!",
+   "own"
+  ],
+  [
+   "🤝",
+   "sõbrake",
+   "رفیق، دوستِ عزیز (خودمانی و مهربان؛ پایه: sõber = دوست)",
+   "Tere, sõbrake!",
+   "سلام رفیق!",
+   "buddy, (little) friend (base: sõber = friend)",
+   "Hello, buddy!",
+   "kk"
+  ],
+  [
+   "🗣️",
+   "keeles",
+   "به زبانِ …، در زبانِ … (eesti keeles = به استونیایی)",
+   "Kuidas see on eesti keeles?",
+   "این به استونیایی چه می‌شود؟",
+   "in (a) language (eesti keeles = in Estonian)",
+   "How do you say this in Estonian?",
+   "own"
+  ],
+  [
+   "👎",
+   "kehvasti",
+   "بد، ضعیف (= halvasti)",
+   "Halvasti! Kehvasti!",
+   "بد! خیلی بد!",
+   "poorly, badly (= halvasti)",
+   "Bad! Poorly!",
+   "kk"
+  ],
+  [
+   "🙋",
+   "mul",
+   "پیشِ من (کوتاهِ minul). «Mul läheb halvasti» = حالم بد است",
+   "Mul läheb halvasti.",
+   "حالم بد است.",
+   "at me, for me (short of minul)",
+   "I'm not doing well.",
+   "kk"
+  ]
+ ],
+ "extra": [],
+ "gloss": {},
+ "gloss_en": {},
+ "opposites": {},
+ "groups": [
+  {
+   "fa": "3.1 · حالت چطور است؟",
+   "et": "Kuidas läheb?",
+   "en": "How are you?",
+   "chapter": "3.1",
+   "pages": [
+    [
+     "läheb",
+     "hästi",
+     "küsimast",
+     "sinul",
+     "elad",
+     "normaalselt",
+     "elate",
+     "suurepäraselt"
+    ],
+    [
+     "arst",
+     "patsient",
+     "tore",
+     "sul",
+     "halvasti",
+     "pea",
+     "valutab",
+     "paha"
+    ],
+    [
+     "lugu"
+    ],
+    [
+     "kah",
+     "elu",
+     "ah",
+     "oh"
+    ]
+   ]
+  },
+  {
+   "fa": "3.2 · کجایی؟",
+   "et": "Kus sa oled?",
+   "en": "Where are you?",
+   "chapter": "3.2",
+   "pages": [
+    [
+     "Tallinnas",
+     "no",
+     "kus",
+     "praegu",
+     "vahva",
+     "Soomes",
+     "hallo",
+     "kuuleb"
+    ],
+    [
+     "hetkel",
+     "Eestis",
+     "Venemaal",
+     "Sillamäel",
+     "sekretär",
+     "täna",
+     "ootab",
+     "teid"
+    ],
+    [
+     "pagan",
+     "Aafrikas",
+     "rääkida",
+     "lahe"
+    ],
+    [
+     "Tallinn",
+     "Raplamaal",
+     "Järvamaal",
+     "Harjumaal",
+     "Rapla",
+     "Läänemaal",
+     "Paide",
+     "Viljandimaal"
+    ],
+    [
+     "Ida-Virumaal",
+     "Haapsalu",
+     "Põlvamaal",
+     "Võrumaal",
+     "Kuressaare",
+     "Pärnumaal",
+     "Saaremaal",
+     "Hiiumaal"
+    ],
+    [
+     "Kärdla",
+     "Pärnu",
+     "Jõgevamaal",
+     "Lääne-Virumaal",
+     "Jõgeva",
+     "Rakvere",
+     "Jõhvi",
+     "Narva"
+    ],
+    [
+     "Viljandi",
+     "Tartu",
+     "Valgamaal",
+     "Tartumaal",
+     "Valga",
+     "Võru",
+     "Põlva",
+     "elab"
+    ],
+    [
+     "Tartus",
+     "Narvas",
+     "Kohtla-Järvel",
+     "Mustamäel",
+     "elan",
+     "Moskvas",
+     "Lätis",
+     "Riias"
+    ],
+    [
+     "Helsingis",
+     "Itaalias",
+     "Roomas",
+     "Jaapanis",
+     "Tokyos",
+     "Poolas",
+     "Varssavis",
+     "Inglismaal"
+    ],
+    [
+     "Londonis",
+     "Hiinas",
+     "Pekingis",
+     "Leedus",
+     "Vilniuses",
+     "Saksamaal",
+     "Berliinis",
+     "Hispaanias"
+    ],
+    [
+     "Madridis",
+     "Ukrainas",
+     "Kiievis",
+     "Prantsusmaal",
+     "Pariisis",
+     "ootan",
+     "Paides",
+     "Kuressaares"
+    ],
+    [
+     "Vaikse ookeani ääres"
+    ]
+   ]
+  },
+  {
+   "fa": "3.3 · کجا زندگی می‌کنی؟",
+   "et": "Kus sa elad?",
+   "en": "Where do you live?",
+   "chapter": "3.3",
+   "pages": [
+    [
+     "kesklinnas",
+     "aadress",
+     "maantee",
+     "viin",
+     "nüüd",
+     "tohoh",
+     "majas",
+     "taksos"
+    ],
+    [
+     "Sõpruse puiestee",
+     "taksojuht",
+     "ametnik",
+     "järgmine",
+     "Kalda tee"
+    ],
+    [
+     "kolmteist",
+     "neliteist",
+     "viisteist",
+     "kuusteist",
+     "seitseteist",
+     "kaheksateist",
+     "üheksateist",
+     "kakskümmend"
+    ],
+    [
+     "kolmkümmend",
+     "nelikümmend",
+     "viiskümmend",
+     "kuuskümmend",
+     "seitsekümmend",
+     "kaheksakümmend",
+     "üheksakümmend",
+     "Tallinna"
+    ],
+    [
+     "sada",
+     "kakssada",
+     "kolmsada",
+     "nelisada",
+     "viissada",
+     "kuussada",
+     "seitsesada",
+     "kaheksasada"
+    ],
+    [
+     "üheksasada",
+     "tuhat",
+     "Riia",
+     "Peterburi",
+     "ela",
+     "naaber"
+    ]
+   ]
+  },
+  {
+   "fa": "3.4 · ببخشید، چی گفتید؟",
+   "et": "Kuidas, palun?",
+   "en": "Excuse me?",
+   "chapter": "3.4",
+   "pages": [
+    [
+     "ilusad",
+     "roosid",
+     "lillemüüja",
+     "punased",
+     "soovite",
+     "hmm",
+     "miks",
+     "mitte"
+    ],
+    [
+     "liiga",
+     "kiiresti",
+     "raamat",
+     "uus",
+     "mida",
+     "sõna",
+     "tähendab",
+     "kompvekid"
+    ],
+    [
+     "kommid",
+     "aeglasemalt",
+     "kirjuta",
+     "üles",
+     "oota",
+     "ütle",
+     "uuesti",
+     "null"
+    ],
+    [
+     "õigesti",
+     "õnne",
+     "sünnipäevaks",
+     "korda",
+     "proovige",
+     "hall",
+     "roheline",
+     "roosa"
+    ],
+    [
+     "oranž",
+     "sinine",
+     "pruun",
+     "lilla",
+     "punane",
+     "valge",
+     "kollane",
+     "must"
+    ],
+    [
+     "tumekollane",
+     "kirju",
+     "triibuline",
+     "tumepunane",
+     "tumesinine",
+     "helepunane",
+     "lilleline",
+     "helesinine"
+    ],
+    [
+     "ruuduline",
+     "täpiline",
+     "helekollane"
+    ],
+    [
+     "õhupall",
+     "valged",
+     "õhupallid",
+     "roosad",
+     "lillad",
+     "sinised",
+     "rohelised",
+     "kollased"
+    ],
+    [
+     "roos"
+    ],
+    [
+     "ütelge",
+     "korrake"
+    ],
+    [
+     "sind",
+     "mind",
+     "saan",
+     "kirjutan",
+     "kirjutad",
+     "vii",
+     "sõbrake",
+     "keeles"
+    ],
+    [
+     "kehvasti",
+     "mul"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "h": "توضیح: «حالت چطور است؟» ([[Kuidas läheb?]])",
+   "p": [
+    "سه راه برای پرسیدنِ حال: [[Kuidas läheb?]] (عمومی)، [[Kuidas sul läheb?]] (به یک نفر، خودمانی)، و [[Kuidas elad?]] / [[Kuidas elate?]] (به معنای واقعی: «چطور زندگی می‌کنی / می‌کنید؟»). [[elate]] برای چند نفر یا رسمی است.",
+    "جواب‌ها، از خوب به بد: [[Suurepäraselt!]] (عالی) ← [[Väga hästi!]] (خیلی خوب) ← [[Hästi!]] (خوب) ← [[Normaalselt!]] یا [[Pole viga!]] (بد نیست) ← [[Läheb kah.]] (می‌گذرد) ← [[Halvasti!]] (بد).",
+    "بعد از جواب، حالِ طرف را بپرس: [[Tänan küsimast, hästi. Aga sinul?]] — یا رسمی: [[Aga teie?]]. اگر حالِ کسی بد است، بگو: [[Paha lugu!]] (چه بد!)."
+   ],
+   "table": {
+    "head": [
+     "سؤال",
+     "جواب"
+    ],
+    "cols": [
+     "ex",
+     "ex"
+    ],
+    "rows": [
+     [
+      [
+       "Kuidas läheb?",
+       "حالت چطور است؟",
+       "How are you?"
+      ],
+      [
+       "Hästi!",
+       "خوب!",
+       "Fine!"
+      ]
+     ],
+     [
+      [
+       "Kuidas sul läheb?",
+       "حالت چطور است؟ (به یک نفر)",
+       "How are you? (one person)"
+      ],
+      [
+       "Väga hästi!",
+       "خیلی خوب!",
+       "Very well!"
+      ]
+     ],
+     [
+      [
+       "Kuidas elad?",
+       "حالت چطور است؟ (به یک نفر)",
+       "How are you? (one person)"
+      ],
+      [
+       "Normaalselt!",
+       "معمولی!",
+       "OK!"
+      ]
+     ],
+     [
+      [
+       "Kuidas elate?",
+       "حالتان چطور است؟ (رسمی یا جمع)",
+       "How are you? (plural / formal)"
+      ],
+      [
+       "Suurepäraselt!",
+       "عالی!",
+       "Wonderful!"
+      ]
+     ],
+     [
+      [
+       "Aga sinul?",
+       "تو چطور؟",
+       "And you?"
+      ],
+      [
+       "Halvasti. Pea valutab.",
+       "بد. سرم درد می‌کند.",
+       "Terrible. I have a headache."
+      ]
+     ]
+    ]
+   },
+   "after": "lugu",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: «در …» با ‎-s‎ و ‎-l‎ ([[Kus sa oled?]])",
+   "p": [
+    "برای «در …» به آخرِ نامِ جا ‎-s‎ اضافه می‌شود: [[Tartu]] ← [[Tartus]]، [[Soome]] ← [[Soomes]]، [[Eesti]] ← [[Eestis]]. سؤال: [[Kus sa oled?]] (کجایی؟) — جواب: [[Ma olen Tartus.]]",
+    "نام‌هایی که به ‎-maa‎ («سرزمین») تمام می‌شوند ‎-l‎ می‌گیرند: [[Venemaal]]، [[Saksamaal]]، [[Inglismaal]]، [[Prantsusmaal]]، و همهٔ استان‌ها: [[Harjumaal]]، [[Saaremaal]]. چند شهر هم ‎-l‎ می‌گیرند و باید جدا حفظشان کرد: [[Sillamäel]]، [[Mustamäel]]، [[Kohtla-Järvel]].",
+    "‎-s‎ و ‎-l‎ به «شکلِ ملکی» (genitiiv) اضافه می‌شوند، برای همین گاهی آخرِ کلمه پیش از آن عوض می‌شود: [[Tallinn]] ← [[Tallinna]] + s = [[Tallinnas]]، [[London]] ← [[Londonis]]، [[Vilnius]] ← [[Vilniuses]]. شکلِ درست را همراهِ هر نام یاد بگیر."
+   ],
+   "table": {
+    "head": [
+     "‎-s‎",
+     "‎-l‎"
+    ],
+    "cols": [
+     "ex",
+     "ex"
+    ],
+    "rows": [
+     [
+      [
+       "Ma olen Tallinnas.",
+       "من در تالین هستم.",
+       "I'm in Tallinn."
+      ],
+      [
+       "Ma olen Venemaal.",
+       "من در روسیه هستم.",
+       "I'm in Russia."
+      ]
+     ],
+     [
+      [
+       "Ma olen Soomes.",
+       "من در فنلاند هستم.",
+       "I'm in Finland."
+      ],
+      [
+       "Ma olen Saaremaal.",
+       "من در سااره‌ما هستم.",
+       "I'm on Saaremaa."
+      ]
+     ],
+     [
+      [
+       "Ma olen Eestis.",
+       "من در استونی هستم.",
+       "I'm in Estonia."
+      ],
+      [
+       "Ma olen Sillamäel.",
+       "من در سیلامه هستم.",
+       "I'm in Sillamäe."
+      ]
+     ],
+     [
+      [
+       "Ma olen Tartus.",
+       "من در تارتو هستم.",
+       "I'm in Tartu."
+      ],
+      [
+       "Ma olen Harjumaal.",
+       "من در استانِ هاریو هستم.",
+       "I'm in Harju County."
+      ]
+     ]
+    ]
+   },
+   "after": "lahe",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: عددهای ۱۱ تا ۹۹ ([[kuusteist]] یا [[kuuskümmend]]؟)",
+   "p": [
+    "۱۱ تا ۱۹ = عدد + ‎-teist‎: [[üksteist]] (۱۱)، [[kaksteist]] (۱۲)، [[kolmteist]] (۱۳)، … [[üheksateist]] (۱۹).",
+    "دهگان‌ها = عدد + ‎-kümmend‎: [[kakskümmend]] (۲۰)، [[kolmkümmend]] (۳۰)، … [[üheksakümmend]] (۹۰). [[kümme]] خودش ۱۰ است.",
+    "عددِ دورقمی = دهگان + یکان، جدا از هم: [[kakskümmend üks]] (۲۱)، [[viiskümmend seitse]] (۵۷).",
+    "دقت کن: [[kuusteist]] (۱۶) و [[kuuskümmend]] (۶۰) شبیهِ هم‌اند. ‎-teist‎ یعنی «ده به اضافهٔ …» و ‎-kümmend‎ یعنی «… تا ده»."
+   ],
+   "table": {
+    "head": [
+     "‎-teist‎",
+     "‎-kümmend‎"
+    ],
+    "cols": [
+     "ex",
+     "ex"
+    ],
+    "rows": [
+     [
+      [
+       "kaksteist",
+       "دوازده (۱۲)",
+       "twelve (12)"
+      ],
+      [
+       "kakskümmend",
+       "بیست (۲۰)",
+       "twenty (20)"
+      ]
+     ],
+     [
+      [
+       "kolmteist",
+       "سیزده (۱۳)",
+       "thirteen (13)"
+      ],
+      [
+       "kolmkümmend",
+       "سی (۳۰)",
+       "thirty (30)"
+      ]
+     ],
+     [
+      [
+       "neliteist",
+       "چهارده (۱۴)",
+       "fourteen (14)"
+      ],
+      [
+       "nelikümmend",
+       "چهل (۴۰)",
+       "forty (40)"
+      ]
+     ],
+     [
+      [
+       "viisteist",
+       "پانزده (۱۵)",
+       "fifteen (15)"
+      ],
+      [
+       "viiskümmend",
+       "پنجاه (۵۰)",
+       "fifty (50)"
+      ]
+     ],
+     [
+      [
+       "kuusteist",
+       "شانزده (۱۶)",
+       "sixteen (16)"
+      ],
+      [
+       "kuuskümmend",
+       "شصت (۶۰)",
+       "sixty (60)"
+      ]
+     ],
+     [
+      [
+       "seitseteist",
+       "هفده (۱۷)",
+       "seventeen (17)"
+      ],
+      [
+       "seitsekümmend",
+       "هفتاد (۷۰)",
+       "seventy (70)"
+      ]
+     ],
+     [
+      [
+       "kaheksateist",
+       "هجده (۱۸)",
+       "eighteen (18)"
+      ],
+      [
+       "kaheksakümmend",
+       "هشتاد (۸۰)",
+       "eighty (80)"
+      ]
+     ],
+     [
+      [
+       "üheksateist",
+       "نوزده (۱۹)",
+       "nineteen (19)"
+      ],
+      [
+       "üheksakümmend",
+       "نود (۹۰)",
+       "ninety (90)"
+      ]
+     ]
+    ]
+   },
+   "after": "Kalda tee",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: صد و هزار ([[kuussada]] و [[kuus tuhat]])",
+   "p": [
+    "صدگان‌ها = عدد + [[sada]]، سرهم نوشته می‌شوند: [[kakssada]] (۲۰۰)، [[kuussada]] (۶۰۰)، [[üheksasada]] (۹۰۰). [[sada]] به‌تنهایی = ۱۰۰.",
+    "هزار = [[tuhat]]. هزارگان‌ها جدا نوشته می‌شوند: [[kaks tuhat]] (۲۰۰۰)، [[kuus tuhat]] (۶۰۰۰).",
+    "عددِ بزرگ از بزرگ به کوچک خوانده می‌شود: [[sada kakskümmend kuus]] (۱۲۶)، [[üheksasada üheksakümmend üheksa]] (۹۹۹).",
+    "نشانی در استونی: اول نامِ خیابان، بعد شماره: [[Narva maantee viisteist]] (Narva maantee 15). [[maantee]] = جاده، [[puiestee]] = بلوار، [[tee]] = راه."
+   ],
+   "table": {
+    "head": [
+     "‎-sada‎",
+     "tuhat"
+    ],
+    "cols": [
+     "ex",
+     "ex"
+    ],
+    "rows": [
+     [
+      [
+       "sada",
+       "صد (۱۰۰)",
+       "one hundred (100)"
+      ],
+      [
+       "tuhat",
+       "هزار (۱۰۰۰)",
+       "one thousand (1000)"
+      ]
+     ],
+     [
+      [
+       "kakssada",
+       "دویست (۲۰۰)",
+       "two hundred (200)"
+      ],
+      [
+       "kaks tuhat",
+       "دو هزار (۲۰۰۰)",
+       "two thousand (2000)"
+      ]
+     ],
+     [
+      [
+       "kuussada",
+       "ششصد (۶۰۰)",
+       "six hundred (600)"
+      ],
+      [
+       "kuus tuhat",
+       "شش هزار (۶۰۰۰)",
+       "six thousand (6000)"
+      ]
+     ],
+     [
+      [
+       "seitsesada",
+       "هفتصد (۷۰۰)",
+       "seven hundred (700)"
+      ],
+      [
+       "seitse tuhat",
+       "هفت هزار (۷۰۰۰)",
+       "seven thousand (7000)"
+      ]
+     ],
+     [
+      [
+       "üheksasada",
+       "نهصد (۹۰۰)",
+       "nine hundred (900)"
+      ],
+      [
+       "üheksa tuhat",
+       "نه هزار (۹۰۰۰)",
+       "nine thousand (9000)"
+      ]
+     ]
+    ]
+   },
+   "after": "Tallinna",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: جمع ([[punased roosid]] = رزهای قرمز)",
+   "p": [
+    "جمعِ اسم = شکلِ ملکی (genitiiv) + ‎-d‎: [[roos]] ← [[roosid]]، [[komm]] ← [[kommid]]، [[õhupall]] ← [[õhupallid]].",
+    "برخلافِ فارسی، صفت هم با اسم جمع می‌شود: [[punane roos]] ← [[punased roosid]]، [[ilus roos]] ← [[ilusad roosid]].",
+    "صفت‌های ‎-ne‎ در جمع ‎-sed‎ می‌شوند: [[punane]] ← [[punased]]، [[sinine]] ← [[sinised]]، [[roheline]] ← [[rohelised]]، [[kollane]] ← [[kollased]]. صفت‌هایی که به ‎-a‎ یا ‎-e‎ تمام می‌شوند فقط ‎-d‎ می‌گیرند: [[roosa]] ← [[roosad]]، [[lilla]] ← [[lillad]]، [[valge]] ← [[valged]]."
+   ],
+   "table": {
+    "head": [
+     "یکی",
+     "چندتا"
+    ],
+    "cols": [
+     "ex",
+     "ex"
+    ],
+    "rows": [
+     [
+      [
+       "punane roos",
+       "رزِ قرمز",
+       "a red rose"
+      ],
+      [
+       "punased roosid",
+       "رزهای قرمز",
+       "red roses"
+      ]
+     ],
+     [
+      [
+       "valge õhupall",
+       "بادکنکِ سفید",
+       "a white balloon"
+      ],
+      [
+       "valged õhupallid",
+       "بادکنک‌های سفید",
+       "white balloons"
+      ]
+     ],
+     [
+      [
+       "sinine komm",
+       "آب‌نباتِ آبی",
+       "a blue sweet"
+      ],
+      [
+       "sinised kommid",
+       "آب‌نبات‌های آبی",
+       "blue sweets"
+      ]
+     ],
+     [
+      [
+       "roosa roos",
+       "رزِ صورتی",
+       "a pink rose"
+      ],
+      [
+       "roosad roosid",
+       "رزهای صورتی",
+       "pink roses"
+      ]
+     ],
+     [
+      [
+       "ilus roos",
+       "رزِ زیبا",
+       "a beautiful rose"
+      ],
+      [
+       "ilusad roosid",
+       "رزهای زیبا",
+       "beautiful roses"
+      ]
+     ]
+    ]
+   },
+   "after": "helekollane",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: «ببخشید، چی گفتید؟» ([[Kuidas, palun?]])",
+   "p": [
+    "وقتی چیزی را نفهمیدی: [[Kuidas, palun?]] (ببخشید، چی؟) یا کوتاه: [[Mida?]] (چی؟). [[Ma ei saa aru.]] = نمی‌فهمم.",
+    "درخواست از یک نفر (خودمانی) با امریِ «تو» است؛ از چند نفر یا رسمی با ‎-ge‎ یا ‎-ke‎: [[Korda!]] ← [[Korrake!]]، [[Ütle uuesti!]] ← [[Ütelge uuesti!]]. [[palun]] آن را مؤدبانه می‌کند.",
+    "[[Te räägite liiga kiiresti.]] = شما زیادی تند صحبت می‌کنید. [[Aeglasemalt, palun!]] = آهسته‌تر، لطفاً! [[Mida see sõna tähendab?]] = این کلمه یعنی چه؟ [[Kas nii on õigesti?]] = این‌طوری درست است؟"
+   ],
+   "table": {
+    "head": [
+     "به «تو»",
+     "به «شما»"
+    ],
+    "cols": [
+     "ex",
+     "ex"
+    ],
+    "rows": [
+     [
+      [
+       "Korda, palun!",
+       "لطفاً تکرار کن!",
+       "Repeat, please!"
+      ],
+      [
+       "Korrake, palun!",
+       "لطفاً تکرار کنید!",
+       "Repeat, please! (plural / formal)"
+      ]
+     ],
+     [
+      [
+       "Ütle uuesti!",
+       "دوباره بگو!",
+       "Say it again!"
+      ],
+      [
+       "Ütelge uuesti!",
+       "دوباره بگویید!",
+       "Say it again! (plural / formal)"
+      ]
+     ],
+     [
+      [
+       "Oota!",
+       "صبر کن!",
+       "Wait!"
+      ],
+      [
+       "Oodake!",
+       "صبر کنید!",
+       "Wait! (plural / formal)"
+      ]
+     ],
+     [
+      [
+       "Kirjuta üles!",
+       "یادداشت کن!",
+       "Write it down!"
+      ],
+      [
+       "Kirjutage üles!",
+       "یادداشت کنید!",
+       "Write it down! (plural / formal)"
+      ]
+     ],
+     [
+      [
+       "Proovi!",
+       "امتحان کن!",
+       "Try!"
+      ],
+      [
+       "Proovige!",
+       "امتحان کنید!",
+       "Try! (plural / formal)"
+      ]
+     ],
+     [
+      [
+       "Sa räägid liiga kiiresti.",
+       "تو زیادی تند حرف می‌زنی.",
+       "You speak too fast."
+      ],
+      [
+       "Te räägite liiga kiiresti.",
+       "شما زیادی تند صحبت می‌کنید.",
+       "You speak too fast. (plural / formal)"
+      ]
+     ]
+    ]
+   },
+   "after": "roos",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  },
+  {
+   "h": "توضیح: «می‌فهمی؟» ([[Kas sa saad aru?]])",
+   "p": [
+    "[[aru saama]] = فهمیدن. فعلِ [[saama]] صرف می‌شود و [[aru]] ثابت می‌ماند: [[Ma saan aru.]] (می‌فهمم)، [[Ma ei saa aru.]] (نمی‌فهمم)، [[Kas sa saad aru?]] (می‌فهمی؟)، [[Saa aru!]] (بفهم!).",
+    "دو فعلِ دوتکه‌ای دیگر: [[üles kirjutama]] (یادداشت کردن) و [[ära viima]] (بردن، رساندن): [[Ma kirjutan üles.]]، [[Ma ei kirjuta üles.]]، [[Kirjuta üles!]] — [[Ma viin su ära.]]، [[Ma ei vii sind ära.]]، [[Ära vii mind ära!]]",
+    "مفعول در جملهٔ مثبت [[su]] است (کوتاهِ [[sinu]])، اما در جملهٔ منفی و در «نکن!» [[sind]] یا [[mind]] (partitiiv): [[Ma viin su ära.]] ولی [[Ma ei vii sind ära.]] در [[Ära vii mind ära!]] اولین [[ära]] یعنی «نکن» و دومی تکهٔ دومِ فعلِ [[ära viima]] است."
+   ],
+   "table": {
+    "head": [
+     "مثبت",
+     "منفی"
+    ],
+    "cols": [
+     "ex",
+     "ex"
+    ],
+    "rows": [
+     [
+      [
+       "Ma saan aru.",
+       "من می‌فهمم.",
+       "I understand."
+      ],
+      [
+       "Ma ei saa aru.",
+       "من نمی‌فهمم.",
+       "I don't understand."
+      ]
+     ],
+     [
+      [
+       "Sa saad aru.",
+       "تو می‌فهمی.",
+       "You understand."
+      ],
+      [
+       "Sa ei saa aru.",
+       "تو نمی‌فهمی.",
+       "You don't understand."
+      ]
+     ],
+     [
+      [
+       "Ta saab aru.",
+       "او می‌فهمد.",
+       "He / she understands."
+      ],
+      [
+       "Ta ei saa aru.",
+       "او نمی‌فهمد.",
+       "He / she doesn't understand."
+      ]
+     ],
+     [
+      [
+       "Me saame aru.",
+       "ما می‌فهمیم.",
+       "We understand."
+      ],
+      [
+       "Me ei saa aru.",
+       "ما نمی‌فهمیم.",
+       "We don't understand."
+      ]
+     ],
+     [
+      [
+       "Te saate aru.",
+       "شما می‌فهمید.",
+       "You understand. (plural / formal)"
+      ],
+      [
+       "Te ei saa aru.",
+       "شما نمی‌فهمید.",
+       "You don't understand. (plural / formal)"
+      ]
+     ],
+     [
+      [
+       "Nad saavad aru.",
+       "آن‌ها می‌فهمند.",
+       "They understand."
+      ],
+      [
+       "Nad ei saa aru.",
+       "آن‌ها نمی‌فهمند.",
+       "They don't understand."
+      ]
+     ],
+     [
+      [
+       "Ma kirjutan üles.",
+       "یادداشت می‌کنم.",
+       "I'm writing it down."
+      ],
+      [
+       "Ma ei kirjuta üles.",
+       "یادداشت نمی‌کنم.",
+       "I'm not writing it down."
+      ]
+     ],
+     [
+      [
+       "Ma viin su ära.",
+       "تو را (آنجا) می‌رسانم.",
+       "I'll take you there."
+      ],
+      [
+       "Ma ei vii sind ära.",
+       "تو را (آنجا) نمی‌برم.",
+       "I won't take you there."
+      ]
+     ]
+    ]
+   },
+   "after": "korrake",
+   "p2": [
+    "این توضیح را خودم نوشته‌ام، به جای ویدیوی گرامرِ Keeleklikk با همین موضوع (آن ویدیو از اینجا دیده نمی‌شود)."
+   ]
+  }
+ ],
+ "gec_note": {
+  "_numbers": "TartuNLP GEC rewrites house numbers as digits or ordinals (kolmeteistkümnes, seitsmesada); Estonian addresses use cardinals (Keeleklikk 3.4.8 reads a phone number the same way), and Vabamorf rejects 'seitsmesada' while accepting 'seitsesada'; kept as cardinal words, because the lesson teaches the number words.",
+  "_X on Ymaal": "GEC prefers 'asub' (is located) in 'Rapla on Raplamaal.'; 'on' is correct and is the pattern of Keeleklikk's own exercise 3.2.18 ('Rapla on' + 'Raplamaal'); kept.",
+  "_two sentences": "GEC drops the second sentence of a two-sentence item ('Kas pea valutab? Paha lugu.' -> 'Kas pea valutab?'); each sentence alone passes.",
+  "Ma olen täna Raplamaal.": "GEC changes the county to the town (Raplas), a change of meaning, not of grammar; Raplamaal is correct (in Rapla County); kept.",
+  "Ma olen praegu taksos.": "GEC proposes 'takso juures' (by the taxi), another meaning; 'taksos' (in the taxi) is Keeleklikk's own form (3.3.6 'Taksos.'); kept.",
+  "Ah, läheb kah.": "Keeleklikk's own line (3.1.15); 'kah' is the spoken form of 'ka'; kept.",
+  "Homme ma olen Saaremaal, Kuressaares.": "Keeleklikk's own line (3.2.22); GEC only reorders the words; kept.",
+  "Kas nii on õigesti?": "Keeleklikk's own line (3.4.8); kept.",
+  "Korda, palun!": "Keeleklikk's own line (3.4.11, with the comma; 3.4.10 has it without); kept."
+ }
+}
