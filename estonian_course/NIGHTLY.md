@@ -380,3 +380,10 @@ request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present
   TartuNLP MT also mistranslates them (kandik, põll, kulp, kaas). Check meanings against a
   dictionary, not MT alone, and record every rejected GEC rewrite in gec_note.
 - The quiz contains every card including work words: answer button, skip, no repeats.
+- (2026-12-27, user request) The word list is grouped by topic: lesson key `list_cats`
+  = {"kk": [[Persian heading, [words]], ...], "work": [...]}. Every word of the lesson must be in
+  exactly one group, or tools/video.py stops the build. Groups used in lesson 1: greetings,
+  times of day, "... bekhair" wishes, farewells, please/thanks, apologies, yes/no, family,
+  people, jobs, weekdays, months, when-words, numbers, clock, verbs, adjectives with opposites,
+  quantity, food and drink, question words, pronouns, small words, interjections.
+  Write list_cats for every new lesson.

@@ -388,12 +388,31 @@ def word_list(les, ui, items, pron):
     row = lambda w: {"et": w[1], "pron": pron(w[1]), "fa": w[2], "x": w[1] in extra}
     n_x = sum(w[1] in extra for w in kk)
     head = ui["list_kk"].format(les["unit"], len(kk) - n_x) + (ui["list_extra"].format(n_x) if n_x else "")
-    secs = [{"h": head, "rows": [row(w) for w in kk]}]
-    if wk:
-        secs.append({"h": ui["list_work"].format(len(wk)), "rows": [row(w) for w in wk]})
-    for i, sec in enumerate(secs):
-        items.append({"slide": {"type": "list", "title_fa": ui["list_title"], "note_fa": ui["list_note"],
-                                "sections": [sec], "tag": ui["list_tag"], "part": f"{i + 1} / {len(secs)}"},
+    parts = [(head, kk, "kk")] + ([(ui["list_work"].format(len(wk)), wk, "work")] if wk else [])
+    cats = les.get("list_cats")
+    pages = []
+    for h, ws, key in parts:
+        if not cats:
+            pages.append({"head": h, "sections": [{"h": "", "rows": [row(w) for w in ws]}]})
+            continue
+        # Topic groups chosen by hand in the lesson file; every word must sit in exactly one of them.
+        by_et = {w[1]: w for w in ws}
+        placed = [et for _, ets in cats[key] for et in ets]
+        wrong = sorted(set(placed) ^ set(by_et)) + sorted({et for et in placed if placed.count(et) > 1})
+        if wrong:
+            raise SystemExit(f"list_cats[{key!r}] does not hold every word exactly once: {wrong}")
+        n = 0
+        secs = []
+        for ch, ets in cats[key]:
+            rs = []
+            for et in ets:
+                n += 1
+                rs.append(dict(row(by_et[et]), n=n))
+            secs.append({"h": f"{ch} ({len(rs)})", "rows": rs})
+        pages.append({"head": h, "sections": secs, "cats": True})
+    for i, pg in enumerate(pages):
+        items.append({"slide": dict(pg, type="list", title_fa=ui["list_title"], note_fa=ui["list_note"],
+                                    tag=ui["list_tag"], part=f"{i + 1} / {len(pages)}"),
                       "plan": [("sil", 1.0)], "kind": "list"})
 
 
