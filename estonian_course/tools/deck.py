@@ -156,7 +156,7 @@ def main():
     title_et, title_fa = (extra[2], extra[3]) if extra else (syl[n]["title_et"], syl[n]["title_fa"])
     meta = {"num": n, "title_et": title_et, "title_fa": title_fa,
             "version": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
-            "ui": {k: v for k, v in ui.items() if k.startswith(("quiz_", "sent_", "extra_")) or k == "gloss_head"}}
+            "ui": {k: v for k, v in ui.items() if k.startswith(("quiz_", "sent_", "extra_", "jump_")) or k == "gloss_head"}}
     tpl = (COURSE / "tools" / "deck_template.html").read_text(encoding="utf-8")
     data = json.dumps({"meta": meta, "pages": pages, "say": say}, ensure_ascii=False).replace("</", "<\\/")
     html = tpl.replace("__TITLE__", f"Keeleklikk tund {n} (arhiiv)" if extra else f"Eesti keel – tund {n}").replace("__DATA__", data)

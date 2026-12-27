@@ -401,3 +401,7 @@ request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present
 - Before adding a sentence: Vabamorf spellcheck, Tartu GEC and MT. GEC wrongly rewrites
   "Augustis joon ma ..." to "jood ma" and "Reisisaatja" to "Reisijuhile"; GEC is right that
   "palju" takes the plural partitive with countable nouns (palju banaane, not banaani).
+- (2026-12-27, learner) Quiz: "👁 جواب" and "بعدی ⏭" sit right under the typing box (on a phone they
+  were below the keyboard, behind the bottom bar). "👁 جواب" writes the answer into the box. Top bar and
+  start screen have "📝 آزمون" (jump to the quiz) and "📋 لغت‌ها" (jump to the word list); labels in
+  ui.json jump_*.

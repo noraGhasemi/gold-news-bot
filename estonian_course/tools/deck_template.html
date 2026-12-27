@@ -28,6 +28,11 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 .top h1{min-width:0;flex:0 1 auto}.top .meta{min-width:0;flex:0 1 auto}.top .meta #count{flex:none;direction:ltr;unicode-bidi:isolate}
 .top .meta .tag{min-width:0;overflow:hidden;text-overflow:ellipsis;unicode-bidi:isolate}
 .tag{font-family:Vazirmatn,sans-serif}
+.jump{display:flex;gap:6px;flex:none}
+.jump button{font:600 14px Vazirmatn,sans-serif;min-height:34px;padding:0 10px;border-radius:9px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer;white-space:nowrap}
+.start button.alt{background:var(--soft);color:var(--ink);border:1px solid var(--line);font-size:17px;min-height:50px}
+.qtop button{font-size:16px}
+@media (max-width:640px){.top{flex-wrap:wrap;row-gap:6px}.top .meta .tag{display:none}.jump{order:3;width:100%;justify-content:center}.jump button{flex:1}}
 .bar{height:3px;background:var(--line)}
 .bar i{display:block;height:100%;width:0;background:var(--blue);transition:width .2s}
 .track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
@@ -196,6 +201,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 <header class="top">
   <h1 id="title"></h1>
   <div class="meta"><span class="tag" id="tag"></span><span id="count"></span></div>
+  <div class="jump"><button type="button" id="jList" class="fa"></button><button type="button" id="jQuiz" class="fa"></button></div>
 </header>
 <div class="bar"><i id="prog"></i></div>
 <main class="track" id="track"></main>
@@ -209,6 +215,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
   <div class="note" id="ver"></div>
   <p class="fa">تا وقتی روی هر صفحه هستید، صدا تکرار می‌شود: کلمه یک بار آرام و یک بار با سرعت معمولی، بعد جمله یک بار آرام و یک بار با سرعت معمولی (اگر متضاد دارد، همین کار برای متضاد)، با ۲ ثانیه فاصله؛ سپس ۵ ثانیه مکث و دوباره از اول. با دکمه‌ها یا کشیدن انگشت صفحه را عوض کنید.</p>
   <button id="go" class="fa">▶ شروع</button>
+  <button id="goQuiz" class="fa alt"></button>
   <span class="note fa">صدا: صدای مصنوعی استونیایی دانشگاه تارتو (گوینده: mari)</span>
 </div>
 
@@ -385,6 +392,19 @@ document.getElementById('go').onclick = () => {
   document.getElementById('start').hidden = true;
   ui(); loop(cur);
 };
+// jump straight to the word list or to the quiz, from the top bar or the start screen (learner, 2026-12-27)
+function jumpTo(kind) {
+  const i = P.findIndex(p => p.kind === kind);
+  if (i < 0) return;
+  started = true; playing = false; stop();
+  document.getElementById('start').hidden = true;
+  go(i); ui();
+}
+const jq = document.getElementById('jQuiz'), jl = document.getElementById('jList'), gq = document.getElementById('goQuiz');
+jq.textContent = UI.jump_quiz; jl.textContent = UI.jump_list; gq.textContent = UI.jump_quiz_start;
+jq.onclick = () => jumpTo('quiz'); gq.onclick = () => jumpTo('quiz'); jl.onclick = () => jumpTo('list');
+if (!P.some(p => p.kind === 'list')) jl.hidden = true;
+if (!P.some(p => p.kind === 'quiz')) { jq.hidden = true; gq.hidden = true; }
 document.addEventListener('keydown', e => {
   if (e.target.closest && e.target.closest('input')) return;
   if (e.key === 'ArrowRight') go(cur + 1);
@@ -435,11 +455,11 @@ if (QP && qbox) {
     qbox.innerHTML = `<div class="qn">${at + 1} / ${order.length}</div><div class="emo">${esc(q.emoji)}</div>
       <div class="qfa fa">${esc(q.fa)}</div>${q.en ? `<div class="qen en">${esc(q.en)}</div>` : ''}
       <input class="qin" id="qin" type="text" dir="ltr" lang="et" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="${esc(U.quiz_placeholder)}">
+      <div class="qb qtop"><button id="qshow">${esc(U.quiz_answer)}</button><button id="qnext">${esc(U.quiz_next_skip)}</button><button class="main" id="qok">${esc(U.quiz_check)}</button>${q.audio ? `<button id="qlisten">${esc(U.quiz_listen)}</button>` : ''}</div>
+      <div class="fb fa" id="qfb" aria-live="polite"></div>
       <div class="qtools"><button type="button" id="qmic">${esc(U.quiz_mic)}</button><button type="button" id="qkbd"></button></div>
       <div class="alts" id="qalts"></div>
-      <div class="kb" id="qkb">${KB.map(r => `<div class="kr">${r.map(k => `<button type="button" data-k="${k}"${k === ' ' ? ' class="sp"' : k.length > 1 ? ' class="wide"' : 'õäöüšž'.includes(k) ? ' class="et"' : ''}>${k === ' ' ? 'space' : k}</button>`).join('')}</div>`).join('')}</div>
-      <div class="fb fa" id="qfb" aria-live="polite"></div>
-      <div class="qb"><button class="main" id="qok">${esc(U.quiz_check)}</button>${q.audio ? `<button id="qlisten">${esc(U.quiz_listen)}</button>` : ''}<button id="qshow">${esc(U.quiz_answer)}</button><button id="qnext">${esc(U.quiz_next_skip)}</button></div>`;
+      <div class="kb" id="qkb">${KB.map(r => `<div class="kr">${r.map(k => `<button type="button" data-k="${k}"${k === ' ' ? ' class="sp"' : k.length > 1 ? ' class="wide"' : 'õäöüšž'.includes(k) ? ' class="et"' : ''}>${k === ' ' ? 'space' : k}</button>`).join('')}</div>`).join('')}</div>`;
     const inp = document.getElementById('qin');
     let shift = false;
     const setShift = v => { shift = v; qbox.querySelectorAll('#qkb button').forEach(b => {
@@ -526,6 +546,7 @@ if (QP && qbox) {
       return;
     }
     answered = true; inp.readOnly = true;
+    if (skip) inp.value = q.et;
     if (!skip && got === want) {
       right++; inp.classList.add('ok');
       fb.innerHTML = `<span class="good">✓ ${esc(U.quiz_right)}</span><span class="ans">${esc(q.et)}</span>`;
