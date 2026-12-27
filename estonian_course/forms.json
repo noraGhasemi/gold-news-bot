@@ -961,7 +961,8 @@
   "Palju õnne sünnipäevaks!||sünnipäevaks": "sg tr_for",
   "Ema, palju õnne sünnipäevaks!||sünnipäevaks": "sg tr_for",
   "Kas sa elad Paides?||Paides": "sg in",
-  "Ma olen Järvamaal, Paides.||Paides": "sg in"
+  "Ma olen Järvamaal, Paides.||Paides": "sg in",
+  "Anna mulle kohvi, palun!||kohvi": "sg p"
  },
  "fixed_forms": {
   "hommikust": {

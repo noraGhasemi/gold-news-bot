@@ -146,6 +146,11 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 .lcats{columns:3 300px;column-gap:22px;direction:rtl}
 .lcat{break-inside:avoid;margin:0 0 14px;padding:8px 10px 4px;border:1px solid var(--line);border-radius:10px}
 .lcat .li{direction:ltr}
+.li .ls{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;padding-inline-start:2.6em;font-size:14px}
+.li .se{color:var(--et);font-family:"Noto Sans",sans-serif;direction:ltr;unicode-bidi:isolate;cursor:pointer}
+.li .se::after{content:'🔊';font-size:.65em;margin-inline-start:4px;opacity:.5;font-style:normal}
+.li .sp{font-size:12px;color:var(--pr)}
+.li .sf{margin-inline-start:auto;text-align:right}
 .lc{font-weight:700;font-size:clamp(15px,2.1vh,18px);color:var(--blue);padding-bottom:4px;border-bottom:2px solid var(--line)}
 .li{display:flex;align-items:baseline;gap:8px;padding:5px 2px;border-bottom:1px solid var(--line);flex-wrap:wrap}
 .li .n{color:var(--pr);font-size:12px;min-width:2.2em;text-align:end}
@@ -269,7 +274,7 @@ function card(p) {
     ${w.extra ? `<div class="xtag fa">${esc(UI.extra_tag || '')}</div>` : ''}${w.review ? `<div class="xtag fa">${esc(UI.extra_review || '')}</div>` : ''}<div class="gm"><span class="fa">${esc(w.fa)}</span> · <bdi class="en">${esc(w.en)}</bdi></div>
     ${w.sent_et ? `<div class="gs"><div class="et" data-say="${esc(w.sent_et)}">${esc(w.sent_et)}</div><div class="pr">${esc(w.sent_pron)}</div><div class="fa">${esc(w.sent_fa)}</div><div class="en">${esc(w.sent_en)}</div>${w.sent_src ? `<div class="src fa">${esc(w.sent_src === 'kk' ? (UI.sent_kk || '') : w.sent_src === 'kk_opt' ? (UI.sent_kk_opt || '') : (UI.sent_own || ''))}</div>` : ''}${bdHtml(w.bd)}</div>` : ''}</div>`).join('')}${glossHtml(p.gloss)}</div>`;
   if (p.kind === 'list') {
-    const li = (w, i) => `<div class="li"><span class="n">${w.n || i + 1}</span>${w.x ? '<span class="xs" title="extra">+</span>' : ''}<span class="et" data-say="${esc(w.et)}">${esc(w.et)}</span><span class="pr" dir="rtl">${esc(w.pron)}</span><span class="fa">${esc(w.fa)}</span></div>`;
+    const li = (w, i) => `<div class="li"><span class="n">${w.n || i + 1}</span>${w.x ? '<span class="xs" title="extra">+</span>' : ''}<span class="et" data-say="${esc(w.et)}">${esc(w.et)}</span><span class="pr" dir="rtl">${esc(w.pron)}</span><span class="fa">${esc(w.fa)}</span>${w.s_et ? `<div class="ls"><span class="se" data-say="${esc(w.s_et)}">${esc(w.s_et)}</span><span class="sp" dir="rtl">${esc(w.s_pron)}</span><span class="sf fa">${esc(w.s_fa)}</span></div>` : ''}</div>`;
     const body = p.cats
       ? `<div class="lcats">${p.sections.map(sec => `<div class="lcat"><div class="lc fa">${esc(sec.h)}</div>${sec.rows.map(li).join('')}</div>`).join('')}</div>`
       : p.sections.map(sec => `<div class="lgrid">${sec.rows.map(li).join('')}</div>`).join('');

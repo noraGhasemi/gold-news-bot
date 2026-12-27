@@ -219,6 +219,32 @@ def format8(path, lesson):
                 seen_before[w[1]] = set(shown)
     sents = []
     rows = lesson["words"] + extra + work
+    merged = lesson.get("merged", {})
+    phrases = lesson.get("phrases", {})
+    forms_here = {w[1] for w in rows}
+    for f, ph in phrases.items():
+        if f not in forms_here or len(ph) != 3 or f.lower() not in {t.lower() for t in et_tokens(ph[0])}:
+            problems.append(f"phrase for {f!r} must be [phrase containing the form, fa, en]: {ph}")
+    for f, host in merged.items():
+        if f not in forms_here or host not in phrases or f.lower() not in {t.lower() for t in et_tokens(phrases[host][0])}:
+            problems.append(f"merged form {f!r} must sit inside the phrase of {host!r}")
+    whole = None
+    if lesson.get("list_cats"):
+        # (learner, 2026-12-27) the lesson opens with the list of all its words, so a sentence may use any
+        # word of the lesson; every word shown has its own everyday sentence, never just the word itself
+        whole = known | {w[1].lower() for w in rows} | {t.lower() for w in rows for t in et_tokens(w[1])}
+        whole |= {t.lower() for ph in phrases.values() for t in et_tokens(ph[0])}
+        for w in rows:
+            if w[1] in merged:
+                continue
+            shown_et = phrases[w[1]][0] if w[1] in phrases else w[1]
+            body = re.sub(r"^[A-ZÕÄÖÜŠŽ][a-zõäöüšž ]*: ", "", w[3])
+            if not w[3].strip():
+                problems.append(f"{shown_et!r} has no sentence (every word in the list needs one)")
+            elif norm(body) == norm(shown_et) or norm(body) in {norm(p[0]) for p in phrases.values()}:
+                problems.append(f"sentence for {shown_et!r} is only the word or phrase itself: {w[3]!r}")
+            elif norm(body) != norm(w[3]):
+                problems.append(f"sentence for {shown_et!r} is only a speaker label and a line: {w[3]!r}")
     for i, w in enumerate(rows):
         if i >= len(lesson["words"]) and not seen_before:
             problems.append("extra words need groups (they are shown on their family's page)")
@@ -226,13 +252,13 @@ def format8(path, lesson):
         if len(w) != 8 or not all(isinstance(x, str) for x in w) or not all(x.strip() for x in w[:3] + [w[5]]):
             problems.append(f"word row {i + 1}: expected [emoji, et, fa, s_et, s_fa, en, s_en, src]: {w}")
             continue
-        here = seen_before.get(w[1], known | set(cards[:i + 1]))
+        here = whole if whole is not None else seen_before.get(w[1], known | set(cards[:i + 1]))
         if w[3]:
             sents.append(w[3])
             if not (w[4].strip() and w[6].strip() and w[7] in ("kk", "kk_opt", "own")):
                 problems.append(f"word row {i + 1}: sentence needs fa, en and source kk/kk_opt/own")
             new = [t for t in et_tokens(w[3]) if t.lower() not in here]
-            if w[7] == "own" and new:
+            if w[7] == "own" and [t for t in new if whole is None or t.lower() not in gloss]:
                 problems.append(f"made sentence for {w[1]!r} uses words not taught yet: {new}")
             card_words = set(cards) | {t.lower() for c in cards for t in et_tokens(c)}
             missing = [t for t in new if t.lower() not in card_words | {x[1].lower() for x in extra} and t.lower() not in gloss]

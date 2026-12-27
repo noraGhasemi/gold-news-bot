@@ -387,3 +387,17 @@ request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present
   people, jobs, weekdays, months, when-words, numbers, clock, verbs, adjectives with opposites,
   quantity, food and drink, question words, pronouns, small words, interjections.
   Write list_cats for every new lesson.
+- (2026-12-27, user request, every lesson) Every entry of the word list has an everyday example
+  sentence under it (tap to hear) with its Persian translation; the list shows the card's sentence,
+  so every card needs one, and never just the word itself or "Speaker: line". check_lesson enforces it
+  for lessons with list_cats.
+- No half words: a form that is only used inside a fixed phrase is shown, read and quizzed as the
+  phrase (lesson key "phrases": form -> [phrase, fa, en], e.g. hommikust -> "Tere hommikust!").
+  Two forms of one phrase are one entry: "merged": {"ööd": "head"} hides the ööd card and shows
+  head as "Head ööd!". The cards stay the Keeleklikk forms in order (check_lesson format 8).
+- With the word list up front, a sentence may use any word of its own lesson (not only words on
+  earlier pages); a form of a listed word that is not itself a card (jaanuaris, tuleb) needs a
+  gloss entry. Never a word of a later lesson (check_lesson caught "ja" in lesson 1).
+- Before adding a sentence: Vabamorf spellcheck, Tartu GEC and MT. GEC wrongly rewrites
+  "Augustis joon ma ..." to "jood ma" and "Reisisaatja" to "Reisijuhile"; GEC is right that
+  "palju" takes the plural partitive with countable nouns (palju banaane, not banaani).

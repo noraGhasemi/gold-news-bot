@@ -278,6 +278,13 @@ def group_pages(les):
     return out
 
 
+def shown(les, w):
+    """What a row shows and reads: a form that is only used inside a fixed phrase ("phrases" in the
+    lesson: hommikust -> Tere hommikust!) is shown as the whole phrase. Returns (et, fa, en)."""
+    ph = les.get("phrases", {}).get(w[1])
+    return (ph[0], ph[1], ph[2]) if ph else (w[1], w[2], w[5])
+
+
 def opposites(les):
     """Both directions of the lesson's "opposites" map, for the forms that are rows of the lesson."""
     out = {}
@@ -385,7 +392,13 @@ def word_list(les, ui, items, pron):
     kk = [w for _, _, _, ws in groups for w in ws if w[1] not in work]
     wk = [w for _, _, _, ws in groups for w in ws if w[1] in work]
     extra = {w[1] for w in les.get("extra", [])}
-    row = lambda w: {"et": w[1], "pron": pron(w[1]), "fa": w[2], "x": w[1] in extra}
+    merged = les.get("merged", {})
+    kk = [w for w in kk if w[1] not in merged]
+
+    def row(w):
+        et, fa, _ = shown(les, w)
+        return {"et": et, "pron": pron(et), "fa": fa, "x": w[1] in extra,
+                "s_et": w[3], "s_pron": pron(w[3]) if w[3] else "", "s_fa": w[4]}
     n_x = sum(w[1] in extra for w in kk)
     head = ui["list_kk"].format(les["unit"], len(kk) - n_x) + (ui["list_extra"].format(n_x) if n_x else "")
     parts = [(head, kk, "kk")] + ([(ui["list_work"].format(len(wk)), wk, "work")] if wk else [])
@@ -401,15 +414,28 @@ def word_list(les, ui, items, pron):
         wrong = sorted(set(placed) ^ set(by_et)) + sorted({et for et in placed if placed.count(et) > 1})
         if wrong:
             raise SystemExit(f"list_cats[{key!r}] does not hold every word exactly once: {wrong}")
+        if len(pages) == 0 and len(cats[key]) > 8:
+            # many topics: two pages, split at the topic nearest to half of the words
+            sizes = [len(ets) for _, ets in cats[key]]
+            half, run, cut = sum(sizes) / 2, 0, 1
+            for i, z in enumerate(sizes):
+                run += z
+                if run >= half:
+                    cut = i + 1 if run - half < half - (run - z) else max(1, i)
+                    break
+            chunks = [cats[key][:cut], cats[key][cut:]]
+        else:
+            chunks = [cats[key]]
         n = 0
-        secs = []
-        for ch, ets in cats[key]:
-            rs = []
-            for et in ets:
-                n += 1
-                rs.append(dict(row(by_et[et]), n=n))
-            secs.append({"h": f"{ch} ({len(rs)})", "rows": rs})
-        pages.append({"head": h, "sections": secs, "cats": True})
+        for chunk in chunks:
+            secs = []
+            for ch, ets in chunk:
+                rs = []
+                for et in ets:
+                    n += 1
+                    rs.append(dict(row(by_et[et]), n=n))
+                secs.append({"h": f"{ch} ({len(rs)})", "rows": rs})
+            pages.append({"head": h, "sections": secs, "cats": True})
     for i, pg in enumerate(pages):
         items.append({"slide": dict(pg, type="list", title_fa=ui["list_title"], note_fa=ui["list_note"],
                                     tag=ui["list_tag"], part=f"{i + 1} / {len(pages)}"),
@@ -446,21 +472,23 @@ def format8(les, ui, items, known, glossary, title, pron):
     for pi, (g, part, parts, ws) in enumerate(pages, 1):
         here = {t.lower() for w in ws for t in TOKEN.findall(w[1])}
         rows, plan, sents = [], [("sil", 0.8)], []
-        for r, w in enumerate(ws):
-            emo, et, fa, s_et, s_fa, en, s_en, src = w[:8]
+        merged = les.get("merged", {})
+        for r, w in enumerate(w for w in ws if w[1] not in merged):
+            emo, form, _, s_et, s_fa, _, s_en, src = w[:8]
+            et, fa, en = shown(les, w)
             order.append(w)
             word_tts = tts_form(et)
             rows.append({"emoji": emo, "et": et, "pron": pron(et), "fa": fa, "en": en,
                          "sent_et": s_et, "sent_pron": pron(s_et) if s_et else "", "sent_fa": s_fa,
-                         "sent_en": s_en, "sent_src": src, "extra": et in extra_forms, "review": et in review_forms,
+                         "sent_en": s_en, "sent_src": src, "extra": form in extra_forms, "review": form in review_forms,
                          "work": w in work,
-                         "opp_et": opp.get(et, ""), "opp_pron": pron(opp[et]) if et in opp else ""})
+                         "opp_et": opp.get(form, ""), "opp_pron": pron(opp[form]) if form in opp else ""})
             plan += [("mark", r), ("tts", word_tts), ("sil", NORMAL_GAP), ("tts", word_tts), ("sil", STEP_GAP)]
             if s_et:
                 rows[-1]["bd"], miss = explain(s_et)
                 missing += [(t, s_et) for t in miss]
-                if et in les.get("work_forms", {}):
-                    rows[-1]["bd"]["tables"].append(noun_table(et, les["work_forms"][et], ui, pron))
+                if form in les.get("work_forms", {}):
+                    rows[-1]["bd"]["tables"].append(noun_table(form, les["work_forms"][form], ui, pron))
                 plan += [("tts", s_et), ("sil", NORMAL_GAP + 0.3), ("tts", s_et), ("sil", STEP_GAP)]
                 sents.append(s_et)
         gloss = gloss_for(sents, known, glossary, here)
@@ -482,7 +510,7 @@ def format8(les, ui, items, known, glossary, title, pron):
                 items.append(note_item(note, ui, pron))
     if missing:
         raise SystemExit(f"no meaning for these sentence words (add a card, gloss or forms.json entry): {missing}")
-    quiz = [{"emoji": w[0], "et": w[1], "fa": w[2], "en": w[5]} for w in order]
+    quiz = [dict(zip(("et", "fa", "en"), shown(les, w)), emoji=w[0]) for w in order]
     title(ui["quiz_title"], "Kirjuta!", ui["quiz_sub"])
     items.append({"slide": {"type": "quiz", "items": quiz, "tag": ui["quiz_tag"]}, "plan": [], "kind": "quiz"})
     return items

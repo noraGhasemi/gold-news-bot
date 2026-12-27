@@ -29,11 +29,11 @@
    "🌅",
    "hommikust",
    "صبح (در «صبح بخیر»)",
-   "Tere hommikust!",
-   "صبح بخیر!",
+   "Tere hommikust, ema!",
+   "صبح بخیر، مامان!",
    "morning (in greetings)",
-   "Good morning!",
-   "kk"
+   "Good morning, mom!",
+   "own"
   ],
   [
    "👩",
@@ -69,21 +69,21 @@
    "👨",
    "mees",
    "مرد؛ شوهر",
-   "Mees: Tere!",
-   "مرد: سلام!",
+   "Mees joob limonaadi.",
+   "مرد لیموناد می‌نوشد.",
    "man; husband",
-   "Man: Hello!",
-   "kk"
+   "The man drinks lemonade.",
+   "own"
   ],
   [
    "👩‍🦰",
    "naine",
    "زن؛ همسر",
-   "Naine: Head õhtut!",
-   "زن: عصر خوبی داشته باشی!",
+   "Naine sööb šokolaadi.",
+   "زن شکلات می‌خورد.",
    "woman; wife",
-   "Woman: Have a good evening!",
-   "kk"
+   "The woman eats chocolate.",
+   "own"
   ],
   [
    "😮",
@@ -99,11 +99,11 @@
    "☀️",
    "päevast",
    "روز (در «روز بخیر»)",
-   "Tere päevast!",
-   "روز بخیر!",
+   "Tere päevast, proua!",
+   "روز بخیر، خانم!",
    "day (in greetings)",
-   "Good afternoon!",
-   "kk"
+   "Good day, madam!",
+   "own"
   ],
   [
    "👨‍🦳",
@@ -119,31 +119,31 @@
    "🙌",
    "tere-tere",
    "سلام سلام! (گرم و خودمانی)",
-   "Isa: Tere-tere!",
-   "بابا: سلام سلام!",
+   "Tere-tere, kullake!",
+   "سلام سلام، عزیزم!",
    "hello there!",
-   "Dad: Hello there!",
-   "kk"
+   "Hello hello, sweetie!",
+   "own"
   ],
   [
    "🌆",
    "õhtust",
    "عصر (در «عصر بخیر»)",
-   "Tere õhtust!",
-   "عصر بخیر!",
+   "Tere õhtust, isa!",
+   "عصر بخیر، بابا!",
    "evening (in greetings)",
-   "Good evening!",
-   "kk"
+   "Good evening, dad!",
+   "own"
   ],
   [
    "🌄",
    "hommik",
    "صبح",
-   "",
-   "",
+   "Hommikul joon ma kohvi.",
+   "صبح‌ها قهوه می‌نوشم.",
    "morning",
-   "",
-   ""
+   "In the morning I drink coffee.",
+   "own"
   ],
   [
    "🌞",
@@ -159,31 +159,31 @@
    "🌇",
    "õhtu",
    "عصر، سرِ شب",
-   "",
-   "",
+   "Õhtul helistan ma sulle.",
+   "عصر به تو زنگ می‌زنم.",
    "evening",
-   "",
-   ""
+   "In the evening I will call you.",
+   "own"
   ],
   [
    "🌙",
    "öö",
    "شب",
-   "",
-   "",
+   "On juba öö, kullake.",
+   "دیگر شب شده، عزیزم.",
    "night",
-   "",
-   ""
+   "It is already night, sweetie.",
+   "own"
   ],
   [
    "👍",
    "head",
    "خوب (در آرزوها: «… بخیر»)",
-   "",
-   "",
+   "Head ööd, kullake!",
+   "شب بخیر، عزیزم!",
    "good (in wishes)",
-   "",
-   ""
+   "Good night, sweetie!",
+   "own"
   ],
   [
    "🌌",
@@ -199,31 +199,31 @@
    "⏳",
    "aega",
    "وقت (در «خداحافظ»)",
-   "Head aega!",
-   "خداحافظ!",
+   "Olgu, head aega!",
+   "باشه، خداحافظ!",
    "time (in \"goodbye\")",
-   "Goodbye!",
-   "kk"
+   "Okay, goodbye!",
+   "own"
   ],
   [
    "✌️",
    "tšau",
    "خداحافظ!؛ سلام! (خودمانی)",
-   "Tüdruk: Tšau!",
-   "دختر: خداحافظ!",
+   "Tšau, homseni!",
+   "خداحافظ، تا فردا!",
    "bye!; hi! (informal)",
-   "Girl: Bye!",
-   "kk"
+   "Bye, see you tomorrow!",
+   "own"
   ],
   [
    "👦",
    "poiss",
    "پسر",
-   "Poiss: Noh, nägemiseni siis!",
-   "پسر: خب، پس به امید دیدار!",
+   "Poiss on juba suur.",
+   "پسر دیگر بزرگ شده.",
    "boy",
-   "Boy: Well, see you then!",
-   "kk"
+   "The boy is already big.",
+   "own"
   ],
   [
    "🤷",
@@ -279,21 +279,21 @@
    "👵",
    "proua",
    "خانم",
-   "Proua: Nägemist!",
-   "خانم: خداحافظ!",
+   "Proua tahab kohvi.",
+   "خانم قهوه می‌خواهد.",
    "madam, Mrs",
-   "Madam: See you!",
-   "kk"
+   "The lady wants coffee.",
+   "own"
   ],
   [
    "🏦",
    "teller",
    "تحویلدارِ بانک",
-   "Teller: Kõike head!",
-   "تحویلدار: موفق باشید!",
+   "Teller vaatab kohe.",
+   "تحویلدار الان نگاه می‌کند.",
    "(bank) teller",
-   "Teller: All the best!",
-   "kk"
+   "The teller will look right away.",
+   "own"
   ],
   [
    "🍀",
@@ -339,201 +339,201 @@
    "🌆",
    "õhtut",
    "عصر (در «عصر خوبی داشته باشی»)",
-   "Head õhtut!",
-   "عصر خوبی داشته باشی!",
+   "Aitäh, head õhtut!",
+   "ممنون، عصر خوبی داشته باشی!",
    "evening (in wishes)",
-   "Have a good evening!",
-   "kk"
+   "Thanks, have a nice evening!",
+   "own"
   ],
   [
    "1️⃣",
    "esmaspäev",
    "دوشنبه",
-   "",
-   "",
+   "Homme on esmaspäev.",
+   "فردا دوشنبه است.",
    "Monday",
-   "",
-   ""
+   "Tomorrow is Monday.",
+   "own"
   ],
   [
    "2️⃣",
    "teisipäev",
    "سه‌شنبه",
-   "",
-   "",
+   "Ma tulen teisipäeval.",
+   "سه‌شنبه می‌آیم.",
    "Tuesday",
-   "",
-   ""
+   "I am coming on Tuesday.",
+   "own"
   ],
   [
    "3️⃣",
    "kolmapäev",
    "چهارشنبه",
-   "",
-   "",
+   "Ülehomme on kolmapäev.",
+   "پس‌فردا چهارشنبه است.",
    "Wednesday",
-   "",
-   ""
+   "The day after tomorrow is Wednesday.",
+   "own"
   ],
   [
    "4️⃣",
    "neljapäev",
    "پنجشنبه",
-   "",
-   "",
+   "Helista mulle neljapäeval!",
+   "پنجشنبه به من زنگ بزن!",
    "Thursday",
-   "",
-   ""
+   "Call me on Thursday!",
+   "own"
   ],
   [
    "5️⃣",
    "reede",
    "جمعه",
-   "",
-   "",
+   "Jah, homme on reede!",
+   "آره، فردا جمعه است!",
    "Friday",
-   "",
-   ""
+   "Yes, tomorrow is Friday!",
+   "own"
   ],
   [
    "6️⃣",
    "laupäev",
    "شنبه",
-   "",
-   "",
+   "Laupäeval tulen ma kell kolm.",
+   "شنبه ساعت سه می‌آیم.",
    "Saturday",
-   "",
-   ""
+   "On Saturday I am coming at three.",
+   "own"
   ],
   [
    "7️⃣",
    "pühapäev",
    "یکشنبه",
-   "",
-   "",
+   "Pühapäeval ma ei tee midagi.",
+   "یکشنبه هیچ کاری نمی‌کنم.",
    "Sunday",
-   "",
-   ""
+   "On Sunday I do nothing.",
+   "own"
   ],
   [
    "❄️",
    "jaanuar",
    "ژانویه",
-   "",
-   "",
+   "Ma tulen jaanuaris.",
+   "در ژانویه می‌آیم.",
    "January",
-   "",
-   ""
+   "I am coming in January.",
+   "own"
   ],
   [
    "🌨️",
    "veebruar",
    "فوریه",
-   "",
-   "",
+   "Ma helistan sulle veebruaris.",
+   "در فوریه به تو زنگ می‌زنم.",
    "February",
-   "",
-   ""
+   "I will call you in February.",
+   "own"
   ],
   [
    "🌱",
    "märts",
    "مارس",
-   "",
-   "",
+   "Oi, juba on märts!",
+   "وای، دیگر مارس شده!",
    "March",
-   "",
-   ""
+   "Oh, it is already March!",
+   "own"
   ],
   [
    "🌷",
    "aprill",
    "آوریل",
-   "",
-   "",
+   "Isa tuleb aprillis.",
+   "بابا در آوریل می‌آید.",
    "April",
-   "",
-   ""
+   "Dad is coming in April.",
+   "own"
   ],
   [
    "🌸",
    "mai",
    "مه",
-   "",
-   "",
+   "Homme on juba mai.",
+   "فردا دیگر ماه مه است.",
    "May",
-   "",
-   ""
+   "Tomorrow it is already May.",
+   "own"
   ],
   [
    "🌞",
    "juuni",
    "ژوئن",
-   "",
-   "",
+   "Ema tuleb juunis.",
+   "مامان در ژوئن می‌آید.",
    "June",
-   "",
-   ""
+   "Mom is coming in June.",
+   "own"
   ],
   [
    "🏖️",
    "juuli",
    "ژوئیه",
-   "",
-   "",
+   "Juulis ma ei tule.",
+   "در ژوئیه نمی‌آیم.",
    "July",
-   "",
-   ""
+   "In July I am not coming.",
+   "own"
   ],
   [
    "🌻",
    "august",
    "اوت",
-   "",
-   "",
+   "Augustis joon ma palju limonaadi.",
+   "در اوت خیلی لیموناد می‌نوشم.",
    "August",
-   "",
-   ""
+   "In August I drink a lot of lemonade.",
+   "own"
   ],
   [
    "🍂",
    "september",
    "سپتامبر",
-   "",
-   "",
+   "Septembris tulen ma siia.",
+   "در سپتامبر به این‌جا می‌آیم.",
    "September",
-   "",
-   ""
+   "In September I am coming here.",
+   "own"
   ],
   [
    "🍁",
    "oktoober",
    "اکتبر",
-   "",
-   "",
+   "Oktoobris joon ma palju kohvi.",
+   "در اکتبر خیلی قهوه می‌نوشم.",
    "October",
-   "",
-   ""
+   "In October I drink a lot of coffee.",
+   "own"
   ],
   [
    "🌧️",
    "november",
    "نوامبر",
-   "",
-   "",
+   "Mees tuleb novembris.",
+   "شوهرم در نوامبر می‌آید.",
    "November",
-   "",
-   ""
+   "My husband is coming in November.",
+   "own"
   ],
   [
    "🎄",
    "detsember",
    "دسامبر",
-   "",
-   "",
+   "Detsembris söön ma palju šokolaadi.",
+   "در دسامبر خیلی شکلات می‌خورم.",
    "December",
-   "",
-   ""
+   "In December I eat a lot of chocolate.",
+   "own"
   ],
   [
    "📆",
@@ -719,21 +719,21 @@
    "🧑‍🎓",
    "noor",
    "جوان",
-   "",
-   "",
+   "Ema on veel noor.",
+   "مامان هنوز جوان است.",
    "young",
-   "",
-   ""
+   "Mom is still young.",
+   "own"
   ],
   [
    "👴",
    "vana",
    "پیر؛ کهنه",
-   "Vana naine: Ei, aitäh.",
-   "زنِ پیر: نه، ممنون.",
+   "Isa on juba vana.",
+   "بابا دیگر پیر شده.",
    "old",
-   "Old woman: No, thanks.",
-   "kk"
+   "Dad is old now.",
+   "own"
   ],
   [
    "🚫",
@@ -929,11 +929,11 @@
    "👻",
    "böö",
    "پخ! (برای ترساندن)",
-   "",
-   "",
+   "Böö! — Oi, appi!",
+   "پخ! — وای، کمک!",
    "boo!",
-   "",
-   ""
+   "Boo! — Oh, help!",
+   "own"
   ],
   [
    "🐘",
@@ -949,11 +949,11 @@
    "💐",
    "tänu",
    "تشکر",
-   "Oi, suur tänu!",
-   "وای، خیلی ممنون!",
+   "Suur tänu, ema!",
+   "خیلی ممنون، مامان!",
    "thanks, gratitude",
-   "Oh, thank you very much!",
-   "kk"
+   "Thank you very much, mom!",
+   "own"
   ],
   [
    "➖",
@@ -969,11 +969,11 @@
    "💎",
    "väärt",
    "ارزش (دارد)",
-   "Pole tänu väärt!",
-   "قابلی ندارد!",
+   "Aitäh! — Pole tänu väärt!",
+   "ممنون! — قابلی ندارد!",
    "worth",
-   "Don't mention it!",
-   "kk"
+   "Thanks! — Don't mention it!",
+   "own"
   ],
   [
    "😊",
@@ -999,51 +999,51 @@
    "❌",
    "viga",
    "اشتباه، ایراد؛ «Pole viga!» = اشکالی ندارد!",
-   "Klient: Pole viga!",
-   "مشتری: اشکالی ندارد!",
+   "Vabandust! — Pole viga!",
+   "ببخشید! — اشکالی ندارد!",
    "mistake, fault",
-   "Customer: It's OK!",
-   "kk"
+   "Sorry! — No problem!",
+   "own"
   ],
   [
    "🧑‍💼",
    "klient",
    "مشتری",
-   "",
-   "",
+   "Klient joob kohvi.",
+   "مشتری قهوه می‌نوشد.",
    "client, customer",
-   "",
-   ""
+   "The customer drinks coffee.",
+   "own"
   ],
   [
    "🤕",
    "ai",
    "آخ!",
-   "Klient: Ai!",
-   "مشتری: آخ!",
+   "Ai! Ära tee niimoodi, poiss!",
+   "آخ! این‌طوری نکن، پسر!",
    "ouch!",
-   "Customer: Ouch!",
-   "kk"
+   "Ouch! Don't do that, boy!",
+   "own"
   ],
   [
    "💇",
    "juuksur",
    "آرایشگر",
-   "Juuksur: Vabandust!",
-   "آرایشگر: ببخشید!",
+   "Juuksur on noor.",
+   "آرایشگر جوان است.",
    "hairdresser",
-   "Hairdresser: Sorry!",
-   "kk"
+   "The hairdresser is young.",
+   "own"
   ],
   [
    "🤲",
    "anna",
    "بده! (به یک نفر)؛ در «Anna andeks!» = ببخش!",
-   "Naine: Anna andeks!",
-   "زن: ببخش!",
+   "Anna mulle kohvi, palun!",
+   "لطفاً به من قهوه بده!",
    "give! (to one person)",
-   "Woman: Forgive me!",
-   "kk"
+   "Give me coffee, please!",
+   "own"
   ],
   [
    "💞",
@@ -1059,51 +1059,51 @@
    "🤷",
    "hullu",
    "در «Pole hullu!» = مهم نیست، اشکالی ندارد",
-   "Mees: Pole hullu!",
-   "مرد: مهم نیست!",
+   "Oi, vabandage! — Pole hullu!",
+   "اوه، ببخشید! — مهم نیست!",
    "(in \"Pole hullu!\") it's not bad",
-   "Man: It's OK, no big deal!",
-   "kk"
+   "Oh, excuse me! — Never mind!",
+   "own"
   ],
   [
    "🤩",
    "suur-suur",
    "خیلی خیلی (بزرگ بزرگ)",
-   "Suur-suur aitäh!",
-   "خیلی خیلی ممنون!",
+   "Suur-suur aitäh, isa!",
+   "خیلی خیلی ممنون، بابا!",
    "very very (lit. big-big)",
-   "Thank you very, very much!",
-   "kk"
+   "Thank you so very much, dad!",
+   "own"
   ],
   [
    "😅",
    "vabandage",
    "ببخشید (رسمی، یا به چند نفر)",
-   "Vabandage!",
-   "ببخشید!",
+   "Vabandage, mis kell on?",
+   "ببخشید، ساعت چند است؟",
    "excuse me, sorry (formal / to several people)",
-   "Excuse me!",
-   "kk_opt"
+   "Excuse me, what time is it?",
+   "own"
   ],
   [
    "🙏",
    "andke",
    "بدهید! (رسمی، یا به چند نفر)؛ در «Andke andeks!» = ببخشید!",
-   "Andke andeks!",
-   "ببخشید! (مرا ببخشید)",
+   "Andke mulle arve, palun!",
+   "لطفاً صورت‌حساب را به من بدهید!",
    "give! (formal / to several people)",
-   "Forgive me!",
-   "kk_opt"
+   "Give me the bill, please!",
+   "own"
   ],
   [
    "❓",
    "mis",
    "چه، چی",
-   "Noormees: Mis kell on?",
-   "مرد جوان: ساعت چند است؟",
+   "Mis on parem?",
+   "چه چیزی بهتر است؟",
    "what",
-   "Young man: What time is it?",
-   "kk"
+   "What is better?",
+   "own"
   ],
   [
    "🕐",
@@ -1119,11 +1119,11 @@
    "🟰",
    "on",
    "است، هست",
-   "",
-   "",
+   "Laps on väike.",
+   "بچه کوچک است.",
    "is",
-   "",
-   ""
+   "The child is small.",
+   "own"
   ],
   [
    "👱‍♂️",
@@ -1139,11 +1139,11 @@
    "1️⃣",
    "üks",
    "یک",
-   "",
-   "",
+   "Üks hetk, palun!",
+   "یک لحظه، لطفاً!",
    "one",
-   "",
-   ""
+   "One moment, please!",
+   "own"
   ],
   [
    "✅",
@@ -1179,11 +1179,11 @@
    "📏",
    "kui",
    "چقدر (در «kui palju»)",
-   "",
-   "",
+   "Kui palju kell on?",
+   "ساعت چند است؟",
    "how (in \"kui palju\": how much)",
-   "",
-   ""
+   "What time is it?",
+   "own"
   ],
   [
    "📈",
@@ -1219,21 +1219,21 @@
    "🧳",
    "reisija",
    "مسافر",
-   "Reisija: Kui palju kell on?",
-   "مسافر: ساعت چند است؟",
+   "Reisija tahab limonaadi.",
+   "مسافر لیموناد می‌خواهد.",
    "passenger, traveller",
-   "Passenger: What time is it?",
-   "kk"
+   "The passenger wants lemonade.",
+   "own"
   ],
   [
    "🧑‍✈️",
    "reisisaatja",
-   "مأمورِ همراهِ مسافران در سفر (Keeleklikk: conductor)",
-   "",
-   "",
+   "مأمورِ همراهِ مسافران در سفر",
+   "Reisisaatja tuleb kohe.",
+   "مأمورِ همراه الان می‌آید.",
    "conductor",
-   "",
-   ""
+   "The conductor is coming right away.",
+   "own"
   ],
   [
    "⏱️",
@@ -1369,11 +1369,11 @@
    "🙂",
    "tervist",
    "سلام (کمی رسمی‌تر؛ یعنی «سلامتی»)",
-   "",
-   "",
+   "Tervist, härra!",
+   "سلام، آقا!",
    "hello (lit. health)",
-   "",
-   ""
+   "Hello, sir!",
+   "own"
   ],
   [
    "😊",
@@ -1411,20 +1411,20 @@
    "🌅",
    "hommikut",
    "صبح (در «صبح خوبی داشته باشی»)",
-   "Head hommikut!",
-   "صبح بخیر! (صبح خوبی داشته باشی)",
+   "Head hommikut, isa!",
+   "صبح خوبی داشته باشی، بابا!",
    "morning (in \"Head hommikut!\")",
-   "Good morning! (have a good morning)",
+   "Have a nice morning, dad!",
    "own"
   ],
   [
    "☀️",
    "päeva",
    "روز (در «روز خوبی داشته باشی»)",
-   "Head päeva!",
-   "روز خوبی داشته باشی!",
+   "Aitäh, head päeva!",
+   "ممنون، روز خوبی داشته باشی!",
    "day (in \"Head päeva!\")",
-   "Have a nice day!",
+   "Thanks, have a nice day!",
    "own"
   ],
   [
@@ -1441,21 +1441,21 @@
    "📆",
    "ülehomme",
    "پس‌فردا",
-   "",
-   "",
+   "Ma tulen ülehomme.",
+   "پس‌فردا می‌آیم.",
    "the day after tomorrow",
-   "",
-   ""
+   "I am coming the day after tomorrow.",
+   "own"
   ],
   [
    "🚶‍♂️",
    "mine",
    "برو!",
-   "",
-   "",
+   "Mine siis, kullake!",
+   "برو دیگه، عزیزم!",
    "go! (to one person)",
-   "",
-   ""
+   "Go on then, sweetie!",
+   "own"
   ],
   [
    "🔧",
@@ -1471,51 +1471,51 @@
    "🐭",
    "väike",
    "کوچک",
-   "",
-   "",
+   "Väike laps tahab šokolaadi.",
+   "بچهٔ کوچک شکلات می‌خواهد.",
    "small",
-   "",
-   ""
+   "The little child wants chocolate.",
+   "own"
   ],
   [
    "☕",
    "kohv",
    "قهوه",
-   "",
-   "",
+   "Üks kohv, palun!",
+   "یک قهوه، لطفاً!",
    "coffee",
-   "",
-   ""
+   "One coffee, please!",
+   "own"
   ],
   [
    "🍫",
    "šokolaad",
    "شکلات",
-   "",
-   "",
+   "Šokolaad on parem.",
+   "شکلات بهتر است.",
    "chocolate",
-   "",
-   ""
+   "Chocolate is better.",
+   "own"
   ],
   [
    "🍌",
    "banaan",
    "موز",
-   "",
-   "",
+   "Anna mulle banaan, palun!",
+   "لطفاً موز را به من بده!",
    "banana",
-   "",
-   ""
+   "Give me the banana, please!",
+   "own"
   ],
   [
    "🍋",
    "limonaad",
    "لیموناد",
-   "",
-   "",
+   "Mulle üks limonaad, palun!",
+   "برای من یک لیموناد، لطفاً!",
    "lemonade",
-   "",
-   ""
+   "One lemonade for me, please!",
+   "own"
   ],
   [
    "👱‍♀️",
@@ -1540,11 +1540,53 @@
  ],
  "gloss": {
   "mis": "چه؟، چی؟",
-  "on": "است"
+  "on": "است",
+  "hommikul": "صبح، در صبح (hommik + ‎-ul‎)",
+  "õhtul": "عصر، در عصر (õhtu + ‎-l‎)",
+  "teisipäeval": "سه‌شنبه، روزِ سه‌شنبه (teisipäev + ‎-al‎)",
+  "neljapäeval": "پنجشنبه، روزِ پنجشنبه (neljapäev + ‎-al‎)",
+  "laupäeval": "شنبه، روزِ شنبه (laupäev + ‎-al‎)",
+  "pühapäeval": "یکشنبه، روزِ یکشنبه (pühapäev + ‎-al‎)",
+  "jaanuaris": "در ژانویه (jaanuar + ‎-is‎)",
+  "veebruaris": "در فوریه (veebruar + ‎-is‎)",
+  "aprillis": "در آوریل (aprill + ‎-is‎)",
+  "juunis": "در ژوئن (juuni + ‎-s‎)",
+  "juulis": "در ژوئیه (juuli + ‎-s‎)",
+  "augustis": "در اوت (august + ‎-is‎)",
+  "septembris": "در سپتامبر (september ← ‎septembri + -s‎)",
+  "oktoobris": "در اکتبر (oktoober ← ‎oktoobri + -s‎)",
+  "novembris": "در نوامبر (november ← ‎novembri + -s‎)",
+  "detsembris": "در دسامبر (detsember ← ‎detsembri + -s‎)",
+  "tuleb": "می‌آید (او؛ مثل tulen)",
+  "tahab": "می‌خواهد (او؛ مثل tahan)",
+  "joob": "می‌نوشد (او؛ مثل joon)",
+  "sööb": "می‌خورد (او؛ مثل söön)",
+  "vaatab": "نگاه می‌کند (او؛ مثل vaatan)"
  },
  "gloss_en": {
   "mis": "what?",
-  "on": "is"
+  "on": "is",
+  "hommikul": "in the morning",
+  "õhtul": "in the evening",
+  "teisipäeval": "on Tuesday",
+  "neljapäeval": "on Thursday",
+  "laupäeval": "on Saturday",
+  "pühapäeval": "on Sunday",
+  "jaanuaris": "in January",
+  "veebruaris": "in February",
+  "aprillis": "in April",
+  "juunis": "in June",
+  "juulis": "in July",
+  "augustis": "in August",
+  "septembris": "in September",
+  "oktoobris": "in October",
+  "novembris": "in November",
+  "detsembris": "in December",
+  "tuleb": "comes",
+  "tahab": "wants",
+  "joob": "drinks",
+  "sööb": "eats",
+  "vaatab": "looks"
  },
  "opposites": {
   "hommik": "õhtu",
@@ -2137,7 +2179,9 @@
  ],
  "gec_note": {
   "Istu!": "TartuNLP GEC prefers the formal 'Istuge!'; Keeleklikk itself uses 'Istu, palun!' (1.3.4); kept.",
-  "Kell on veerand viis. / Kell on pool viis.": "GEC asks for 'viit'; Keeleklikk's own lines use the nominative ('Kell on veerand kolm.' 1.5.8, 'Kell on pool seitse.' 1.5.6) and GEC itself accepts 'Kell on kolmveerand viis.'; kept."
+  "Kell on veerand viis. / Kell on pool viis.": "GEC asks for 'viit'; Keeleklikk's own lines use the nominative ('Kell on veerand kolm.' 1.5.8, 'Kell on pool seitse.' 1.5.6) and GEC itself accepts 'Kell on kolmveerand viis.'; kept.",
+  "_reisisaatja": "GEC rewrites 'Reisisaatja tuleb kohe.' as 'Reisijuhile tuleb kohe.' (a different, wrong sentence; GEC is unreliable on rare words); reisisaatja is the Keeleklikk word; kept.",
+  "_joon ma": "GEC rewrites 'Augustis joon ma palju limonaadi.' as 'Augustis jood ma ...' (2nd person verb with 'ma' = I, ungrammatical); the same word order 'Oktoobris joon ma palju kohvi.' passes GEC; kept."
  },
  "work": [
   [
@@ -2630,7 +2674,10 @@
     [
      "tere",
      "tere-tere",
-     "tervist"
+     "tervist",
+     "hommikust",
+     "päevast",
+     "õhtust"
     ]
    ],
    [
@@ -2646,13 +2693,10 @@
     "«… بخیر» و «… خوبی داشته باشی»",
     [
      "head",
-     "hommikust",
-     "päevast",
-     "õhtust",
-     "ööd",
      "hommikut",
      "päeva",
-     "õhtut"
+     "õhtut",
+     "kõike"
     ]
    ],
    [
@@ -2666,8 +2710,7 @@
      "kuulmiseni",
      "homseni",
      "ülehomseni",
-     "esmaspäevani",
-     "kõike"
+     "esmaspäevani"
     ]
    ],
    [
@@ -2935,5 +2978,85 @@
     ]
    ]
   ]
+ },
+ "phrases": {
+  "hommikust": [
+   "Tere hommikust!",
+   "صبح بخیر! (سلامِ صبح)",
+   "Good morning!"
+  ],
+  "päevast": [
+   "Tere päevast!",
+   "روز بخیر! (سلامِ وسطِ روز)",
+   "Good day!"
+  ],
+  "õhtust": [
+   "Tere õhtust!",
+   "عصر بخیر! (سلامِ عصر)",
+   "Good evening!"
+  ],
+  "head": [
+   "Head ööd!",
+   "شب بخیر!",
+   "Good night!"
+  ],
+  "aega": [
+   "Head aega!",
+   "خداحافظ!",
+   "Goodbye!"
+  ],
+  "kõike": [
+   "Kõike head!",
+   "موفق باشی! (همه‌چیز خوب باشد)",
+   "All the best!"
+  ],
+  "õhtut": [
+   "Head õhtut!",
+   "عصر خوبی داشته باشی!",
+   "Have a nice evening!"
+  ],
+  "hommikut": [
+   "Head hommikut!",
+   "صبح خوبی داشته باشی!",
+   "Have a nice morning!"
+  ],
+  "päeva": [
+   "Head päeva!",
+   "روز خوبی داشته باشی!",
+   "Have a nice day!"
+  ],
+  "tänu": [
+   "Suur tänu!",
+   "خیلی ممنون!",
+   "Thank you very much!"
+  ],
+  "väärt": [
+   "Pole tänu väärt!",
+   "قابلی ندارد!",
+   "Don't mention it!"
+  ],
+  "viga": [
+   "Pole viga!",
+   "اشکالی ندارد!",
+   "No problem!"
+  ],
+  "andeks": [
+   "Anna andeks!",
+   "ببخش! (به یک نفر)",
+   "Forgive me! Sorry!"
+  ],
+  "hullu": [
+   "Pole hullu!",
+   "مهم نیست! اشکالی ندارد!",
+   "Never mind!"
+  ],
+  "suur-suur": [
+   "Suur-suur aitäh!",
+   "خیلی خیلی ممنون!",
+   "Thank you so very much!"
+  ]
+ },
+ "merged": {
+  "ööd": "head"
  }
 }
