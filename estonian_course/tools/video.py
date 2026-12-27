@@ -414,18 +414,16 @@ def word_list(les, ui, items, pron):
         wrong = sorted(set(placed) ^ set(by_et)) + sorted({et for et in placed if placed.count(et) > 1})
         if wrong:
             raise SystemExit(f"list_cats[{key!r}] does not hold every word exactly once: {wrong}")
-        if len(pages) == 0 and len(cats[key]) > 8:
-            # many topics: two pages, split at the topic nearest to half of the words
-            sizes = [len(ets) for _, ets in cats[key]]
-            half, run, cut = sum(sizes) / 2, 0, 1
-            for i, z in enumerate(sizes):
-                run += z
-                if run >= half:
-                    cut = i + 1 if run - half < half - (run - z) else max(1, i)
-                    break
-            chunks = [cats[key][:cut], cats[key][cut:]]
-        else:
-            chunks = [cats[key]]
+        sizes = [len(ets) for _, ets in cats[key]]
+        k = min(len(sizes), -(-sum(sizes) // 80)) if len(pages) == 0 and len(sizes) > 8 else 1
+        # many words: k pages of about 80 words each, every cut at the topic boundary nearest its share
+        cuts, run = [], 0
+        for i, z in enumerate(sizes[:-1]):
+            run += z
+            share = sum(sizes) * (len(cuts) + 1) / k
+            if len(cuts) < k - 1 and run + sizes[i + 1] / 2 >= share:
+                cuts.append(i + 1)
+        chunks = [cats[key][a:b] for a, b in zip([0] + cuts, cuts + [len(sizes)])]
         n = 0
         for chunk in chunks:
             secs = []

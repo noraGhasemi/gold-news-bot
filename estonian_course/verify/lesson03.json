@@ -3,7 +3,7 @@
   "gec": "ok",
   "mt": "ok"
  },
- "gec_flagged": 40,
+ "gec_flagged": 36,
  "items": [
   {
    "kind": "word",
@@ -143,9 +143,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Väga tore.",
-   "fa": "خیلی خوب. | EN: Great.",
-   "en": "That's very nice.",
+   "et": "Homme on reede? Väga tore!",
+   "fa": "فردا جمعه است؟ خیلی خوب است! | EN: Tomorrow is Friday? Very nice!",
+   "en": "Is it Friday tomorrow? That's great!",
    "gec": "ok"
   },
   {
@@ -208,9 +208,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Paha lugu!",
-   "fa": "چه بد! (متأسفم که این را می‌شنوم) | EN: I'm sorry to hear that!",
-   "en": "What a bad story!",
+   "et": "See koer on paha.",
+   "fa": "این سگ بدجنس است. | EN: This dog is naughty.",
+   "en": "This dog is bad.",
    "gec": "ok"
   },
   {
@@ -234,10 +234,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Läheb kah!",
-   "fa": "بد نیست، می‌گذرد! | EN: It's OK!",
-   "en": "It's going to be bad!",
-   "gec": "ok"
+   "et": "Ma tulen kah!",
+   "fa": "من هم می‌آیم! | EN: I am coming too!",
+   "en": "I'm coming, too!",
+   "gec": "Ma tulen ka!"
   },
   {
    "kind": "word",
@@ -314,7 +314,7 @@
    "kind": "sentence",
    "et": "Tere, kullake! Kus sa oled?",
    "fa": "سلام عزیزم! کجایی؟ | EN: Hello, dear. Where are you?",
-   "en": "Hello, sweetheart! What are you doing here?",
+   "en": "Hello, sweetheart! - Where are you?",
    "gec": "ok"
   },
   {
@@ -522,7 +522,7 @@
    "kind": "sentence",
    "et": "Ma ei saa praegu rääkida.",
    "fa": "الان نمی‌توانم صحبت کنم. | EN: I can't speak right now.",
-   "en": "I can't speak right now.",
+   "en": "I can't speak now.",
    "gec": "ok"
   },
   {
@@ -533,9 +533,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Väga lahe!",
-   "fa": "خیلی باحال است! | EN: That's very cool!",
-   "en": "That's awesome!",
+   "et": "See arvuti on väga lahe!",
+   "fa": "این کامپیوتر خیلی باحال است! | EN: This computer is very cool!",
+   "en": "This computer is really cool!",
    "gec": "ok"
   },
   {
@@ -938,7 +938,7 @@
    "kind": "sentence",
    "et": "Põlva on Põlvamaal.",
    "fa": "پولوا در استانِ پولوا است. | EN: Põlva is in Põlva County.",
-   "en": "Põlva is in Põlvamaa.",
+   "en": "Põlva is a rural municipality in Põlva County in Estonia.",
    "gec": "Põlva asub Põlvamaal."
   },
   {
@@ -971,7 +971,7 @@
    "kind": "word",
    "et": "Narvas",
    "fa": "در نارْوا | EN: in Narva",
-   "en": "In Narva"
+   "en": "In Narva,"
   },
   {
    "kind": "sentence",
@@ -1439,7 +1439,7 @@
    "kind": "word",
    "et": "nüüd",
    "fa": "حالا، اکنون | EN: now",
-   "en": "and now"
+   "en": "Now."
   },
   {
    "kind": "sentence",
@@ -1491,13 +1491,13 @@
    "kind": "word",
    "et": "Sõpruse puiestee",
    "fa": "خیابانِ سوپروسه (نامِ یک خیابان؛ sõpruse = دوستی، puiestee = بلوار) | EN: Sõpruse Avenue (sõprus = friendship, puiestee = avenue)",
-   "en": "Friendship Boulevard"
+   "en": "Sõpruse puiestee"
   },
   {
    "kind": "sentence",
    "et": "Tere! Sõpruse puiestee, palun.",
    "fa": "سلام! خیابانِ سوپروسه، لطفاً. | EN: Hello! Sõpruse Avenue, please.",
-   "en": "Hi! Friendship Avenue, please.",
+   "en": "Hello! Friendship Avenue, please.",
    "gec": "ok"
   },
   {
@@ -1705,7 +1705,7 @@
    "kind": "sentence",
    "et": "Ema aadress on Pärnu maantee kuuskümmend.",
    "fa": "آدرسِ مادر جادهٔ پرنو، پلاکِ شصت است. | EN: Mother's address is 60 Pärnu Road.",
-   "en": "Mother's address is Pärnu Road sixty.",
+   "en": "The mother's address is Pärnu Road sixty.",
    "gec": "ok"
   },
   {
@@ -1718,7 +1718,7 @@
    "kind": "sentence",
    "et": "Isa aadress on Narva maantee seitsekümmend.",
    "fa": "آدرسِ پدر جادهٔ نارْوا، پلاکِ هفتاد است. | EN: Father's address is 70 Narva Road.",
-   "en": "My father's address is Narva Road seventy.",
+   "en": "Father's address is Narva Road seventy.",
    "gec": "Isa aadress on Narva maantee 70."
   },
   {
@@ -1822,7 +1822,7 @@
    "kind": "sentence",
    "et": "Haapsalu maantee viissada, palun.",
    "fa": "جادهٔ هاپسالو، پلاکِ پانصد، لطفاً. | EN: 500 Haapsalu Road, please.",
-   "en": "Haapsalu Road five hundred, please.",
+   "en": "Haapsalu road five hundred, please.",
    "gec": "Haapsalu maantee 500, palun."
   },
   {
@@ -1950,9 +1950,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Ilusad roosid.",
-   "fa": "رزهای زیبا. | EN: Beautiful roses.",
-   "en": "Beautiful roses.",
+   "et": "Ilusad roosid, aitäh!",
+   "fa": "گل‌های رزِ قشنگی است، ممنون! | EN: Beautiful roses, thank you!",
+   "en": "Beautiful roses, thank you!",
    "gec": "ok"
   },
   {
@@ -1972,7 +1972,7 @@
    "kind": "word",
    "et": "lillemüüja",
    "fa": "گل‌فروش | EN: florist",
-   "en": "flower seller"
+   "en": "flower-seller"
   },
   {
    "kind": "sentence",
@@ -2082,7 +2082,7 @@
    "kind": "sentence",
    "et": "See raamat on huvitav.",
    "fa": "این کتاب جالب است. | EN: This book is interesting.",
-   "en": "- This book is interesting.",
+   "en": "This book is interesting.",
    "gec": "ok"
   },
   {
@@ -2197,9 +2197,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Kirjuta üles!",
-   "fa": "یادداشت کن! (به معنای واقعی: بالا بنویس!) | EN: Write it down!",
-   "en": "Write it down!",
+   "et": "Kirjuta mu number üles!",
+   "fa": "شماره‌ام را یادداشت کن! | EN: Write down my number!",
+   "en": "Write down my number!",
    "gec": "ok"
   },
   {
@@ -2353,9 +2353,9 @@
   },
   {
    "kind": "sentence",
-   "et": "roosa roos",
-   "fa": "رزِ صورتی | EN: a pink rose",
-   "en": "a pink rose",
+   "et": "Mu õhupall on roosa.",
+   "fa": "بادکنکِ من صورتی است. | EN: My balloon is pink.",
+   "en": "- My balloon is pink.",
    "gec": "ok"
   },
   {
@@ -2379,9 +2379,9 @@
   },
   {
    "kind": "sentence",
-   "et": "sinine õhupall",
-   "fa": "بادکنکِ آبی | EN: a blue balloon",
-   "en": "a blue balloon",
+   "et": "See õhupall on sinine.",
+   "fa": "این بادکنک آبی است. | EN: This balloon is blue.",
+   "en": "This balloon is blue.",
    "gec": "ok"
   },
   {
@@ -2405,10 +2405,10 @@
   },
   {
    "kind": "sentence",
-   "et": "lilla õhupall",
-   "fa": "بادکنکِ بنفش | EN: a purple balloon",
-   "en": "a purple balloon",
-   "gec": "Lilla õhupall"
+   "et": "Kas see komm on lilla?",
+   "fa": "آیا این آب‌نبات بنفش است؟ | EN: Is this candy purple?",
+   "en": "Is this candy purple?",
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -2418,9 +2418,9 @@
   },
   {
    "kind": "sentence",
-   "et": "punane roos",
-   "fa": "رزِ قرمز | EN: a red rose",
-   "en": "a red rose",
+   "et": "See roos on punane.",
+   "fa": "این گلِ رز قرمز است. | EN: This rose is red.",
+   "en": "This rose is red.",
    "gec": "ok"
   },
   {
@@ -2431,10 +2431,10 @@
   },
   {
    "kind": "sentence",
-   "et": "valge roos",
-   "fa": "رزِ سفید | EN: a white rose",
-   "en": "the white rose",
-   "gec": "Valge roos"
+   "et": "Ema koer on valge.",
+   "fa": "سگِ مامان سفید است. | EN: Mom's dog is white.",
+   "en": "My mother's dog is white.",
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -2444,9 +2444,9 @@
   },
   {
    "kind": "sentence",
-   "et": "kollane õhupall",
-   "fa": "بادکنکِ زرد | EN: a yellow balloon",
-   "en": "a yellow balloon",
+   "et": "Banaan on kollane.",
+   "fa": "موز زرد است. | EN: A banana is yellow.",
+   "en": "The banana is yellow.",
    "gec": "ok"
   },
   {
@@ -2613,10 +2613,10 @@
   },
   {
    "kind": "sentence",
-   "et": "valge õhupall",
-   "fa": "بادکنکِ سفید | EN: a white balloon",
-   "en": "a white balloon",
-   "gec": "Valge õhupall"
+   "et": "Kus on mu õhupall?",
+   "fa": "بادکنکم کجاست؟ | EN: Where is my balloon?",
+   "en": "Where is my balloon?",
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -2626,10 +2626,10 @@
   },
   {
    "kind": "sentence",
-   "et": "valged õhupallid",
-   "fa": "بادکنک‌های سفید | EN: white balloons",
-   "en": "white air balloons",
-   "gec": "Valged õhupallid"
+   "et": "Mu õhupallid on valged.",
+   "fa": "بادکنک‌هایم سفیدند. | EN: My balloons are white.",
+   "en": "- My balloons are white.",
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -2639,9 +2639,9 @@
   },
   {
    "kind": "sentence",
-   "et": "punased õhupallid",
-   "fa": "بادکنک‌های قرمز | EN: red balloons",
-   "en": "the red balloons",
+   "et": "Õhupallid on väga ilusad.",
+   "fa": "بادکنک‌ها خیلی قشنگ‌اند. | EN: The balloons are very beautiful.",
+   "en": "The balloons are very beautiful.",
    "gec": "ok"
   },
   {
@@ -2652,9 +2652,9 @@
   },
   {
    "kind": "sentence",
-   "et": "roosad roosid",
-   "fa": "رزهای صورتی | EN: pink roses",
-   "en": "the pink roses",
+   "et": "Ema roosid on roosad.",
+   "fa": "گل‌های رزِ مامان صورتی‌اند. | EN: Mom's roses are pink.",
+   "en": "My mother's roses are pink.",
    "gec": "ok"
   },
   {
@@ -2665,9 +2665,9 @@
   },
   {
    "kind": "sentence",
-   "et": "lillad õhupallid",
-   "fa": "بادکنک‌های بنفش | EN: purple balloons",
-   "en": "purple balloons",
+   "et": "Kommid on lillad.",
+   "fa": "آب‌نبات‌ها بنفش‌اند. | EN: The candies are purple.",
+   "en": "The candy is purple.",
    "gec": "ok"
   },
   {
@@ -2678,9 +2678,9 @@
   },
   {
    "kind": "sentence",
-   "et": "sinised kommid",
-   "fa": "آب‌نبات‌های آبی | EN: blue sweets",
-   "en": "blue tablets",
+   "et": "Kas su õhupallid on sinised?",
+   "fa": "آیا بادکنک‌هایت آبی‌اند؟ | EN: Are your balloons blue?",
+   "en": "Are your balloons blue? Yes.",
    "gec": "ok"
   },
   {
@@ -2691,9 +2691,9 @@
   },
   {
    "kind": "sentence",
-   "et": "rohelised kommid",
-   "fa": "آب‌نبات‌های سبز | EN: green sweets",
-   "en": "the green candies",
+   "et": "Kas kommid on rohelised?",
+   "fa": "آیا آب‌نبات‌ها سبزند؟ | EN: Are the candies green?",
+   "en": "Are the candies green?",
    "gec": "ok"
   },
   {
@@ -2704,9 +2704,9 @@
   },
   {
    "kind": "sentence",
-   "et": "kollased roosid",
-   "fa": "رزهای زرد | EN: yellow roses",
-   "en": "the yellow roses",
+   "et": "Banaanid on kollased.",
+   "fa": "موزها زردند. | EN: Bananas are yellow.",
+   "en": "- The bananas are yellow.",
    "gec": "ok"
   },
   {
@@ -2856,13 +2856,13 @@
    "kind": "word",
    "et": "kehvasti",
    "fa": "بد، ضعیف (= halvasti) | EN: poorly, badly (= halvasti)",
-   "en": "poorly"
+   "en": "badly"
   },
   {
    "kind": "sentence",
-   "et": "Halvasti! Kehvasti!",
-   "fa": "بد! خیلی بد! | EN: Bad! Poorly!",
-   "en": "Badly! Poorly!",
+   "et": "Mul läheb täna kehvasti.",
+   "fa": "امروز حالم خوب نیست. | EN: I am not doing well today.",
+   "en": "I'm having a bad day today.",
    "gec": "ok"
   },
   {
@@ -2908,7 +2908,7 @@
    "kind": "word",
    "et": "mullivesi",
    "fa": "آب گازدار | EN: sparkling water",
-   "en": "ground water"
+   "en": "soil water"
   },
   {
    "kind": "sentence",
@@ -2938,10 +2938,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Kohv ja vahukoor, palun!",
-   "fa": "قهوه و خامهٔ زده‌شده، لطفاً! | EN: Coffee and whipped cream, please!",
-   "en": "Coffee and whipped cream, please!",
-   "gec": "Kohvi ja vahukoort, palun!"
+   "et": "Kas siin on vahukoor?",
+   "fa": "آیا این‌جا خامهٔ زده‌شده هست؟ | EN: Is there whipped cream here?",
+   "en": "Is there any whipped cream here?",
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -3005,7 +3005,7 @@
    "kind": "sentence",
    "et": "Omlett? Miks mitte!",
    "fa": "املت؟ چرا که نه! | EN: An omelette? Why not!",
-   "en": "An omelette? Why not, indeed!",
+   "en": "Omelette? Why not, indeed!",
    "gec": "ok"
   },
   {
@@ -3050,7 +3050,7 @@
   {
    "kind": "word",
    "et": "pirn",
-   "fa": "گلابی | EN: pear",
+   "fa": "گلابی (به لامپ هم می‌گویند) | EN: pear (also: light bulb)",
    "en": "light bulb"
   },
   {

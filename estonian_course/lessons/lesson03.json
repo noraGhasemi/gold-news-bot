@@ -145,11 +145,11 @@
    "😀",
    "tore",
    "خوب، عالی (چیزی که خوشحالت می‌کند)",
-   "Väga tore.",
-   "خیلی خوب.",
+   "Homme on reede? Väga tore!",
+   "فردا جمعه است؟ خیلی خوب است!",
    "nice, great",
-   "Great.",
-   "kk"
+   "Tomorrow is Friday? Very nice!",
+   "own"
   ],
   [
    "👉",
@@ -195,11 +195,11 @@
    "😞",
    "paha",
    "بد",
-   "Paha lugu!",
-   "چه بد! (متأسفم که این را می‌شنوم)",
+   "See koer on paha.",
+   "این سگ بدجنس است.",
    "bad",
-   "I'm sorry to hear that!",
-   "kk"
+   "This dog is naughty.",
+   "own"
   ],
   [
    "📖",
@@ -215,11 +215,11 @@
    "➕",
    "kah",
    "هم (= ka، در گفتار). «Läheb kah!» = بد نیست، می‌گذرد",
-   "Läheb kah!",
-   "بد نیست، می‌گذرد!",
+   "Ma tulen kah!",
+   "من هم می‌آیم!",
    "also (= ka, spoken). \"Läheb kah!\" = it's OK, so-so",
-   "It's OK!",
-   "kk"
+   "I am coming too!",
+   "own"
   ],
   [
    "🌱",
@@ -445,11 +445,11 @@
    "😎",
    "lahe",
    "باحال",
-   "Väga lahe!",
-   "خیلی باحال است!",
+   "See arvuti on väga lahe!",
+   "این کامپیوتر خیلی باحال است!",
    "cool",
-   "That's very cool!",
-   "kk"
+   "This computer is very cool!",
+   "own"
   ],
   [
    "🏰",
@@ -1535,11 +1535,11 @@
    "💐",
    "ilusad",
    "زیبا (جمع؛ مفرد: ilus)",
-   "Ilusad roosid.",
-   "رزهای زیبا.",
+   "Ilusad roosid, aitäh!",
+   "گل‌های رزِ قشنگی است، ممنون!",
    "beautiful (plural; singular: ilus)",
-   "Beautiful roses.",
-   "kk"
+   "Beautiful roses, thank you!",
+   "own"
   ],
   [
    "🌹",
@@ -1725,11 +1725,11 @@
    "⬆️",
    "üles",
    "بالا (در «üles kirjutama» = یادداشت کردن)",
-   "Kirjuta üles!",
-   "یادداشت کن! (به معنای واقعی: بالا بنویس!)",
+   "Kirjuta mu number üles!",
+   "شماره‌ام را یادداشت کن!",
    "up (in \"üles kirjutama\" = to write down)",
-   "Write it down!",
-   "kk"
+   "Write down my number!",
+   "own"
   ],
   [
    "✋",
@@ -1845,11 +1845,11 @@
    "🩷",
    "roosa",
    "صورتی",
-   "roosa roos",
-   "رزِ صورتی",
+   "Mu õhupall on roosa.",
+   "بادکنکِ من صورتی است.",
    "pink",
-   "a pink rose",
-   "kk_opt"
+   "My balloon is pink.",
+   "own"
   ],
   [
    "🧡",
@@ -1865,11 +1865,11 @@
    "💙",
    "sinine",
    "آبی",
-   "sinine õhupall",
-   "بادکنکِ آبی",
+   "See õhupall on sinine.",
+   "این بادکنک آبی است.",
    "blue",
-   "a blue balloon",
-   "kk"
+   "This balloon is blue.",
+   "own"
   ],
   [
    "🤎",
@@ -1885,41 +1885,41 @@
    "💜",
    "lilla",
    "بنفش",
-   "lilla õhupall",
-   "بادکنکِ بنفش",
+   "Kas see komm on lilla?",
+   "آیا این آب‌نبات بنفش است؟",
    "purple",
-   "a purple balloon",
-   "kk"
+   "Is this candy purple?",
+   "own"
   ],
   [
    "❤️",
    "punane",
    "قرمز",
-   "punane roos",
-   "رزِ قرمز",
+   "See roos on punane.",
+   "این گلِ رز قرمز است.",
    "red",
-   "a red rose",
-   "kk"
+   "This rose is red.",
+   "own"
   ],
   [
    "🤍",
    "valge",
    "سفید",
-   "valge roos",
-   "رزِ سفید",
+   "Ema koer on valge.",
+   "سگِ مامان سفید است.",
    "white",
-   "a white rose",
-   "kk_opt"
+   "Mom's dog is white.",
+   "own"
   ],
   [
    "💛",
    "kollane",
    "زرد",
-   "kollane õhupall",
-   "بادکنکِ زرد",
+   "Banaan on kollane.",
+   "موز زرد است.",
    "yellow",
-   "a yellow balloon",
-   "kk"
+   "A banana is yellow.",
+   "own"
   ],
   [
    "🖤",
@@ -2045,81 +2045,81 @@
    "🎈",
    "õhupall",
    "بادکنک",
-   "valge õhupall",
-   "بادکنکِ سفید",
+   "Kus on mu õhupall?",
+   "بادکنکم کجاست؟",
    "balloon",
-   "a white balloon",
-   "kk"
+   "Where is my balloon?",
+   "own"
   ],
   [
    "🤍",
    "valged",
    "سفید (جمع؛ مفرد: valge)",
-   "valged õhupallid",
-   "بادکنک‌های سفید",
+   "Mu õhupallid on valged.",
+   "بادکنک‌هایم سفیدند.",
    "white (plural; singular: valge)",
-   "white balloons",
-   "kk"
+   "My balloons are white.",
+   "own"
   ],
   [
    "🎈",
    "õhupallid",
    "بادکنک‌ها (جمعِ õhupall)",
-   "punased õhupallid",
-   "بادکنک‌های قرمز",
+   "Õhupallid on väga ilusad.",
+   "بادکنک‌ها خیلی قشنگ‌اند.",
    "balloons (plural of õhupall)",
-   "red balloons",
-   "kk"
+   "The balloons are very beautiful.",
+   "own"
   ],
   [
    "🩷",
    "roosad",
    "صورتی (جمع؛ مفرد: roosa)",
-   "roosad roosid",
-   "رزهای صورتی",
+   "Ema roosid on roosad.",
+   "گل‌های رزِ مامان صورتی‌اند.",
    "pink (plural; singular: roosa)",
-   "pink roses",
-   "kk"
+   "Mom's roses are pink.",
+   "own"
   ],
   [
    "💜",
    "lillad",
    "بنفش (جمع؛ مفرد: lilla)",
-   "lillad õhupallid",
-   "بادکنک‌های بنفش",
+   "Kommid on lillad.",
+   "آب‌نبات‌ها بنفش‌اند.",
    "purple (plural; singular: lilla)",
-   "purple balloons",
-   "kk"
+   "The candies are purple.",
+   "own"
   ],
   [
    "💙",
    "sinised",
    "آبی (جمع؛ مفرد: sinine)",
-   "sinised kommid",
-   "آب‌نبات‌های آبی",
+   "Kas su õhupallid on sinised?",
+   "آیا بادکنک‌هایت آبی‌اند؟",
    "blue (plural; singular: sinine)",
-   "blue sweets",
-   "kk"
+   "Are your balloons blue?",
+   "own"
   ],
   [
    "💚",
    "rohelised",
    "سبز (جمع؛ مفرد: roheline)",
-   "rohelised kommid",
-   "آب‌نبات‌های سبز",
+   "Kas kommid on rohelised?",
+   "آیا آب‌نبات‌ها سبزند؟",
    "green (plural; singular: roheline)",
-   "green sweets",
-   "kk_opt"
+   "Are the candies green?",
+   "own"
   ],
   [
    "💛",
    "kollased",
    "زرد (جمع؛ مفرد: kollane)",
-   "kollased roosid",
-   "رزهای زرد",
+   "Banaanid on kollased.",
+   "موزها زردند.",
    "yellow (plural; singular: kollane)",
-   "yellow roses",
-   "kk_opt"
+   "Bananas are yellow.",
+   "own"
   ],
   [
    "🌹",
@@ -2235,11 +2235,11 @@
    "👎",
    "kehvasti",
    "بد، ضعیف (= halvasti)",
-   "Halvasti! Kehvasti!",
-   "بد! خیلی بد!",
+   "Mul läheb täna kehvasti.",
+   "امروز حالم خوب نیست.",
    "poorly, badly (= halvasti)",
-   "Bad! Poorly!",
-   "kk"
+   "I am not doing well today.",
+   "own"
   ],
   [
    "🙋",
@@ -2253,8 +2253,12 @@
   ]
  ],
  "extra": [],
- "gloss": {},
- "gloss_en": {},
+ "gloss": {
+  "banaanid": "موزها (جمعِ banaan)"
+ },
+ "gloss_en": {
+  "banaanid": "bananas"
+ },
  "opposites": {},
  "groups": [
   {
@@ -3748,6 +3752,431 @@
    [
     "kaks kulpi",
     "f_num"
+   ]
+  ]
+ },
+ "phrases": {
+  "küsimast": [
+   "Tänan küsimast!",
+   "ممنون که پرسیدی!",
+   "Thanks for asking!"
+  ],
+  "pagan": [
+   "Pagan küll!",
+   "لعنتی! ای بابا!",
+   "Damn it!"
+  ],
+  "õnne": [
+   "Palju õnne!",
+   "تبریک! (تولدت مبارک!)",
+   "Congratulations! Happy birthday!"
+  ],
+  "üles": [
+   "Kirjuta üles!",
+   "یادداشت کن! بنویس!",
+   "Write it down!"
+  ],
+  "mitte": [
+   "Miks ka mitte?",
+   "چرا که نه؟",
+   "Why not?"
+  ],
+  "lugu": [
+   "Paha lugu!",
+   "چه بد! حیف شد!",
+   "That's too bad!"
+  ]
+ },
+ "merged": {},
+ "list_cats": {
+  "kk": [
+   [
+    "حالت چطور است؟",
+    [
+     "läheb",
+     "küsimast",
+     "sul",
+     "sinul",
+     "mul",
+     "elu"
+    ]
+   ],
+   [
+    "جواب: خوبم، بدم، …",
+    [
+     "hästi",
+     "suurepäraselt",
+     "normaalselt",
+     "kah",
+     "halvasti",
+     "kehvasti"
+    ]
+   ],
+   [
+    "«عالی!» و «چه بد!»",
+    [
+     "tore",
+     "vahva",
+     "lahe",
+     "paha",
+     "lugu",
+     "tohoh",
+     "pagan"
+    ]
+   ],
+   [
+    "صداها: آه، اوه، الو، هوم",
+    [
+     "ah",
+     "oh",
+     "no",
+     "hmm",
+     "hallo"
+    ]
+   ],
+   [
+    "بدن و درد",
+    [
+     "pea",
+     "valutab"
+    ]
+   ],
+   [
+    "آدم‌ها و شغل‌ها",
+    [
+     "arst",
+     "patsient",
+     "sekretär",
+     "ametnik",
+     "taksojuht",
+     "lillemüüja",
+     "naaber",
+     "sõbrake"
+    ]
+   ],
+   [
+    "فعلِ «زندگی کردن» (elama)",
+    [
+     "elan",
+     "elad",
+     "elab",
+     "elate",
+     "ela"
+    ]
+   ],
+   [
+    "فعل‌های دیگر",
+    [
+     "ootan",
+     "ootab",
+     "oota",
+     "viin",
+     "vii",
+     "saan",
+     "kirjutan",
+     "kirjutad",
+     "rääkida",
+     "soovite",
+     "proovige",
+     "kuuleb"
+    ]
+   ],
+   [
+    "مرا، تو را، شما را",
+    [
+     "mind",
+     "sind",
+     "teid"
+    ]
+   ],
+   [
+    "کی؟ الان، امروز",
+    [
+     "praegu",
+     "hetkel",
+     "nüüd",
+     "täna"
+    ]
+   ],
+   [
+    "کجا؟ آدرس و خیابان",
+    [
+     "kus",
+     "aadress",
+     "maantee",
+     "kesklinnas",
+     "majas",
+     "taksos",
+     "Sõpruse puiestee",
+     "Kalda tee",
+     "Tallinna",
+     "Riia",
+     "Peterburi",
+     "Vaikse ookeani ääres"
+    ]
+   ],
+   [
+    "در کشورها",
+    [
+     "Eestis",
+     "Soomes",
+     "Venemaal",
+     "Lätis",
+     "Leedus",
+     "Poolas",
+     "Saksamaal",
+     "Prantsusmaal",
+     "Inglismaal",
+     "Itaalias",
+     "Hispaanias",
+     "Ukrainas",
+     "Hiinas",
+     "Jaapanis",
+     "Aafrikas"
+    ]
+   ],
+   [
+    "در شهرهای دنیا",
+    [
+     "Moskvas",
+     "Riias",
+     "Helsingis",
+     "Varssavis",
+     "Vilniuses",
+     "Berliinis",
+     "Pariisis",
+     "Londonis",
+     "Roomas",
+     "Madridis",
+     "Kiievis",
+     "Pekingis",
+     "Tokyos"
+    ]
+   ],
+   [
+    "شهرهای استونی",
+    [
+     "Tallinn",
+     "Tartu",
+     "Narva",
+     "Pärnu",
+     "Rapla",
+     "Paide",
+     "Haapsalu",
+     "Kuressaare",
+     "Kärdla",
+     "Jõgeva",
+     "Rakvere",
+     "Jõhvi",
+     "Viljandi",
+     "Valga",
+     "Võru",
+     "Põlva"
+    ]
+   ],
+   [
+    "در شهرهای استونی",
+    [
+     "Tallinnas",
+     "Tartus",
+     "Narvas",
+     "Paides",
+     "Kuressaares",
+     "Sillamäel",
+     "Kohtla-Järvel",
+     "Mustamäel"
+    ]
+   ],
+   [
+    "در استان‌های استونی",
+    [
+     "Harjumaal",
+     "Raplamaal",
+     "Järvamaal",
+     "Läänemaal",
+     "Lääne-Virumaal",
+     "Ida-Virumaal",
+     "Jõgevamaal",
+     "Tartumaal",
+     "Põlvamaal",
+     "Võrumaal",
+     "Valgamaal",
+     "Viljandimaal",
+     "Pärnumaal",
+     "Saaremaal",
+     "Hiiumaal"
+    ]
+   ],
+   [
+    "عددها: ۰ و ۱۳ تا ۱۰۰۰",
+    [
+     "null",
+     "kolmteist",
+     "neliteist",
+     "viisteist",
+     "kuusteist",
+     "seitseteist",
+     "kaheksateist",
+     "üheksateist",
+     "kakskümmend",
+     "kolmkümmend",
+     "nelikümmend",
+     "viiskümmend",
+     "kuuskümmend",
+     "seitsekümmend",
+     "kaheksakümmend",
+     "üheksakümmend",
+     "sada",
+     "kakssada",
+     "kolmsada",
+     "nelisada",
+     "viissada",
+     "kuussada",
+     "seitsesada",
+     "kaheksasada",
+     "üheksasada",
+     "tuhat"
+    ]
+   ],
+   [
+    "در کلاس: بگو، تکرار کن، بنویس",
+    [
+     "ütle",
+     "ütelge",
+     "korda",
+     "korrake",
+     "kirjuta",
+     "üles",
+     "uuesti",
+     "aeglasemalt",
+     "kiiresti",
+     "liiga",
+     "õigesti",
+     "sõna",
+     "tähendab",
+     "keeles"
+    ]
+   ],
+   [
+    "کلمه‌های پرسشی",
+    [
+     "mida",
+     "miks",
+     "mitte"
+    ]
+   ],
+   [
+    "رنگ‌ها",
+    [
+     "valge",
+     "must",
+     "hall",
+     "punane",
+     "roosa",
+     "oranž",
+     "kollane",
+     "roheline",
+     "sinine",
+     "lilla",
+     "pruun"
+    ]
+   ],
+   [
+    "رنگِ روشن و تیره، طرح‌ها",
+    [
+     "helepunane",
+     "tumepunane",
+     "helekollane",
+     "tumekollane",
+     "helesinine",
+     "tumesinine",
+     "kirju",
+     "triibuline",
+     "ruuduline",
+     "täpiline",
+     "lilleline"
+    ]
+   ],
+   [
+    "رنگ‌ها و صفت‌ها در جمع",
+    [
+     "valged",
+     "punased",
+     "roosad",
+     "kollased",
+     "rohelised",
+     "sinised",
+     "lillad",
+     "ilusad"
+    ]
+   ],
+   [
+    "چیزها: گل، بادکنک، کتاب",
+    [
+     "roos",
+     "roosid",
+     "õhupall",
+     "õhupallid",
+     "kommid",
+     "kompvekid",
+     "raamat",
+     "uus",
+     "järgmine"
+    ]
+   ],
+   [
+    "تبریک",
+    [
+     "õnne",
+     "sünnipäevaks"
+    ]
+   ]
+  ],
+  "work": [
+   [
+    "سالاد، سس و تخم‌مرغ",
+    [
+     "salat",
+     "majonees",
+     "omlett"
+    ]
+   ],
+   [
+    "نوشیدنی",
+    [
+     "mullivesi",
+     "siider"
+    ]
+   ],
+   [
+    "دسر و شیرینی",
+    [
+     "jäätis",
+     "vahukoor",
+     "küpsis",
+     "vahvel",
+     "saiake",
+     "kaneel",
+     "mandel"
+    ]
+   ],
+   [
+    "میوه",
+    [
+     "puuvili",
+     "pirn",
+     "viinamari",
+     "mustikas"
+    ]
+   ],
+   [
+    "وسایلِ آشپزخانه",
+    [
+     "sügavkülmik",
+     "kaas",
+     "käsn",
+     "kulp"
+    ]
    ]
   ]
  }

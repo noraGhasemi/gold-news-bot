@@ -3,7 +3,7 @@
   "gec": "ok",
   "mt": "ok"
  },
- "gec_flagged": 6,
+ "gec_flagged": 2,
  "items": [
   {
    "kind": "word",
@@ -171,7 +171,7 @@
    "kind": "sentence",
    "et": "See on väga meeldiv.",
    "fa": "این خیلی خوشایند است. | EN: This is very pleasant.",
-   "en": "That is very nice.",
+   "en": "That's very nice.",
    "gec": "ok"
   },
   {
@@ -182,9 +182,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Samad sõnad!",
-   "fa": "من هم همین‌طور! (کلمه‌به‌کلمه: همان کلمه‌ها) | EN: Nice to meet you too! (lit. the same words)",
-   "en": "The same words!",
+   "et": "Head päeva! — Aitäh, samad sõnad!",
+   "fa": "روز خوبی داشته باشی! — ممنون، همچنین! | EN: Have a nice day! — Thanks, same to you!",
+   "en": "Have a good day! - Thank you, the same words!",
    "gec": "ok"
   },
   {
@@ -195,9 +195,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Mis sõnad?",
-   "fa": "کدام کلمه‌ها؟ | EN: Which words?",
-   "en": "What are the words?",
+   "et": "Sõnad on siin.",
+   "fa": "کلمه‌ها این‌جاست. | EN: The words are here.",
+   "en": "The words are here.",
    "gec": "ok"
   },
   {
@@ -286,9 +286,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Saame tuttavaks!",
-   "fa": "بیا با هم آشنا شویم! | EN: Let's get acquainted!",
-   "en": "Nice to meet you!",
+   "et": "Tere! Saame tuttavaks, ma olen õpetaja.",
+   "fa": "سلام! بیایید آشنا شویم، من معلم هستم. | EN: Hello! Let's get acquainted, I am a teacher.",
+   "en": "Hi! Let's get to know each other, I'm a teacher.",
    "gec": "ok"
   },
   {
@@ -321,7 +321,7 @@
    "kind": "word",
    "et": "te",
    "fa": "شما (کوتاه؛ چند نفر یا رسمی) | EN: you (plural / formal, short form)",
-   "en": "you all"
+   "en": "to you"
   },
   {
    "kind": "sentence",
@@ -780,9 +780,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Oskan küll.",
-   "fa": "بله که بلدم. | EN: I do indeed.",
-   "en": "Of course I can.",
+   "et": "Ma oskan natuke soome keelt.",
+   "fa": "من کمی فنلاندی بلدم. | EN: I know a little Finnish.",
+   "en": "I can speak a little Finnish.",
    "gec": "ok"
   },
   {
@@ -819,9 +819,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Ei räägi.",
-   "fa": "نه، صحبت نمی‌کنم. | EN: No, I don't (speak it).",
-   "en": "I don't talk.",
+   "et": "Ma ei räägi vene keelt.",
+   "fa": "من روسی صحبت نمی‌کنم. | EN: I don't speak Russian.",
+   "en": "I don't speak Russian.",
    "gec": "ok"
   },
   {
@@ -938,7 +938,7 @@
    "kind": "sentence",
    "et": "Aga kas te räägite leedu keelt?",
    "fa": "ولی آیا شما لیتوانیایی صحبت می‌کنید؟ | EN: But do you speak Lithuanian?",
-   "en": "But do you speak Lithuanian?",
+   "en": "- Do you speak Lithuanian?",
    "gec": "ok"
   },
   {
@@ -1156,10 +1156,24 @@
    "en": "mhmhh"
   },
   {
+   "kind": "sentence",
+   "et": "Mhmh, see on minu koer.",
+   "fa": "اوهوم، این سگِ من است. | EN: Mhm, this is my dog.",
+   "en": "Mhmh, that's my dog.",
+   "gec": "ok"
+  },
+  {
    "kind": "word",
    "et": "mhm",
    "fa": "اِهِم، باشه | EN: mhm",
    "en": "mhmh"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mhm, selge, aitäh!",
+   "fa": "اهم، روشن شد، ممنون! | EN: Mhm, clear, thanks!",
+   "en": "Mhm, clear, thanks!",
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -1314,7 +1328,7 @@
    "kind": "sentence",
    "et": "Kuidas politsei telefoninumber on?",
    "fa": "شمارهٔ تلفنِ پلیس چند است؟ | EN: What is the police phone number?",
-   "en": "What is the police phone number?",
+   "en": "What is the police telephone number?",
    "gec": "ok"
   },
   {
@@ -1366,7 +1380,7 @@
    "kind": "sentence",
    "et": "Kohv või limonaad?",
    "fa": "قهوه یا لیموناد؟ | EN: Coffee or lemonade?",
-   "en": "Coffee or soda?",
+   "en": "Coffee or a soda?",
    "gec": "ok"
   },
   {
@@ -1416,9 +1430,9 @@
   },
   {
    "kind": "sentence",
-   "et": "Puder on siin.",
-   "fa": "فرنی اینجاست. | EN: The porridge is here.",
-   "en": "The porridge is here.",
+   "et": "Ma ei taha putru!",
+   "fa": "من فرنی نمی‌خواهم! | EN: I don't want porridge!",
+   "en": "I don't want porridge!",
    "gec": "ok"
   },
   {
@@ -1457,7 +1471,7 @@
    "kind": "sentence",
    "et": "Kas see on komm?",
    "fa": "آیا این آب‌نبات است؟ | EN: Is this a sweet?",
-   "en": "Is this a candy?",
+   "en": "Is this a custom?",
    "gec": "ok"
   },
   {
@@ -1477,7 +1491,7 @@
    "kind": "word",
    "et": "salaami",
    "fa": "سالامی | EN: salami",
-   "en": "salaami"
+   "en": "salami"
   },
   {
    "kind": "sentence",
@@ -1507,10 +1521,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Mis lisand? Salaami või peekon?",
-   "fa": "چه مادهٔ اضافه‌ای؟ سالامی یا بیکن؟ | EN: Which topping? Salami or bacon?",
-   "en": "What else? - Salami or bacon?",
-   "gec": "Mis lisada?"
+   "et": "Mis lisand on parem?",
+   "fa": "کدام مادهٔ اضافه بهتر است؟ | EN: Which topping is better?",
+   "en": "Which additional is better?",
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -1533,10 +1547,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Kas hakkliha on siin?",
-   "fa": "آیا گوشت چرخ‌کرده این‌جاست؟ | EN: Is the minced meat here?",
-   "en": "Do you have ground beef here?",
-   "gec": "Kas siin on hakkliha?"
+   "et": "Kas siin on hakkliha?",
+   "fa": "آیا این‌جا گوشت چرخ‌کرده هست؟ | EN: Is there minced meat here?",
+   "en": "Is there minced meat here?",
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -1581,13 +1595,13 @@
    "kind": "word",
    "et": "ananass",
    "fa": "آناناس | EN: pineapple",
-   "en": "pineapple"
+   "en": "pineapples"
   },
   {
    "kind": "sentence",
    "et": "Ananass? Tõesti?",
    "fa": "آناناس؟ واقعاً؟ | EN: Pineapple? Really?",
-   "en": "- Pineapple? Is that true?",
+   "en": "Pineapple? Is that true?",
    "gec": "ok"
   },
   {
@@ -1600,14 +1614,14 @@
    "kind": "sentence",
    "et": "Spinat ja ananass? Huvitav!",
    "fa": "اسفناج و آناناس؟ جالب است! | EN: Spinach and pineapple? Interesting!",
-   "en": "- Spinach and pineapple? That's interesting!",
+   "en": "- Spinach and pineapple? Interesting!",
    "gec": "ok"
   },
   {
    "kind": "word",
    "et": "rukola",
    "fa": "روکولا (نوعی سبزیِ برگی) | EN: rocket, arugula",
-   "en": "arugula"
+   "en": "rocket salad"
   },
   {
    "kind": "sentence",
@@ -1624,10 +1638,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Kas pune on ka siin?",
-   "fa": "آیا پونه هم این‌جاست؟ | EN: Is the oregano here too?",
-   "en": "Is Pune here, too?",
-   "gec": "Kas Pune on ka siin?"
+   "et": "Pune on ka siin.",
+   "fa": "پونه هم این‌جاست. | EN: The oregano is here too.",
+   "en": "Pune is here, too.",
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -1678,7 +1692,7 @@
    "kind": "sentence",
    "et": "Pitsalõikur on väga vana.",
    "fa": "پیتزابُر خیلی کهنه است. | EN: The pizza cutter is very old.",
-   "en": "The Pitsalõikur is very old.",
+   "en": "The pit saw is very old.",
    "gec": "ok"
   },
   {
@@ -1722,10 +1736,10 @@
   },
   {
    "kind": "title",
-   "et": "Tööl: pitsa, lisandid ja tööriistad",
+   "et": "Töö: pitsa, lisandid ja tööriistad",
    "fa": "کار ۲: پیتزا، مواد رویش و ابزارها | EN: At work: pizza, toppings and tools",
-   "en": "At work: pizza, accessories and tools",
-   "gec": "Tööriistad: pitsa, lisandid ja tööriistad"
+   "en": "Work: pizza, toppings and tools",
+   "gec": "ok"
   }
  ]
 }

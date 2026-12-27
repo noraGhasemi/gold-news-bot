@@ -214,20 +214,20 @@
    "🟰",
    "samad",
    "همان (جمع)",
-   "Samad sõnad!",
-   "من هم همین‌طور! (کلمه‌به‌کلمه: همان کلمه‌ها)",
+   "Head päeva! — Aitäh, samad sõnad!",
+   "روز خوبی داشته باشی! — ممنون، همچنین!",
    "the same (plural)",
-   "Nice to meet you too! (lit. the same words)",
-   "kk"
+   "Have a nice day! — Thanks, same to you!",
+   "own"
   ],
   [
    "💬",
    "sõnad",
    "کلمه‌ها",
-   "Mis sõnad?",
-   "کدام کلمه‌ها؟",
+   "Sõnad on siin.",
+   "کلمه‌ها این‌جاست.",
    "words",
-   "Which words?",
+   "The words are here.",
    "own"
   ],
   [
@@ -294,11 +294,11 @@
    "🤝",
    "saame",
    "بیایید … شویم؛ می‌شویم",
-   "Saame tuttavaks!",
-   "بیا با هم آشنا شویم!",
+   "Tere! Saame tuttavaks, ma olen õpetaja.",
+   "سلام! بیایید آشنا شویم، من معلم هستم.",
    "let's (get acquainted); we get",
-   "Let's get acquainted!",
-   "kk"
+   "Hello! Let's get acquainted, I am a teacher.",
+   "own"
   ],
   [
    "👤",
@@ -674,11 +674,11 @@
    "🧠",
    "oskan",
    "بلدم",
-   "Oskan küll.",
-   "بله که بلدم.",
+   "Ma oskan natuke soome keelt.",
+   "من کمی فنلاندی بلدم.",
    "(I) know, can",
-   "I do indeed.",
-   "kk"
+   "I know a little Finnish.",
+   "own"
   ],
   [
    "😮",
@@ -704,11 +704,11 @@
    "🤐",
    "räägi",
    "(صحبت نمی‌کنم، …) — شکلِ rääkima بعد از ei",
-   "Ei räägi.",
-   "نه، صحبت نمی‌کنم.",
+   "Ma ei räägi vene keelt.",
+   "من روسی صحبت نمی‌کنم.",
    "speak (form after ei)",
-   "No, I don't (speak it).",
-   "kk"
+   "I don't speak Russian.",
+   "own"
   ],
   [
    "🇷🇺",
@@ -964,21 +964,21 @@
    "👍",
    "mhmh",
    "اوهوم (آره)",
-   "",
-   "",
+   "Mhmh, see on minu koer.",
+   "اوهوم، این سگِ من است.",
    "uh-huh (yes)",
-   "",
-   ""
+   "Mhm, this is my dog.",
+   "own"
   ],
   [
    "🙂",
    "mhm",
    "اِهِم، باشه",
-   "",
-   "",
+   "Mhm, selge, aitäh!",
+   "اهم، روشن شد، ممنون!",
    "mhm",
-   "",
-   ""
+   "Mhm, clear, thanks!",
+   "own"
   ],
   [
    "‼️",
@@ -1174,10 +1174,10 @@
    "🥣",
    "puder",
    "فرنی، پورهٔ غلات (مثلِ حلیم)",
-   "Puder on siin.",
-   "فرنی اینجاست.",
+   "Ma ei taha putru!",
+   "من فرنی نمی‌خواهم!",
    "porridge",
-   "The porridge is here.",
+   "I don't want porridge!",
    "own"
   ],
   [
@@ -1213,10 +1213,12 @@
  ],
  "extra": [],
  "gloss": {
-  "a-ga": "با حرفِ a"
+  "a-ga": "با حرفِ a",
+  "putru": "فرنی (puder + شکلِ مفعولی)"
  },
  "gloss_en": {
-  "a-ga": "with an \"a\""
+  "a-ga": "with an \"a\"",
+  "putru": "porridge (object form of puder)"
  },
  "opposites": {},
  "groups": [
@@ -2449,6 +2451,284 @@
    [
     "kaks riivi",
     "f_num"
+   ]
+  ]
+ },
+ "phrases": {
+  "saage": [
+   "Saage tuttavaks!",
+   "آشنا شوید! (به چند نفر یا رسمی)",
+   "Meet each other!"
+  ],
+  "saame": [
+   "Saame tuttavaks!",
+   "بیایید آشنا شویم!",
+   "Let's get acquainted!"
+  ],
+  "samad": [
+   "Samad sõnad!",
+   "همچنین! (جوابِ یک آرزو)",
+   "Same to you!"
+  ],
+  "ole": [
+   "ei ole",
+   "نیستم، نیستی، نیست، … (منفیِ «بودن»؛ برای همه یکی)",
+   "am not, is not, are not"
+  ],
+  "oska": [
+   "ei oska",
+   "بلد نیستم، بلد نیستی، … (برای همه یکی)",
+   "cannot, don't know how"
+  ],
+  "räägi": [
+   "ei räägi",
+   "صحبت نمی‌کنم، نمی‌کنی، … (برای همه یکی)",
+   "don't speak"
+  ],
+  "saa": [
+   "ei saa aru",
+   "نمی‌فهمم، نمی‌فهمی، … (برای همه یکی)",
+   "don't understand"
+  ]
+ },
+ "merged": {
+  "tuttavaks": "saage",
+  "aru": "saa"
+ },
+ "list_cats": {
+  "kk": [
+   [
+    "آشنا شدن و تعارف",
+    [
+     "saage",
+     "saame",
+     "väga",
+     "meeldiv",
+     "samad",
+     "vist",
+     "varem",
+     "kohtunud"
+    ]
+   ],
+   [
+    "من، تو، او، … (ضمیرها)",
+    [
+     "mina",
+     "sina",
+     "tema",
+     "meie",
+     "teie",
+     "nemad",
+     "me",
+     "te",
+     "sa",
+     "ta",
+     "nad"
+    ]
+   ],
+   [
+    "مالِ من، مالِ تو، …",
+    [
+     "minu",
+     "mu",
+     "sinu",
+     "su",
+     "nende"
+    ]
+   ],
+   [
+    "فعلِ «بودن» (olema)",
+    [
+     "olen",
+     "oled",
+     "olete",
+     "oleme",
+     "ole"
+    ]
+   ],
+   [
+    "فعلِ «صحبت کردن» (rääkima)",
+    [
+     "räägin",
+     "räägid",
+     "räägib",
+     "räägime",
+     "räägite",
+     "räägivad",
+     "räägi"
+    ]
+   ],
+   [
+    "فعلِ «بلد بودن» (oskama)",
+    [
+     "oskan",
+     "oskad",
+     "oskab",
+     "oskate",
+     "oskavad",
+     "oska"
+    ]
+   ],
+   [
+    "فهمیدن",
+    [
+     "saa",
+     "saad"
+    ]
+   ],
+   [
+    "زبان‌ها",
+    [
+     "keelt",
+     "eesti",
+     "inglise",
+     "vene",
+     "soome",
+     "läti",
+     "leedu",
+     "ukraina",
+     "poola",
+     "saksa",
+     "prantsuse",
+     "itaalia",
+     "hispaania",
+     "hiina",
+     "mandariini",
+     "jaapani"
+    ]
+   ],
+   [
+    "اسم، شماره و مدارک",
+    [
+     "nimi",
+     "eesnimi",
+     "perekonnanimi",
+     "number",
+     "telefoninumber",
+     "dokumendid"
+    ]
+   ],
+   [
+    "هجی کردن: با یک یا دو حرف",
+    [
+     "ühe",
+     "kahe",
+     "e-ga",
+     "või"
+    ]
+   ],
+   [
+    "آدم‌ها و شغل‌ها",
+    [
+     "õpilane",
+     "õpilased",
+     "üliõpilane",
+     "õpetaja",
+     "õpetajad",
+     "direktor",
+     "direktorid",
+     "turist",
+     "giid",
+     "võõras",
+     "politsei",
+     "politseinik",
+     "kohtunik"
+    ]
+   ],
+   [
+    "چیزها و حیوان‌ها",
+    [
+     "koer",
+     "arvuti",
+     "komm",
+     "puder",
+     "sõnad"
+    ]
+   ],
+   [
+    "صفت‌ها",
+    [
+     "nunnu",
+     "ilus",
+     "huvitav"
+    ]
+   ],
+   [
+    "کلمه‌های پرسشی",
+    [
+     "kas",
+     "kes",
+     "kuidas"
+    ]
+   ],
+   [
+    "کلمه‌های کوچک پرکاربرد",
+    [
+     "ja",
+     "see",
+     "siin",
+     "ka",
+     "küll",
+     "ikka",
+     "lihtsalt",
+     "natuke",
+     "natukene",
+     "kahjuks",
+     "tõesti",
+     "nii"
+    ]
+   ],
+   [
+    "آهان، اوهوم، ببین (صداها)",
+    [
+     "ahah",
+     "mhm",
+     "mhmh",
+     "kuule",
+     "selge"
+    ]
+   ]
+  ],
+  "work": [
+   [
+    "گوشت و ماهی روی پیتزا",
+    [
+     "salaami",
+     "peekon",
+     "veiseliha",
+     "hakkliha",
+     "tuunikala",
+     "krevett"
+    ]
+   ],
+   [
+    "میوه و سبزی روی پیتزا",
+    [
+     "oliiv",
+     "ananass",
+     "spinat",
+     "rukola"
+    ]
+   ],
+   [
+    "سس، روغن، آرد و چاشنی",
+    [
+     "tomatikaste",
+     "lisand",
+     "oliiviõli",
+     "nisujahu",
+     "pune",
+     "basiilik"
+    ]
+   ],
+   [
+    "ابزارِ آشپزخانهٔ پیتزا",
+    [
+     "pitsalõikur",
+     "taignarull",
+     "lõikelaud",
+     "riiv"
+    ]
    ]
   ]
  }

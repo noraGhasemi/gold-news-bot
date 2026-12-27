@@ -405,3 +405,9 @@ request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present
   were below the keyboard, behind the bottom bar). "👁 جواب" writes the answer into the box. Top bar and
   start screen have "📝 آزمون" (jump to the quiz) and "📋 لغت‌ها" (jump to the word list); labels in
   ui.json jump_*.
+- (2026-12-27, learner) Lessons 2 and 3 rebuilt on the lesson 1 rules: list_cats (16 + 4 and 24 + 5
+  topics), a sentence under every list entry, phrases for half words (L2: Saage/Saame tuttavaks!, Samad
+  sõnad!, ei ole / ei oska / ei räägi / ei saa aru, with tuttavaks and aru merged; L3: Tänan küsimast!,
+  Paha lugu!, Pagan küll!, Kirjuta üles!, Miks ka mitte?, Palju õnne!). L3 colour cards had bare noun
+  phrases ("roosa roos") as sentences; replaced by full sentences. Word list pages: about 80 words a page
+  (video.word_list), so L3 has 3 KK pages + 1 work page.
