@@ -1,4 +1,5 @@
 <title>__TITLE__</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="claude:search" content="An Estonian vocabulary lesson as a slide deck: each word with an example sentence, Persian and English meanings and a pronunciation hint, read aloud twice by an Estonian voice. Play, stop, previous and next buttons; tap any Estonian word or sentence to hear it. Ends with a typing quiz with an on-screen Estonian keyboard. Flashcards, language course.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -138,6 +139,17 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 .lt td .te{display:block;font-size:.8em}
 .lt td.en{font-size:.9em}
 .quiz{gap:10px;max-width:560px}
+.lst{max-width:1100px;text-align:start;gap:8px}
+.lst .lh{text-align:center;font-size:clamp(17px,2.4vh,21px);font-weight:700;margin-top:4px}
+.lst .ln{text-align:center;font-size:14px;color:var(--pr)}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:0 18px;direction:ltr}
+.li{display:flex;align-items:baseline;gap:8px;padding:5px 2px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.li .n{color:var(--pr);font-size:12px;min-width:2.2em;text-align:end}
+.li .et{font-weight:700;font-size:17px}
+.li .et::after{content:'🔊';font-size:.6em;margin-inline-start:4px;opacity:.5}
+.li .pr{font-size:13px}
+.li .xs{color:var(--blue);font-weight:700}
+.li .fa{font-size:15px;margin-inline-start:auto;text-align:right}
 .qn{color:var(--pr);font-size:14px}
 .qfa{font-size:clamp(24px,3.6vh,32px);font-weight:700}
 .qen{font-size:clamp(18px,2.6vh,22px)}
@@ -252,6 +264,8 @@ function card(p) {
     ${p.rows.map((w, r) => `<div class="gr" data-r="${r}"><div class="grw"><span class="gemo">${esc(w.emoji)}</span><span class="gw et" data-say="${esc(w.et)}">${esc(w.et)}</span><span class="pr" dir="rtl">${esc(w.pron)}</span>${w.opp_et ? `<span class="gopp">↔ <b class="et" data-say="${esc(w.opp_et)}">${esc(w.opp_et)}</b></span>` : ''}</div>
     ${w.extra ? `<div class="xtag fa">${esc(UI.extra_tag || '')}</div>` : ''}${w.review ? `<div class="xtag fa">${esc(UI.extra_review || '')}</div>` : ''}<div class="gm"><span class="fa">${esc(w.fa)}</span> · <bdi class="en">${esc(w.en)}</bdi></div>
     ${w.sent_et ? `<div class="gs"><div class="et" data-say="${esc(w.sent_et)}">${esc(w.sent_et)}</div><div class="pr">${esc(w.sent_pron)}</div><div class="fa">${esc(w.sent_fa)}</div><div class="en">${esc(w.sent_en)}</div>${w.sent_src ? `<div class="src fa">${esc(w.sent_src === 'kk' ? (UI.sent_kk || '') : w.sent_src === 'kk_opt' ? (UI.sent_kk_opt || '') : (UI.sent_own || ''))}</div>` : ''}${bdHtml(w.bd)}</div>` : ''}</div>`).join('')}${glossHtml(p.gloss)}</div>`;
+  if (p.kind === 'list') return `<div class="card lst"><div class="gt fa">${esc(p.title_fa)}</div><div class="ln fa">${esc(p.note_fa)}${p.part ? ` · <bdi dir="ltr">${esc(p.part)}</bdi>` : ''}</div>
+    ${p.sections.map(sec => `<div class="lh fa">${esc(sec.h)}</div><div class="lgrid">${sec.rows.map((w, i) => `<div class="li"><span class="n">${i + 1}</span>${w.x ? '<span class="xs" title="extra">+</span>' : ''}<span class="et" data-say="${esc(w.et)}">${esc(w.et)}</span><span class="pr" dir="rtl">${esc(w.pron)}</span><span class="fa">${esc(w.fa)}</span></div>`).join('')}</div>`).join('')}</div>`;
   if (p.kind === 'quiz') return `<div class="card quiz" id="quiz"></div>`;
   if (p.kind === 'explain') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div><div class="ex fa">${p.lines.map(l => `<p>${rich(l)}</p>`).join('')}</div></div>`;
   if (p.kind === 'grammar') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div>
@@ -264,7 +278,7 @@ const pages = [...track.children];
 function fitAll() {
   pages.forEach(pg => {
     const c = pg.firstElementChild;
-    if (!c || c.id === 'quiz' || c.classList.contains('grp')) return;
+    if (!c || c.id === 'quiz' || c.classList.contains('grp') || c.classList.contains('lst')) return;
     c.style.zoom = '';
     let z = 1;
     while (pg.scrollHeight > pg.clientHeight && z > 0.55) { z -= 0.03; c.style.zoom = z; }

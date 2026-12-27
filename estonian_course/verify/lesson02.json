@@ -3,7 +3,7 @@
   "gec": "ok",
   "mt": "ok"
  },
- "gec_flagged": 2,
+ "gec_flagged": 6,
  "items": [
   {
    "kind": "word",
@@ -171,7 +171,7 @@
    "kind": "sentence",
    "et": "See on väga meeldiv.",
    "fa": "این خیلی خوشایند است. | EN: This is very pleasant.",
-   "en": "That's very nice.",
+   "en": "That is very nice.",
    "gec": "ok"
   },
   {
@@ -321,7 +321,7 @@
    "kind": "word",
    "et": "te",
    "fa": "شما (کوتاه؛ چند نفر یا رسمی) | EN: you (plural / formal, short form)",
-   "en": "to you"
+   "en": "you all"
   },
   {
    "kind": "sentence",
@@ -1087,7 +1087,7 @@
   {
    "kind": "word",
    "et": "mandariini",
-   "fa": "ماندارین (چینیِ رسمی) | EN: Mandarin",
+   "fa": "ماندارین (چینیِ رسمی)؛ mandariin به‌تنهایی = نارنگی | EN: Mandarin (mandariin alone = tangerine)",
    "en": "mandarins"
   },
   {
@@ -1314,7 +1314,7 @@
    "kind": "sentence",
    "et": "Kuidas politsei telefoninumber on?",
    "fa": "شمارهٔ تلفنِ پلیس چند است؟ | EN: What is the police phone number?",
-   "en": "What is the police telephone number?",
+   "en": "What is the police phone number?",
    "gec": "ok"
   },
   {
@@ -1437,7 +1437,7 @@
   {
    "kind": "word",
    "et": "ikka",
-   "fa": "البته، که (تأکید) | EN: of course, still",
+   "fa": "البته؛ همیشه | EN: of course, always",
    "en": "always"
   },
   {
@@ -1457,8 +1457,275 @@
    "kind": "sentence",
    "et": "Kas see on komm?",
    "fa": "آیا این آب‌نبات است؟ | EN: Is this a sweet?",
-   "en": "Is this a custom?",
+   "en": "Is this a candy?",
    "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tomatikaste",
+   "fa": "سس گوجه‌فرنگی | EN: tomato sauce",
+   "en": "tomato paste"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas see on tomatikaste?",
+   "fa": "آیا این سس گوجه است؟ | EN: Is this tomato sauce?",
+   "en": "Is this tomato sauce?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "salaami",
+   "fa": "سالامی | EN: salami",
+   "en": "salaami"
+  },
+  {
+   "kind": "sentence",
+   "et": "Salaami? Jah, palun!",
+   "fa": "سالامی؟ بله، لطفاً! | EN: Salami? Yes, please!",
+   "en": "Would you like some salami? Yes, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "peekon",
+   "fa": "بیکن | EN: bacon",
+   "en": "bacon"
+  },
+  {
+   "kind": "sentence",
+   "et": "Peekon? Ei, aitäh!",
+   "fa": "بیکن؟ نه، ممنون! | EN: Bacon? No, thanks!",
+   "en": "- Peekon? No, thank you!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lisand",
+   "fa": "مادهٔ اضافه روی پیتزا (تاپینگ) | EN: topping, extra",
+   "en": "additional"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis lisand? Salaami või peekon?",
+   "fa": "چه مادهٔ اضافه‌ای؟ سالامی یا بیکن؟ | EN: Which topping? Salami or bacon?",
+   "en": "What else? - Salami or bacon?",
+   "gec": "Mis lisada?"
+  },
+  {
+   "kind": "word",
+   "et": "veiseliha",
+   "fa": "گوشت گاو | EN: beef",
+   "en": "beef"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tema ei söö veiseliha.",
+   "fa": "او گوشت گاو نمی‌خورد. | EN: He / she doesn't eat beef.",
+   "en": "She does not eat beef.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "hakkliha",
+   "fa": "گوشت چرخ‌کرده | EN: minced meat",
+   "en": "ground meat"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas hakkliha on siin?",
+   "fa": "آیا گوشت چرخ‌کرده این‌جاست؟ | EN: Is the minced meat here?",
+   "en": "Do you have ground beef here?",
+   "gec": "Kas siin on hakkliha?"
+  },
+  {
+   "kind": "word",
+   "et": "tuunikala",
+   "fa": "ماهی تُن | EN: tuna",
+   "en": "tuna fish"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tuunikala? Ei, ma ei taha.",
+   "fa": "ماهی تن؟ نه، نمی‌خواهم. | EN: Tuna? No, I don't want it.",
+   "en": "- Tuna? No, I don't want to.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "krevett",
+   "fa": "میگو | EN: shrimp, prawn",
+   "en": "crayfish"
+  },
+  {
+   "kind": "sentence",
+   "et": "See krevett on väga väike.",
+   "fa": "این میگو خیلی کوچک است. | EN: This prawn is very small.",
+   "en": "This shrimp is very small.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oliiv",
+   "fa": "زیتون | EN: olive",
+   "en": "olives"
+  },
+  {
+   "kind": "sentence",
+   "et": "Üks oliiv? Nii vähe!",
+   "fa": "یک زیتون؟ چه کم! | EN: One olive? So few!",
+   "en": "One olive? So little!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "ananass",
+   "fa": "آناناس | EN: pineapple",
+   "en": "pineapple"
+  },
+  {
+   "kind": "sentence",
+   "et": "Ananass? Tõesti?",
+   "fa": "آناناس؟ واقعاً؟ | EN: Pineapple? Really?",
+   "en": "- Pineapple? Is that true?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "spinat",
+   "fa": "اسفناج | EN: spinach",
+   "en": "spinach"
+  },
+  {
+   "kind": "sentence",
+   "et": "Spinat ja ananass? Huvitav!",
+   "fa": "اسفناج و آناناس؟ جالب است! | EN: Spinach and pineapple? Interesting!",
+   "en": "- Spinach and pineapple? That's interesting!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "rukola",
+   "fa": "روکولا (نوعی سبزیِ برگی) | EN: rocket, arugula",
+   "en": "arugula"
+  },
+  {
+   "kind": "sentence",
+   "et": "Rukola või spinat?",
+   "fa": "روکولا یا اسفناج؟ | EN: Rocket or spinach?",
+   "en": "- Rucola or spinach?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pune",
+   "fa": "پونهٔ کوهی (اورگانو) | EN: oregano",
+   "en": "to put"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kas pune on ka siin?",
+   "fa": "آیا پونه هم این‌جاست؟ | EN: Is the oregano here too?",
+   "en": "Is Pune here, too?",
+   "gec": "Kas Pune on ka siin?"
+  },
+  {
+   "kind": "word",
+   "et": "basiilik",
+   "fa": "ریحان | EN: basil",
+   "en": "basilica"
+  },
+  {
+   "kind": "sentence",
+   "et": "Basiilik on väga ilus.",
+   "fa": "ریحان خیلی قشنگ است. | EN: The basil is very pretty.",
+   "en": "Basilica is very beautiful.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "oliiviõli",
+   "fa": "روغن زیتون | EN: olive oil",
+   "en": "olive oil"
+  },
+  {
+   "kind": "sentence",
+   "et": "Oliiviõli? Jah, natuke.",
+   "fa": "روغن زیتون؟ بله، کمی. | EN: Olive oil? Yes, a little.",
+   "en": "- Olive oil? Yeah, a little bit.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "nisujahu",
+   "fa": "آرد گندم | EN: wheat flour",
+   "en": "wheat flour"
+  },
+  {
+   "kind": "sentence",
+   "et": "Nisujahu on siin.",
+   "fa": "آرد گندم این‌جاست. | EN: The wheat flour is here.",
+   "en": "Here is the flour.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pitsalõikur",
+   "fa": "چرخِ برشِ پیتزا (پیتزابُر) | EN: pizza cutter",
+   "en": "sealing cutter"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsalõikur on väga vana.",
+   "fa": "پیتزابُر خیلی کهنه است. | EN: The pizza cutter is very old.",
+   "en": "The Pitsalõikur is very old.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "taignarull",
+   "fa": "وردنه | EN: rolling pin",
+   "en": "pastry roller"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis see on? See on taignarull.",
+   "fa": "این چیست؟ این وردنه است. | EN: What is this? It's a rolling pin.",
+   "en": "What is that? This is a dough roller.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lõikelaud",
+   "fa": "تخته (برای بریدن) | EN: cutting board",
+   "en": "chopping board"
+  },
+  {
+   "kind": "sentence",
+   "et": "Lõikelaud on väike ja vana.",
+   "fa": "تخته کوچک و کهنه است. | EN: The cutting board is small and old.",
+   "en": "The chopping board is small and old.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "riiv",
+   "fa": "رنده | EN: grater",
+   "en": "grater"
+  },
+  {
+   "kind": "sentence",
+   "et": "See riiv on väga suur.",
+   "fa": "این رنده خیلی بزرگ است. | EN: This grater is very big.",
+   "en": "This grater is very big.",
+   "gec": "ok"
+  },
+  {
+   "kind": "title",
+   "et": "Tööl: pitsa, lisandid ja tööriistad",
+   "fa": "کار ۲: پیتزا، مواد رویش و ابزارها | EN: At work: pizza, toppings and tools",
+   "en": "At work: pizza, accessories and tools",
+   "gec": "Tööriistad: pitsa, lisandid ja tööriistad"
   }
  ]
 }

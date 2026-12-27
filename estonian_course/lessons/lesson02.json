@@ -1400,6 +1400,38 @@
      "komm"
     ]
    ]
+  },
+  {
+   "fa": "کار ۲: پیتزا، مواد رویش و ابزارها",
+   "et": "Töö: pitsa, lisandid ja tööriistad",
+   "en": "At work: pizza, toppings and tools",
+   "chapter": "work",
+   "pages": [
+    [
+     "tomatikaste",
+     "salaami",
+     "peekon",
+     "lisand",
+     "veiseliha",
+     "hakkliha",
+     "tuunikala",
+     "krevett",
+     "oliiv",
+     "ananass"
+    ],
+    [
+     "spinat",
+     "rukola",
+     "pune",
+     "basiilik",
+     "oliiviõli",
+     "nisujahu",
+     "pitsalõikur",
+     "taignarull",
+     "lõikelaud",
+     "riiv"
+    ]
+   ]
   }
  ],
  "notes": [
@@ -1983,5 +2015,441 @@
  "gec_note": {
   "Teie ei ole vist direktor.": "TartuNLP GEC prefers 'Teie vist ei ole direktor.'; this is Keeleklikk's own line (2.1.22) and both word orders are correct; kept.",
   "Meie räägime läti keelt.": "GEC prefers the short pronoun 'Me'; Keeleklikk's own line (2.2.33) uses the stressed full form, which is correct; kept."
+ },
+ "work": [
+  [
+   "🥫",
+   "tomatikaste",
+   "سس گوجه‌فرنگی",
+   "Kas see on tomatikaste?",
+   "آیا این سس گوجه است؟",
+   "tomato sauce",
+   "Is this tomato sauce?",
+   "own"
+  ],
+  [
+   "🌭",
+   "salaami",
+   "سالامی",
+   "Salaami? Jah, palun!",
+   "سالامی؟ بله، لطفاً!",
+   "salami",
+   "Salami? Yes, please!",
+   "own"
+  ],
+  [
+   "🥓",
+   "peekon",
+   "بیکن",
+   "Peekon? Ei, aitäh!",
+   "بیکن؟ نه، ممنون!",
+   "bacon",
+   "Bacon? No, thanks!",
+   "own"
+  ],
+  [
+   "➕",
+   "lisand",
+   "مادهٔ اضافه روی پیتزا (تاپینگ)",
+   "Mis lisand on parem?",
+   "کدام مادهٔ اضافه بهتر است؟",
+   "topping, extra",
+   "Which topping is better?",
+   "own"
+  ],
+  [
+   "🐄",
+   "veiseliha",
+   "گوشت گاو",
+   "Tema ei söö veiseliha.",
+   "او گوشت گاو نمی‌خورد.",
+   "beef",
+   "He / she doesn't eat beef.",
+   "own"
+  ],
+  [
+   "🍔",
+   "hakkliha",
+   "گوشت چرخ‌کرده",
+   "Kas siin on hakkliha?",
+   "آیا این‌جا گوشت چرخ‌کرده هست؟",
+   "minced meat",
+   "Is there minced meat here?",
+   "own"
+  ],
+  [
+   "🐟",
+   "tuunikala",
+   "ماهی تُن",
+   "Tuunikala? Ei, ma ei taha.",
+   "ماهی تن؟ نه، نمی‌خواهم.",
+   "tuna",
+   "Tuna? No, I don't want it.",
+   "own"
+  ],
+  [
+   "🦐",
+   "krevett",
+   "میگو",
+   "See krevett on väga väike.",
+   "این میگو خیلی کوچک است.",
+   "shrimp, prawn",
+   "This prawn is very small.",
+   "own"
+  ],
+  [
+   "🫒",
+   "oliiv",
+   "زیتون",
+   "Üks oliiv? Nii vähe!",
+   "یک زیتون؟ چه کم!",
+   "olive",
+   "One olive? So few!",
+   "own"
+  ],
+  [
+   "🍍",
+   "ananass",
+   "آناناس",
+   "Ananass? Tõesti?",
+   "آناناس؟ واقعاً؟",
+   "pineapple",
+   "Pineapple? Really?",
+   "own"
+  ],
+  [
+   "🥬",
+   "spinat",
+   "اسفناج",
+   "Spinat ja ananass? Huvitav!",
+   "اسفناج و آناناس؟ جالب است!",
+   "spinach",
+   "Spinach and pineapple? Interesting!",
+   "own"
+  ],
+  [
+   "🌿",
+   "rukola",
+   "روکولا (نوعی سبزیِ برگی)",
+   "Rukola või spinat?",
+   "روکولا یا اسفناج؟",
+   "rocket, arugula",
+   "Rocket or spinach?",
+   "own"
+  ],
+  [
+   "🌿",
+   "pune",
+   "پونهٔ کوهی (اورگانو)",
+   "Pune on ka siin.",
+   "پونه هم این‌جاست.",
+   "oregano",
+   "The oregano is here too.",
+   "own"
+  ],
+  [
+   "🌱",
+   "basiilik",
+   "ریحان",
+   "Basiilik on väga ilus.",
+   "ریحان خیلی قشنگ است.",
+   "basil",
+   "The basil is very pretty.",
+   "own"
+  ],
+  [
+   "🫒",
+   "oliiviõli",
+   "روغن زیتون",
+   "Oliiviõli? Jah, natuke.",
+   "روغن زیتون؟ بله، کمی.",
+   "olive oil",
+   "Olive oil? Yes, a little.",
+   "own"
+  ],
+  [
+   "🌾",
+   "nisujahu",
+   "آرد گندم",
+   "Nisujahu on siin.",
+   "آرد گندم این‌جاست.",
+   "wheat flour",
+   "The wheat flour is here.",
+   "own"
+  ],
+  [
+   "🍕",
+   "pitsalõikur",
+   "چرخِ برشِ پیتزا (پیتزابُر)",
+   "Pitsalõikur on väga vana.",
+   "پیتزابُر خیلی کهنه است.",
+   "pizza cutter",
+   "The pizza cutter is very old.",
+   "own"
+  ],
+  [
+   "🪵",
+   "taignarull",
+   "وردنه",
+   "Mis see on? See on taignarull.",
+   "این چیست؟ این وردنه است.",
+   "rolling pin",
+   "What is this? It's a rolling pin.",
+   "own"
+  ],
+  [
+   "🪵",
+   "lõikelaud",
+   "تخته (برای بریدن)",
+   "Lõikelaud on väike ja vana.",
+   "تخته کوچک و کهنه است.",
+   "cutting board",
+   "The cutting board is small and old.",
+   "own"
+  ],
+  [
+   "🧀",
+   "riiv",
+   "رنده",
+   "See riiv on väga suur.",
+   "این رنده خیلی بزرگ است.",
+   "grater",
+   "This grater is very big.",
+   "own"
+  ]
+ ],
+ "work_forms": {
+  "tomatikaste": [
+   [
+    "tomatikaste",
+    "f_sg"
+   ],
+   [
+    "palju tomatikastet",
+    "f_mass"
+   ]
+  ],
+  "salaami": [
+   [
+    "salaami",
+    "f_sg"
+   ],
+   [
+    "palju salaamit",
+    "f_mass"
+   ]
+  ],
+  "peekon": [
+   [
+    "peekon",
+    "f_sg"
+   ],
+   [
+    "palju peekonit",
+    "f_mass"
+   ]
+  ],
+  "lisand": [
+   [
+    "lisand",
+    "f_sg"
+   ],
+   [
+    "lisandid",
+    "f_pl"
+   ],
+   [
+    "kaks lisandit",
+    "f_num"
+   ]
+  ],
+  "veiseliha": [
+   [
+    "veiseliha",
+    "f_sg"
+   ],
+   [
+    "palju veiseliha",
+    "f_mass"
+   ]
+  ],
+  "hakkliha": [
+   [
+    "hakkliha",
+    "f_sg"
+   ],
+   [
+    "palju hakkliha",
+    "f_mass"
+   ]
+  ],
+  "tuunikala": [
+   [
+    "tuunikala",
+    "f_sg"
+   ],
+   [
+    "palju tuunikala",
+    "f_mass"
+   ]
+  ],
+  "krevett": [
+   [
+    "krevett",
+    "f_sg"
+   ],
+   [
+    "krevetid",
+    "f_pl"
+   ],
+   [
+    "kaks krevetti",
+    "f_num"
+   ]
+  ],
+  "oliiv": [
+   [
+    "oliiv",
+    "f_sg"
+   ],
+   [
+    "oliivid",
+    "f_pl"
+   ],
+   [
+    "kaks oliivi",
+    "f_num"
+   ]
+  ],
+  "ananass": [
+   [
+    "ananass",
+    "f_sg"
+   ],
+   [
+    "ananassid",
+    "f_pl"
+   ],
+   [
+    "kaks ananassi",
+    "f_num"
+   ]
+  ],
+  "spinat": [
+   [
+    "spinat",
+    "f_sg"
+   ],
+   [
+    "palju spinatit",
+    "f_mass"
+   ]
+  ],
+  "rukola": [
+   [
+    "rukola",
+    "f_sg"
+   ],
+   [
+    "palju rukolat",
+    "f_mass"
+   ]
+  ],
+  "pune": [
+   [
+    "pune",
+    "f_sg"
+   ],
+   [
+    "palju punet",
+    "f_mass"
+   ]
+  ],
+  "basiilik": [
+   [
+    "basiilik",
+    "f_sg"
+   ],
+   [
+    "palju basiilikut",
+    "f_mass"
+   ]
+  ],
+  "oliiviõli": [
+   [
+    "oliiviõli",
+    "f_sg"
+   ],
+   [
+    "palju oliiviõli",
+    "f_mass"
+   ]
+  ],
+  "nisujahu": [
+   [
+    "nisujahu",
+    "f_sg"
+   ],
+   [
+    "palju nisujahu",
+    "f_mass"
+   ]
+  ],
+  "pitsalõikur": [
+   [
+    "pitsalõikur",
+    "f_sg"
+   ],
+   [
+    "pitsalõikurid",
+    "f_pl"
+   ],
+   [
+    "kaks pitsalõikurit",
+    "f_num"
+   ]
+  ],
+  "taignarull": [
+   [
+    "taignarull",
+    "f_sg"
+   ],
+   [
+    "taignarullid",
+    "f_pl"
+   ],
+   [
+    "kaks taignarulli",
+    "f_num"
+   ]
+  ],
+  "lõikelaud": [
+   [
+    "lõikelaud",
+    "f_sg"
+   ],
+   [
+    "lõikelauad",
+    "f_pl"
+   ],
+   [
+    "kaks lõikelauda",
+    "f_num"
+   ]
+  ],
+  "riiv": [
+   [
+    "riiv",
+    "f_sg"
+   ],
+   [
+    "riivid",
+    "f_pl"
+   ],
+   [
+    "kaks riivi",
+    "f_num"
+   ]
+  ]
  }
 }

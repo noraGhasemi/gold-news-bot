@@ -360,3 +360,23 @@ request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present
 - Names of several words (Sõpruse puiestee, Kalda tee, Vaikse ookeani ääres) are one card; check_lesson counts each word of such a card as taught.
 - Numbers Keeleklikk teaches only as audio + digits (3.3.11-3.3.17) are cards too (number words).
 - TartuNLP GEC is not reliable on house numbers (asks for digits or ordinals); check number words with Vabamorf spellcheck instead. Its other disagreements are recorded in the lesson's gec_note.
+
+## Word list pages and the work section (2026-12-27, user request, applies to every lesson)
+
+- Every deck starts with the title, then one or two "list" pages: every word of the lesson
+  with its Persian meaning, each tappable (data-say). Keeleklikk words first (extras marked +),
+  then the 20 work words as their own section. Built by `word_list` in tools/video.py.
+- Every lesson has 20 work words (restaurant, ordering, ingredients, pizzeria), in the lesson
+  keys `work` (8-field rows, src "own"), `work_forms` and a final group with chapter "work".
+  Source: SP/work.tsv + SP/add_work.py (Vabamorf synthesize for plural / partitive;
+  check irregular stems by hand: pearoog -> pearoad, tööpind -> tööpinnad).
+  Count nouns show singular, plural and "kaks + partitive"; mass nouns show "palju + partitive".
+- Pick work words that are NOT in the Keeleklikk dictionary (SP/kkdict.json, strip the "/"
+  compound marker before matching) and not in any earlier lesson, so a later Keeleklikk
+  chapter never repeats them. pitsa, juust, restoran, kokk, leib ... are in Keeleklikk and
+  therefore come with their chapter.
+- Work sentences use only words already taught (check_lesson enforces it).
+- TartuNLP GEC is unreliable on rare words (pune -> punane, pearoog -> Pärn, salaami -> salaam);
+  TartuNLP MT also mistranslates them (kandik, põll, kulp, kaas). Check meanings against a
+  dictionary, not MT alone, and record every rejected GEC rewrite in gec_note.
+- The quiz contains every card including work words: answer button, skip, no repeats.

@@ -3,7 +3,7 @@
   "gec": "ok",
   "mt": "ok"
  },
- "gec_flagged": 3,
+ "gec_flagged": 5,
  "items": [
   {
    "kind": "word",
@@ -1372,7 +1372,7 @@
    "kind": "sentence",
    "et": "Reisija: Kui palju kell on?",
    "fa": "مسافر: ساعت چند است؟ | EN: Passenger: What time is it?",
-   "en": "Passenger: What time is it, please?",
+   "en": "Passenger: What time is it?",
    "gec": "ok"
   },
   {
@@ -1712,8 +1712,275 @@
    "kind": "sentence",
    "et": "Kohvi on vähe.",
    "fa": "قهوه کم است. | EN: There is little coffee.",
-   "en": "There is not much coffee.",
+   "en": "There's not much coffee.",
    "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pitsabaar",
+   "fa": "پیتزافروشی | EN: pizzeria",
+   "en": "pizzabar"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsabaar on väike.",
+   "fa": "پیتزافروشی کوچک است. | EN: The pizzeria is small.",
+   "en": "The Pitsabar is small.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pitsakokk",
+   "fa": "پیتزاپز (آشپزِ پیتزا) | EN: pizza chef",
+   "en": "pizza chef"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pitsakokk on noor mees.",
+   "fa": "پیتزاپز مرد جوانی است. | EN: The pizza chef is a young man.",
+   "en": "The Pitsakokk is a young man.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "toit",
+   "fa": "غذا | EN: food; dish",
+   "en": "diet"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis toit on parem?",
+   "fa": "کدام غذا بهتر است؟ | EN: Which food is better?",
+   "en": "What food is better?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "menüü",
+   "fa": "منو (فهرست غذاها) | EN: menu",
+   "en": "the menu"
+  },
+  {
+   "kind": "sentence",
+   "et": "Menüü, palun!",
+   "fa": "منو، لطفاً! | EN: The menu, please!",
+   "en": "Menu, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tellimus",
+   "fa": "سفارش | EN: order",
+   "en": "the order"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tellimus on suur.",
+   "fa": "سفارش بزرگ است. | EN: The order is big.",
+   "en": "The order is large.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kuller",
+   "fa": "پیک (کسی که سفارش را می‌رساند) | EN: courier, delivery driver",
+   "en": "delivery person"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kuller, helista mulle!",
+   "fa": "پیک، به من زنگ بزن! | EN: Courier, call me!",
+   "en": "Kuller, call me!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "portsjon",
+   "fa": "پُرس (یک وعده غذا) | EN: portion",
+   "en": "servings"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kui palju? Üks portsjon, palun.",
+   "fa": "چقدر؟ یک پُرس، لطفاً. | EN: How much? One portion, please.",
+   "en": "- How much? - One portion, please.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "eelroog",
+   "fa": "پیش‌غذا | EN: starter",
+   "en": "appetiser"
+  },
+  {
+   "kind": "sentence",
+   "et": "Eelroog? Ei, aitäh!",
+   "fa": "پیش‌غذا؟ نه، ممنون! | EN: A starter? No, thanks!",
+   "en": "Appetizer? No, thank you!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pearoog",
+   "fa": "غذای اصلی | EN: main course",
+   "en": "the main course"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pearoog, palun!",
+   "fa": "غذای اصلی، لطفاً! | EN: The main course, please!",
+   "en": "- Pearoog, please!",
+   "gec": "Pärn, palun!"
+  },
+  {
+   "kind": "word",
+   "et": "magustoit",
+   "fa": "دسر | EN: dessert",
+   "en": "desserts"
+  },
+  {
+   "kind": "sentence",
+   "et": "Magustoit on šokolaad.",
+   "fa": "دسر شکلات است. | EN: The dessert is chocolate.",
+   "en": "The dessert is chocolate.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "lõunasöök",
+   "fa": "ناهار | EN: lunch",
+   "en": "luncheon"
+  },
+  {
+   "kind": "sentence",
+   "et": "Lõunasöök on kell üks.",
+   "fa": "ناهار ساعت یک است. | EN: Lunch is at one o'clock.",
+   "en": "Lunch is at one.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "õhtusöök",
+   "fa": "شام | EN: dinner, supper",
+   "en": "dinner"
+  },
+  {
+   "kind": "sentence",
+   "et": "Õhtusöök on kell seitse.",
+   "fa": "شام ساعت هفت است. | EN: Dinner is at seven o'clock.",
+   "en": "Dinner is at seven.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "arve",
+   "fa": "صورت‌حساب | EN: bill",
+   "en": "invoices"
+  },
+  {
+   "kind": "sentence",
+   "et": "Arve, palun!",
+   "fa": "صورت‌حساب، لطفاً! | EN: The bill, please!",
+   "en": "Arve, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "hind",
+   "fa": "قیمت | EN: price",
+   "en": "the price"
+  },
+  {
+   "kind": "sentence",
+   "et": "Hind on väike.",
+   "fa": "قیمت کم است (ارزان است). | EN: The price is low.",
+   "en": "The price is low.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kandik",
+   "fa": "سینی | EN: tray",
+   "en": "saucer"
+  },
+  {
+   "kind": "sentence",
+   "et": "Anna mulle kandik, palun!",
+   "fa": "لطفاً سینی را به من بده! | EN: Give me the tray, please!",
+   "en": "Give me a plate, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "salvrätik",
+   "fa": "دستمال سفره | EN: napkin",
+   "en": "handkerchief"
+  },
+  {
+   "kind": "sentence",
+   "et": "Andke mulle salvrätik, palun!",
+   "fa": "لطفاً دستمال سفره را به من بدهید! | EN: Give me the napkin, please!",
+   "en": "Give me a tissue, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "supilusikas",
+   "fa": "قاشق غذاخوری | EN: tablespoon, soup spoon",
+   "en": "tablespoonful"
+  },
+  {
+   "kind": "sentence",
+   "et": "Supilusikas? Kohe!",
+   "fa": "قاشق غذاخوری؟ الان! | EN: A soup spoon? Right away!",
+   "en": "A tablespoon? Right now!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "põll",
+   "fa": "پیش‌بند | EN: apron",
+   "en": "farmland"
+  },
+  {
+   "kind": "sentence",
+   "et": "Põll? Jah, aitäh!",
+   "fa": "پیش‌بند؟ بله، ممنون! | EN: An apron? Yes, thank you!",
+   "en": "The field? Yeah, thank you!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "tööpind",
+   "fa": "سطح کار (میزِ کارِ آشپزخانه) | EN: worktop, counter",
+   "en": "working surface"
+  },
+  {
+   "kind": "sentence",
+   "et": "Tööpind on vana.",
+   "fa": "سطح کار کهنه است. | EN: The worktop is old.",
+   "en": "The working surface is old.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "prügikast",
+   "fa": "سطل زباله | EN: rubbish bin, trash can",
+   "en": "trash can"
+  },
+  {
+   "kind": "sentence",
+   "et": "Prügikast on suur.",
+   "fa": "سطل زباله بزرگ است. | EN: The bin is big.",
+   "en": "The bin is big.",
+   "gec": "ok"
+  },
+  {
+   "kind": "title",
+   "et": "Tööl: restoran ja tellimine",
+   "fa": "کار ۱: رستوران، سفارش، وعده‌ها و پرداخت | EN: At work: the restaurant and ordering",
+   "en": "At work: restaurant and ordering",
+   "gec": "Töö: restoran ja tellimine"
   }
  ]
 }

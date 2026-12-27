@@ -3,7 +3,7 @@
   "gec": "ok",
   "mt": "ok"
  },
- "gec_flagged": 43,
+ "gec_flagged": 40,
  "items": [
   {
    "kind": "word",
@@ -221,10 +221,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Pea valutab? Paha lugu.",
-   "fa": "سرت درد می‌کند؟ چه بد. | EN: Your head hurts? I'm sorry to hear that.",
-   "en": "Does your head hurt? It's a bad story.",
-   "gec": "Kas pea valutab?"
+   "et": "Kas pea valutab? Paha lugu.",
+   "fa": "سرت درد می‌کند؟ چه بد. | EN: Does your head hurt? I'm sorry to hear that.",
+   "en": "Does your head ache? It's a bad story.",
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -236,7 +236,7 @@
    "kind": "sentence",
    "et": "Läheb kah!",
    "fa": "بد نیست، می‌گذرد! | EN: It's OK!",
-   "en": "Damn it!",
+   "en": "It's going to be bad!",
    "gec": "ok"
   },
   {
@@ -314,7 +314,7 @@
    "kind": "sentence",
    "et": "Tere, kullake! Kus sa oled?",
    "fa": "سلام عزیزم! کجایی؟ | EN: Hello, dear. Where are you?",
-   "en": "Hello, sweetheart! - Where are you?",
+   "en": "Hello, sweetheart! What are you doing here?",
    "gec": "ok"
   },
   {
@@ -665,8 +665,8 @@
    "kind": "sentence",
    "et": "Haapsalu on Läänemaal.",
    "fa": "هاپسالو در استانِ لِئانه است. | EN: Haapsalu is in Lääne County.",
-   "en": "Haapsalu is in Lääne maakond.",
-   "gec": "Haapsalu asub Läänemaal."
+   "en": "Haapsalu is a town in Läänemaa County.",
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -750,14 +750,14 @@
    "kind": "word",
    "et": "Kärdla",
    "fa": "کِردلا (شهر؛ مرکزِ جزیرهٔ هیوما) | EN: Kärdla (town)",
-   "en": "Kärdla Municipality"
+   "en": "Kardla"
   },
   {
    "kind": "sentence",
    "et": "Kärdla on Hiiumaal.",
    "fa": "کِردلا در هیوما است. | EN: Kärdla is on Hiiumaa.",
    "en": "Kärdla is a town in Hiiumaa.",
-   "gec": "ok"
+   "gec": "Kärdla asub Hiiumaal."
   },
   {
    "kind": "word",
@@ -938,7 +938,7 @@
    "kind": "sentence",
    "et": "Põlva on Põlvamaal.",
    "fa": "پولوا در استانِ پولوا است. | EN: Põlva is in Põlva County.",
-   "en": "Põlva is a rural municipality in Põlva County in Estonia.",
+   "en": "Põlva is in Põlvamaa.",
    "gec": "Põlva asub Põlvamaal."
   },
   {
@@ -988,10 +988,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Tema elab Kohtla-Järvel.",
+   "et": "Ta elab Kohtla-Järvel.",
    "fa": "او در کوهتلا-یِرْوه زندگی می‌کند. | EN: He / she lives in Kohtla-Järve.",
    "en": "He lives in Kohtla-Järve.",
-   "gec": "Ta elab Kohtla-Järvel."
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -1367,7 +1367,7 @@
    "kind": "sentence",
    "et": "Homme ma olen Saaremaal, Kuressaares.",
    "fa": "فردا من در سااره‌ما هستم، در کورِسااره. | EN: Tomorrow I'll be on Saaremaa, in Kuressaare.",
-   "en": "Tomorrow I will be in Saaremaa, in Kuressaare.",
+   "en": "Tomorrow I will be in Saaremaa, Kuressaare.",
    "gec": "Homme olen ma Saaremaal, Kuressaares."
   },
   {
@@ -1417,10 +1417,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Narva maantee on siin.",
-   "fa": "جادهٔ نارْوا اینجاست. | EN: Narva Road is here.",
-   "en": "Narva Road is here.",
-   "gec": "Siin on Narva maantee."
+   "et": "Siin on Narva maantee.",
+   "fa": "اینجا جادهٔ نارْوا است. | EN: Here is Narva Road.",
+   "en": "This is Narva Highway.",
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -1439,13 +1439,13 @@
    "kind": "word",
    "et": "nüüd",
    "fa": "حالا، اکنون | EN: now",
-   "en": "Now."
+   "en": "and now"
   },
   {
    "kind": "sentence",
    "et": "Tere! Hästi läheb. Ma elan nüüd Mustamäel.",
    "fa": "سلام! خوبم. حالا در موستامه زندگی می‌کنم. | EN: Hi! I'm doing well. I live in Mustamäe now.",
-   "en": "Hello! It's going well. Now I live in Mustamäe.",
+   "en": "Hi! It's going well. Now I live in Mustamäe.",
    "gec": "ok"
   },
   {
@@ -1497,7 +1497,7 @@
    "kind": "sentence",
    "et": "Tere! Sõpruse puiestee, palun.",
    "fa": "سلام! خیابانِ سوپروسه، لطفاً. | EN: Hello! Sõpruse Avenue, please.",
-   "en": "Hello! Friendship Avenue, please.",
+   "en": "Hi! Friendship Avenue, please.",
    "gec": "ok"
   },
   {
@@ -1560,10 +1560,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Ma elan Tartu maantee kolmteist.",
-   "fa": "من در جادهٔ تارتو، پلاکِ سیزده زندگی می‌کنم. | EN: I live at 13 Tartu Road.",
-   "en": "I live at 13 Tartu Road.",
-   "gec": "Ma elan Tartu maanteel kolmeteistkümnel."
+   "et": "Tema aadress on Tartu maantee kolmteist.",
+   "fa": "آدرسِ او جادهٔ تارتو، پلاکِ سیزده است. | EN: His / her address is 13 Tartu Road.",
+   "en": "His address is 13 Tartu Road.",
+   "gec": "Tema aadress on Tartu maantee kolmeteistkümnes."
   },
   {
    "kind": "word",
@@ -1599,10 +1599,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Kas sa elad Valga maantee kuusteist?",
-   "fa": "آیا تو در جادهٔ والگا، پلاکِ شانزده زندگی می‌کنی؟ | EN: Do you live at 16 Valga Road?",
-   "en": "Do you live at 16 Valga maantee?",
-   "gec": "Kas sa elad Valga maantee kuues?"
+   "et": "Kas su aadress on Valga maantee kuusteist?",
+   "fa": "آیا آدرست جادهٔ والگا، پلاکِ شانزده است؟ | EN: Is your address 16 Valga Road?",
+   "en": "Is your address Valga maantee number sixteen?",
+   "gec": "Kas su aadress on Valga maantee 16?"
   },
   {
    "kind": "word",
@@ -1612,10 +1612,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Ta elab Võru maantee seitseteist.",
-   "fa": "او در جادهٔ وورو، پلاکِ هفده زندگی می‌کند. | EN: He / she lives at 17 Võru Road.",
-   "en": "He lives at 17 Võru Road.",
-   "gec": "Ta elab Võru maantee seitsmendal."
+   "et": "Võru maantee seitseteist? Selge.",
+   "fa": "جادهٔ وورو، پلاکِ هفده؟ فهمیدم. | EN: 17 Võru Road? I see.",
+   "en": "Võru main road seventeen? All right.",
+   "gec": "Võru maantee 17?"
   },
   {
    "kind": "word",
@@ -1651,10 +1651,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Ma elan Rakvere maantee kakskümmend.",
-   "fa": "من در جادهٔ راکوِره، پلاکِ بیست زندگی می‌کنم. | EN: I live at 20 Rakvere Road.",
-   "en": "I live at 20 Rakvere Road.",
-   "gec": "Ma elan Rakvere maanteel kakskümmend."
+   "et": "Rakvere maantee kakskümmend, jah.",
+   "fa": "جادهٔ راکوِره، پلاکِ بیست، بله. | EN: 20 Rakvere Road, yes.",
+   "en": "Rakvere Road, number twenty, yes.",
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -1703,10 +1703,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Ema elab Pärnu maantee kuuskümmend.",
-   "fa": "مادر در جادهٔ پرنو، پلاکِ شصت زندگی می‌کند. | EN: Mother lives at 60 Pärnu Road.",
-   "en": "Mom lives at 60 Pärnu Road.",
-   "gec": "Ema elab Pärnu maanteel kuuekümnendal."
+   "et": "Ema aadress on Pärnu maantee kuuskümmend.",
+   "fa": "آدرسِ مادر جادهٔ پرنو، پلاکِ شصت است. | EN: Mother's address is 60 Pärnu Road.",
+   "en": "Mother's address is Pärnu Road sixty.",
+   "gec": "ok"
   },
   {
    "kind": "word",
@@ -1716,10 +1716,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Mu isa elab Narva maantee seitsekümmend.",
-   "fa": "پدرم در جادهٔ نارْوا، پلاکِ هفتاد زندگی می‌کند. | EN: My father lives at 70 Narva Road.",
-   "en": "My father lives at 70 Narva Road.",
-   "gec": "Mu isa elab Narva maanteel seitsekümmend."
+   "et": "Isa aadress on Narva maantee seitsekümmend.",
+   "fa": "آدرسِ پدر جادهٔ نارْوا، پلاکِ هفتاد است. | EN: Father's address is 70 Narva Road.",
+   "en": "My father's address is Narva Road seventy.",
+   "gec": "Isa aadress on Narva maantee 70."
   },
   {
    "kind": "word",
@@ -1768,10 +1768,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Ma elan Rakvere maantee sada kakskümmend kuus.",
-   "fa": "من در جادهٔ راکوِره، پلاکِ صدوبیست‌وشش زندگی می‌کنم. | EN: I live at 126 Rakvere Road.",
-   "en": "I live at 126 Rakvere Road.",
-   "gec": "Ma elan Rakvere maantee 126."
+   "et": "Taksojuht, Rakvere maantee sada kakskümmend kuus, palun!",
+   "fa": "آقای راننده، جادهٔ راکوِره، پلاکِ صدوبیست‌وشش، لطفاً! | EN: Driver, 126 Rakvere Road, please!",
+   "en": "Taxi driver, Rakvere Road, one hundred and twenty-six, please!",
+   "gec": "Taksojuht, Rakvere maantee 126, palun!"
   },
   {
    "kind": "word",
@@ -1822,7 +1822,7 @@
    "kind": "sentence",
    "et": "Haapsalu maantee viissada, palun.",
    "fa": "جادهٔ هاپسالو، پلاکِ پانصد، لطفاً. | EN: 500 Haapsalu Road, please.",
-   "en": "Haapsalu road five hundred, please.",
+   "en": "Haapsalu Road five hundred, please.",
    "gec": "Haapsalu maantee 500, palun."
   },
   {
@@ -1846,10 +1846,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Ta elab Pärnu maantee seitsesada.",
-   "fa": "او در جادهٔ پرنو، پلاکِ هفتصد زندگی می‌کند. | EN: He / she lives at 700 Pärnu Road.",
-   "en": "He lives at 700 Pärnu Road.",
-   "gec": "Ta elab Pärnu maantee seitsmesajas."
+   "et": "Kas see on Pärnu maantee seitsesada?",
+   "fa": "آیا این جادهٔ پرنو، پلاکِ هفتصد است؟ | EN: Is this 700 Pärnu Road?",
+   "en": "Is this Pärnu Road seven hundred?",
+   "gec": "Kas see on Pärnu maantee seitsmesaja?"
   },
   {
    "kind": "word",
@@ -1859,10 +1859,10 @@
   },
   {
    "kind": "sentence",
-   "et": "Isa elab Jõgeva maantee kaheksasada.",
-   "fa": "پدر در جادهٔ یوگِوا، پلاکِ هشتصد زندگی می‌کند. | EN: Father lives at 800 Jõgeva Road.",
-   "en": "Dad lives at 800 Jõgeva Road.",
-   "gec": "Isa elab Jõgeva maanteel kaheksasajas."
+   "et": "Õpetaja aadress on Jõgeva maantee kaheksasada.",
+   "fa": "آدرسِ معلم جادهٔ یوگِوا، پلاکِ هشتصد است. | EN: The teacher's address is 800 Jõgeva Road.",
+   "en": "The teacher's address is Jõgeva maantee kaheksasada.",
+   "gec": "Õpetaja aadress on Jõgeva maantee 800."
   },
   {
    "kind": "word",
@@ -1972,7 +1972,7 @@
    "kind": "word",
    "et": "lillemüüja",
    "fa": "گل‌فروش | EN: florist",
-   "en": "flower-seller"
+   "en": "flower seller"
   },
   {
    "kind": "sentence",
@@ -2082,7 +2082,7 @@
    "kind": "sentence",
    "et": "See raamat on huvitav.",
    "fa": "این کتاب جالب است. | EN: This book is interesting.",
-   "en": "This book is interesting.",
+   "en": "- This book is interesting.",
    "gec": "ok"
   },
   {
@@ -2219,7 +2219,7 @@
    "kind": "word",
    "et": "ütle",
    "fa": "بگو! (امری به «تو») | EN: say! (to one person)",
-   "en": "tell me"
+   "en": "say it"
   },
   {
    "kind": "sentence",
@@ -2290,14 +2290,14 @@
    "kind": "sentence",
    "et": "Ema, palju õnne sünnipäevaks!",
    "fa": "مامان، تولدت مبارک! | EN: Mom, happy birthday!",
-   "en": "Mom, Happy Birthday!",
+   "en": "Mom, happy birthday!",
    "gec": "ok"
   },
   {
    "kind": "word",
    "et": "korda",
    "fa": "تکرار کن! (امری به «تو») | EN: repeat! (to one person)",
-   "en": "in order to"
+   "en": "order"
   },
   {
    "kind": "sentence",
@@ -2876,6 +2876,273 @@
    "et": "Mul läheb halvasti.",
    "fa": "حالم بد است. | EN: I'm not doing well.",
    "en": "I'm not feeling well.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "salat",
+   "fa": "سالاد؛ کاهو | EN: salad; lettuce",
+   "en": "salad"
+  },
+  {
+   "kind": "sentence",
+   "et": "Salat on roheline.",
+   "fa": "سالاد سبز است. | EN: The salad is green.",
+   "en": "- The salad is green.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "majonees",
+   "fa": "سس مایونز | EN: mayonnaise",
+   "en": "mayonnaise"
+  },
+  {
+   "kind": "sentence",
+   "et": "Majonees on valge.",
+   "fa": "سس مایونز سفید است. | EN: Mayonnaise is white.",
+   "en": "The mayonnaise is white.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mullivesi",
+   "fa": "آب گازدار | EN: sparkling water",
+   "en": "ground water"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mullivesi või limonaad?",
+   "fa": "آب گازدار یا لیموناد؟ | EN: Sparkling water or lemonade?",
+   "en": "Mineral water or lemonade?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "siider",
+   "fa": "سیدر (نوشیدنی الکلیِ سیب) | EN: cider",
+   "en": "apple cider"
+  },
+  {
+   "kind": "sentence",
+   "et": "Siider? Praegu ei, aitäh.",
+   "fa": "سیدر؟ فعلاً نه، ممنون. | EN: Cider? Not now, thanks.",
+   "en": "Apple cider? Not right now, thank you.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "vahukoor",
+   "fa": "خامهٔ زده‌شده | EN: whipped cream",
+   "en": "whipping cream"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kohv ja vahukoor, palun!",
+   "fa": "قهوه و خامهٔ زده‌شده، لطفاً! | EN: Coffee and whipped cream, please!",
+   "en": "Coffee and whipped cream, please!",
+   "gec": "Kohvi ja vahukoort, palun!"
+  },
+  {
+   "kind": "word",
+   "et": "jäätis",
+   "fa": "بستنی | EN: ice cream",
+   "en": "icecream"
+  },
+  {
+   "kind": "sentence",
+   "et": "Jäätis on valge ja roosa.",
+   "fa": "بستنی سفید و صورتی است. | EN: The ice cream is white and pink.",
+   "en": "The ice cream is white and pink.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "küpsis",
+   "fa": "بیسکویت، کلوچه | EN: biscuit, cookie",
+   "en": "cookies"
+  },
+  {
+   "kind": "sentence",
+   "et": "See küpsis on liiga suur.",
+   "fa": "این بیسکویت زیادی بزرگ است. | EN: This biscuit is too big.",
+   "en": "This cookie is too big.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "vahvel",
+   "fa": "وافل | EN: waffle",
+   "en": "waffle"
+  },
+  {
+   "kind": "sentence",
+   "et": "Vahvel on kollane ja pruun.",
+   "fa": "وافل زرد و قهوه‌ای است. | EN: The waffle is yellow and brown.",
+   "en": "The waffle is yellow and brown.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "saiake",
+   "fa": "نان شیرینی (کیکِ کوچک) | EN: bun, pastry",
+   "en": "baked goods"
+  },
+  {
+   "kind": "sentence",
+   "et": "Üks saiake ja üks kohv, palun!",
+   "fa": "یک نان شیرینی و یک قهوه، لطفاً! | EN: One bun and one coffee, please!",
+   "en": "One roll and one coffee, please!",
+   "gec": "Üks saiakene ja üks kohv, palun!"
+  },
+  {
+   "kind": "word",
+   "et": "omlett",
+   "fa": "اُملت (تخم‌مرغِ همزده و سرخ‌شده) | EN: omelette",
+   "en": "omelette"
+  },
+  {
+   "kind": "sentence",
+   "et": "Omlett? Miks mitte!",
+   "fa": "املت؟ چرا که نه! | EN: An omelette? Why not!",
+   "en": "An omelette? Why not, indeed!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kaneel",
+   "fa": "دارچین | EN: cinnamon",
+   "en": "cinnamon"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kaneel on pruun.",
+   "fa": "دارچین قهوه‌ای است. | EN: Cinnamon is brown.",
+   "en": "- Cinnamon is brown.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mandel",
+   "fa": "بادام | EN: almond",
+   "en": "almonds"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kus on mandel?",
+   "fa": "بادام کجاست؟ | EN: Where is the almond?",
+   "en": "Where is the almond?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "puuvili",
+   "fa": "میوه | EN: fruit",
+   "en": "fruits"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mis puuvili on punane?",
+   "fa": "کدام میوه قرمز است؟ | EN: Which fruit is red?",
+   "en": "What kind of fruit is red?",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "pirn",
+   "fa": "گلابی | EN: pear",
+   "en": "light bulb"
+  },
+  {
+   "kind": "sentence",
+   "et": "Pirn on roheline või kollane.",
+   "fa": "گلابی سبز یا زرد است. | EN: A pear is green or yellow.",
+   "en": "The pear is green or yellow.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "viinamari",
+   "fa": "انگور (یک دانه انگور) | EN: grape",
+   "en": "grapes"
+  },
+  {
+   "kind": "sentence",
+   "et": "See viinamari on lilla.",
+   "fa": "این انگور بنفش است. | EN: This grape is purple.",
+   "en": "This wine grape is purple.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "mustikas",
+   "fa": "بلوبری، زغال‌اخته | EN: blueberry",
+   "en": "blueberry"
+  },
+  {
+   "kind": "sentence",
+   "et": "Mustikas on sinine.",
+   "fa": "بلوبری آبی است. | EN: A blueberry is blue.",
+   "en": "The blueberry is blue.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "sügavkülmik",
+   "fa": "فریزر | EN: freezer",
+   "en": "deep freezer"
+  },
+  {
+   "kind": "sentence",
+   "et": "Sügavkülmik on valge ja suur.",
+   "fa": "فریزر سفید و بزرگ است. | EN: The freezer is white and big.",
+   "en": "The freezer is white and big.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kaas",
+   "fa": "درِ قابلمه (سرپوش) | EN: lid",
+   "en": "together with"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kaas on must.",
+   "fa": "درِ قابلمه سیاه است. | EN: The lid is black.",
+   "en": "The cable is black.",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "käsn",
+   "fa": "اسفنج (ظرف‌شویی) | EN: sponge",
+   "en": "sponges"
+  },
+  {
+   "kind": "sentence",
+   "et": "Uus käsn, palun!",
+   "fa": "یک اسفنج نو، لطفاً! | EN: A new sponge, please!",
+   "en": "New sponge, please!",
+   "gec": "ok"
+  },
+  {
+   "kind": "word",
+   "et": "kulp",
+   "fa": "ملاقه | EN: ladle",
+   "en": "crooked"
+  },
+  {
+   "kind": "sentence",
+   "et": "Kulp on hall.",
+   "fa": "ملاقه خاکستری است. | EN: The ladle is grey.",
+   "en": "Kulp is grey.",
+   "gec": "ok"
+  },
+  {
+   "kind": "title",
+   "et": "Töö: joogid, magustoidud ja köök",
+   "fa": "کار ۳: سالاد، نوشیدنی، دسر و آشپزخانه | EN: At work: drinks, desserts and the kitchen",
+   "en": "Work: drinks, desserts and cuisine",
    "gec": "ok"
   }
  ]

@@ -229,7 +229,7 @@ def earlier_rows(n: int, folder=None):
     for f in sorted(Path(folder or COURSE / "lessons").glob("lesson*.json")):
         o = json.load(open(f, encoding="utf-8"))
         if o.get("format") == 8 and o["num"] < n:
-            rows += o["words"] + o.get("extra", [])
+            rows += o["words"] + o.get("extra", []) + o.get("work", [])
     return rows
 
 
@@ -262,7 +262,7 @@ def group_pages(les):
     """Format 8 pages: lists of word rows. With "groups", each group is shown as its explicit "pages"
     (lists of forms, lesson words or "extra" family words), or its "words" split into pages of at most
     GROUP_PAGE; without groups, one word per page. Returns [(group or None, part, parts, rows)]."""
-    rows = {w[1]: w for w in les["words"] + les.get("extra", []) + les.get("review", [])}
+    rows = {w[1]: w for w in les["words"] + les.get("extra", []) + les.get("review", []) + les.get("work", [])}
     if not les.get("groups"):
         return [(None, 1, 1, [w]) for w in les["words"]]
     out = []
@@ -371,6 +371,32 @@ def note_item(note, ui, pron):
     return {"slide": slide, "plan": plan, "kind": "lesson"}
 
 
+def noun_table(et, forms, ui, pron):
+    """The singular and plural forms of a work word, under its sentence: [[form, label key], ...]."""
+    rows = [[f, pron(f), ui[k]] for f, k in forms]
+    return {"key": "n:" + et, "head": et, "head_fa": ui["forms_head"], "parts": [["", rows]], "open": True}
+
+
+def word_list(les, ui, items, pron):
+    """The first pages of a lesson: every word it teaches, Keeleklikk words first (in the order of the cards),
+    then the work words, each with its Persian meaning; the learner taps a word to hear it."""
+    groups = group_pages(les)
+    work = {w[1] for w in les.get("work", [])}
+    kk = [w for _, _, _, ws in groups for w in ws if w[1] not in work]
+    wk = [w for _, _, _, ws in groups for w in ws if w[1] in work]
+    extra = {w[1] for w in les.get("extra", [])}
+    row = lambda w: {"et": w[1], "pron": pron(w[1]), "fa": w[2], "x": w[1] in extra}
+    n_x = sum(w[1] in extra for w in kk)
+    head = ui["list_kk"].format(les["unit"], len(kk) - n_x) + (ui["list_extra"].format(n_x) if n_x else "")
+    secs = [{"h": head, "rows": [row(w) for w in kk]}]
+    if wk:
+        secs.append({"h": ui["list_work"].format(len(wk)), "rows": [row(w) for w in wk]})
+    for i, sec in enumerate(secs):
+        items.append({"slide": {"type": "list", "title_fa": ui["list_title"], "note_fa": ui["list_note"],
+                                "sections": [sec], "tag": ui["list_tag"], "part": f"{i + 1} / {len(secs)}"},
+                      "plan": [("sil", 1.0)], "kind": "list"})
+
+
 def format8(les, ui, items, known, glossary, title, pron):
     """Format 8: every Keeleklikk word form, one card each or grouped by topic.
 
@@ -379,17 +405,19 @@ def format8(les, ui, items, known, glossary, title, pron):
     sentence twice, all at normal speed; on a group page the rows are read in order and a "mark"
     in the plan tells the deck which row is being read. The lesson ends with the typing test.
     """
-    words, extra = les["words"], les.get("extra", [])
+    words, extra, work = les["words"], les.get("extra", []), les.get("work", [])
     extra_forms = {w[1] for w in extra}
     opp = opposites(les)
     count = f"{len(words)} + {len(extra)}" if extra else f"{len(words)}"
     review_forms = {w[1] for w in les.get("review", [])}
-    title(ui["words_title"], "Uued sõnad", f"{count} {ui['words_unit']}")
+    word_list(les, ui, items, pron)
+    title(ui["words_title"], "Uued sõnad", f"{count} {ui['words_unit']}" + (f" + {len(work)} {ui['work_unit']}" if work else ""))
     pages = group_pages(les)
     order = []
     from breakdown import Breakdown
     card_rows = (taught_rows(les) if les.get("format") == 9 else
-                 earlier_rows(les["num"], les.get("_folder")) + les["words"] + les.get("extra", []) + les.get("review", []))
+                 earlier_rows(les["num"], les.get("_folder")) + les["words"] + les.get("extra", []) + les.get("review", [])
+                 + les.get("work", []))
     cards = {}
     for w in card_rows:
         cards.setdefault(" ".join(TOKEN.findall(w[1])).lower() or w[1].lower(), w[2])
@@ -406,11 +434,14 @@ def format8(les, ui, items, known, glossary, title, pron):
             rows.append({"emoji": emo, "et": et, "pron": pron(et), "fa": fa, "en": en,
                          "sent_et": s_et, "sent_pron": pron(s_et) if s_et else "", "sent_fa": s_fa,
                          "sent_en": s_en, "sent_src": src, "extra": et in extra_forms, "review": et in review_forms,
+                         "work": w in work,
                          "opp_et": opp.get(et, ""), "opp_pron": pron(opp[et]) if et in opp else ""})
             plan += [("mark", r), ("tts", word_tts), ("sil", NORMAL_GAP), ("tts", word_tts), ("sil", STEP_GAP)]
             if s_et:
                 rows[-1]["bd"], miss = explain(s_et)
                 missing += [(t, s_et) for t in miss]
+                if et in les.get("work_forms", {}):
+                    rows[-1]["bd"]["tables"].append(noun_table(et, les["work_forms"][et], ui, pron))
                 plan += [("tts", s_et), ("sil", NORMAL_GAP + 0.3), ("tts", s_et), ("sil", STEP_GAP)]
                 sents.append(s_et)
         gloss = gloss_for(sents, known, glossary, here)

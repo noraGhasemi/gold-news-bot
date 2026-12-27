@@ -41,6 +41,7 @@ def tap_texts(pages):
             out += [r[0] for t in bd.get("tables", []) for _, rows in t["parts"] for r in rows]
         for r in (p.get("table") or {}).get("rows", []):
             out += [c["et"] for c in r if isinstance(c, dict) and c.get("et")]
+        out += [r["et"] for sec in p.get("sections", []) for r in sec["rows"]]
     return [t for t in dict.fromkeys(out) if t]
 
 

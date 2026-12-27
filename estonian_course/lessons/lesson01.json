@@ -1798,6 +1798,38 @@
      "söön"
     ]
    ]
+  },
+  {
+   "fa": "کار ۱: رستوران، سفارش، وعده‌ها و پرداخت",
+   "et": "Töö: restoran ja tellimine",
+   "en": "At work: the restaurant and ordering",
+   "chapter": "work",
+   "pages": [
+    [
+     "pitsabaar",
+     "pitsakokk",
+     "toit",
+     "menüü",
+     "tellimus",
+     "kuller",
+     "portsjon",
+     "eelroog",
+     "pearoog",
+     "magustoit"
+    ],
+    [
+     "lõunasöök",
+     "õhtusöök",
+     "arve",
+     "hind",
+     "kandik",
+     "salvrätik",
+     "supilusikas",
+     "põll",
+     "tööpind",
+     "prügikast"
+    ]
+   ]
   }
  ],
  "notes": [
@@ -2106,5 +2138,489 @@
  "gec_note": {
   "Istu!": "TartuNLP GEC prefers the formal 'Istuge!'; Keeleklikk itself uses 'Istu, palun!' (1.3.4); kept.",
   "Kell on veerand viis. / Kell on pool viis.": "GEC asks for 'viit'; Keeleklikk's own lines use the nominative ('Kell on veerand kolm.' 1.5.8, 'Kell on pool seitse.' 1.5.6) and GEC itself accepts 'Kell on kolmveerand viis.'; kept."
+ },
+ "work": [
+  [
+   "🍕",
+   "pitsabaar",
+   "پیتزافروشی",
+   "Pitsabaar on väike.",
+   "پیتزافروشی کوچک است.",
+   "pizzeria",
+   "The pizzeria is small.",
+   "own"
+  ],
+  [
+   "👨‍🍳",
+   "pitsakokk",
+   "پیتزاپز (آشپزِ پیتزا)",
+   "Pitsakokk on noor mees.",
+   "پیتزاپز مرد جوانی است.",
+   "pizza chef",
+   "The pizza chef is a young man.",
+   "own"
+  ],
+  [
+   "🍲",
+   "toit",
+   "غذا",
+   "Mis toit on parem?",
+   "کدام غذا بهتر است؟",
+   "food; dish",
+   "Which food is better?",
+   "own"
+  ],
+  [
+   "📋",
+   "menüü",
+   "منو (فهرست غذاها)",
+   "Menüü, palun!",
+   "منو، لطفاً!",
+   "menu",
+   "The menu, please!",
+   "own"
+  ],
+  [
+   "📝",
+   "tellimus",
+   "سفارش",
+   "Tellimus on suur.",
+   "سفارش بزرگ است.",
+   "order",
+   "The order is big.",
+   "own"
+  ],
+  [
+   "🛵",
+   "kuller",
+   "پیک (کسی که سفارش را می‌رساند)",
+   "Kuller, helista mulle!",
+   "پیک، به من زنگ بزن!",
+   "courier, delivery driver",
+   "Courier, call me!",
+   "own"
+  ],
+  [
+   "🥣",
+   "portsjon",
+   "پُرس (یک وعده غذا)",
+   "Kui palju? Üks portsjon, palun.",
+   "چقدر؟ یک پُرس، لطفاً.",
+   "portion",
+   "How much? One portion, please.",
+   "own"
+  ],
+  [
+   "🥗",
+   "eelroog",
+   "پیش‌غذا",
+   "Eelroog? Ei, aitäh!",
+   "پیش‌غذا؟ نه، ممنون!",
+   "starter",
+   "A starter? No, thanks!",
+   "own"
+  ],
+  [
+   "🍝",
+   "pearoog",
+   "غذای اصلی",
+   "Üks pearoog, palun!",
+   "یک غذای اصلی، لطفاً!",
+   "main course",
+   "One main course, please!",
+   "own"
+  ],
+  [
+   "🍰",
+   "magustoit",
+   "دسر",
+   "Magustoit on šokolaad.",
+   "دسر شکلات است.",
+   "dessert",
+   "The dessert is chocolate.",
+   "own"
+  ],
+  [
+   "🕐",
+   "lõunasöök",
+   "ناهار",
+   "Lõunasöök on kell üks.",
+   "ناهار ساعت یک است.",
+   "lunch",
+   "Lunch is at one o'clock.",
+   "own"
+  ],
+  [
+   "🌆",
+   "õhtusöök",
+   "شام",
+   "Õhtusöök on kell seitse.",
+   "شام ساعت هفت است.",
+   "dinner, supper",
+   "Dinner is at seven o'clock.",
+   "own"
+  ],
+  [
+   "🧾",
+   "arve",
+   "صورت‌حساب",
+   "Arve, palun!",
+   "صورت‌حساب، لطفاً!",
+   "bill",
+   "The bill, please!",
+   "own"
+  ],
+  [
+   "🏷️",
+   "hind",
+   "قیمت",
+   "Hind on väike.",
+   "قیمت کم است (ارزان است).",
+   "price",
+   "The price is low.",
+   "own"
+  ],
+  [
+   "🍽️",
+   "kandik",
+   "سینی",
+   "Anna mulle kandik, palun!",
+   "لطفاً سینی را به من بده!",
+   "tray",
+   "Give me the tray, please!",
+   "own"
+  ],
+  [
+   "🧻",
+   "salvrätik",
+   "دستمال سفره",
+   "Andke mulle salvrätik, palun!",
+   "لطفاً دستمال سفره را به من بدهید!",
+   "napkin",
+   "Give me the napkin, please!",
+   "own"
+  ],
+  [
+   "🥄",
+   "supilusikas",
+   "قاشق غذاخوری",
+   "Supilusikas? Kohe!",
+   "قاشق غذاخوری؟ الان!",
+   "tablespoon, soup spoon",
+   "A soup spoon? Right away!",
+   "own"
+  ],
+  [
+   "🦺",
+   "põll",
+   "پیش‌بند",
+   "Põll? Jah, aitäh!",
+   "پیش‌بند؟ بله، ممنون!",
+   "apron",
+   "An apron? Yes, thank you!",
+   "own"
+  ],
+  [
+   "🔪",
+   "tööpind",
+   "سطح کار (میزِ کارِ آشپزخانه)",
+   "Tööpind on vana.",
+   "سطح کار کهنه است.",
+   "worktop, counter",
+   "The worktop is old.",
+   "own"
+  ],
+  [
+   "🗑️",
+   "prügikast",
+   "سطل زباله",
+   "Prügikast on suur.",
+   "سطل زباله بزرگ است.",
+   "rubbish bin, trash can",
+   "The bin is big.",
+   "own"
+  ]
+ ],
+ "work_forms": {
+  "pitsabaar": [
+   [
+    "pitsabaar",
+    "f_sg"
+   ],
+   [
+    "pitsabaarid",
+    "f_pl"
+   ],
+   [
+    "kaks pitsabaari",
+    "f_num"
+   ]
+  ],
+  "pitsakokk": [
+   [
+    "pitsakokk",
+    "f_sg"
+   ],
+   [
+    "pitsakokad",
+    "f_pl"
+   ],
+   [
+    "kaks pitsakokka",
+    "f_num"
+   ]
+  ],
+  "toit": [
+   [
+    "toit",
+    "f_sg"
+   ],
+   [
+    "toidud",
+    "f_pl"
+   ],
+   [
+    "kaks toitu",
+    "f_num"
+   ]
+  ],
+  "menüü": [
+   [
+    "menüü",
+    "f_sg"
+   ],
+   [
+    "menüüd",
+    "f_pl"
+   ],
+   [
+    "kaks menüüd",
+    "f_num"
+   ]
+  ],
+  "tellimus": [
+   [
+    "tellimus",
+    "f_sg"
+   ],
+   [
+    "tellimused",
+    "f_pl"
+   ],
+   [
+    "kaks tellimust",
+    "f_num"
+   ]
+  ],
+  "kuller": [
+   [
+    "kuller",
+    "f_sg"
+   ],
+   [
+    "kullerid",
+    "f_pl"
+   ],
+   [
+    "kaks kullerit",
+    "f_num"
+   ]
+  ],
+  "portsjon": [
+   [
+    "portsjon",
+    "f_sg"
+   ],
+   [
+    "portsjonid",
+    "f_pl"
+   ],
+   [
+    "kaks portsjonit",
+    "f_num"
+   ]
+  ],
+  "eelroog": [
+   [
+    "eelroog",
+    "f_sg"
+   ],
+   [
+    "eelroad",
+    "f_pl"
+   ],
+   [
+    "kaks eelrooga",
+    "f_num"
+   ]
+  ],
+  "pearoog": [
+   [
+    "pearoog",
+    "f_sg"
+   ],
+   [
+    "pearoad",
+    "f_pl"
+   ],
+   [
+    "kaks pearooga",
+    "f_num"
+   ]
+  ],
+  "magustoit": [
+   [
+    "magustoit",
+    "f_sg"
+   ],
+   [
+    "magustoidud",
+    "f_pl"
+   ],
+   [
+    "kaks magustoitu",
+    "f_num"
+   ]
+  ],
+  "lõunasöök": [
+   [
+    "lõunasöök",
+    "f_sg"
+   ],
+   [
+    "lõunasöögid",
+    "f_pl"
+   ],
+   [
+    "kaks lõunasööki",
+    "f_num"
+   ]
+  ],
+  "õhtusöök": [
+   [
+    "õhtusöök",
+    "f_sg"
+   ],
+   [
+    "õhtusöögid",
+    "f_pl"
+   ],
+   [
+    "kaks õhtusööki",
+    "f_num"
+   ]
+  ],
+  "arve": [
+   [
+    "arve",
+    "f_sg"
+   ],
+   [
+    "arved",
+    "f_pl"
+   ],
+   [
+    "kaks arvet",
+    "f_num"
+   ]
+  ],
+  "hind": [
+   [
+    "hind",
+    "f_sg"
+   ],
+   [
+    "hinnad",
+    "f_pl"
+   ],
+   [
+    "kaks hinda",
+    "f_num"
+   ]
+  ],
+  "kandik": [
+   [
+    "kandik",
+    "f_sg"
+   ],
+   [
+    "kandikud",
+    "f_pl"
+   ],
+   [
+    "kaks kandikut",
+    "f_num"
+   ]
+  ],
+  "salvrätik": [
+   [
+    "salvrätik",
+    "f_sg"
+   ],
+   [
+    "salvrätikud",
+    "f_pl"
+   ],
+   [
+    "kaks salvrätikut",
+    "f_num"
+   ]
+  ],
+  "supilusikas": [
+   [
+    "supilusikas",
+    "f_sg"
+   ],
+   [
+    "supilusikad",
+    "f_pl"
+   ],
+   [
+    "kaks supilusikat",
+    "f_num"
+   ]
+  ],
+  "põll": [
+   [
+    "põll",
+    "f_sg"
+   ],
+   [
+    "põlled",
+    "f_pl"
+   ],
+   [
+    "kaks põlle",
+    "f_num"
+   ]
+  ],
+  "tööpind": [
+   [
+    "tööpind",
+    "f_sg"
+   ],
+   [
+    "tööpinnad",
+    "f_pl"
+   ],
+   [
+    "kaks tööpinda",
+    "f_num"
+   ]
+  ],
+  "prügikast": [
+   [
+    "prügikast",
+    "f_sg"
+   ],
+   [
+    "prügikastid",
+    "f_pl"
+   ],
+   [
+    "kaks prügikasti",
+    "f_num"
+   ]
+  ]
  }
 }

@@ -2577,6 +2577,38 @@
      "mul"
     ]
    ]
+  },
+  {
+   "fa": "کار ۳: سالاد، نوشیدنی، دسر و آشپزخانه",
+   "et": "Töö: joogid, magustoidud ja köök",
+   "en": "At work: drinks, desserts and the kitchen",
+   "chapter": "work",
+   "pages": [
+    [
+     "salat",
+     "majonees",
+     "mullivesi",
+     "siider",
+     "vahukoor",
+     "jäätis",
+     "küpsis",
+     "vahvel",
+     "saiake",
+     "omlett"
+    ],
+    [
+     "kaneel",
+     "mandel",
+     "puuvili",
+     "pirn",
+     "viinamari",
+     "mustikas",
+     "sügavkülmik",
+     "kaas",
+     "käsn",
+     "kulp"
+    ]
+   ]
   }
  ],
  "notes": [
@@ -3252,6 +3284,471 @@
   "Ah, läheb kah.": "Keeleklikk's own line (3.1.15); 'kah' is the spoken form of 'ka'; kept.",
   "Homme ma olen Saaremaal, Kuressaares.": "Keeleklikk's own line (3.2.22); GEC only reorders the words; kept.",
   "Kas nii on õigesti?": "Keeleklikk's own line (3.4.8); kept.",
-  "Korda, palun!": "Keeleklikk's own line (3.4.11, with the comma; 3.4.10 has it without); kept."
+  "Korda, palun!": "Keeleklikk's own line (3.4.11, with the comma; 3.4.10 has it without); kept.",
+  "_saiake": "GEC rewrites 'saiake' as 'saiakene' in 'Üks saiake ja üks kohv, palun!'; both are diminutives of 'sai', 'saiake' is the common everyday form and Vabamorf accepts it (source not checked further); kept."
+ },
+ "work": [
+  [
+   "🥗",
+   "salat",
+   "سالاد؛ کاهو",
+   "Salat on roheline.",
+   "سالاد سبز است.",
+   "salad; lettuce",
+   "The salad is green.",
+   "own"
+  ],
+  [
+   "🥚",
+   "majonees",
+   "سس مایونز",
+   "Majonees on valge.",
+   "سس مایونز سفید است.",
+   "mayonnaise",
+   "Mayonnaise is white.",
+   "own"
+  ],
+  [
+   "🫧",
+   "mullivesi",
+   "آب گازدار",
+   "Mullivesi või limonaad?",
+   "آب گازدار یا لیموناد؟",
+   "sparkling water",
+   "Sparkling water or lemonade?",
+   "own"
+  ],
+  [
+   "🍏",
+   "siider",
+   "سیدر (نوشیدنی الکلیِ سیب)",
+   "Siider? Praegu ei, aitäh.",
+   "سیدر؟ فعلاً نه، ممنون.",
+   "cider",
+   "Cider? Not now, thanks.",
+   "own"
+  ],
+  [
+   "🍦",
+   "vahukoor",
+   "خامهٔ زده‌شده",
+   "Kas siin on vahukoor?",
+   "آیا این‌جا خامهٔ زده‌شده هست؟",
+   "whipped cream",
+   "Is there whipped cream here?",
+   "own"
+  ],
+  [
+   "🍨",
+   "jäätis",
+   "بستنی",
+   "Jäätis on valge ja roosa.",
+   "بستنی سفید و صورتی است.",
+   "ice cream",
+   "The ice cream is white and pink.",
+   "own"
+  ],
+  [
+   "🍪",
+   "küpsis",
+   "بیسکویت، کلوچه",
+   "See küpsis on liiga suur.",
+   "این بیسکویت زیادی بزرگ است.",
+   "biscuit, cookie",
+   "This biscuit is too big.",
+   "own"
+  ],
+  [
+   "🧇",
+   "vahvel",
+   "وافل",
+   "Vahvel on kollane ja pruun.",
+   "وافل زرد و قهوه‌ای است.",
+   "waffle",
+   "The waffle is yellow and brown.",
+   "own"
+  ],
+  [
+   "🥐",
+   "saiake",
+   "نان شیرینی (کیکِ کوچک)",
+   "Üks saiake ja üks kohv, palun!",
+   "یک نان شیرینی و یک قهوه، لطفاً!",
+   "bun, pastry",
+   "One bun and one coffee, please!",
+   "own"
+  ],
+  [
+   "🍳",
+   "omlett",
+   "اُملت (تخم‌مرغِ همزده و سرخ‌شده)",
+   "Omlett? Miks mitte!",
+   "املت؟ چرا که نه!",
+   "omelette",
+   "An omelette? Why not!",
+   "own"
+  ],
+  [
+   "🟤",
+   "kaneel",
+   "دارچین",
+   "Kaneel on pruun.",
+   "دارچین قهوه‌ای است.",
+   "cinnamon",
+   "Cinnamon is brown.",
+   "own"
+  ],
+  [
+   "🌰",
+   "mandel",
+   "بادام",
+   "Kus on mandel?",
+   "بادام کجاست؟",
+   "almond",
+   "Where is the almond?",
+   "own"
+  ],
+  [
+   "🍎",
+   "puuvili",
+   "میوه",
+   "Mis puuvili on punane?",
+   "کدام میوه قرمز است؟",
+   "fruit",
+   "Which fruit is red?",
+   "own"
+  ],
+  [
+   "🍐",
+   "pirn",
+   "گلابی (به لامپ هم می‌گویند)",
+   "Pirn on roheline või kollane.",
+   "گلابی سبز یا زرد است.",
+   "pear (also: light bulb)",
+   "A pear is green or yellow.",
+   "own"
+  ],
+  [
+   "🍇",
+   "viinamari",
+   "انگور (یک دانه انگور)",
+   "See viinamari on lilla.",
+   "این انگور بنفش است.",
+   "grape",
+   "This grape is purple.",
+   "own"
+  ],
+  [
+   "🫐",
+   "mustikas",
+   "بلوبری، زغال‌اخته",
+   "Mustikas on sinine.",
+   "بلوبری آبی است.",
+   "blueberry",
+   "A blueberry is blue.",
+   "own"
+  ],
+  [
+   "🧊",
+   "sügavkülmik",
+   "فریزر",
+   "Sügavkülmik on valge ja suur.",
+   "فریزر سفید و بزرگ است.",
+   "freezer",
+   "The freezer is white and big.",
+   "own"
+  ],
+  [
+   "🍲",
+   "kaas",
+   "درِ قابلمه (سرپوش)",
+   "Kaas on must.",
+   "درِ قابلمه سیاه است.",
+   "lid",
+   "The lid is black.",
+   "own"
+  ],
+  [
+   "🧽",
+   "käsn",
+   "اسفنج (ظرف‌شویی)",
+   "Uus käsn, palun!",
+   "یک اسفنج نو، لطفاً!",
+   "sponge",
+   "A new sponge, please!",
+   "own"
+  ],
+  [
+   "🥄",
+   "kulp",
+   "ملاقه",
+   "Kulp on hall.",
+   "ملاقه خاکستری است.",
+   "ladle",
+   "The ladle is grey.",
+   "own"
+  ]
+ ],
+ "work_forms": {
+  "salat": [
+   [
+    "salat",
+    "f_sg"
+   ],
+   [
+    "salatid",
+    "f_pl"
+   ],
+   [
+    "kaks salatit",
+    "f_num"
+   ]
+  ],
+  "majonees": [
+   [
+    "majonees",
+    "f_sg"
+   ],
+   [
+    "palju majoneesi",
+    "f_mass"
+   ]
+  ],
+  "mullivesi": [
+   [
+    "mullivesi",
+    "f_sg"
+   ],
+   [
+    "palju mullivett",
+    "f_mass"
+   ]
+  ],
+  "siider": [
+   [
+    "siider",
+    "f_sg"
+   ],
+   [
+    "palju siidrit",
+    "f_mass"
+   ]
+  ],
+  "vahukoor": [
+   [
+    "vahukoor",
+    "f_sg"
+   ],
+   [
+    "palju vahukoort",
+    "f_mass"
+   ]
+  ],
+  "jäätis": [
+   [
+    "jäätis",
+    "f_sg"
+   ],
+   [
+    "jäätised",
+    "f_pl"
+   ],
+   [
+    "kaks jäätist",
+    "f_num"
+   ]
+  ],
+  "küpsis": [
+   [
+    "küpsis",
+    "f_sg"
+   ],
+   [
+    "küpsised",
+    "f_pl"
+   ],
+   [
+    "kaks küpsist",
+    "f_num"
+   ]
+  ],
+  "vahvel": [
+   [
+    "vahvel",
+    "f_sg"
+   ],
+   [
+    "vahvlid",
+    "f_pl"
+   ],
+   [
+    "kaks vahvlit",
+    "f_num"
+   ]
+  ],
+  "saiake": [
+   [
+    "saiake",
+    "f_sg"
+   ],
+   [
+    "saiakesed",
+    "f_pl"
+   ],
+   [
+    "kaks saiakest",
+    "f_num"
+   ]
+  ],
+  "omlett": [
+   [
+    "omlett",
+    "f_sg"
+   ],
+   [
+    "omletid",
+    "f_pl"
+   ],
+   [
+    "kaks omletti",
+    "f_num"
+   ]
+  ],
+  "kaneel": [
+   [
+    "kaneel",
+    "f_sg"
+   ],
+   [
+    "palju kaneeli",
+    "f_mass"
+   ]
+  ],
+  "mandel": [
+   [
+    "mandel",
+    "f_sg"
+   ],
+   [
+    "mandlid",
+    "f_pl"
+   ],
+   [
+    "kaks mandlit",
+    "f_num"
+   ]
+  ],
+  "puuvili": [
+   [
+    "puuvili",
+    "f_sg"
+   ],
+   [
+    "puuviljad",
+    "f_pl"
+   ],
+   [
+    "kaks puuvilja",
+    "f_num"
+   ]
+  ],
+  "pirn": [
+   [
+    "pirn",
+    "f_sg"
+   ],
+   [
+    "pirnid",
+    "f_pl"
+   ],
+   [
+    "kaks pirni",
+    "f_num"
+   ]
+  ],
+  "viinamari": [
+   [
+    "viinamari",
+    "f_sg"
+   ],
+   [
+    "viinamarjad",
+    "f_pl"
+   ],
+   [
+    "kaks viinamarja",
+    "f_num"
+   ]
+  ],
+  "mustikas": [
+   [
+    "mustikas",
+    "f_sg"
+   ],
+   [
+    "mustikad",
+    "f_pl"
+   ],
+   [
+    "kaks mustikat",
+    "f_num"
+   ]
+  ],
+  "sügavkülmik": [
+   [
+    "sügavkülmik",
+    "f_sg"
+   ],
+   [
+    "sügavkülmikud",
+    "f_pl"
+   ],
+   [
+    "kaks sügavkülmikut",
+    "f_num"
+   ]
+  ],
+  "kaas": [
+   [
+    "kaas",
+    "f_sg"
+   ],
+   [
+    "kaaned",
+    "f_pl"
+   ],
+   [
+    "kaks kaant",
+    "f_num"
+   ]
+  ],
+  "käsn": [
+   [
+    "käsn",
+    "f_sg"
+   ],
+   [
+    "käsnad",
+    "f_pl"
+   ],
+   [
+    "kaks käsna",
+    "f_num"
+   ]
+  ],
+  "kulp": [
+   [
+    "kulp",
+    "f_sg"
+   ],
+   [
+    "kulbid",
+    "f_pl"
+   ],
+   [
+    "kaks kulpi",
+    "f_num"
+   ]
+  ]
  }
 }
