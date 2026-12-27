@@ -334,6 +334,11 @@ request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present
   one frame per word row, deck_shots.js + deck_video.py); (3) tundNN_slides.pdf for reading (python3
   tools/deck_pdf.py N /tmp/estonian_build after static_deck.py; one word per page, each verb table once).
   The HTML files are only for Chrome on the MacBook.
+- Learner (2026-12-27, final word): NO PDF. The lesson format is FIXED and must not change between lessons: the
+  slide deck of lesson 1 (tundNN.html from deck_template.html): each word with a sentence, word read twice, sentence
+  read twice, play and stop buttons, next/previous, then the quiz. Every lesson = that deck with the unit's words.
+  Deliver tundNN.html (display "attach", the same way as lesson 1) and the artifact link; the MP4 only as an extra.
+  Do not send tundNN_slides*.html or tundNN_slides.pdf unless the learner asks for them.
 - Check every meaning against the Keeleklikk dictionary (sõnastik page, saved as kkdl/dict.html, ~2900 entries
   with English and step) and every kk sentence translation against the page's own English line.
 - Learner (2026-12-23): "always give the finished file after your explanations". Every message that delivers a
