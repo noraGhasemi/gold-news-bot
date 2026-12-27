@@ -11,6 +11,7 @@ Meanings are written (Persian and English), never spoken. The last page is a wri
 has its own short clip (normal speed) that the learner can play. Checks every clip for collapsed long vowels and compares the voice's
 normalized text with the written text (catches words read differently from their spelling).
 """
+import base64
 import datetime
 import hashlib
 import json
@@ -26,6 +27,46 @@ from translit import pron  # noqa: E402
 
 COURSE = Path(__file__).resolve().parent.parent
 TRANSLIT_EXCEPTIONS = set(json.load(open(COURSE / "translit.json", encoding="utf-8")).get("exceptions", {}))
+
+
+def tap_texts(pages):
+    """Every Estonian text the learner can tap to hear: card words, opposites, sentences, the word-by-word
+    chips, the verb / pronoun table forms and the example cells of the explanation tables."""
+    out = []
+    for p in pages:
+        for w in p.get("rows", []):
+            out += [w["et"], w.get("opp_et"), w.get("sent_et")]
+            bd = w.get("bd") or {}
+            out += [c["et"] for c in bd.get("chips", [])]
+            out += [r[0] for t in bd.get("tables", []) for _, rows in t["parts"] for r in rows]
+        for r in (p.get("table") or {}).get("rows", []):
+            out += [c["et"] for c in r if isinstance(c, dict) and c.get("et")]
+    return [t for t in dict.fromkeys(out) if t]
+
+
+def tap_clips(pages, clips, work):
+    """One short clip per tappable text, normal speed, inline (data URI): text -> audio.
+    A clip already made for the page audio is reused; any other text is fetched and checked like the rest."""
+    say, cache = {}, work / "tts_cache"
+    for text in tap_texts(pages):
+        spoken = text.replace(" / ", ", ")  # "ma / mina" is read as two words
+        forms = [spoken, video.tts_form(spoken), video.tts_form(spoken, "?"), video.tts_form(spoken, "!")]
+        path = next((clips[("tts", f)] for f in forms if ("tts", f) in clips), None)
+        if path is None:
+            path, info = video.tts(video.tts_form(spoken), cache, video.SPEED)
+            said = video.TOKEN.findall(info["normalized_text"].lower().replace("-", " "))
+            written = [w.lower() for w in video.TOKEN.findall(video.spoken(spoken).replace("-", " "))]
+            diff = [(w, x) for w, x in zip(written, said) if w != x and w not in TRANSLIT_EXCEPTIONS]
+            if video.collapsed(info["normalized_text"], info["duration_frames"]) or diff or len(said) != len(written):
+                raise SystemExit(f"tap clip read differently from the spelling: {text!r} -> {info['normalized_text']!r}")
+        wav = work / "tap.wav"
+        with wave.open(str(wav), "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(video.SR)
+            w.writeframes(video.load_clip(path, work).tobytes())
+        mp3 = video.run(["ffmpeg", "-v", "error", "-i", str(wav), "-ac", "1", "-c:a", "libmp3lame", "-b:a", "40k",
+                         "-f", "mp3", "-"]).stdout
+        say[text] = "data:audio/mpeg;base64," + base64.b64encode(mp3).decode()
+    return say
 
 
 def main():
@@ -108,6 +149,7 @@ def main():
                 tmp.rename(out / "a" / name)
                 q["audio"] = f"a/{name}"
         pages.append(page)
+    say = tap_clips(pages, clips, work)
     syl = {m["num"]: m for m in json.load(open(COURSE / "syllabus.json", encoding="utf-8"))["lessons"]}
     ui = json.load(open(COURSE / "ui.json", encoding="utf-8"))
     title_et, title_fa = (extra[2], extra[3]) if extra else (syl[n]["title_et"], syl[n]["title_fa"])
@@ -115,7 +157,7 @@ def main():
             "version": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
             "ui": {k: v for k, v in ui.items() if k.startswith(("quiz_", "sent_", "extra_")) or k == "gloss_head"}}
     tpl = (COURSE / "tools" / "deck_template.html").read_text(encoding="utf-8")
-    data = json.dumps({"meta": meta, "pages": pages}, ensure_ascii=False).replace("</", "<\\/")
+    data = json.dumps({"meta": meta, "pages": pages, "say": say}, ensure_ascii=False).replace("</", "<\\/")
     html = tpl.replace("__TITLE__", f"Keeleklikk tund {n} (arhiiv)" if extra else f"Eesti keel – tund {n}").replace("__DATA__", data)
     (out / "index.html").write_text(html, encoding="utf-8")
     size = sum(f.stat().st_size for f in (out / "a").glob("*.mp3"))

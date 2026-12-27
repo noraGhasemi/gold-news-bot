@@ -339,6 +339,11 @@ request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present
   read twice, play and stop buttons, next/previous, then the quiz. Every lesson = that deck with the unit's words.
   Deliver tundNN.html (display "attach", the same way as lesson 1) and the artifact link; the MP4 only as an extra.
   Do not send tundNN_slides*.html or tundNN_slides.pdf unless the learner asks for them.
+- Learner (2026-12-27, standing rule): every lesson is delivered as the ARTIFACT LINK of its deck (create one per
+  lesson, record it in deck/links.json) — that is the form that works for the learner: next/previous, play, stop.
+  New in the deck (deck.py tap_clips + deck_template.html): tap any Estonian word, sentence, word-by-word chip,
+  verb-table form or explanation-table example to hear just that text once (normal speed, inline clip; the page's
+  playback pauses, ▶ resumes it). New tap texts are fetched from Tartu TTS and get the same spelling check.
 - Check every meaning against the Keeleklikk dictionary (sõnastik page, saved as kkdl/dict.html, ~2900 entries
   with English and step) and every kk sentence translation against the page's own English line.
 - Learner (2026-12-23): "always give the finished file after your explanations". Every message that delivers a

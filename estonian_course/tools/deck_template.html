@@ -116,6 +116,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",sy
 .gopp b{color:var(--et)}
 .xtag{display:inline-block;margin-top:4px;font-size:13px;padding:1px 8px;border-radius:9px;background:var(--soft);color:var(--pr)}
 .gw{font-size:clamp(26px,3.8vh,34px);font-weight:700;color:var(--et)}
+[data-say]{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.gw[data-say]::after{content:'🔊';font-size:.5em;margin-inline-start:6px;vertical-align:middle;opacity:.55}
+[data-say].saying{background:#fff3b0;border-radius:6px}
 .grw .pr{font-size:clamp(16px,2.2vh,20px);color:var(--pr)}
 .gm{margin-top:2px;font-size:clamp(17px,2.4vh,21px)}
 .gm .fa{font-weight:700}
@@ -197,6 +200,8 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const rich = s => esc(s).replace(/\[\[(.+?)\]\]/g, '<bdi class="et">$1</bdi>');
 const track = document.getElementById('track');
 const audio = new Audio();
+const sayer = new Audio();  // tap-to-hear clips
+let sayingEl = null;
 const KEY = 'eesti-deck-' + D.meta.num + '-' + (D.meta.version || '');
 let cur = 0, playing = true, started = false, timer = null;
 
@@ -206,8 +211,8 @@ document.getElementById('ver').textContent = 'Tund ' + D.meta.num + ' · ' + D.m
 
 function bdHtml(b) {
   if (!b || !b.chips || !b.chips.length) return '';
-  const chip = c => `<div class="bdc"><div class="bdw"><b class="et" dir="ltr">${esc(c.et)}</b> <span class="fa">= ${esc(c.fa)}</span></div>${c.base || c.note ? `<div class="bdn fa">${c.base ? `${esc(UI.extra_base || '')} <b class="et" dir="ltr">${esc(c.base)}</b>` : ''}${c.base && c.note ? ' · ' : ''}${c.note ? esc(c.note) : ''}</div>` : ''}</div>`;
-  const row = r => `<tr><td class="et">${esc(r[0])}<div class="pr">${esc(r[1])}</div></td><td class="fa">${esc(r[2])}</td></tr>`;
+  const chip = c => `<div class="bdc"><div class="bdw"><b class="et" dir="ltr" data-say="${esc(c.et)}">${esc(c.et)}</b> <span class="fa">= ${esc(c.fa)}</span></div>${c.base || c.note ? `<div class="bdn fa">${c.base ? `${esc(UI.extra_base || '')} <b class="et" dir="ltr">${esc(c.base)}</b>` : ''}${c.base && c.note ? ' · ' : ''}${c.note ? esc(c.note) : ''}</div>` : ''}</div>`;
+  const row = r => `<tr><td class="et" data-say="${esc(r[0])}">${esc(r[0])}<div class="pr">${esc(r[1])}</div></td><td class="fa">${esc(r[2])}</td></tr>`;
   const table = t => `<details class="bdt"${t.open ? ' open' : ''}><summary><b class="et">${esc(t.head)}</b> · <span class="fa">${esc(t.head_fa)}</span></summary>
     ${t.parts.map(([h, rows]) => `${h ? `<div class="bdh fa">${esc(h)}</div>` : ''}<table>${rows.map(row).join('')}</table>`).join('')}${t.note ? `<div class="bdh fa">${esc(t.note)}</div>` : ''}</details>`;
   return `<div class="bd"><div class="bdl">${b.chips.map(chip).join('')}</div>${b.tables.map(table).join('')}</div>`;
@@ -221,7 +226,7 @@ function cellHtml(kind, c) {
   if (kind === 'fa') return `<td class="fa">${rich(c)}</td>`;
   if (kind === 'en') return `<td class="en" dir="ltr">${esc(c)}</td>`;
   if (!c.et) return '<td></td>';
-  return `<td><bdi class="et">${esc(c.et)}</bdi><span class="pr">${esc(c.pron)}</span>${c.fa ? `<span class="tf">${esc(c.fa)}</span>` : ''}${c.en ? `<span class="te en">${esc(c.en)}</span>` : ''}</td>`;
+  return `<td><bdi class="et" data-say="${esc(c.et)}">${esc(c.et)}</bdi><span class="pr">${esc(c.pron)}</span>${c.fa ? `<span class="tf">${esc(c.fa)}</span>` : ''}${c.en ? `<span class="te en">${esc(c.en)}</span>` : ''}</td>`;
 }
 function tableHtml(t) {
   if (!t) return '';
@@ -243,9 +248,9 @@ function card(p) {
   if (p.kind === 'text') return `<div class="card"><div class="big et">${esc(p.et)}</div><div class="spr pr">${esc(p.pron)}</div>
     <div class="sfa fa">${esc(p.fa)}</div>${p.en ? `<div class="sen en">${esc(p.en)}</div>` : ''}${glossHtml(p.gloss)}</div>`;
   if (p.kind === 'group') return `<div class="card grp"><div class="gh"><div class="gt fa">${esc(p.title_fa)}</div><div class="get et">${esc(p.title_et)}</div><div class="gen en">${esc(p.title_en)}</div>${p.part ? `<div class="gpart">${esc(p.part)}</div>` : ''}</div>
-    ${p.rows.map((w, r) => `<div class="gr" data-r="${r}"><div class="grw"><span class="gemo">${esc(w.emoji)}</span><span class="gw et">${esc(w.et)}</span><span class="pr" dir="rtl">${esc(w.pron)}</span>${w.opp_et ? `<span class="gopp">↔ <b class="et">${esc(w.opp_et)}</b></span>` : ''}</div>
+    ${p.rows.map((w, r) => `<div class="gr" data-r="${r}"><div class="grw"><span class="gemo">${esc(w.emoji)}</span><span class="gw et" data-say="${esc(w.et)}">${esc(w.et)}</span><span class="pr" dir="rtl">${esc(w.pron)}</span>${w.opp_et ? `<span class="gopp">↔ <b class="et" data-say="${esc(w.opp_et)}">${esc(w.opp_et)}</b></span>` : ''}</div>
     ${w.extra ? `<div class="xtag fa">${esc(UI.extra_tag || '')}</div>` : ''}${w.review ? `<div class="xtag fa">${esc(UI.extra_review || '')}</div>` : ''}<div class="gm"><span class="fa">${esc(w.fa)}</span> · <bdi class="en">${esc(w.en)}</bdi></div>
-    ${w.sent_et ? `<div class="gs"><div class="et">${esc(w.sent_et)}</div><div class="pr">${esc(w.sent_pron)}</div><div class="fa">${esc(w.sent_fa)}</div><div class="en">${esc(w.sent_en)}</div>${w.sent_src ? `<div class="src fa">${esc(w.sent_src === 'kk' ? (UI.sent_kk || '') : w.sent_src === 'kk_opt' ? (UI.sent_kk_opt || '') : (UI.sent_own || ''))}</div>` : ''}${bdHtml(w.bd)}</div>` : ''}</div>`).join('')}${glossHtml(p.gloss)}</div>`;
+    ${w.sent_et ? `<div class="gs"><div class="et" data-say="${esc(w.sent_et)}">${esc(w.sent_et)}</div><div class="pr">${esc(w.sent_pron)}</div><div class="fa">${esc(w.sent_fa)}</div><div class="en">${esc(w.sent_en)}</div>${w.sent_src ? `<div class="src fa">${esc(w.sent_src === 'kk' ? (UI.sent_kk || '') : w.sent_src === 'kk_opt' ? (UI.sent_kk_opt || '') : (UI.sent_own || ''))}</div>` : ''}${bdHtml(w.bd)}</div>` : ''}</div>`).join('')}${glossHtml(p.gloss)}</div>`;
   if (p.kind === 'quiz') return `<div class="card quiz" id="quiz"></div>`;
   if (p.kind === 'explain') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div><div class="ex fa">${p.lines.map(l => `<p>${rich(l)}</p>`).join('')}</div></div>`;
   if (p.kind === 'grammar') return `<div class="card"><div class="gt fa">${rich(p.title_fa)}</div>
@@ -271,6 +276,8 @@ window.addEventListener('resize', () => { clearTimeout(fitTimer); fitTimer = set
 function stop() { clearTimeout(timer); timer = null; audio.pause(); }
 function loop(i) {
   stop();
+  sayer.pause();
+  if (sayingEl) { sayingEl.classList.remove('saying'); sayingEl = null; }
   const p = P[i];
   if (!started || !playing || !p.audio) return;
   audio.src = p.audio;
@@ -326,6 +333,21 @@ const io = new IntersectionObserver(es => {
 }, {root: track, threshold: [0.6]});
 pages.forEach(p => io.observe(p));
 
+// tap any Estonian word or sentence to hear it once; the page's own playback pauses (▶ resumes it)
+document.addEventListener('click', e => {
+  const el = e.target.closest && e.target.closest('[data-say]');
+  if (!el || !D.say || !D.say[el.dataset.say]) return;
+  e.preventDefault();
+  e.stopPropagation();
+  if (playing) { playing = false; stop(); ui(); }
+  if (sayingEl) sayingEl.classList.remove('saying');
+  sayingEl = el;
+  el.classList.add('saying');
+  sayer.src = D.say[el.dataset.say];
+  sayer.currentTime = 0;
+  sayer.play().catch(() => {});
+}, true);
+sayer.addEventListener('ended', () => { if (sayingEl) sayingEl.classList.remove('saying'); sayingEl = null; });
 document.getElementById('prev').onclick = () => go(cur - 1);
 document.getElementById('next').onclick = () => go(cur + 1);
 document.getElementById('play').onclick = () => { playing = !playing; ui(); playing ? loop(cur) : stop(); };
