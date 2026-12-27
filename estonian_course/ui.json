@@ -62,5 +62,8 @@
  "quiz_next_skip": "بعدی ⏭",
  "quiz_skipped": "رد شده بدون جواب:",
  "quiz_retry_skipped": "سؤال‌های ردشده",
- "quiz_shown": "👁 جواب:"
+ "quiz_shown": "👁 جواب:",
+ "static_part": "بخش {k} از {n}",
+ "static_next_part": "ادامهٔ درس در فایلِ بخش {k} است: آن فایل را باز کن.",
+ "static_prev_part": "این بخش {k} است. بخشِ قبلی در فایلِ بخش {j} است."
 }

@@ -42,6 +42,9 @@ body{overflow:auto;display:block}
 """
 
 
+PART_LIMIT = 4_000_000
+
+
 def data_uri(deck: Path, rel: str) -> str:
     return "data:audio/mpeg;base64," + base64.b64encode(small_mp3(deck / rel)).decode()
 
@@ -66,10 +69,7 @@ def main():
     esc = html.escape
     total = len(pages)
     title = f"Tund {n} · {meta.get('title_et', '')}"
-    radios = "".join(f'<input class="nav" type="radio" name="s" id="r{i}"{" checked" if i == 0 else ""}>'
-                     for i in range(total))
-    show = ",".join(f"#r{i}:checked~#p{i}" for i in range(total)) + "{display:flex}"
-    body = []
+    cells = []
     for i, (pg, inner) in enumerate(zip(pages, rendered["pages"])):
         if pg.get("kind") == "quiz":
             items = []
@@ -84,23 +84,57 @@ def main():
         else:
             player = f'<audio controls preload="none" src="{data_uri(deck, pg["audio"])}"></audio>' if pg.get("audio") else ""
             inner = f'<section class="page">{inner}</section>'
-        hint = f'<p class="hint fa">{esc(ui["static_hint"])}</p>' if i == 0 else ""
-        prev_l = f'<label for="r{i - 1}">← {esc(ui["static_prev"])}</label>' if i else '<label class="off">.</label>'
-        next_l = (f'<label class="nx" for="r{i + 1}">{esc(ui["static_next"])} →</label>' if i < total - 1
-                  else '<label class="off">.</label>')
-        body.append(f'<div class="sp" id="p{i}"><header class="top"><h1>{esc(title)}</h1>'
-                    f'<div class="meta"><span>{i + 1} / {total}</span></div></header>{player}{hint}{inner}'
-                    f'<nav class="snav">{prev_l}{next_l}</nav></div>')
-    doc = ('<!doctype html>\n<html lang="et"><head><meta charset="utf-8">'
-           '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
-           f'<title>{esc(title)}</title>'
-           '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">'
-           f'<style>{rendered["css"]}\n{EXTRA_CSS}\n{show}</style></head><body>{radios}{"".join(body)}</body></html>')
-    if "<script" in doc.lower():
-        raise SystemExit("a script slipped into the static page")
-    out.write_text(doc, encoding="utf-8")
-    print(f"{out.name}: {total} pages, no scripts, {out.stat().st_size / 1e6:.1f} MB")
+        cells.append((player, inner))
 
+    # The app's file preview shows a large page as source text instead of rendering it (lesson 2 at 9.0 MB),
+    # so the deck is cut into consecutive parts of at most PART_LIMIT bytes, each a complete page of its own.
+    parts, cur, size = [], [], 0
+    for i, (player, inner) in enumerate(cells):
+        sz = len(player) + len(inner) + 2000
+        if cur and size + sz > PART_LIMIT:
+            parts.append(cur)
+            cur, size = [], 0
+        cur.append(i)
+        size += sz
+    parts.append(cur)
+
+    old = sorted(out.parent.glob(f"tund{n:02d}_slides*.html"))
+    for f in old:
+        f.unlink()
+    for k, idx in enumerate(parts, 1):
+        name = out if len(parts) == 1 else out.with_name(f"tund{n:02d}_slides_{k}.html")
+        body = []
+        for j, i in enumerate(idx):
+            player, inner = cells[i]
+            notes = []
+            if i == 0:
+                notes.append(ui["static_hint"])
+            if j == 0 and k > 1:
+                notes.append(ui["static_prev_part"].format(k=k, j=k - 1))
+            if j == len(idx) - 1 and k < len(parts):
+                notes.append(ui["static_next_part"].format(k=k + 1))
+            hint = "".join(f'<p class="hint fa">{esc(t)}</p>' for t in notes)
+            prev_l = f'<label for="r{j - 1}">← {esc(ui["static_prev"])}</label>' if j else '<label class="off">.</label>'
+            next_l = (f'<label class="nx" for="r{j + 1}">{esc(ui["static_next"])} →</label>' if j < len(idx) - 1
+                      else '<label class="off">.</label>')
+            part_l = f' · {esc(ui["static_part"].format(k=k, n=len(parts)))}' if len(parts) > 1 else ""
+            tail = hint if j == len(idx) - 1 and k < len(parts) else ""
+            head_hint = hint if not tail else ""
+            body.append(f'<div class="sp" id="p{j}"><header class="top"><h1>{esc(title)}</h1>'
+                        f'<div class="meta"><span>{i + 1} / {total}{part_l}</span></div></header>{player}{head_hint}{inner}{tail}'
+                        f'<nav class="snav">{prev_l}{next_l}</nav></div>')
+        radios = "".join(f'<input class="nav" type="radio" name="s" id="r{j}"{" checked" if j == 0 else ""}>'
+                         for j in range(len(idx)))
+        show = ",".join(f"#r{j}:checked~#p{j}" for j in range(len(idx))) + "{display:flex}"
+        doc = ('<!doctype html>\n<html lang="et"><head><meta charset="utf-8">'
+               '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+               f'<title>{esc(title)}</title>'
+               '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">'
+               f'<style>{rendered["css"]}\n{EXTRA_CSS}\n{show}</style></head><body>{radios}{"".join(body)}</body></html>')
+        if "<script" in doc.lower():
+            raise SystemExit("a script slipped into the static page")
+        name.write_text(doc, encoding="utf-8")
+        print(f"{name.name}: pages {idx[0] + 1}-{idx[-1] + 1} of {total}, no scripts, {name.stat().st_size / 1e6:.1f} MB")
 
 if __name__ == "__main__":
     main()

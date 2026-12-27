@@ -324,6 +324,10 @@ request). Verbs get the full table (both infinitives, ma/sa/ta/me/te/nad present
   deck_video.py). Check it with JavaScript disabled in Playwright (next/prev through every page, one audio plays).
   Deliver tundNN_slides.html FIRST (the one that opens everywhere), then tundNN.html (full player + typing quiz,
   Chrome only) and the MP4, all with display "attach".
+- Learner (2026-12-27): lesson 2's tund02_slides.html (9.0 MB) showed only source code in the app, while
+  lesson 1's (8.85 MB) rendered; the preview apparently has a size limit near 9 MB. static_deck.py now cuts the
+  deck into parts of at most 4 MB (tundNN_slides_1.html, _2, ...; one file if it fits). Each part says which
+  part comes next. Deliver every part, in order, with display "render".
 - Learner (2026-12-23): "always give the finished file after your explanations". Every message that delivers a
   file: write the explanation first, then call SendUserFile as the LAST step of the turn (no text after it).
 
