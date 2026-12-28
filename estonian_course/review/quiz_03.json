@@ -1,0 +1,87 @@
+{
+ "lesson": 3,
+ "series": "keeleklikk",
+ "asked_at": "2026-12-28T20:05+02:00",
+ "answered": false,
+ "hints_fa": {
+  "I": "گوش کنید و جواب درست را انتخاب کنید. هر صدا دو بار پخش می‌شود.",
+  "II": "متن را بخوانید و جواب درست را انتخاب کنید. بعد جاهای خالی را با کلمه‌های بانک پر کنید (دو کلمه اضافه است).",
+  "III": "کلمه‌ها را مرتب کنید / جمله را منفی کنید / از جمله سؤال «Kas…?» بسازید / جواب درست را انتخاب کنید.",
+  "IV": "پشت تلفن با یک دوست صحبت می‌کنید: الو بگویید، حالش را بپرسید، بپرسید الان کجاست، و بپرسید کجا زندگی می‌کند و آدرسش چیست. ۴ یا ۵ جملهٔ کوتاه.",
+  "V": "اول بلند جواب بدهید، بعد جواب را تایپ کنید."
+ },
+ "instructions": {
+  "I": "Kuulake ja valige õige vastus.",
+  "II": "Lugege teksti ja valige õige vastus.",
+  "II_gaps": "Täitke lüngad. Kasutage sõnu kastist.",
+  "III_order": "Pange sõnad õigesse järjekorda.",
+  "III_negative": "Muutke lause eitavaks.",
+  "III_question": "Tehke lausest küsimus.",
+  "III_choice": "Valige õige vastus.",
+  "IV": "Kirjutage.",
+  "V": "Vastake."
+ },
+ "listening": [
+  {"n": "I.1", "audio": ["Tere hommikust! Kuidas elate?", "Tänan küsimast, väga hästi!"],
+   "q": "Kuidas läheb?", "options": {"a": "🙂 hästi", "b": "😐 normaalselt", "c": "🙁 halvasti"}, "key": "a"},
+  {"n": "I.2", "audio": ["Hallo! Kus sa praegu oled?", "Ma olen praegu Soomes, Helsingis."],
+   "q": "Kus ta praegu on?", "options": {"a": "Eestis", "b": "Soomes", "c": "Lätis"}, "key": "b"},
+  {"n": "I.3", "audio": ["Mis su aadress on?", "Mu aadress on Narva maantee kakskümmend viis."],
+   "q": "Narva maantee …", "options": {"a": "15", "b": "25", "c": "52"}, "key": "b"},
+  {"n": "I.4", "audio": ["Oi, kui ilusad roosid!", "Roosid on kollased ja valged."],
+   "q": "Roosid on …", "options": {"a": "🟡 ⚪", "b": "🔴 ⚪", "c": "🟡 🔵"}, "key": "a"},
+  {"n": "I.5", "audio": ["Vabandust, te räägite liiga kiiresti.", "Aeglasemalt, palun!"],
+   "q": "Ta räägib liiga …", "options": {"a": "kiiresti", "b": "halvasti", "c": "hästi"}, "key": "a"},
+  {"n": "I.6", "audio": ["Kus sa elad?", "Ma elan Tartus, aga ema elab Tallinnas."],
+   "q": "Kus ema elab?", "options": {"a": "Tartus", "b": "Tallinnas", "c": "Narvas"}, "key": "b"}
+ ],
+ "reading": {
+  "text": [
+   "Taksojuht: Tere õhtust! Kuhu?",
+   "Klient: Tere! Sõpruse puiestee kolmkümmend kaks, palun.",
+   "Taksojuht: Vabandust, ma ei saa aru. Korrake, palun!",
+   "Klient: Sõpruse puiestee kolmkümmend kaks.",
+   "Taksojuht: Selge. Kas te elate Mustamäel?",
+   "Klient: Jah, ma elan Mustamäel. Mu ema elab ka siin.",
+   "Taksojuht: Kuidas läheb?",
+   "Klient: Halvasti. Pea valutab.",
+   "Taksojuht: Oi, paha lugu! Ma viin teid kohe ära."
+  ],
+  "questions": [
+   {"n": "II.1", "q": "Klient elab …", "options": {"a": "kesklinnas", "b": "Mustamäel", "c": "Tartus"}, "key": "b"},
+   {"n": "II.2", "q": "Aadress on Sõpruse puiestee …", "options": {"a": "23", "b": "32", "c": "30"}, "key": "b"},
+   {"n": "II.3", "q": "Mis valutab?", "options": {"a": "pea", "b": "elu", "c": "ema"}, "key": "a"},
+   {"n": "II.4", "q": "Taksojuht: «Ma viin teid … ära.»", "options": {"a": "kohe", "b": "homme", "c": "ülehomme"}, "key": "a"}
+  ],
+  "bank": ["tähendab", "aeglasemalt", "uuesti", "õnne", "mitte", "praegu"],
+  "gaps": [
+   {"n": "II.5", "s": "Mida see sõna ___?", "key": "tähendab"},
+   {"n": "II.6", "s": "Palun ütle ___!", "key": "uuesti"},
+   {"n": "II.7", "s": "Palju ___ sünnipäevaks!", "key": "õnne"},
+   {"n": "II.8", "s": "Kohvi? Miks ka ___!", "key": "mitte"}
+  ]
+ },
+ "grammar": [
+  {"n": "III.1", "type": "order", "words": ["elan", "ma", "Tallinnas"],
+   "key": ["Ma elan Tallinnas.", "Tallinnas ma elan.", "Tallinnas elan ma."]},
+  {"n": "III.2", "type": "order", "words": ["sa", "kus", "elad"], "key": ["Kus sa elad?"]},
+  {"n": "III.3", "type": "order", "words": ["läheb", "sul", "kuidas"], "key": ["Kuidas sul läheb?"]},
+  {"n": "III.4", "type": "negative", "s": "Ma elan kesklinnas.", "key": ["Ma ei ela kesklinnas."]},
+  {"n": "III.5", "type": "negative", "s": "Ma saan aru.", "key": ["Ma ei saa aru."]},
+  {"n": "III.6", "type": "question", "s": "Sa elad Eestis.", "key": ["Kas sa elad Eestis?"]},
+  {"n": "III.7", "type": "choice", "q": "Ma … Tartus.", "options": {"a": "elan", "b": "elab", "c": "elad"}, "key": "a"},
+  {"n": "III.8", "type": "choice", "q": "Kus te …?", "options": {"a": "elad", "b": "elate", "c": "elan"}, "key": "b"},
+  {"n": "III.9", "type": "choice", "q": "Roosid on …", "options": {"a": "punane", "b": "punased", "c": "kollane"}, "key": "b"},
+  {"n": "III.10", "type": "choice", "q": "kakskümmend + kolmkümmend = …", "options": {"a": "viiskümmend", "b": "nelikümmend", "c": "kuuskümmend"}, "key": "a"}
+ ],
+ "writing": {
+  "n": "IV",
+  "task": "Kirjutage 4–5 lauset. 📞 Telefon. 1) Hallo! 2) Kuidas läheb? 3) Kus sa praegu oled? 4) Kus sa elad? Mis su aadress on?",
+  "key": ["Hallo! Tere, sõbrake!", "Kuidas sul läheb?", "Kus sa praegu oled?", "Kus sa elad?", "Mis su aadress on?"]
+ },
+ "speaking": [
+  {"n": "V.1", "q": "Kuidas läheb?", "key": ["Hästi!", "Väga hästi, aitäh!", "Normaalselt.", "Läheb kah.", "Halvasti."]},
+  {"n": "V.2", "q": "Kus sa elad?", "key": ["Ma elan …", "Ma elan Eestis, …"]},
+  {"n": "V.3", "q": "Mis su aadress on?", "key": ["Mu aadress on …", "Minu aadress on …"]}
+ ]
+}
