@@ -18,5 +18,13 @@
  },
  "1": "https://claude.ai/artifact/LcfX8ppfYJTYm7sXE3xAms",
  "2": "https://claude.ai/artifact/FMBR9vpEqoTmcaaWUfec7a",
- "3": "https://claude.ai/artifact/Mr6a2JjSSPLNNJQsL2SXNq"
+ "3": "https://claude.ai/artifact/Mr6a2JjSSPLNNJQsL2SXNq",
+ "practice": {
+  "1": {
+   "slug": "846326ea-ba2f-46b6-8b4a-e42421542973",
+   "url": "https://claude.ai/artifact/HMAq9hhvcRpg17iTjiiDxN",
+   "version": "1798535528-85dc",
+   "sentences": 155
+  }
+ }
 }

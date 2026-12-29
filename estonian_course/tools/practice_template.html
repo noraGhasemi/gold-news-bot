@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tund __N__ · Räägi!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfaf7;--ink:#1d2433;--pr:#5b6475;--line:#e3e0d8;--soft:#f1efe9;--blue:#0b66c3;--et:#1f7a3a}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:Vazirmatn,sans-serif}
+body{display:flex;flex-direction:column;min-height:100dvh}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top,0px)) 16px 8px;border-bottom:1px solid var(--line)}
+header h1{font:700 16px "Noto Sans",sans-serif;margin:0;direction:ltr}
+header .n{color:var(--pr);font-size:14px;direction:ltr;unicode-bidi:isolate}
+.bar{height:4px;background:var(--soft)}.bar i{display:block;height:100%;background:var(--blue);width:0}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px 18px;text-align:center;max-width:640px;margin:0 auto;width:100%}
+.hint{color:var(--pr);font-size:15px;margin:0}
+.fa{font-size:clamp(24px,6vw,34px);font-weight:700;line-height:1.6;margin:0}
+.en{font:italic 16px "Noto Sans",sans-serif;color:#2c5a8c;direction:ltr;margin:0}
+.ans{min-height:120px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.ans .et{font:700 clamp(24px,6vw,32px) "Noto Sans",sans-serif;color:var(--et);direction:ltr;cursor:pointer;margin:0}
+.ans .pr{font-size:18px;color:var(--pr);margin:0}
+.ans .tap{font-size:13px;color:var(--pr)}
+.ans.hidden{visibility:hidden}
+nav{display:flex;gap:8px;justify-content:center;padding:12px 16px calc(14px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+button{font:600 17px Vazirmatn,sans-serif;min-height:52px;padding:0 18px;border-radius:14px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
+button.main{background:var(--blue);color:#fff;border:0}
+nav button{flex:1;max-width:200px;padding:0 8px;white-space:nowrap}nav button.main{flex:1.4}
+button:disabled{opacity:.4}
+.tools{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.tools button{font-size:14px;min-height:38px;padding:0 12px}
+.tools button.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+</style>
+</head>
+<body>
+<header><h1>Tund __N__ · Räägi!</h1><span class="n" id="n"></span></header>
+<div class="bar"><i id="prog"></i></div>
+<main>
+  <p class="hint">این جمله را به استونیایی بگو، بعد «👁 جواب» را بزن.</p>
+  <p class="fa" id="fa"></p>
+  <p class="en" id="en"></p>
+  <div class="ans hidden" id="ans">
+    <p class="et" id="et" title="tap"></p>
+    <p class="pr" id="pr"></p>
+    <span class="tap">برای شنیدنِ دوباره روی جملهٔ سبز بزن</span>
+  </div>
+  <div class="tools"><button type="button" id="mix">🔀 ترتیبِ تصادفی</button><button type="button" id="ena">English</button></div>
+</main>
+<nav>
+  <button id="prev">→ قبلی</button>
+  <button id="show" class="main">👁 جواب</button>
+  <button id="next">بعدی ←</button>
+</nav>
+<audio id="au" preload="none"></audio>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent), I = D.items;
+const KEY = 'eesti-practice-' + D.lesson, $ = id => document.getElementById(id), au = $('au');
+let st = {at: 0, mix: false, en: true};
+try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+function order() {
+  if (!st.mix) return I.map((_, i) => i);
+  if (!st.ord || st.ord.length !== I.length) {
+    st.ord = I.map((_, i) => i);
+    for (let i = st.ord.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [st.ord[i], st.ord[j]] = [st.ord[j], st.ord[i]]; }
+  }
+  return st.ord;
+}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+function play() { au.pause(); au.src = I[order()[st.at]].a; au.currentTime = 0; au.play().catch(() => {}); }
+function show(open) {
+  const q = I[order()[st.at]];
+  $('n').textContent = (st.at + 1) + ' / ' + I.length;
+  $('prog').style.width = ((st.at + 1) / I.length * 100) + '%';
+  $('fa').textContent = q.fa; $('en').textContent = q.en; $('en').hidden = !st.en;
+  $('et').textContent = q.et; $('pr').textContent = q.pron;
+  $('ans').classList.toggle('hidden', !open);
+  $('show').textContent = open ? '🔊 دوباره' : '👁 جواب';
+  $('prev').disabled = st.at === 0; $('next').disabled = st.at === I.length - 1;
+  $('mix').classList.toggle('on', st.mix); $('ena').classList.toggle('on', st.en);
+  save();
+}
+let open = false;
+const go = d => { au.pause(); st.at = Math.max(0, Math.min(I.length - 1, st.at + d)); open = false; show(false); };
+$('prev').onclick = () => go(-1);
+$('next').onclick = () => go(1);
+$('show').onclick = () => { open = true; show(true); play(); };
+$('et').onclick = play;
+$('mix').onclick = () => { st.mix = !st.mix; st.ord = null; st.at = 0; open = false; show(false); };
+$('ena').onclick = () => { st.en = !st.en; show(open); };
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') go(1);
+  if (e.key === 'ArrowRight') go(-1);
+  if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); $('show').click(); }
+});
+st.at = Math.min(st.at || 0, I.length - 1);
+show(false);
+</script>
+</body>
+</html>
