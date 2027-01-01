@@ -5,13 +5,20 @@ Lesson dates: `tools/build_book.py` → `lesson_dates` (lessons Monday–Friday)
 
 | Time | Days | Task |
 |---|---|---|
-| 20:00 | Mon–Fri | Quiz on today's lesson (B1-exam style) |
+| 20:00 | Mon–Fri | Exam after every 5 lessons (B1-exam style): only on the day of lesson 5, 10, 15, … |
 | 23:00 | Mon–Fri | If the quiz is not answered, remind |
 | 00:00 | Tue–Sat | If still not answered, remind again |
 | 02:00 | Mon–Fri | Build today's interactive lesson deck (replaces the video) |
 | 07:45 | Mon–Fri | Send today's deck link + push notification |
 
-## 20:00 — quiz on today's lesson (B1-exam style)
+## 20:00 — exam after every 5 lessons (B1-exam style)
+
+The learner (2027-01-01): "I want an exam after every 5 lessons." So there is no nightly quiz any more.
+Lesson L = today's lesson. Only when L is a multiple of 5 (5, 10, 15, …) and `review/quiz_LL.json` does not exist,
+build ONE exam covering lessons L-4 … L (all their words count; items spread over the five lessons), with the
+format below; name it `review/quiz_LL.json` (LL = L). Every other evening: do nothing, send nothing.
+The old per-lesson quizzes (`review/quiz_01.json`, `review/quiz_03.json`) stay available; grade them only if the
+learner answers them.
 
 The quiz looks like the Harno B1 exam: everything in Estonian, no Persian↔Estonian translation tasks.
 Exam conventions: multiple choice with 3 options (a/b/c, sometimes pictures), recordings played twice,
@@ -42,8 +49,9 @@ words/grammar taught up to lesson L (plus the review words).
 
 ## 23:00 and 00:00 — reminders
 
-L = today's lesson at 23:00, yesterday's lesson at 00:00. If `review/state.json` shows the quiz for L is
-still `answered: false`, send a short Persian reminder here and a PushNotification. Otherwise do nothing.
+Only for the 5-lesson exam, and only on the evening it was sent (23:00) and the night after (00:00): if
+`review/state.json` shows that exam still `answered: false`, send a short Persian reminder here and a
+PushNotification. Otherwise, and on all other nights, do nothing (no reminders for the old per-lesson quizzes).
 
 ## When the learner answers the quiz (any time)
 
@@ -86,6 +94,14 @@ still `answered: false`, send a short Persian reminder here and a PushNotificati
    The deck ends with a writing test (built automatically from the lesson's words): the learner sees the
    meaning, types the Estonian word (buttons for õ ä ö ü š ž), presses check; wrong letters are marked.
    Audio files carry a content hash in their name, so publish new names and remove the old ones.
+4b. Speaking practice (learner, 2026-12-29 and 2027-01-01): `practice/lessonNN.tsv` = one everyday sentence for
+   EVERY word of the lesson (columns: Estonian, Persian, English, the lesson word it practises), real and common,
+   only words taught in lessons 1…N (plus their noted forms), never a sentence already used in any lesson deck or
+   practice file. Check: `python3 tools/practice_check.py N` → 0 problems (e-ga style lesson forms may be flagged
+   by the speller only); TartuNLP grammar + back-translation on every sentence, fix real errors (e.g. mass nouns
+   after «Kas siin on …?» need the partitive; «vii» = take away, not bring). Then
+   `python3 tools/practice.py N /tmp/estonian_build` and a new Artifact (icon "chat", all files), URL in
+   `deck/links.json` → `practice`.
 5. Open the deck at 390x844 in Playwright (wrap it in a doctype/charset/viewport page): no page errors,
    no horizontal scroll; screenshot a word, a text and a grammar page and look at them.
 6. No PDF (learner, 2026-12-17: "I do not want a PDF"). Deliver the interactive slides instead: send
